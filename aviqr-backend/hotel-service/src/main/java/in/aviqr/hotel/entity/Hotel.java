@@ -8,6 +8,10 @@ import java.util.*;
 @Entity @Table(name="hotels") @Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
 public class Hotel {
     @Id @GeneratedValue(strategy=GenerationType.UUID) private UUID id;
+    // Short public number (100001, 100002, ...) for links and support, e.g. bm.aviqr.com/stay/100245.
+    // Assigned by the database (hotel_code_seq, see HotelCodeSchema); the UUID stays the real key.
+    @Column(name="hotel_code", unique=true, insertable=false, updatable=false)
+    @org.hibernate.annotations.Generated private Long code;
     @Column(nullable=false) private String name;
     private String ownerId; private String phone; private String email;
     // Set when this property belongs to a multi-property Chain — see ChainController.

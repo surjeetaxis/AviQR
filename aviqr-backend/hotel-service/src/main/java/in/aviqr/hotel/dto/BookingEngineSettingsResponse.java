@@ -5,6 +5,7 @@ import java.util.UUID;
 
 public record BookingEngineSettingsResponse(
     UUID hotelId,
+    Long hotelCode,
     boolean enabled,
     BookingEngineVisibility visibility,
     String brandName,
@@ -15,6 +16,7 @@ public record BookingEngineSettingsResponse(
     String customDomain,
     String supportEmail,
     String hostedUrl,
+    String shortUrl,
     String customDomainUrl,
     String bookingApi
 ) {}
