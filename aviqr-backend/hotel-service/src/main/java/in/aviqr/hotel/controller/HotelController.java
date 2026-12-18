@@ -190,6 +190,15 @@ public class HotelController {
             h.setName(req.getName()); h.setPhone(req.getPhone()); h.setEmail(req.getEmail()); h.setAddress(req.getAddress());
             h.setLatitude(req.getLatitude()); h.setLongitude(req.getLongitude());
             h.setCheckInTime(req.getCheckInTime()); h.setCheckOutTime(req.getCheckOutTime());
+            // City and room count were never saved here, so a hotel that corrected them kept
+            // showing the values from sign-up (e.g. on its booking page). Left out → unchanged,
+            // so clients that don't send them can't wipe them.
+            if (req.getCity() != null) h.setCity(req.getCity().isBlank() ? null : req.getCity().trim());
+            if (req.getTotalRooms() != null) {
+                if (req.getTotalRooms() < 0 || req.getTotalRooms() > 10_000)
+                    return ResponseEntity.badRequest().<ApiResponse<Hotel>>body(ApiResponse.error("Total rooms must be between 0 and 10000"));
+                h.setTotalRooms(req.getTotalRooms());
+            }
             // Mutate the existing managed collection in place rather than replacing the
             // List reference — this method wasn't @Transactional before, so `h` was
             // detached by the time save() ran, and Hibernate's merge of a replaced
