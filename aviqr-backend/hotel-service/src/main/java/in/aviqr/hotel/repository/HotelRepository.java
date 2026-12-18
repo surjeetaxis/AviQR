@@ -12,6 +12,7 @@ public interface HotelRepository extends JpaRepository<Hotel,UUID> {
     List<Hotel> findByOwnerId(String ownerId);
     List<Hotel> findByChainId(UUID chainId);
     Optional<Hotel> findFirstByBookingEngineSlugIgnoreCase(String slug);
+    Optional<Hotel> findFirstByCode(Long code);
     Optional<Hotel> findFirstByBookingEngineCustomDomainIgnoreCase(String domain);
     boolean existsByBookingEngineSlugIgnoreCaseAndIdNot(String slug, UUID id);
     boolean existsByBookingEngineCustomDomainIgnoreCaseAndIdNot(String domain, UUID id);

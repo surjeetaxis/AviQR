@@ -95,3 +95,7 @@
   .booking-settings-footer .btn { justify-content:center; }
   .booking-save-message { margin-left:17px; margin-right:17px; }
 }
+
+.booking-hotel-code{margin:8px 0 0;font-size:13px;color:var(--text-secondary,#6b7280)}
+.booking-hotel-code b{color:var(--text-primary,#111827);letter-spacing:.02em}
+.booking-hotel-code a{color:inherit;text-decoration:underline}

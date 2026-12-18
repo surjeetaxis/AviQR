@@ -74,7 +74,8 @@ public class HotelController {
     public ResponseEntity<ApiResponse<Map<String,Object>>> publicBookingEngineConfig(
             @RequestParam(defaultValue="") String host, @RequestParam(defaultValue="") String slug) {
         Optional<Hotel> tenant = Optional.empty();
-        if (!slug.isBlank()) tenant = hotelRepo.findFirstByBookingEngineSlugIgnoreCase(slug.trim());
+        if (!slug.isBlank()) tenant = in.aviqr.hotel.service.HotelCodes.parse(slug).map(hotelRepo::findFirstByCode)
+            .orElseGet(() -> hotelRepo.findFirstByBookingEngineSlugIgnoreCase(slug.trim()));
         if (tenant.isEmpty() && !host.isBlank()) tenant = hotelRepo.findFirstByBookingEngineCustomDomainIgnoreCase(normalizeHost(host));
         if (tenant.isPresent()) {
             Hotel h=tenant.get();
@@ -124,6 +125,9 @@ public class HotelController {
                 ? (h.getBookingEngineSlug()==null?slugify(h.getName())+"-"+h.getId().toString().substring(0,6):h.getBookingEngineSlug())
                 : req.slug().trim().toLowerCase(Locale.ROOT);
             String domain=req.customDomain()==null?null:normalizeHost(req.customDomain());
+            // All-digit links are hotel codes (/stay/100245), so a slug can't be one.
+            if (in.aviqr.hotel.service.HotelCodes.parse(slug).isPresent())
+                return ResponseEntity.badRequest().<ApiResponse<BookingEngineSettingsResponse>>body(ApiResponse.error("The booking link needs at least one letter"));
             if (slug!=null && !slug.isBlank() && hotelRepo.existsByBookingEngineSlugIgnoreCaseAndIdNot(slug,id))
                 return ResponseEntity.badRequest().<ApiResponse<BookingEngineSettingsResponse>>body(ApiResponse.error("That booking URL is already in use"));
             if (domain!=null && !domain.isBlank() && hotelRepo.existsByBookingEngineCustomDomainIgnoreCaseAndIdNot(domain,id))
@@ -360,13 +364,13 @@ public class HotelController {
     private BookingEngineSettingsResponse settingsResponse(Hotel h) {
         String slug=h.getBookingEngineSlug()==null?slugify(h.getName())+"-"+h.getId().toString().substring(0,6):h.getBookingEngineSlug();
         String base=bookingEnginePublicBaseUrl.replaceAll("/+$","");
-        return new BookingEngineSettingsResponse(h.getId(),Boolean.TRUE.equals(h.getBookingEngineEnabled()),
+        return new BookingEngineSettingsResponse(h.getId(),h.getCode(),Boolean.TRUE.equals(h.getBookingEngineEnabled()),
             h.getBookingEngineVisibility()==null?BookingEngineVisibility.PUBLIC:h.getBookingEngineVisibility(),
             h.getBookingEngineBrandName()==null?h.getName():h.getBookingEngineBrandName(),
             h.getBookingEnginePrimaryColor()==null?"#1f7257":h.getBookingEnginePrimaryColor(),
             h.getBookingEngineAccentColor()==null?"#d5a86b":h.getBookingEngineAccentColor(),
             h.getBookingEngineLogoUrl()==null?h.getLogoUrl():h.getBookingEngineLogoUrl(),slug,h.getBookingEngineCustomDomain(),
-            h.getBookingEngineSupportEmail(),base+"/stay/"+slug,
+            h.getBookingEngineSupportEmail(),base+"/stay/"+slug,h.getCode()==null?null:base+"/stay/"+h.getCode(),
             h.getBookingEngineCustomDomain()==null?null:"https://"+h.getBookingEngineCustomDomain(),base+"/api/v1/ota");
     }
     private Map<String,Object> storefrontConfig(Hotel h) {
@@ -374,6 +378,7 @@ public class HotelController {
         Map<String,Object> result=new LinkedHashMap<>();
         result.put("mode","TENANT"); result.put("visibility",settings.visibility().name());
         result.put("propertyId",h.getId().toString()); result.put("propertyIds",h.getId().toString());
+        result.put("hotelCode",h.getCode()==null?"":h.getCode().toString());
         result.put("brand",settings.brandName()); result.put("primary",settings.primaryColor());
         result.put("accent",settings.accentColor()); result.put("logo",settings.logoUrl()==null?"":settings.logoUrl());
         result.put("supportEmail",settings.supportEmail()==null?"":settings.supportEmail());
@@ -383,6 +388,7 @@ public class HotelController {
         return result;
     }
     private boolean tenantMatches(Hotel h,String host,String slug) {
+        if (h.getCode()!=null && in.aviqr.hotel.service.HotelCodes.parse(slug).filter(h.getCode()::equals).isPresent()) return true;
         return (slug!=null&&!slug.isBlank()&&h.getBookingEngineSlug()!=null&&h.getBookingEngineSlug().equalsIgnoreCase(slug.trim())) ||
             (host!=null&&!host.isBlank()&&h.getBookingEngineCustomDomain()!=null&&h.getBookingEngineCustomDomain().equalsIgnoreCase(normalizeHost(host)));
     }
