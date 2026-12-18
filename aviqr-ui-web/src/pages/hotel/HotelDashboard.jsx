@@ -2173,7 +2173,7 @@ export function HotelSettings({user,lang,hotelId}) {
 
   const bookingUrlBase = bookingEngine.hostedUrl
     ? bookingEngine.hostedUrl.replace(/\/stay\/[^/]*$/, '/stay/')
-    : 'https://book.aviqr.com/stay/';
+    : 'https://bm.aviqr.com/stay/';
 
   return (
     <div style={{display:'flex',flexDirection:'column',gap:20}}>

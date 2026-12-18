@@ -32,7 +32,7 @@ public class HotelController {
 
     @Value("${qr.service.url:http://order-qr-service}")
     private String qrServiceUrl;
-    @Value("${booking.engine.public-base-url:https://book.aviqr.com}")
+    @Value("${booking.engine.public-base-url:https://bm.aviqr.com}")
     private String bookingEnginePublicBaseUrl;
 
     // ── Admin: list all hotels ────────────────────────────────────────────────

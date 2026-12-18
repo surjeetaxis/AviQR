@@ -11,6 +11,7 @@ import {
   Save,
 } from 'lucide-react';
 import { pmsApi, reviewApi, hotelApi } from '../../api/index.js';
+import RoomTypePhotos from './RoomTypePhotos.jsx';
 import '../admin/Admin.css';
 
 const STATUS_CLS = {
@@ -240,6 +241,7 @@ export function RoomTypesTab({ hotelId, roomTypes, onChange }) {
             </tbody>
           </table>
           {(ratePlansByType[rt.id] || []).map(rp => <RatePlanRestrictions key={rp.id} ratePlan={rp} hotelId={hotelId} roomTypeId={rt.id} />)}
+          <RoomTypePhotos roomType={rt} />
           <form onSubmit={(e) => addRatePlan(e, rt.id)} style={{ display: 'flex', gap: 8, marginTop: 10, flexWrap: 'wrap' }}>
             <input placeholder="Plan name" value={rpForm[rt.id]?.name || ''}
               onChange={e => setRpForm(prev => ({ ...prev, [rt.id]: { ...prev[rt.id], name: e.target.value } }))} style={inputStyle} />

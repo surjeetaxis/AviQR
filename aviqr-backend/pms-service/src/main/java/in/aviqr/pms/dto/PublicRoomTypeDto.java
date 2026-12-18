@@ -16,6 +16,8 @@ public class PublicRoomTypeDto {
     private String description;
     private Integer maxOccupancy;
     private List<RatePlanOption> ratePlans;
+    /** Room photos in display order; the first is the cover. Empty when the hotel added none. */
+    private List<String> photos;
 
     @Data @AllArgsConstructor
     public static class RatePlanOption {
