@@ -10,6 +10,7 @@ import in.aviqr.pms.repository.RoomTypeInventoryRepository;
 import in.aviqr.pms.repository.RoomTypeRepository;
 import in.aviqr.pms.service.ChannelService;
 import in.aviqr.pms.service.RateChangeLogService;
+import in.aviqr.pms.service.RoomTypePhotos;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.ResponseEntity;
@@ -36,6 +37,8 @@ public class RoomTypeController {
         if (!hotelServiceClient.hasAccess(req.getHotelId(), uid, role))
             return ResponseEntity.status(403).body(ApiResponse.error("Forbidden"));
         req.setId(null);
+        try { req.setPhotoUrls(RoomTypePhotos.clean(req.getPhotoUrls())); }
+        catch (IllegalArgumentException e) { return ResponseEntity.badRequest().body(ApiResponse.error(e.getMessage())); }
         return ResponseEntity.ok(ApiResponse.ok("Created", roomTypeRepo.save(req)));
     }
 
@@ -56,6 +59,11 @@ public class RoomTypeController {
             rt.setDescription(req.getDescription());
             rt.setMaxOccupancy(req.getMaxOccupancy());
             if (req.getActive() != null) rt.setActive(req.getActive());
+            // Absent photoUrls (older clients) leaves the photos as they are; [] clears them.
+            if (req.getPhotoUrls() != null) {
+                try { rt.setPhotoUrls(RoomTypePhotos.clean(req.getPhotoUrls())); }
+                catch (IllegalArgumentException e) { return ResponseEntity.badRequest().<ApiResponse<RoomType>>body(ApiResponse.error(e.getMessage())); }
+            }
             return ResponseEntity.ok(ApiResponse.ok("Updated", roomTypeRepo.save(rt)));
         }).orElse(ResponseEntity.notFound().build());
     }
