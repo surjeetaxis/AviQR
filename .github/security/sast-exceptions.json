@@ -19,5 +19,12 @@
     "reason": "GoPES's init-payment API requires the merchant key and password encrypted with PBKDF2 + AES/CBC/PKCS5Padding. AviQR only encrypts and sends; it never decrypts attacker-supplied data, so there is no padding oracle.",
     "owner": "payments",
     "expires": "2027-04-11"
+  },
+  {
+    "rule": "java/weak-cryptographic-algorithm",
+    "path": "aviqr-backend/payment-gateway-service/src/main/java/in/aviqr/paymentgateway/gateway/providers/AccomClickProvider.java",
+    "reason": "AccomClick (MobiVersa) hotel payment-link API requires encAmount: the 12-digit minor amount encrypted with AES/CBC/PKCS5Padding using the first half of the merchant's API key as key and the second half as IV, base64 then hex. MobiVersa accepts no other scheme. AviQR only encrypts the amount and sends it over HTTPS (the API key itself goes in a header of the same request); it never decrypts attacker-supplied data, so there is no padding oracle. Not used anywhere else.",
+    "owner": "payments",
+    "expires": "2027-04-11"
   }
 ]
