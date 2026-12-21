@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
 import java.time.LocalDateTime;
+import java.util.List;
 import java.util.UUID;
 
 /** Rate/category master. hotel-service's Room.roomType (a plain string) is matched
@@ -16,5 +17,9 @@ public class RoomType {
     private String description;
     @Builder.Default private Integer maxOccupancy = 2;
     @Builder.Default private Boolean active = true;
+    /** Guest-facing photos, in display order: the first is the cover. https URLs only
+     *  (see RoomTypePhotos); shown by the public booking engine. */
+    @Convert(converter=StringListJsonConverter.class) @Column(name="photo_urls", columnDefinition="text")
+    private List<String> photoUrls;
     @CreationTimestamp private LocalDateTime createdAt;
 }

@@ -63,7 +63,8 @@ public class BookingEngineController {
                 ratePlanRepo.findByRoomTypeIdAndActiveTrue(rt.getId()).stream()
                     .map(rp -> new PublicRoomTypeDto.RatePlanOption(rp.getId(), rp.getName(), rp.getBaseRate(),
                         rp.getMealPlan().name(), rp.getCancellationPolicy()))
-                    .collect(Collectors.toList())))
+                    .collect(Collectors.toList()),
+                rt.getPhotoUrls() == null ? List.of() : List.copyOf(rt.getPhotoUrls())))
             .filter(dto -> !dto.getRatePlans().isEmpty())
             .collect(Collectors.toList());
         return ResponseEntity.ok(ApiResponse.ok(result));

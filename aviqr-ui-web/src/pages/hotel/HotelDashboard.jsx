@@ -2103,7 +2103,7 @@ const SERVICE_OPTIONS = [
 export function HotelSettings({user,lang,hotelId}) {
   const [form,setForm] = useState({hotelName:user?.hotelName||'',phone:'',email:'',address:'',checkinTime:'14:00',checkoutTime:'12:00',currency:'INR',taxPercent:'18',latitude:null,longitude:null});
   const [enabledServices,setEnabledServices] = useState([]);
-  const [bookingEngine,setBookingEngine] = useState({enabled:true,visibility:'PUBLIC',brandName:'',primaryColor:'#1f7257',accentColor:'#d5a86b',logoUrl:'',slug:'',customDomain:'',supportEmail:'',hostedUrl:'',customDomainUrl:''});
+  const [bookingEngine,setBookingEngine] = useState({enabled:true,visibility:'PUBLIC',brandName:'',primaryColor:'#1f7257',accentColor:'#d5a86b',logoUrl:'',slug:'',customDomain:'',supportEmail:'',hostedUrl:'',customDomainUrl:'',hotelCode:null,shortUrl:''});
   const [bookingPolicies,setBookingPolicies] = useState({hotelPolicies:'',cancellationPolicy:'',termsAndConditions:'',requireTermsAcceptance:true,paymentMode:'PAY_AT_HOTEL',depositPercent:100,chatEnabled:false,whatsappNumber:'',whatsappBotEnabled:false,whatsappPhoneNumberId:'',whatsappAccessToken:'',whatsappTokenSet:false});
   const [savingBookingEngine,setSavingBookingEngine] = useState(false);
   const [bookingEngineMessage,setBookingEngineMessage] = useState('');
@@ -2122,7 +2122,7 @@ export function HotelSettings({user,lang,hotelId}) {
     }).catch(()=>{});
     hotelApi.getBookingEngineSettings(hotelId).then(res=>{
       const x=res.data?.data||res.data;
-      if(x)setBookingEngine({enabled:x.enabled!==false,visibility:x.visibility||'PUBLIC',brandName:x.brandName||'',primaryColor:x.primaryColor||'#1f7257',accentColor:x.accentColor||'#d5a86b',logoUrl:x.logoUrl||'',slug:x.slug||'',customDomain:x.customDomain||'',supportEmail:x.supportEmail||'',hostedUrl:x.hostedUrl||'',customDomainUrl:x.customDomainUrl||''});
+      if(x)setBookingEngine({enabled:x.enabled!==false,visibility:x.visibility||'PUBLIC',brandName:x.brandName||'',primaryColor:x.primaryColor||'#1f7257',accentColor:x.accentColor||'#d5a86b',logoUrl:x.logoUrl||'',slug:x.slug||'',customDomain:x.customDomain||'',supportEmail:x.supportEmail||'',hostedUrl:x.hostedUrl||'',customDomainUrl:x.customDomainUrl||'',hotelCode:x.hotelCode||null,shortUrl:x.shortUrl||''});
     }).catch(()=>{});
     pmsApi.getBookingEngineSettings(hotelId).then(res=>{
       const x=res.data?.data;
@@ -2173,7 +2173,7 @@ export function HotelSettings({user,lang,hotelId}) {
 
   const bookingUrlBase = bookingEngine.hostedUrl
     ? bookingEngine.hostedUrl.replace(/\/stay\/[^/]*$/, '/stay/')
-    : 'https://book.aviqr.com/stay/';
+    : 'https://bm.aviqr.com/stay/';
 
   return (
     <div style={{display:'flex',flexDirection:'column',gap:20}}>
@@ -2230,6 +2230,7 @@ export function HotelSettings({user,lang,hotelId}) {
             <div className="form-field"><label className="form-label" htmlFor="booking-domain">Custom domain <span className="booking-optional">Optional</span></label><div className="booking-domain-input"><Globe size={16}/><input id="booking-domain" value={bookingEngine.customDomain} onChange={e=>setBookingEngine(v=>({...v,customDomain:e.target.value.toLowerCase().trim()}))} placeholder="book.yourhotel.com"/></div><small>Point its DNS to the AviQR booking engine. HTTPS activates after DNS is connected.</small></div>
           </div>
           <div className="booking-public-link"><span className="booking-public-link-icon"><Globe size={16}/></span><div><b>{bookingEngine.visibility==='PRIVATE'?'Private booking page':'Direct booking page'}</b><span>{bookingEngine.visibility==='PRIVATE'?'Only guests with your link can find this property.':'Guests can book directly and find you in AviQR Stays.'}</span></div>{bookingEngine.hostedUrl&&<a href={bookingEngine.hostedUrl} target="_blank" rel="noreferrer">Open page <Link2 size={14}/></a>}</div>
+          {bookingEngine.hotelCode&&<p className="booking-hotel-code">Hotel number <b>{bookingEngine.hotelCode}</b>{bookingEngine.shortUrl&&<> · short link <a href={bookingEngine.shortUrl} target="_blank" rel="noreferrer">{bookingEngine.shortUrl.replace(/^https:\/\//,'')}</a></>}</p>}
         </div>
         <div className="booking-settings-section">
           <div className="booking-section-title"><div><h3>Policies &amp; terms</h3><p>Shown on your booking page and at checkout. A rate plan's own cancellation policy wins over the default here.</p></div></div>
