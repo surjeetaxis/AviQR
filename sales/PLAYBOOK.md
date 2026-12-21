@@ -89,6 +89,13 @@ AviQR (https://aviqr.com) is a QR menu, ordering and restaurant-management syste
   - Reports: peak hours and top items.
 - **Hotels:** a QR in every room for housekeeping, laundry, spa and room service, plus a front-desk dashboard for rooms, bookings
   and room-charge billing.
+- **Hotels and homestays, direct booking page:** a booking page in the property's own colours, at bm.aviqr.com/stay/<name>
+  (or a short number link). It shows each room type with photos, prices and live availability from the AviQR front desk;
+  guests pick dates and a room, see the total and book with their name and phone. Bookings come straight to the property,
+  not through an OTA. The page can be private (link only, e.g. for an Instagram bio or WhatsApp replies) or listed in
+  AviQR Stays. The property sets its own rates, photos and cancellation policy. Payment is at the property unless the
+  property has set up online payment. We can build a sample page for a property from its public photos and prices before
+  it signs up; it moves to their own login if they want it.
 - **Food courts:** one QR for every vendor, with revenue share per stall.
 - **Multi-outlet brands:** every outlet's menu and orders from one login.
 
@@ -121,11 +128,16 @@ AviQR (https://aviqr.com) is a QR menu, ordering and restaurant-management syste
 - **Pace it like a person.** At most 3 messages per lead in total (a first message and two follow-ups, spaced 3 and 7 days apart),
   and no more than about 30 new first messages a day across all channels.
 - **Channels, in this order:**
-  1. Email, if the business publishes one.
+  1. Email, if the business publishes one. All sales email (drafts, sends, Sent checks and "sent from" in lead logs) uses
+     **aviqradmin@gmail.com** only. Confirm Gmail shows that account before creating anything. Agents create Gmail drafts,
+     never send. A lead becomes `contacted` only after its email shows up in aviqradmin's Sent folder.
   2. An Instagram DM from @aviqr_app.
   3. WhatsApp, only to a number the business lists for WhatsApp enquiries, sent by hand from the AviQR number.
   4. A walk-in visit script for local leads.
 
   No bulk WhatsApp or SMS: unsolicited bulk messages get the number banned and break TRAI rules.
 - Every email ends with one line: "Not useful? Reply 'no' and I won't write again."
-- Sign messages as **Surjeet, AviQR (aviqr.com)**.
+- Sign messages as **Surjeet, AviQR (aviqr.com)**. In emails, put this links line directly under the signature:
+  `Website: https://aviqr.com | LinkedIn: https://www.linkedin.com/in/aviqr-os-4a1719437/ | Instagram: https://www.instagram.com/aviqr_app/ | YouTube: https://www.youtube.com/@aviqros`
+  In Gmail, a clickable AviQR banner image (linking to https://aviqr.com) goes under the links line.
+  (Not in first Instagram DMs or WhatsApp messages, which carry no links.)

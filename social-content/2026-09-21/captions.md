@@ -93,7 +93,7 @@ aviqr.com/?utm_source=linkedin&utm_medium=social&utm_campaign=2026-09-21-invento
 
 Alt text: AviQR Inventory page with sample data: finished-goods and raw-materials tabs, stock-status counts, and a table of menu items with tracking toggle, quantity, threshold and status.
 
-## HELD — Launch offer (`aviqr files/AviQR_Launch_Offer.pdf`, dated July 2026)
+## HELD — Launch offer (`aviqr files/05 Pitch & Sales/AviQR_Launch_Offer.pdf`, dated July 2026)
 Not drafted for posting. It promises "FREE for 90 days" for the first 500 restaurants, then ₹499/mo for 6 months, then ₹999/mo, and lists a WhatsApp number. Confirm the offer is still live and the pricing is current before this goes public.
 
 ## Not used, on purpose
