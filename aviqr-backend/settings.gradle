@@ -1,3 +1,12 @@
+// Plugin artifacts come from Maven Central first: the Gradle Plugin Portal has
+// failed CI builds with 'Could not get resource' errors for Spring Boot's plugin files.
+pluginManagement {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
 rootProject.name = 'aviqr-backend'
 
 include(

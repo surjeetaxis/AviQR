@@ -41,6 +41,10 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+          cache: gradle
+          cache-dependency-path: |
+            aviqr-backend/**/*.gradle*
+            aviqr-backend/gradle/wrapper/gradle-wrapper.properties
 
 
       - name: Build all 10 services + run unit tests
