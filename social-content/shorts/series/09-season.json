@@ -1,0 +1,4982 @@
+[
+ {
+  "id": "y1121",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Republic Day is *Tuesday*. Is your menu ready?",
+  "beats": [
+   {
+    "say": "Republic Day is this Tuesday, and many families eat out for the day off. Is your menu ready?",
+    "text": "Republic Day: *Tuesday 26 Jan*"
+   },
+   {
+    "say": "Add one tricolour special, like a saffron, white and green thali or dessert. People share photos of it, and that brings new guests.",
+    "text": "One *tricolour* special",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Set the price for the day in advance. Dynamic pricing switches festival prices on by date, so nobody has to remember at 11 am.",
+    "text": "Festival price on *autopilot*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Set it up today in AviQR and it switches itself on and off.",
+    "text": "Set it *once*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Republic Day restaurant offers and special menu",
+  "keywords": [
+   "republic day restaurant offer",
+   "republic day special menu",
+   "26 january restaurant ideas",
+   "festival pricing restaurant",
+   "dynamic pricing restaurant"
+  ],
+  "date": "2027-01-24"
+ },
+ {
+  "id": "y1122",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Peak tourist season ends in *March*. Raise rates now",
+  "beats": [
+   {
+    "say": "October to March is peak tourist season for most hotels and homestays. You have about nine weeks left, so use them well.",
+    "text": "Peak season: *9 weeks left*"
+   },
+   {
+    "say": "Check your calendar for weekends that are still empty. Those are your gaps to fill with a small offer, not a big discount.",
+    "text": "Find the *empty* weekends",
+    "screen": "h-03-1"
+   },
+   {
+    "say": "Now look at the busy dates. If you are always full, your rate is too low. Raise it a little for those nights only.",
+    "text": "Full every night? *Raise it*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "AviQR's rates and inventory calendar lets you change a night's rate in a tap.",
+    "text": "Change a night in a *tap*",
+    "screen": "h-19-2"
+   }
+  ],
+  "title": "Hotel rates for peak tourist season in India",
+  "keywords": [
+   "hotel peak season rates",
+   "tourist season hotel pricing",
+   "hotel rate calendar",
+   "homestay pricing winter",
+   "raise hotel rates"
+  ],
+  "date": "2027-01-27"
+ },
+ {
+  "id": "y1123",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Month-end review: *5 numbers* to check by Sunday",
+  "beats": [
+   {
+    "say": "January ends on Sunday. Before you close the month, check these five numbers.",
+    "text": "Month-end: *5 numbers*"
+   },
+   {
+    "say": "One, total sales and the best day. Two, your top five dishes and the bottom five.",
+    "text": "Sales and *top dishes*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Three, repeat customers versus new ones. Four, food cost against sales. Five, cancelled or discounted bills.",
+    "text": "Repeat guests, cost, *discounts*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "All five sit in AviQR reports, so this takes ten minutes instead of a weekend.",
+    "text": "Ten minutes, *not a weekend*",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Restaurant month-end review checklist",
+  "keywords": [
+   "restaurant month end review",
+   "monthly restaurant report",
+   "restaurant sales review",
+   "restaurant kpi checklist",
+   "month end checklist restaurant"
+  ],
+  "date": "2027-01-29"
+ },
+ {
+  "id": "y1124",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Month start: set a *target*, not a hope",
+  "beats": [
+   {
+    "say": "It is the first of the month. Most owners hope for a good month. Let us set a number instead.",
+    "text": "Hope vs a *number*"
+   },
+   {
+    "say": "Say last February you sold 6 lakh. February has only 28 days, so that is about 21,000 a day. Aim for 10 percent more, so 23,000 a day.",
+    "text": "6 lakh = *21,000 a day*"
+   },
+   {
+    "say": "Now you can check at 7 pm: are we on track? If not, run a small offer for the evening.",
+    "text": "Check at *7 pm*, act at 8",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "AviQR's dashboard shows today's revenue live, so you always know where you stand.",
+    "text": "Today's revenue, *live*",
+    "screen": "o-dashboard-2"
+   }
+  ],
+  "title": "Restaurant monthly sales target how to set",
+  "keywords": [
+   "restaurant monthly target",
+   "how to set sales target restaurant",
+   "restaurant revenue goal",
+   "first of the month restaurant",
+   "restaurant planning"
+  ],
+  "date": "2027-02-01"
+ },
+ {
+  "id": "y1125",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Ramzan starts in *five days*. Plan iftar now",
+  "beats": [
+   {
+    "say": "Ramzan is expected around 8 or 9 February, depending on the moon. Restaurants near mosques and markets get busy right at iftar time.",
+    "text": "Ramzan: *around 8 Feb*"
+   },
+   {
+    "say": "Build a fixed iftar plate: dates, fruit, one starter, one main and a drink. Fixed plates are faster to cook and easier to price.",
+    "text": "One *iftar plate*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Change your opening hours too. Many guests come after sunset and stay late, so plan the kitchen and staff for that.",
+    "text": "Shift hours to *after sunset*",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "With AviQR you set hours and menu once, and every QR code shows the new menu instantly.",
+    "text": "Menu changes *instantly*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Restaurant iftar menu and Ramzan planning",
+  "keywords": [
+   "ramzan restaurant menu",
+   "iftar menu restaurant",
+   "ramadan restaurant tips india",
+   "iftar combo ideas",
+   "restaurant ramzan timing"
+  ],
+  "date": "2027-02-03"
+ },
+ {
+  "id": "y1126",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Valentine's weekend: sell the *package*, not the room",
+  "beats": [
+   {
+    "say": "Valentine's Day is on Sunday 14 February, so couples will book a weekend stay. Do not just discount the room.",
+    "text": "Valentine's: *Sun 14 Feb*"
+   },
+   {
+    "say": "Sell a package: flowers, a candle-light dinner, late checkout. Couples happily pay more for a ready plan.",
+    "text": "Flowers, dinner, *late checkout*"
+   },
+   {
+    "say": "In AviQR you add these as add-ons and surcharges, so they apply on the booking automatically.",
+    "text": "Add-ons *applied automatically*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Guests then see the package when they book direct on your own booking website.",
+    "text": "Book *direct* on your site",
+    "screen": "l-steps-1"
+   }
+  ],
+  "title": "Hotel Valentine's Day package ideas",
+  "keywords": [
+   "valentines day hotel package",
+   "valentine hotel offer",
+   "couple stay package",
+   "hotel add ons",
+   "romantic stay package india"
+  ],
+  "date": "2027-02-05"
+ },
+ {
+  "id": "y1127",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Valentine's table is *not* free. Price it right",
+  "beats": [
+   {
+    "say": "On 14 February, every couple wants a 8 pm table. That demand is worth money.",
+    "text": "8 pm tables are *in demand*"
+   },
+   {
+    "say": "Offer a fixed couple's menu with a starter, two mains and a dessert. It sells faster than a plain discount.",
+    "text": "Fixed *couple's menu*",
+    "screen": "o-variations-2"
+   },
+   {
+    "say": "Set a festival price for just that date, so the normal menu comes back on 15 February on its own.",
+    "text": "Price returns *by itself*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Dynamic pricing in AviQR switches by time and date. You do not touch it again.",
+    "text": "Switches by *date*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Valentine's Day restaurant pricing and offers",
+  "keywords": [
+   "valentines day restaurant offer",
+   "valentine special menu",
+   "couple dinner pricing",
+   "dynamic pricing restaurant",
+   "restaurant festival pricing"
+  ],
+  "date": "2027-02-08"
+ },
+ {
+  "id": "y1128",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Valentine's: text your *regulars* by Thursday",
+  "beats": [
+   {
+    "say": "Most couples decide where to eat only two or three days before. So text them on Thursday.",
+    "text": "Text them *Thursday*"
+   },
+   {
+    "say": "Send a short message to your loyal customers: the special menu, the time slots and the number to book.",
+    "text": "Menu, slots, *booking number*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Keep it to two lines and send it once. Too many messages and people stop reading.",
+    "text": "Two lines, sent *once*"
+   },
+   {
+    "say": "AviQR sends SMS campaigns to customer groups, so your regulars hear from you first.",
+    "text": "Regulars *first*",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "title": "Valentine's Day SMS campaign for restaurants",
+  "keywords": [
+   "valentines sms restaurant",
+   "restaurant sms campaign",
+   "sms marketing restaurant india",
+   "loyalty customers offer",
+   "restaurant promotion ideas"
+  ],
+  "date": "2027-02-10"
+ },
+ {
+  "id": "y1129",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Valentine's rush: *6 things* before Sunday night",
+  "beats": [
+   {
+    "say": "Sunday evening will be your busiest. Six things to do before it.",
+    "text": "Sunday rush: *6 checks*"
+   },
+   {
+    "say": "Stock check: cream, chocolate, flowers, mocktail items. Run out of one and the whole special collapses.",
+    "text": "Check *stock* early",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Keep the menu short for the night. Fewer dishes means faster tables and fewer mistakes.",
+    "text": "Short menu, *fast tables*"
+   },
+   {
+    "say": "Put the kitchen on the KOT screen so every order reaches the cooks at once.",
+    "text": "KOT for *every order*",
+    "screen": "o-kot-1"
+   }
+  ],
+  "title": "Restaurant Valentine's Day rush checklist",
+  "keywords": [
+   "valentines day restaurant checklist",
+   "restaurant rush preparation",
+   "restaurant kitchen rush tips",
+   "valentine special prep",
+   "busy day restaurant"
+  ],
+  "date": "2027-02-12"
+ },
+ {
+  "id": "y1130",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: it's *9 pm* in Ramzan and the kitchen is slammed",
+  "beats": [
+   {
+    "say": "After iftar, guests keep coming till midnight. The kitchen is full and the tickets are everywhere.",
+    "text": "Orders *everywhere*"
+   },
+   {
+    "say": "Paper tickets get lost or wet. A kitchen screen shows new, cooking and ready orders in a clean list.",
+    "text": "One *clear* list",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Cooks tap to accept and start cooking. The waiter sees when it is ready.",
+    "text": "Accept, cook, *ready*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "A calm kitchen in Ramzan nights is possible. AviQR has the KOT built into the dashboard.",
+    "text": "A *calm* kitchen",
+    "screen": "w05-1"
+   }
+  ],
+  "title": "Restaurant late night rush during Ramzan",
+  "keywords": [
+   "ramzan late night restaurant",
+   "night rush restaurant kitchen",
+   "iftar rush kitchen",
+   "restaurant staff ramzan",
+   "kitchen display system"
+  ],
+  "date": "2027-02-16"
+ },
+ {
+  "id": "y1131",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Hotels: stop paying *OTA commission* on repeat guests",
+  "beats": [
+   {
+    "say": "Every repeat guest who books through an app costs you commission. In winter season that adds up fast.",
+    "text": "Repeat guest = *commission*"
+   },
+   {
+    "say": "Give them a better reason to book direct: your own website with your colours and live room availability.",
+    "text": "Your own *booking site*",
+    "screen": "l-hero-1"
+   },
+   {
+    "say": "Guests choose dates, room and extras in five simple steps.",
+    "text": "Five *simple* steps",
+    "screen": "l-steps-1"
+   },
+   {
+    "say": "Bookings land in AviQR next to the OTA ones, so everything stays in one place.",
+    "text": "Direct and OTA *together*",
+    "screen": "h-02-2"
+   }
+  ],
+  "title": "Hotel direct booking website to save commission",
+  "keywords": [
+   "hotel direct booking",
+   "reduce ota commission",
+   "hotel booking website india",
+   "homestay direct bookings",
+   "book direct hotel"
+  ],
+  "date": "2027-02-18"
+ },
+ {
+  "id": "y1132",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Board exam season: your *footfall dips*. Plan for it",
+  "beats": [
+   {
+    "say": "February and March are board exam months. Families with school kids go out less, and your weekday crowd drops.",
+    "text": "Exam months: *footfall dips*"
+   },
+   {
+    "say": "Do not panic and slash prices. Instead, push takeaway and delivery for tired parents.",
+    "text": "Push *takeaway*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Run a small weekday lunch offer for office crowds, who are not affected by exams.",
+    "text": "Target *office lunch*"
+   },
+   {
+    "say": "Check your analytics to see which hours still fill up, and focus there.",
+    "text": "Find your *peak hours*",
+    "screen": "w19-1"
+   }
+  ],
+  "title": "Restaurant plan for board exam season",
+  "keywords": [
+   "restaurant slow season",
+   "board exam season restaurant",
+   "family footfall dip",
+   "restaurant offers slow days",
+   "cafe slow month"
+  ],
+  "date": "2027-02-20"
+ },
+ {
+  "id": "y1133",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Financial year ends in *5 weeks*. Start this now",
+  "beats": [
+   {
+    "say": "The financial year ends on 31 March. Do not leave everything for the last week.",
+    "text": "31 March is *5 weeks away*"
+   },
+   {
+    "say": "Start with stock. Count raw materials now, so the year-end count is only a small adjustment.",
+    "text": "Count *stock* early",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Next, check that every bill has the right GST and your receipts show your GSTIN.",
+    "text": "GST and *GSTIN* on bills",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Pull your sales reports month by month so your accountant gets clean data.",
+    "text": "Clean data for *accountant*",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Restaurant financial year end checklist India",
+  "keywords": [
+   "restaurant financial year end",
+   "year end stock take restaurant",
+   "restaurant accounts checklist",
+   "31 march restaurant",
+   "gst year end restaurant"
+  ],
+  "date": "2027-02-23"
+ },
+ {
+  "id": "y1134",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Month-end: this *one number* decides your profit",
+  "beats": [
+   {
+    "say": "February ends on Sunday. Before you close it, work out your food cost percentage.",
+    "text": "Food cost *percentage*"
+   },
+   {
+    "say": "Say you sold 5 lakh and spent 1.75 lakh on raw materials. That is 35 percent. If it was 30 percent last month, something leaked.",
+    "text": "1.75 lakh / 5 lakh = *35%*"
+   },
+   {
+    "say": "Look at wastage, over-portioning and price changes from suppliers.",
+    "text": "Find the *leak*"
+   },
+   {
+    "say": "AviQR tracks real cost per recipe, so you see which dish is eating margin.",
+    "text": "Cost per *recipe*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Restaurant food cost percentage month end",
+  "keywords": [
+   "restaurant food cost percentage",
+   "how to calculate food cost",
+   "month end food cost",
+   "restaurant profit margin",
+   "recipe costing"
+  ],
+  "date": "2027-02-26"
+ },
+ {
+  "id": "y1135",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Maha Shivaratri is *Saturday*. Get your vrat menu ready",
+  "beats": [
+   {
+    "say": "Maha Shivaratri falls on Saturday 6 March in most calendars, and some say Friday the 5th. Many guests will fast.",
+    "text": "Shivaratri: *6 March*"
+   },
+   {
+    "say": "Offer a vrat thali with sabudana, kuttu, singhara, fruits and a sweet. Keep it fully separate from your regular items.",
+    "text": "One *vrat thali*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Make it easy to find. A veg filter on the QR menu lets guests see only veg dishes with one tap.",
+    "text": "One-tap *veg* filter",
+    "screen": "w27-1"
+   },
+   {
+    "say": "Update it in AviQR a day early and every QR code shows it at once.",
+    "text": "Live on *every QR*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Maha Shivaratri vrat menu for restaurants",
+  "keywords": [
+   "maha shivaratri restaurant menu",
+   "vrat menu restaurant",
+   "fasting menu ideas",
+   "shivratri special thali",
+   "sabudana menu"
+  ],
+  "date": "2027-03-01"
+ },
+ {
+  "id": "y1136",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Month start: *call 3 customers* before you open",
+  "beats": [
+   {
+    "say": "It is the start of March. Here is a simple habit that costs nothing.",
+    "text": "Month start *habit*"
+   },
+   {
+    "say": "Call or message three regular customers and ask one thing: what should we change?",
+    "text": "Ask *one* question"
+   },
+   {
+    "say": "You will hear things no report shows: slow service, cold food, a missing dish.",
+    "text": "Hear what reports *miss*"
+   },
+   {
+    "say": "Then check your top dishes and customer spend in AviQR analytics to back it up.",
+    "text": "Back it with *data*",
+    "screen": "o-analytics-1"
+   }
+  ],
+  "title": "Restaurant owner month start routine",
+  "keywords": [
+   "restaurant owner routine",
+   "restaurant customer feedback",
+   "month start restaurant",
+   "restaurant management tips",
+   "talk to customers"
+  ],
+  "date": "2027-03-02"
+ },
+ {
+  "id": "y1137",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Eid is *next Wednesday*. Prepare your restaurant now",
+  "beats": [
+   {
+    "say": "Eid al-Fitr is expected around 10 March, depending on the moon. Families will go out together in big groups.",
+    "text": "Eid: *around 10 March*"
+   },
+   {
+    "say": "Prepare a family feast menu: biryani, kebabs, sheer khurma. Larger portions with one fixed price are easy to sell.",
+    "text": "Big *family feast*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Expect large tables and long waits, so be clear about timing on your menu and website.",
+    "text": "Plan for *big tables*"
+   },
+   {
+    "say": "AviQR lets guests scan, order and pay from the table, so waiting time drops.",
+    "text": "Scan, order, *pay*",
+    "screen": "w12-1"
+   }
+  ],
+  "title": "Eid al-Fitr restaurant preparation and menu",
+  "keywords": [
+   "eid restaurant menu",
+   "eid al fitr restaurant offers",
+   "biryani eid special",
+   "sheer khurma menu",
+   "eid rush restaurant"
+  ],
+  "date": "2027-03-03"
+ },
+ {
+  "id": "y1138",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Women's Day is *Monday*. Don't do just a free dessert",
+  "beats": [
+   {
+    "say": "Women's Day is on Monday 8 March. A free dessert is fine, but you can do better.",
+    "text": "Women's Day: *8 March*"
+   },
+   {
+    "say": "Offer a ladies' lunch set or a group of friends' table deal. Groups share it, and it brings in new faces.",
+    "text": "A *group* deal"
+   },
+   {
+    "say": "Send an SMS to your customer list two days before so people plan ahead.",
+    "text": "SMS *two days* before",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "AviQR sends campaigns to the customer groups you choose.",
+    "text": "Choose your *group*",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "title": "Women's Day restaurant offer ideas",
+  "keywords": [
+   "womens day restaurant offer",
+   "8 march restaurant ideas",
+   "ladies special offer",
+   "women's day cafe",
+   "restaurant promotion"
+  ],
+  "date": "2027-03-04"
+ },
+ {
+  "id": "y1139",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Eid long weekend: *fill* the Wednesday-to-Sunday gap",
+  "beats": [
+   {
+    "say": "Eid is on Wednesday 10 March, which many people turn into a five-day break. Guests will search for stays now.",
+    "text": "Eid: *Wed 10 March*"
+   },
+   {
+    "say": "Open your calendar and see which nights are still empty around the holiday.",
+    "text": "Spot the *gaps*",
+    "screen": "h-03-1"
+   },
+   {
+    "say": "Raise the rate on the busiest night and offer a two-night deal on the weaker one.",
+    "text": "Raise one, *offer* the other",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Update both in one go in the AviQR rates and inventory calendar.",
+    "text": "One calendar, *one tap*",
+    "screen": "h-19-2"
+   }
+  ],
+  "title": "Hotel Eid long weekend offers and planning",
+  "keywords": [
+   "hotel eid offer",
+   "long weekend hotel",
+   "hotel midweek gap",
+   "hotel rate calendar",
+   "hotel occupancy tips"
+  ],
+  "date": "2027-03-05"
+ },
+ {
+  "id": "y1140",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Eid week: your *staff* will ask for leave. Plan roles",
+  "beats": [
+   {
+    "say": "Every festival, your staff want leave, and your busiest day is their holiday. Plan this week, not on the day.",
+    "text": "Staff leave *vs* festival rush"
+   },
+   {
+    "say": "Cross-train one person to cover two jobs, like cashier and order viewer.",
+    "text": "Cover *two* jobs"
+   },
+   {
+    "say": "Give each person a login with only the screens they need, so a stand-in can't change prices.",
+    "text": "Only *their* screens",
+    "screen": "w22-1"
+   },
+   {
+    "say": "Roles in AviQR cover owner, manager, kitchen and cashier.",
+    "text": "Four *clear* roles",
+    "screen": "w22-2"
+   }
+  ],
+  "title": "Restaurant staff planning for festival leave",
+  "keywords": [
+   "restaurant staff festival leave",
+   "restaurant staff scheduling",
+   "staff roles restaurant",
+   "restaurant manager login",
+   "festival staff shortage"
+  ],
+  "date": "2027-03-08"
+ },
+ {
+  "id": "y1141",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Holi group bookings: *one booking*, many rooms",
+  "beats": [
+   {
+    "say": "Holi is around 22 March, and friend groups and families book several rooms together.",
+    "text": "Holi: *around 22 March*"
+   },
+   {
+    "say": "Do not enter them as separate bookings. One group booking keeps all the rooms, dates and payments in one place.",
+    "text": "Many rooms, *one* booking",
+    "screen": "h-05-1"
+   },
+   {
+    "say": "Add food, a pool party or a bonfire night as add-ons, so each group pays for what they pick.",
+    "text": "Add-ons for the *party*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "AviQR manages group bookings together, so nothing gets missed.",
+    "text": "Managed *together*",
+    "screen": "h-05-2"
+   }
+  ],
+  "title": "Hotel Holi group bookings management",
+  "keywords": [
+   "holi hotel group booking",
+   "hotel group booking software",
+   "holi resort package",
+   "group room booking",
+   "festival hotel booking"
+  ],
+  "date": "2027-03-10"
+ },
+ {
+  "id": "y1142",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "31 March GST rush: *check* these 5 things now",
+  "beats": [
+   {
+    "say": "The financial year ends on 31 March. Five GST checks you can do this week.",
+    "text": "GST: *5 checks*"
+   },
+   {
+    "say": "One, your GSTIN and address print on every receipt. Two, taxes are set correctly in settings.",
+    "text": "GSTIN and *tax settings*",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Three, discounts and service charge are shown separately on the bill. Four, no bills are missing from the month.",
+    "text": "Itemised *discounts* and charges",
+    "screen": "w26-2"
+   },
+   {
+    "say": "Five, download your reports for each month. Then share them with your accountant.",
+    "text": "Reports for *accountant*",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Restaurant GST year end checklist",
+  "keywords": [
+   "restaurant gst checklist",
+   "gst year end restaurant india",
+   "gst billing restaurant",
+   "restaurant tax compliance",
+   "31 march gst"
+  ],
+  "date": "2027-03-12"
+ },
+ {
+  "id": "y1143",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Holi is a *Monday-Tuesday* window. Price it right",
+  "beats": [
+   {
+    "say": "Holi is around 22 or 23 March, so many people get a long weekend. Plan a Holi special.",
+    "text": "Holi: *22 or 23 March*"
+   },
+   {
+    "say": "Thandai, gujiya, chaat and a full thali. These sell well, and they are easy to prep ahead.",
+    "text": "Thandai, gujiya, *thali*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Set a festival price on those items for just those days, so you do not edit the menu twice.",
+    "text": "Festival price, *set once*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "AviQR switches prices by date and time, so Holi pricing ends by itself.",
+    "text": "Ends *by itself*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Holi special menu and pricing for restaurants",
+  "keywords": [
+   "holi restaurant menu",
+   "holi special thali",
+   "thandai menu",
+   "holi offers restaurant",
+   "festival pricing"
+  ],
+  "date": "2027-03-15"
+ },
+ {
+  "id": "y1144",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Holi day: *4 things* that keep your restaurant safe",
+  "beats": [
+   {
+    "say": "Holi is messy and loud. Here are four things to do before the day.",
+    "text": "Holi: *4 things*"
+   },
+   {
+    "say": "Protect the entrance and floors so colours do not walk inside. Keep a mat and a staff member at the door.",
+    "text": "Protect the *entrance*"
+   },
+   {
+    "say": "Stock check: milk, dry fruits, sugar and oil. Festival items finish fast.",
+    "text": "Check *stock*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Low-stock alerts in AviQR warn you before you run out, so you can restock early.",
+    "text": "Alerts *before* it runs out",
+    "screen": "o-inventory-2"
+   }
+  ],
+  "title": "Holi day restaurant safety and operations tips",
+  "keywords": [
+   "holi restaurant operations",
+   "holi day restaurant tips",
+   "festival day kitchen prep",
+   "holi safety restaurant",
+   "restaurant staff holi"
+  ],
+  "date": "2027-03-17"
+ },
+ {
+  "id": "y1145",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Good Friday long weekend: *fill* your hotel by Sunday",
+  "beats": [
+   {
+    "say": "Good Friday is 26 March, so the weekend runs Friday to Sunday. Guests plan trips in the week before.",
+    "text": "Good Friday: *26 March*"
+   },
+   {
+    "say": "Raise the rate for Friday and Saturday nights, and sell Sunday as a late checkout stay.",
+    "text": "Raise *Fri and Sat*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Keep the waitlist open. If a guest cancels, the next person gets the room.",
+    "text": "Use the *waitlist*",
+    "screen": "h-07-1"
+   },
+   {
+    "say": "Both live in AviQR, so you never lose a booking.",
+    "text": "Never lose a *guest*",
+    "screen": "h-07-2"
+   }
+  ],
+  "title": "Hotel Good Friday long weekend rate strategy",
+  "keywords": [
+   "good friday long weekend hotel",
+   "hotel long weekend pricing",
+   "easter weekend hotel",
+   "hotel demand weekend",
+   "hotel rate strategy"
+  ],
+  "date": "2027-03-18"
+ },
+ {
+  "id": "y1146",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "IPL starts *Saturday 27 March*. Is your restaurant ready?",
+  "beats": [
+   {
+    "say": "IPL 2027 is expected to start on 27 March, with the final in late May. Two months of match nights.",
+    "text": "IPL: *27 March to 30 May*"
+   },
+   {
+    "say": "Plan a match-night menu: sharing platters, finger food, and big drinks that are fast to serve.",
+    "text": "Fast *sharing* platters",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Run happy hour pricing during the match and switch back after. No manual work on each match day.",
+    "text": "Happy hour on *autopilot*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "AviQR switches prices by time, so your match-night offer begins and ends on schedule.",
+    "text": "Starts and ends *on time*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "IPL season plan for restaurants and cafes",
+  "keywords": [
+   "ipl season restaurant",
+   "ipl match night restaurant",
+   "ipl screening cafe",
+   "sports bar offers india",
+   "match night menu"
+  ],
+  "date": "2027-03-20"
+ },
+ {
+  "id": "y1147",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "IPL match night: the *10 pm* order that makes money",
+  "beats": [
+   {
+    "say": "Say an IPL match brings 40 extra covers between 7 and 11 pm.",
+    "text": "40 extra guests *a match*"
+   },
+   {
+    "say": "If each adds a 150 rupee snack to their order, that is 6,000 rupees from one match. Do that on 25 match nights and it adds up.",
+    "text": "150 x 40 = *6,000* a night"
+   },
+   {
+    "say": "The trick is to prompt the add-on at the table, not hope guests ask.",
+    "text": "Prompt the *add-on*"
+   },
+   {
+    "say": "Variations and add-ons in AviQR let guests pick extras with their own price.",
+    "text": "Add-ons with own *price*",
+    "screen": "o-variations-1"
+   }
+  ],
+  "title": "IPL match night restaurant revenue math",
+  "keywords": [
+   "ipl night restaurant sales",
+   "match night revenue",
+   "restaurant late night orders",
+   "ipl delivery orders",
+   "restaurant upsell"
+  ],
+  "date": "2027-03-22"
+ },
+ {
+  "id": "y1148",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Year end: hotel owners, *close the night* the right way",
+  "beats": [
+   {
+    "say": "The financial year is ending on 31 March. For hotels, accounts start with a clean night audit.",
+    "text": "Year end: *night audit*"
+   },
+   {
+    "say": "Close each day properly so every folio, outlet charge and payment is settled.",
+    "text": "Close the day *clean*",
+    "screen": "h-34-1"
+   },
+   {
+    "say": "Then pull your hotel reports and keep them ready to share with your accountant.",
+    "text": "Reports *ready to share*",
+    "screen": "h-35-1"
+   },
+   {
+    "say": "AviQR gives you night audit and reports in one place, so month end is quick.",
+    "text": "Month end is *quick*",
+    "screen": "h-34-2"
+   }
+  ],
+  "title": "Hotel night audit and year end reports",
+  "keywords": [
+   "hotel night audit",
+   "hotel financial year end",
+   "hotel reports gst",
+   "hotel accounts checklist",
+   "hotel night audit software"
+  ],
+  "date": "2027-03-23"
+ },
+ {
+  "id": "y1149",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Easter brunch on *Sunday 28 March*. Sell it before",
+  "beats": [
+   {
+    "say": "Easter is Sunday 28 March, and brunch is the right slot for it. Fixed price, limited seats.",
+    "text": "Easter: *Sun 28 March*"
+   },
+   {
+    "say": "Offer one brunch set with a mocktail, a main and a dessert. Fixed sets are easy to run.",
+    "text": "One *brunch set*",
+    "screen": "o-variations-2"
+   },
+   {
+    "say": "Use your table QR codes so guests browse the brunch menu in seconds. No app needed.",
+    "text": "No app, *just scan*",
+    "screen": "w01-1"
+   },
+   {
+    "say": "The menu updates live in AviQR when you add or sell out an item.",
+    "text": "Menu updates *live*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Easter brunch idea for restaurants and cafes",
+  "keywords": [
+   "easter brunch restaurant",
+   "easter special menu",
+   "sunday brunch pricing",
+   "cafe brunch ideas",
+   "weekend brunch offer"
+  ],
+  "date": "2027-03-25"
+ },
+ {
+  "id": "y1150",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Financial year end: count your *closing stock*",
+  "beats": [
+   {
+    "say": "By 31 March, your accountant will want a closing stock figure. Many owners guess it.",
+    "text": "Closing stock: *don't guess*"
+   },
+   {
+    "say": "Count every raw material and note the unit and quantity. Rice, oil, dairy, packing, all of it.",
+    "text": "Count *every* item",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Compare with the system figure. A big gap tells you about wastage or theft.",
+    "text": "Gap = *wastage*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "If you track stock in AviQR, this takes an hour, not a weekend.",
+    "text": "An hour, *not a weekend*",
+    "screen": "o-inventory-2"
+   }
+  ],
+  "title": "Restaurant closing stock count at year end",
+  "keywords": [
+   "restaurant closing stock",
+   "stock take restaurant",
+   "inventory valuation restaurant",
+   "raw material tracking",
+   "year end inventory"
+  ],
+  "date": "2027-03-26"
+ },
+ {
+  "id": "y1151",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: *IPL final over*, 40 orders at once",
+  "beats": [
+   {
+    "say": "Last over, tied game. Forty people order at the same moment.",
+    "text": "Last over. *40 orders*"
+   },
+   {
+    "say": "Orders from tables, takeaway and delivery all come in together. Staff shouting does not help.",
+    "text": "Orders from *everywhere*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "On the kitchen screen they appear in order, and the cook just taps to start.",
+    "text": "Tap to *start cooking*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "Customers can track their order live, so fewer people shout for updates.",
+    "text": "Live *tracking*",
+    "screen": "w07-1"
+   }
+  ],
+  "title": "IPL match night kitchen rush KOT",
+  "keywords": [
+   "ipl match night kitchen",
+   "restaurant kitchen rush",
+   "kot system restaurant",
+   "match night orders",
+   "kitchen display screen"
+  ],
+  "date": "2027-03-28"
+ },
+ {
+  "id": "y1152",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Last 2 days of the *financial year*: do this",
+  "beats": [
+   {
+    "say": "Two days to 31 March. Here is the last-minute list.",
+    "text": "*2 days* left"
+   },
+   {
+    "say": "Make sure all orders are billed and closed. Search order history by date for open ones.",
+    "text": "Find *open* orders",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Download the full year of sales and tax reports.",
+    "text": "Download *year* reports",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Then take a backup of your menu and settings. In AviQR it is all in one place.",
+    "text": "Everything in *one* place",
+    "screen": "o-settings-1"
+   }
+  ],
+  "title": "Restaurant financial year end last-minute checklist",
+  "keywords": [
+   "restaurant year end checklist",
+   "31 march checklist",
+   "restaurant bills closing",
+   "restaurant accounts closing",
+   "financial year end tasks"
+  ],
+  "date": "2027-03-29"
+ },
+ {
+  "id": "y1153",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "March ends tomorrow. Hotel *month-end* review in 4 steps",
+  "beats": [
+   {
+    "say": "March ends tomorrow, along with the financial year. Four steps for your hotel review.",
+    "text": "Month end: *4 steps*"
+   },
+   {
+    "say": "First, occupancy and revenue for the month. Then which nights stayed empty.",
+    "text": "Occupancy and *gaps*",
+    "screen": "h-01-1"
+   },
+   {
+    "say": "Third, which channel brought bookings: direct or OTA. Fourth, your guest reviews.",
+    "text": "Direct *vs* OTA",
+    "screen": "h-28-1"
+   },
+   {
+    "say": "AviQR puts these together, so your review takes minutes.",
+    "text": "Review in *minutes*",
+    "screen": "h-35-1"
+   }
+  ],
+  "title": "Hotel month end review checklist",
+  "keywords": [
+   "hotel month end review",
+   "hotel occupancy report",
+   "hotel adr revpar",
+   "hotel monthly report",
+   "hotel owner checklist"
+  ],
+  "date": "2027-03-30"
+ },
+ {
+  "id": "y1154",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "New financial year starts *today*. Do these 3 things",
+  "beats": [
+   {
+    "say": "It is 1 April, and your new financial year has begun. Three quick things to do today.",
+    "text": "New FY: *3 things*"
+   },
+   {
+    "say": "One, save last year's reports. You will need them for the accountant and for comparing growth.",
+    "text": "Save *last year's* reports",
+    "screen": "o-reports-2"
+   },
+   {
+    "say": "Two, set a sales target for the year and break it into months.",
+    "text": "Year target, *monthly* split"
+   },
+   {
+    "say": "Three, check your tax and receipt settings are correct. AviQR keeps these in one settings page.",
+    "text": "Check *settings* once",
+    "screen": "o-settings-1"
+   }
+  ],
+  "title": "Restaurant new financial year setup checklist",
+  "keywords": [
+   "restaurant new financial year",
+   "1 april restaurant checklist",
+   "restaurant yearly target",
+   "restaurant reports new year",
+   "restaurant planning april"
+  ],
+  "date": "2027-04-01"
+ },
+ {
+  "id": "y1155",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Ugadi and Gudi Padwa are *Wednesday*. Menu check",
+  "beats": [
+   {
+    "say": "Ugadi and Gudi Padwa fall on Wednesday 7 April in most calendars. Families eat out, or order in.",
+    "text": "Ugadi, Gudi Padwa: *7 April*"
+   },
+   {
+    "say": "Offer a festival thali with the traditional flavours, like pachadi, puran poli or shrikhand.",
+    "text": "A *festival* thali",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Guests in Karnataka, Maharashtra or Andhra may want the menu in their own language. Offer it.",
+    "text": "Menu in *their* language",
+    "screen": "w02-1"
+   },
+   {
+    "say": "Nine Indian languages are available on AviQR, and guests pick theirs.",
+    "text": "Guests pick *theirs*",
+    "screen": "c-language-1"
+   }
+  ],
+  "title": "Ugadi and Gudi Padwa restaurant menu ideas",
+  "keywords": [
+   "ugadi special menu",
+   "gudi padwa restaurant",
+   "ugadi pachadi",
+   "new year festival menu",
+   "south indian restaurant festival"
+  ],
+  "date": "2027-04-01"
+ },
+ {
+  "id": "y1156",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Summer is here. *3 drinks* that earn more than food",
+  "beats": [
+   {
+    "say": "From April, your cold drinks matter more than your starters. Here is why.",
+    "text": "Summer: *drinks win*"
+   },
+   {
+    "say": "Cold coffee, fresh lime soda and a seasonal fruit cooler. Low raw cost, high price, fast to make.",
+    "text": "Low cost, *high margin*",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Check the real cost per glass before pricing. You may be underpricing your best seller.",
+    "text": "Know your *cost per glass*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Add sizes like regular and large as variations, each with its own price.",
+    "text": "Regular and *large*",
+    "screen": "o-variations-1"
+   }
+  ],
+  "title": "Summer beverage menu ideas for restaurants",
+  "keywords": [
+   "summer beverages restaurant",
+   "summer drinks menu",
+   "cold drink margin restaurant",
+   "restaurant summer menu",
+   "mocktail menu ideas"
+  ],
+  "date": "2027-04-02"
+ },
+ {
+  "id": "y1157",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "School holidays begin soon. Hotels, *open your family rooms*",
+  "beats": [
+   {
+    "say": "Many schools close in April, and families start searching for a summer break.",
+    "text": "Summer break *searches start*"
+   },
+   {
+    "say": "Show every room type clearly on your site, with live availability. Families want to see rooms that fit four people.",
+    "text": "Show every *room type*",
+    "screen": "l-rooms-1"
+   },
+   {
+    "say": "Add extra bed and breakfast as add-ons, so a family sees one clear price.",
+    "text": "Extra bed, *breakfast*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Your own booking page in AviQR shows live availability, so families can book on the spot.",
+    "text": "Book on the *spot*",
+    "screen": "l-rooms-2"
+   }
+  ],
+  "title": "Hotel school holidays family booking tips",
+  "keywords": [
+   "school holidays hotel",
+   "family stay hotel",
+   "summer vacation hotel booking",
+   "kids stay offer",
+   "hotel family package"
+  ],
+  "date": "2027-04-04"
+ },
+ {
+  "id": "y1158",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Mid-IPL: your *happy hour* should end by itself",
+  "beats": [
+   {
+    "say": "You run a match-night happy hour. But who changes the prices back at 9 pm? Someone usually forgets.",
+    "text": "Who changes *prices back*?"
+   },
+   {
+    "say": "That is how a happy hour becomes a month-long discount, and your margin quietly disappears.",
+    "text": "A forgotten *discount*"
+   },
+   {
+    "say": "Dynamic pricing lets you set the happy hour times once, with weekend and festival rules.",
+    "text": "Set by *time and date*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "It switches on and off on its own in AviQR. Your team does not do a thing.",
+    "text": "On and off *by itself*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "IPL happy hour pricing automation for restaurants",
+  "keywords": [
+   "happy hour pricing restaurant",
+   "automatic happy hour",
+   "ipl offer restaurant",
+   "time based pricing",
+   "dynamic pricing restaurant"
+  ],
+  "date": "2027-04-06"
+ },
+ {
+  "id": "y1159",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *festival* days don't need a new menu",
+  "beats": [
+   {
+    "say": "Many owners think festival days are busy anyway, so the usual menu is fine. It is not.",
+    "text": "Festival menu myth *busted*"
+   },
+   {
+    "say": "Guests on festival days want something special. A short special menu makes them feel the day.",
+    "text": "Make it *special*"
+   },
+   {
+    "say": "It also lets you price differently without touching your regular menu.",
+    "text": "Price *separately*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "In AviQR, you edit the menu live, so a festival item is on every QR code in seconds.",
+    "text": "Live on *every QR*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Festival menu planning for restaurants myth",
+  "keywords": [
+   "festival menu restaurant",
+   "restaurant festival planning",
+   "special menu ideas",
+   "festival day restaurant",
+   "restaurant menu update"
+  ],
+  "date": "2027-04-08"
+ },
+ {
+  "id": "y1160",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Baisakhi, Vishu, Puthandu: *14 April* is a new year",
+  "beats": [
+   {
+    "say": "Around 14 April, Punjab, Kerala, Tamil Nadu and Bengal all celebrate their new year. One date, four different tastes.",
+    "text": "14 April: *four new years*"
+   },
+   {
+    "say": "If your guests are mixed, offer one regional special each, like a sadya, a Punjabi thali or a Bengali meal.",
+    "text": "One *regional* special",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Let guests read the menu in their language. Tamil, Telugu, Kannada, Bengali, Marathi, Hindi and more.",
+    "text": "Menu in *their* language",
+    "screen": "w02-2"
+   },
+   {
+    "say": "That is how a QR menu in AviQR makes guests feel at home.",
+    "text": "Feels like *home*",
+    "screen": "c-language-2"
+   }
+  ],
+  "title": "Baisakhi Vishu Puthandu restaurant offers 14 April",
+  "keywords": [
+   "baisakhi restaurant offer",
+   "vishu sadya restaurant",
+   "tamil new year restaurant",
+   "poila boishakh menu",
+   "regional new year restaurant"
+  ],
+  "date": "2027-04-09"
+ },
+ {
+  "id": "y1161",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Heatwave? *Change your menu*, not just the AC",
+  "beats": [
+   {
+    "say": "When it is 42 degrees outside, nobody orders a heavy butter chicken at lunch.",
+    "text": "42 degrees *outside*"
+   },
+   {
+    "say": "Push lighter food: salads, curd rice, cold soups, chaats and cold drinks. Take heavy items down the list.",
+    "text": "Light, *cold* dishes first",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Heavy items can stay for dinner. You can change availability through the day.",
+    "text": "Change *availability*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Menu changes in AviQR reach every QR code instantly.",
+    "text": "Instantly *live*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Restaurant menu changes for extreme heat",
+  "keywords": [
+   "restaurant summer heatwave",
+   "hot weather menu changes",
+   "summer menu planning",
+   "cold dishes restaurant",
+   "restaurant ac cost"
+  ],
+  "date": "2027-04-11"
+ },
+ {
+  "id": "y1162",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Summer slow lunch? *One* offer can fix it",
+  "beats": [
+   {
+    "say": "In peak summer, 2 pm is empty. Say you have 20 tables and only 5 fill.",
+    "text": "20 tables, *5 filled*"
+   },
+   {
+    "say": "If a 199 rupee lunch set brings 10 more guests, that is nearly 2,000 rupees a day, about 50,000 a month.",
+    "text": "10 x 199 = *~2,000 a day*"
+   },
+   {
+    "say": "Run the offer for just 12 to 3 pm, so dinner keeps full price.",
+    "text": "Only *12 to 3 pm*"
+   },
+   {
+    "say": "Dynamic pricing in AviQR runs it on a time window, so you do not need to switch it off.",
+    "text": "Time-window *pricing*",
+    "screen": "w09-1"
+   }
+  ],
+  "title": "Restaurant lunch offer for slow summer afternoons",
+  "keywords": [
+   "restaurant slow lunch",
+   "lunch offer restaurant",
+   "afternoon slump restaurant",
+   "summer lunch special",
+   "restaurant footfall increase"
+  ],
+  "date": "2027-04-13"
+ },
+ {
+  "id": "y1163",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Hill-station hotels: *summer is your peak*. Price it",
+  "beats": [
+   {
+    "say": "Plains turn hot in April and May, and hill stations fill. This is your peak, not your off-season.",
+    "text": "Hill stays: *peak now*"
+   },
+   {
+    "say": "Raise weekend rates early. Late bookers will pay, because they have few choices.",
+    "text": "Raise *weekends* first",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Add surcharges for peak dates and keep weekdays lower for longer stays.",
+    "text": "Peak-date *surcharges*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "AviQR applies them automatically on the booking, so you never calculate by hand.",
+    "text": "Applied *automatically*",
+    "screen": "h-21-2"
+   }
+  ],
+  "title": "Hill station hotel summer pricing strategy",
+  "keywords": [
+   "hill station hotel pricing",
+   "summer season hotel rates",
+   "homestay summer rates",
+   "hotel rate calendar",
+   "summer peak hotel"
+  ],
+  "date": "2027-04-15"
+ },
+ {
+  "id": "y1164",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "IPL nights = *delivery nights*. Is your menu synced?",
+  "beats": [
+   {
+    "say": "During IPL, many people stay home and order in. Your delivery orders can double on a match night.",
+    "text": "IPL: *delivery doubles*"
+   },
+   {
+    "say": "The risk is selling something that is already out. Mark items off the moment they finish.",
+    "text": "Mark *sold out* fast",
+    "screen": "w16-2"
+   },
+   {
+    "say": "You can sync your menu to delivery apps from one POS, and flip any item on or off.",
+    "text": "One POS, *all apps*",
+    "screen": "w16-1"
+   },
+   {
+    "say": "That saves you from refunds, bad ratings and angry calls.",
+    "text": "No *bad ratings*"
+   }
+  ],
+  "title": "Restaurant delivery during IPL and online orders",
+  "keywords": [
+   "ipl delivery orders",
+   "restaurant delivery menu sync",
+   "online order management",
+   "delivery app menu update",
+   "food delivery restaurant tips"
+  ],
+  "date": "2027-04-18"
+ },
+ {
+  "id": "y1165",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Summer holidays: *3 add-ons* families actually buy",
+  "beats": [
+   {
+    "say": "Families on summer holidays spend more on extras than on the room. Offer the right ones.",
+    "text": "Families buy *extras*"
+   },
+   {
+    "say": "One, breakfast for everyone. Two, an extra bed or a connecting room. Three, a kids' activity or a pool pass.",
+    "text": "Breakfast, bed, *activity*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "List them at booking so guests choose before they arrive, not at the front desk.",
+    "text": "Choose *before* arrival",
+    "screen": "l-steps-1"
+   },
+   {
+    "say": "Each add-on goes straight onto the guest's bill in AviQR.",
+    "text": "Straight to the *folio*",
+    "screen": "h-06-1"
+   }
+  ],
+  "title": "Hotel add-ons families buy during summer holidays",
+  "keywords": [
+   "hotel add ons ideas",
+   "family hotel add ons",
+   "breakfast add on hotel",
+   "hotel upsell",
+   "kids activities hotel"
+  ],
+  "date": "2027-04-20"
+ },
+ {
+  "id": "y1166",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Check your *busiest hour* before the weekend",
+  "beats": [
+   {
+    "say": "Do you know which hour makes you the most money? Many owners guess wrong.",
+    "text": "Which hour *wins*?"
+   },
+   {
+    "say": "Open your peak hours report. Look at the last four weekends, not just one.",
+    "text": "Look at *four weekends*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Then schedule more staff in that hour, and fewer in the dead hour.",
+    "text": "Staff for the *peak*"
+   },
+   {
+    "say": "The same dashboard shows top items and customer spend, so you plan the menu too.",
+    "text": "Top items, *spend*",
+    "screen": "w19-2"
+   }
+  ],
+  "title": "Find peak hours in restaurant analytics",
+  "keywords": [
+   "restaurant peak hours",
+   "restaurant busiest time",
+   "restaurant analytics",
+   "staff scheduling restaurant",
+   "restaurant hourly sales"
+  ],
+  "date": "2027-04-22"
+ },
+ {
+  "id": "y1167",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Month-end: *April* review in 6 minutes",
+  "beats": [
+   {
+    "say": "April ends this Friday. Here is a six-minute review you can do on the last day.",
+    "text": "April review: *6 minutes*"
+   },
+   {
+    "say": "Minute one and two: total sales, and the best and slowest days.",
+    "text": "Best and *slowest* days",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Minute three and four: top dishes and the dishes nobody ordered. Remove the weakest.",
+    "text": "Remove the *weakest*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Minute five and six: repeat customers, and discounts given. All of it is in AviQR reports.",
+    "text": "Repeat guests, *discounts*",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Restaurant April month-end review",
+  "keywords": [
+   "restaurant month end",
+   "monthly sales review",
+   "restaurant report checklist",
+   "restaurant monthly analysis",
+   "restaurant business review"
+  ],
+  "date": "2027-04-26"
+ },
+ {
+  "id": "y1168",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Weddings and *cancelled bookings*: April has both",
+  "beats": [
+   {
+    "say": "April brings family functions and small parties. Bulk orders can lift your week, but they can also hurt your kitchen.",
+    "text": "Bulk orders: *good and risky*"
+   },
+   {
+    "say": "Take bulk orders a day ahead. Fix quantity, time and advance payment, so you do not cook for nothing.",
+    "text": "Fix *quantity and advance*"
+   },
+   {
+    "say": "Check stock for the order before you accept. Running short mid-order loses the customer.",
+    "text": "Check *stock* first",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "AviQR shows your stock levels and low-stock alerts right next to orders.",
+    "text": "Stock next to *orders*",
+    "screen": "o-inventory-2"
+   }
+  ],
+  "title": "Restaurant bulk orders and group bookings April",
+  "keywords": [
+   "restaurant bulk orders",
+   "group orders restaurant",
+   "wedding season restaurant",
+   "party orders restaurant",
+   "large order management"
+  ],
+  "date": "2027-04-28"
+ },
+ {
+  "id": "y1169",
+  "fmt": "season",
+  "topic": "hotel",
+  "hook": "May is here: *summer peak* or *dead calendar*?",
+  "beats": [
+   {
+    "say": "It is 1 May. Check your hotel calendar for the next 30 days right now.",
+    "text": "Check your *next 30 days*"
+   },
+   {
+    "say": "Empty nights next to full nights are the easiest to fill. Offer a two-night stay for them.",
+    "text": "Fill the *gaps*",
+    "screen": "h-03-2"
+   },
+   {
+    "say": "Fully booked days deserve a higher rate. Change them in the calendar in one tap.",
+    "text": "Raise *full* nights",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Use the waitlist so any cancellation goes to the next guest.",
+    "text": "Waitlist the *rest*",
+    "screen": "h-07-1"
+   }
+  ],
+  "title": "Hotel May occupancy planning and offers",
+  "keywords": [
+   "hotel may occupancy",
+   "summer vacation hotel",
+   "hotel rate planning",
+   "hotel calendar gaps",
+   "homestay summer bookings"
+  ],
+  "date": "2027-05-01"
+ },
+ {
+  "id": "y1170",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Akshaya Tritiya is *Sunday 9 May*. Sweet menu?",
+  "beats": [
+   {
+    "say": "Akshaya Tritiya is on 9 May, and some calendars say 8 May. It is a lucky day for buying and starting new things.",
+    "text": "Akshaya Tritiya: *9 May*"
+   },
+   {
+    "say": "Offer a special thali and a sweet like kheer or mango shrikhand. Families go out for lunch after puja.",
+    "text": "Thali, sweet, *family lunch*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Send your regulars a short SMS offer two days before.",
+    "text": "SMS *two days* before",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "With AviQR you pick the customer group and send it in minutes.",
+    "text": "Pick the *group*",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "title": "Akshaya Tritiya restaurant and sweet shop offers",
+  "keywords": [
+   "akshaya tritiya offer",
+   "akshaya tritiya sweets",
+   "akshaya tritiya restaurant",
+   "festival thali menu",
+   "gold day food offer"
+  ],
+  "date": "2027-05-03"
+ },
+ {
+  "id": "y1171",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Akshaya Tritiya wedding dates: *block rooms* now",
+  "beats": [
+   {
+    "say": "Akshaya Tritiya is considered auspicious for weddings and function bookings. Families need many rooms together.",
+    "text": "Wedding guests *need rooms*"
+   },
+   {
+    "say": "Offer a room block with a group rate, and add breakfast for the whole group.",
+    "text": "Block rooms, *group rate*",
+    "screen": "h-05-1"
+   },
+   {
+    "say": "Put the whole booking in one place with one invoice for the family.",
+    "text": "One booking, *one bill*",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "Group bookings are managed together in AviQR, so nothing gets missed.",
+    "text": "Managed *together*",
+    "screen": "h-05-2"
+   }
+  ],
+  "title": "Hotel room blocks for Akshaya Tritiya weddings",
+  "keywords": [
+   "wedding hotel block",
+   "akshaya tritiya wedding",
+   "group booking hotel",
+   "wedding guests hotel rooms",
+   "hotel group rates"
+  ],
+  "date": "2027-05-04"
+ },
+ {
+  "id": "y1172",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Mother's Day is *Sunday 9 May*. Not just a cake",
+  "beats": [
+   {
+    "say": "Mother's Day is on Sunday 9 May. Families will want a table for lunch, not just a cake.",
+    "text": "Mother's Day: *Sunday 9 May*"
+   },
+   {
+    "say": "Offer a family brunch set with a free dessert for mothers. Fixed seating slots stop long waits.",
+    "text": "Brunch with *dessert*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Tell your loyalty customers early with an SMS, so they plan around your place.",
+    "text": "Tell your *regulars*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Loyalty points in AviQR bring them back after the day too.",
+    "text": "Points bring them *back*",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "Mother's Day restaurant brunch and offer ideas",
+  "keywords": [
+   "mothers day restaurant offer",
+   "mothers day brunch",
+   "mother's day special menu",
+   "mothers day cafe",
+   "sunday family brunch"
+  ],
+  "date": "2027-05-05"
+ },
+ {
+  "id": "y1173",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: Mother's Day lunch, *12 tables* wait at once",
+  "beats": [
+   {
+    "say": "It is Sunday 1 pm. Every table wants to order, and the waiters are running.",
+    "text": "Sunday 1 pm: *every table*"
+   },
+   {
+    "say": "With a QR on each table, guests scan and order without waiting for a waiter.",
+    "text": "Scan at the *table*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "The order goes straight to the kitchen, so staff only serve and clear.",
+    "text": "Straight to *kitchen*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "It is a no-app menu that opens in the phone browser. No download, no login.",
+    "text": "No app, *no login*",
+    "screen": "w01-1"
+   }
+  ],
+  "title": "Restaurant Sunday lunch rush handling",
+  "keywords": [
+   "restaurant sunday rush",
+   "table wait management restaurant",
+   "qr ordering restaurant",
+   "faster table turn",
+   "restaurant lunch rush"
+  ],
+  "date": "2027-05-07"
+ },
+ {
+  "id": "y1174",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Bakrid is *next Monday*. Plan the meat orders",
+  "beats": [
+   {
+    "say": "Eid al-Adha, or Bakrid, is expected around 17 May, depending on the moon. Meat demand rises sharply before it.",
+    "text": "Bakrid: *around 17 May*"
+   },
+   {
+    "say": "Order mutton and chicken early and check your stock for the week. Prices rise close to the day.",
+    "text": "Order *early*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Plan a feast menu with biryani and kebabs. Larger family portions sell well.",
+    "text": "Family *feast* portions",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Stock and low-stock alerts in AviQR help you avoid running out mid-lunch.",
+    "text": "Alerts *before* you run out",
+    "screen": "o-inventory-2"
+   }
+  ],
+  "title": "Bakrid Eid al-Adha restaurant menu and prep",
+  "keywords": [
+   "bakrid restaurant menu",
+   "eid al adha restaurant",
+   "mutton biryani demand",
+   "festival meat supply",
+   "bakrid special offer"
+  ],
+  "date": "2027-05-10"
+ },
+ {
+  "id": "y1175",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "IPL playoffs are near: *5 things* before the big nights",
+  "beats": [
+   {
+    "say": "The IPL playoffs are the biggest nights of the season. Five checks before them.",
+    "text": "Playoffs: *5 checks*"
+   },
+   {
+    "say": "Stock for high-selling snacks and drinks. Staff shifts that cover the 7 to 11 pm window.",
+    "text": "Stock and *shift cover*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Menu limited to fast dishes. Prices set for the night with a time window.",
+    "text": "Fast items, *time pricing*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "The KOT screen set up so no order is missed. Everything in AviQR is on one dashboard.",
+    "text": "KOT on *one* screen",
+    "screen": "o-kot-1"
+   }
+  ],
+  "title": "IPL playoff night restaurant checklist",
+  "keywords": [
+   "ipl playoffs restaurant",
+   "big match night restaurant",
+   "match night checklist",
+   "restaurant event night",
+   "sports night restaurant"
+  ],
+  "date": "2027-05-12"
+ },
+ {
+  "id": "y1176",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Hotel owners: *summer cancellations* hurt. Fix the gap",
+  "beats": [
+   {
+    "say": "A cancellation in peak season is a lost night, unless someone is waiting for that room.",
+    "text": "Cancelled = *lost night*"
+   },
+   {
+    "say": "Keep a waitlist of guests who could not get dates. When a room frees up, you can offer it first.",
+    "text": "Waitlist the *next guest*",
+    "screen": "h-07-1"
+   },
+   {
+    "say": "This turns a cancellation into a booking instead of an empty room.",
+    "text": "Empty room becomes *revenue*",
+    "screen": "h-07-2"
+   },
+   {
+    "say": "Your calendar in AviQR shows the freed night right away.",
+    "text": "Freed night *visible*",
+    "screen": "h-03-1"
+   }
+  ],
+  "title": "Handling hotel cancellations in peak season",
+  "keywords": [
+   "hotel cancellations",
+   "hotel waitlist",
+   "fill cancelled rooms",
+   "hotel booking gaps",
+   "hotel last minute booking"
+  ],
+  "date": "2027-05-14"
+ },
+ {
+  "id": "y1177",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Summer *discount* vs summer *combo*: which earns more?",
+  "beats": [
+   {
+    "say": "A flat 20 percent discount hurts every bill. A combo only sells more of what you choose.",
+    "text": "Discount *vs* combo"
+   },
+   {
+    "say": "Say a burger and a cold drink cost 250 together. Bundle them at 220 and the drink sells with every burger.",
+    "text": "Bundle the *drink*"
+   },
+   {
+    "say": "The combo lifts your average bill, while the discount lowers it.",
+    "text": "Higher average *bill*"
+   },
+   {
+    "say": "Add the bundle in your menu with its own price, and see the effect in AviQR analytics.",
+    "text": "Check *customer spend*",
+    "screen": "o-analytics-1"
+   }
+  ],
+  "title": "Restaurant discount vs combo offer in summer",
+  "keywords": [
+   "restaurant combo vs discount",
+   "summer offer restaurant",
+   "restaurant offer strategy",
+   "menu bundle pricing",
+   "restaurant margin"
+  ],
+  "date": "2027-05-17"
+ },
+ {
+  "id": "y1178",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Monsoon is *three weeks away*. Your hotel off-season plan",
+  "beats": [
+   {
+    "say": "Monsoon reaches many regions in early June. Rooms go slow, but you can still earn.",
+    "text": "Monsoon: *early June*"
+   },
+   {
+    "say": "Plan packages with a weekday stay, spa or in-room dining. Rain makes guests want comfort.",
+    "text": "Weekday, spa, *dining*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Lower weekday rates, but keep weekends firm, since rainy weekends still sell.",
+    "text": "Weekday low, *weekend firm*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Set all this in the AviQR rate calendar before the rain starts.",
+    "text": "Set it *before* rain",
+    "screen": "h-19-2"
+   }
+  ],
+  "title": "Hotel monsoon off-season plan for owners",
+  "keywords": [
+   "hotel monsoon offers",
+   "hotel off season plan",
+   "off season hotel strategy",
+   "monsoon stay package",
+   "homestay monsoon"
+  ],
+  "date": "2027-05-19"
+ },
+ {
+  "id": "y1179",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Monsoon food sells *itself*. Are you ready?",
+  "beats": [
+   {
+    "say": "The first rain brings a rush for hot chai, pakoda and soup. Many cafes forget to be ready.",
+    "text": "First rain *rush*"
+   },
+   {
+    "say": "Make a monsoon section on your menu with five simple items and a clear photo for each.",
+    "text": "Monsoon *section*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Check stock of besan, onions, tea and milk early. These items sell out fast.",
+    "text": "Check *stock*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Menu updates reach every QR code in AviQR at once.",
+    "text": "Every QR *updated*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Monsoon menu for restaurants chai pakoda",
+  "keywords": [
+   "monsoon menu restaurant",
+   "rainy day food menu",
+   "chai pakoda restaurant",
+   "monsoon special",
+   "rainy season restaurant"
+  ],
+  "date": "2027-05-21"
+ },
+ {
+  "id": "y1180",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "IPL final is *30 May*. Plan the *night*",
+  "beats": [
+   {
+    "say": "The IPL final is on Sunday 30 May. Reserve tables, plan staff and set a fixed menu.",
+    "text": "Final: *Sunday 30 May*"
+   },
+   {
+    "say": "Take a fixed price for a sharing platter plus a drink. Fast to cook, easy to bill.",
+    "text": "Fixed price *set*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Use quick-bill shortcodes at the counter so the line never stops.",
+    "text": "Shortcodes at the *counter*",
+    "screen": "w17-1"
+   },
+   {
+    "say": "Faster billing means more tables per night.",
+    "text": "More tables, *faster*",
+    "screen": "w17-2"
+   }
+  ],
+  "title": "IPL final night restaurant plan",
+  "keywords": [
+   "ipl final restaurant",
+   "final match restaurant",
+   "big screen cafe",
+   "ipl night offer",
+   "restaurant event planning"
+  ],
+  "date": "2027-05-24"
+ },
+ {
+  "id": "y1181",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Month-end: the *10% leak* in your menu",
+  "beats": [
+   {
+    "say": "May ends Monday. Look at your menu: 10 percent of dishes often make 50 percent of your profit.",
+    "text": "10% of dishes, *50% profit*"
+   },
+   {
+    "say": "And another 10 percent never sells but still takes up kitchen space and stock.",
+    "text": "Dead dishes *cost you*"
+   },
+   {
+    "say": "Say a dish sells 3 times a month. Remove it, and the stock and training cost go with it.",
+    "text": "3 sales a month? *Cut it*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "See top dishes and spend in AviQR analytics, then trim.",
+    "text": "Trim with *data*",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "title": "Restaurant month end menu engineering analysis",
+  "keywords": [
+   "menu engineering",
+   "restaurant menu profit",
+   "low selling dishes",
+   "restaurant top dishes",
+   "menu analysis restaurant"
+  ],
+  "date": "2027-05-27"
+ },
+ {
+  "id": "y1182",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Monsoon rate card: *3 rules* for hotels",
+  "beats": [
+   {
+    "say": "June is around the corner. Three rules for your monsoon rates.",
+    "text": "Monsoon rates: *3 rules*"
+   },
+   {
+    "say": "One, never discount everything. Cut rates only where your calendar is actually empty.",
+    "text": "Discount *only gaps*",
+    "screen": "h-03-2"
+   },
+   {
+    "say": "Two, include value, not just price: breakfast, late checkout, a spa credit.",
+    "text": "Add *value*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Three, check the rate change log every Friday, so you know what changed and who changed it.",
+    "text": "Check the *change log*",
+    "screen": "h-20-1"
+   }
+  ],
+  "title": "Hotel monsoon pricing rules and rate calendar",
+  "keywords": [
+   "hotel monsoon pricing",
+   "hotel rate rules",
+   "off season hotel rates",
+   "hotel discount strategy",
+   "rate calendar hotel"
+  ],
+  "date": "2027-05-29"
+ },
+ {
+  "id": "y1183",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Monsoon is here: *delivery orders* will jump",
+  "beats": [
+   {
+    "say": "When it rains, people stay home and order in. Delivery can surge by a lot on rainy evenings.",
+    "text": "Rain = *delivery surge*"
+   },
+   {
+    "say": "Pack hot food in sealed boxes and keep paper bags dry. A soggy bag makes a bad review.",
+    "text": "Pack for *rain*"
+   },
+   {
+    "say": "Orders from all sources land in one live list, so you see dine-in, takeaway and delivery together.",
+    "text": "One *live list*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Filter new, preparing and ready in a tap. That is how the evening stays under control.",
+    "text": "Filter in a *tap*",
+    "screen": "o-orders-2"
+   }
+  ],
+  "title": "Monsoon delivery surge restaurant preparation",
+  "keywords": [
+   "monsoon delivery orders",
+   "rainy day delivery",
+   "restaurant delivery surge",
+   "delivery packaging monsoon",
+   "online orders rain"
+  ],
+  "date": "2027-06-01"
+ },
+ {
+  "id": "y1184",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Month start: *3 numbers* to set for June",
+  "beats": [
+   {
+    "say": "It is 2 June. Set just three numbers for the month.",
+    "text": "June: *3 numbers*"
+   },
+   {
+    "say": "One, a daily sales target. Two, a food cost limit. Three, a target for repeat customers.",
+    "text": "Sales, cost, *repeat guests*"
+   },
+   {
+    "say": "Check them every week, not at the end. A month is too late to fix a problem.",
+    "text": "Check *weekly*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "AviQR's dashboard gives revenue, orders and new customers at a glance.",
+    "text": "At a *glance*",
+    "screen": "o-dashboard-2"
+   }
+  ],
+  "title": "Restaurant monthly goals first of the month",
+  "keywords": [
+   "restaurant monthly goals",
+   "month start checklist",
+   "restaurant targets",
+   "june restaurant plan",
+   "restaurant owner tips"
+  ],
+  "date": "2027-06-02"
+ },
+ {
+  "id": "y1185",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Rainy weekends sell. *Price them* like it",
+  "beats": [
+   {
+    "say": "Rain does not stop weekend trips. People drive to hills and beaches to see the monsoon.",
+    "text": "Rainy weekend *getaways*"
+   },
+   {
+    "say": "Keep Saturday rates firm, and offer a two-night package that includes breakfast.",
+    "text": "Firm Saturday, *2-night* deal",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Show the exact room and view guests will get, so they trust the booking.",
+    "text": "Show the *view*",
+    "screen": "b-view-1"
+   },
+   {
+    "say": "On your booking site, guests pick the room and walk through it in 3D.",
+    "text": "Walk through in *3D*",
+    "screen": "b-view-2"
+   }
+  ],
+  "title": "Hotel rainy season weekend pricing and packages",
+  "keywords": [
+   "rainy weekend getaway hotel",
+   "monsoon weekend package",
+   "hotel weekend rates",
+   "getaway stays india",
+   "monsoon hotel booking"
+  ],
+  "date": "2027-06-04"
+ },
+ {
+  "id": "y1186",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Father's Day is *20 June*. A beer isn't the whole plan",
+  "beats": [
+   {
+    "say": "Father's Day is Sunday 20 June. Many sons and daughters plan a family lunch.",
+    "text": "Father's Day: *20 June*"
+   },
+   {
+    "say": "Offer a grill or thali set with a dessert. Make it for four, so a family orders one set.",
+    "text": "A set for *four*",
+    "screen": "o-variations-2"
+   },
+   {
+    "say": "Send your customers a short SMS five days before, with the date and the set.",
+    "text": "SMS *five days* before",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "AviQR lets you send campaigns to groups of customers, so the right people hear.",
+    "text": "Right *group*",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "title": "Father's Day restaurant offer ideas",
+  "keywords": [
+   "fathers day restaurant offer",
+   "fathers day special menu",
+   "fathers day cafe",
+   "family lunch offer",
+   "restaurant promotion june"
+  ],
+  "date": "2027-06-07"
+ },
+ {
+  "id": "y1187",
+  "fmt": "season",
+  "topic": "hotel",
+  "hook": "Monsoon *staff* problems: housekeeping and maintenance",
+  "beats": [
+   {
+    "say": "Rain brings damp rooms, leaks and slow laundry. Guests notice at once, and write about it.",
+    "text": "Damp rooms *get reviews*"
+   },
+   {
+    "say": "Log every issue as a maintenance ticket and track it until it is closed.",
+    "text": "Log and *close* tickets",
+    "screen": "h-15-1"
+   },
+   {
+    "say": "Keep the housekeeping board current so the front desk knows which rooms are really ready.",
+    "text": "Rooms *really* ready",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "Both are live in AviQR, so nothing waits for a phone call.",
+    "text": "Nothing *waits*",
+    "screen": "h-12-2"
+   }
+  ],
+  "title": "Hotel monsoon maintenance and housekeeping tips",
+  "keywords": [
+   "hotel monsoon maintenance",
+   "hotel housekeeping",
+   "hotel maintenance tickets",
+   "damp room hotel",
+   "hotel operations monsoon"
+  ],
+  "date": "2027-06-09"
+ },
+ {
+  "id": "y1188",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Rainy day, *empty tables*? Do this at 5 pm",
+  "beats": [
+   {
+    "say": "Heavy rain at 5 pm and your hall is half empty. Do not sit and wait.",
+    "text": "Rain at *5 pm*"
+   },
+   {
+    "say": "Switch on a delivery-only offer or a hot chai combo for the next two hours.",
+    "text": "Quick *rain offer*"
+   },
+   {
+    "say": "Message your regulars: a small line about the offer is enough.",
+    "text": "Message *regulars*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Time-based pricing in AviQR can handle this if you plan it in advance.",
+    "text": "Plan it *in advance*",
+    "screen": "w09-1"
+   }
+  ],
+  "title": "Restaurant rainy day offer for empty tables",
+  "keywords": [
+   "restaurant rainy day offer",
+   "slow day restaurant",
+   "empty restaurant tips",
+   "weather based offer",
+   "rainy evening restaurant"
+  ],
+  "date": "2027-06-11"
+ },
+ {
+  "id": "y1189",
+  "fmt": "checklist",
+  "topic": "hotel",
+  "hook": "Father's Day weekend: *6 checks* at the front desk",
+  "beats": [
+   {
+    "say": "Father's Day weekend means families arriving together. Six front-desk checks before Friday.",
+    "text": "Front desk: *6 checks*"
+   },
+   {
+    "say": "One, today's arrivals and departures. Two, which rooms are ready.",
+    "text": "Arrivals and *ready rooms*",
+    "screen": "h-04-1"
+   },
+   {
+    "say": "Three, extra beds and cake requests. Four, late checkout asks.",
+    "text": "Extras *noted*"
+   },
+   {
+    "say": "Five and six: guest messages answered, and bills ready. AviQR shows them in one place.",
+    "text": "Messages, *bills*",
+    "screen": "h-16-1"
+   }
+  ],
+  "title": "Hotel front desk Father's Day weekend checklist",
+  "keywords": [
+   "hotel front desk checklist",
+   "hotel arrivals today",
+   "father's day hotel",
+   "hotel check in prep",
+   "hotel front office tips"
+  ],
+  "date": "2027-06-14"
+ },
+ {
+  "id": "y1190",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Father's Day: *4 guests* per table changes your math",
+  "beats": [
+   {
+    "say": "On Father's Day, tables are large. Say a table of 4 spends 1,600 rupees, but a couple spends 700.",
+    "text": "4 guests = *1,600*"
+   },
+   {
+    "say": "That is 400 rupees a head, against 350 for the couple. Group tables often order more starters and desserts.",
+    "text": "*400* a head"
+   },
+   {
+    "say": "So seat families on bigger tables first, and keep small tables for couples.",
+    "text": "Seat *smart*"
+   },
+   {
+    "say": "Dine-in areas in AviQR can have their own menus and pricing for each seating zone.",
+    "text": "Menu per *area*",
+    "screen": "o-areas-1"
+   }
+  ],
+  "title": "Restaurant revenue math for group tables",
+  "keywords": [
+   "restaurant table revenue",
+   "group dining revenue",
+   "average bill restaurant",
+   "table turnover math",
+   "restaurant revenue per table"
+  ],
+  "date": "2027-06-17"
+ },
+ {
+  "id": "y1191",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Delivery orders *wrong*? Fix these 3 things",
+  "beats": [
+   {
+    "say": "In the monsoon, wrong items and cold food are the top delivery complaints.",
+    "text": "Monsoon complaints *rise*"
+   },
+   {
+    "say": "One, show the full order with add-ons on the kitchen screen. Two, check each pack before sealing.",
+    "text": "Show *add-ons* to kitchen",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Three, track every order in history, so you can look back at any complaint.",
+    "text": "Search *order history*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "AviQR keeps every order searchable by date, table or customer.",
+    "text": "By date, table, *customer*",
+    "screen": "o-history-2"
+   }
+  ],
+  "title": "Reduce wrong delivery orders restaurant",
+  "keywords": [
+   "wrong delivery orders",
+   "restaurant order accuracy",
+   "delivery complaints restaurant",
+   "order mistakes restaurant",
+   "kitchen order accuracy"
+  ],
+  "date": "2027-06-22"
+ },
+ {
+  "id": "y1192",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "H1 ends *30 June*. Hotel owners, review your half year",
+  "beats": [
+   {
+    "say": "June 30 closes the first half of the year. Hotel owners, this is the best moment for a clean review.",
+    "text": "Half year: *30 June*"
+   },
+   {
+    "say": "Check occupancy by month, and the nights you could not fill.",
+    "text": "Month by month *occupancy*",
+    "screen": "h-01-1"
+   },
+   {
+    "say": "Check revenue by channel and your reviews. Then plan rates for the next six months.",
+    "text": "Channel and *reviews*",
+    "screen": "h-09-1"
+   },
+   {
+    "say": "Reports in AviQR are ready to share with your partners or accountant.",
+    "text": "Share the *reports*",
+    "screen": "h-35-2"
+   }
+  ],
+  "title": "Hotel half yearly review and planning",
+  "keywords": [
+   "hotel half year review",
+   "hotel revpar review",
+   "hotel occupancy analysis",
+   "hotel planning second half",
+   "hotel owner reports"
+  ],
+  "date": "2027-06-25"
+ },
+ {
+  "id": "y1193",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "H1 ends *Wednesday*: your half-year restaurant review",
+  "beats": [
+   {
+    "say": "Six months done. Before the second half starts, look back with five questions.",
+    "text": "Half year: *5 questions*"
+   },
+   {
+    "say": "Did sales grow month by month? Which three dishes drove it?",
+    "text": "Sales and *top dishes*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "How many customers came back? What did you spend on stock and wastage?",
+    "text": "Repeat and *wastage*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Write down one fix for each. AviQR reports make the answers easy to find.",
+    "text": "One *fix* each",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Restaurant half year review checklist",
+  "keywords": [
+   "restaurant half year review",
+   "six month restaurant report",
+   "restaurant yearly planning",
+   "restaurant analytics review",
+   "restaurant growth review"
+  ],
+  "date": "2027-06-28"
+ },
+ {
+  "id": "y1194",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Month start: the *second half* begins. Reset 3 things",
+  "beats": [
+   {
+    "say": "It is 1 July. The second half of the year starts today, and you can still change the year.",
+    "text": "H2 begins *today*"
+   },
+   {
+    "say": "Reset three things: your menu, your prices and your targets. Remove what did not sell in H1.",
+    "text": "Menu, price, *target*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Then check your top customers and spend, so you know who to look after.",
+    "text": "Know your *top customers*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Everything you need sits in AviQR analytics.",
+    "text": "One *dashboard*",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "title": "Restaurant second half of year reset",
+  "keywords": [
+   "restaurant july plan",
+   "second half restaurant goals",
+   "restaurant reset checklist",
+   "restaurant monthly planning",
+   "restaurant owner tips"
+  ],
+  "date": "2027-07-01"
+ },
+ {
+  "id": "y1195",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Monsoon is slow? *Book-direct* offers fill rooms",
+  "beats": [
+   {
+    "say": "In July, many guests compare prices on apps. Give them a reason to come to your own site.",
+    "text": "Give a reason to *book direct*"
+   },
+   {
+    "say": "Offer something an app cannot match: a free breakfast, a late checkout or a welcome drink.",
+    "text": "Free breakfast *direct only*",
+    "screen": "l-hero-2"
+   },
+   {
+    "say": "Your booking site has your brand, your colours and no commission to pay.",
+    "text": "No *commission*",
+    "screen": "l-hero-1"
+   },
+   {
+    "say": "Bookings from your site and from OTAs come into AviQR together.",
+    "text": "All bookings *together*",
+    "screen": "h-02-2"
+   }
+  ],
+  "title": "Hotel monsoon direct booking offers",
+  "keywords": [
+   "hotel direct booking offer",
+   "monsoon hotel deals",
+   "hotel book direct",
+   "hotel off season",
+   "hotel website booking"
+  ],
+  "date": "2027-07-03"
+ },
+ {
+  "id": "y1196",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Monsoon *stock spoilage*: 3 fixes for restaurant owners",
+  "beats": [
+   {
+    "say": "Humid weather spoils vegetables, bread and dairy faster. One bad week can hurt your margin.",
+    "text": "Humidity *spoils* stock"
+   },
+   {
+    "say": "Buy less, more often. Order smaller quantities for perishables.",
+    "text": "Buy *less*, more often"
+   },
+   {
+    "say": "Track stock daily, so you see slow-moving items before they rot.",
+    "text": "Track *daily*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Low-stock alerts in AviQR tell you when to reorder, and when not to.",
+    "text": "Reorder *on time*",
+    "screen": "o-inventory-2"
+   }
+  ],
+  "title": "Reduce stock spoilage in monsoon restaurants",
+  "keywords": [
+   "restaurant stock spoilage",
+   "monsoon food storage",
+   "reduce food wastage",
+   "restaurant inventory",
+   "vegetable spoilage"
+  ],
+  "date": "2027-07-06"
+ },
+ {
+  "id": "y1197",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Free *birthday* offers that bring families back",
+  "beats": [
+   {
+    "say": "A customer's birthday is the best reason to message them. They already want to celebrate.",
+    "text": "Birthday = *reason to visit*"
+   },
+   {
+    "say": "Send a birthday wish with a small treat, like a free dessert with a table of four.",
+    "text": "A free *dessert*",
+    "screen": "w20-1"
+   },
+   {
+    "say": "They bring family and friends, and a free dessert pays for itself.",
+    "text": "Dessert *pays back*"
+   },
+   {
+    "say": "AviQR sends birthday and anniversary SMS automatically, with no manual follow-up.",
+    "text": "Sent *automatically*",
+    "screen": "w20-2"
+   }
+  ],
+  "title": "Birthday SMS offers for restaurants",
+  "keywords": [
+   "restaurant birthday offer",
+   "birthday sms restaurant",
+   "customer birthday campaign",
+   "restaurant loyalty offers",
+   "birthday party restaurant"
+  ],
+  "date": "2027-07-08"
+ },
+ {
+  "id": "y1198",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Bad review in *monsoon*? Reply in *24 hours*",
+  "beats": [
+   {
+    "say": "Monsoon brings leaking roofs, slow Wi-Fi and cold rooms. Reviews follow.",
+    "text": "Monsoon *reviews* hurt"
+   },
+   {
+    "say": "Reply within a day. A polite, honest reply shows future guests you care.",
+    "text": "Reply *within 24 hours*"
+   },
+   {
+    "say": "See every review in one place and reply from the same screen.",
+    "text": "All reviews, *one place*",
+    "screen": "h-09-1"
+   },
+   {
+    "say": "Fix the cause in maintenance, and note it in the guest's profile in AviQR.",
+    "text": "Reply and *improve*",
+    "screen": "h-09-2"
+   }
+  ],
+  "title": "Hotel review response during monsoon season",
+  "keywords": [
+   "hotel review reply",
+   "hotel guest reviews",
+   "respond to hotel reviews",
+   "hotel reputation",
+   "homestay reviews"
+  ],
+  "date": "2027-07-10"
+ },
+ {
+  "id": "y1199",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: loyalty is only for *big* chains",
+  "beats": [
+   {
+    "say": "Many owners believe a loyalty program is only for big brands. It is not.",
+    "text": "Myth: *only big chains*"
+   },
+   {
+    "say": "A small cafe with 100 regular customers can earn more from them than from 500 one-time visitors.",
+    "text": "100 regulars *beat* 500"
+   },
+   {
+    "say": "Points on every order, and tiers from Bronze to Platinum, keep them coming.",
+    "text": "Bronze to *Platinum*",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "It is built into AviQR, so customers earn and redeem automatically.",
+    "text": "Earn and *redeem*",
+    "screen": "w13-1"
+   }
+  ],
+  "title": "Restaurant loyalty program for small restaurants",
+  "keywords": [
+   "restaurant loyalty program",
+   "loyalty points restaurant",
+   "small restaurant loyalty",
+   "customer retention restaurant",
+   "repeat customers"
+  ],
+  "date": "2027-07-13"
+ },
+ {
+  "id": "y1200",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: which of these is your *real* peak hour?",
+  "beats": [
+   {
+    "say": "Quick quiz. Is your peak hour one, 8 pm, or 9 pm? Think before you answer.",
+    "text": "Which hour is *your* peak?"
+   },
+   {
+    "say": "Most owners guess, and many guess wrong, because the busiest hour is not always the best-earning one.",
+    "text": "Busy is not *best*"
+   },
+   {
+    "say": "The right answer sits in your hourly sales report. Check the last four weeks.",
+    "text": "Check *four weeks*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "AviQR shows peak hours and top items, so staffing matches the real rush.",
+    "text": "Staff for the *real* rush",
+    "screen": "w19-2"
+   }
+  ],
+  "title": "Restaurant peak hour quiz and analytics",
+  "keywords": [
+   "restaurant peak hour",
+   "restaurant busiest hour",
+   "peak hour analysis",
+   "restaurant sales by hour",
+   "restaurant staffing"
+  ],
+  "date": "2027-07-15"
+ },
+ {
+  "id": "y1201",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Before Rakhi and Independence Day: *sync your channels*",
+  "beats": [
+   {
+    "say": "The August holiday weekend is close. A rate mismatch between apps costs you bookings.",
+    "text": "Rates must *match*"
+   },
+   {
+    "say": "Update your price once, and send it to every channel. Do not log into each app separately.",
+    "text": "Update *once*",
+    "screen": "h-23-1"
+   },
+   {
+    "say": "Check the sync log to see what went to each channel and when.",
+    "text": "See the *sync log*",
+    "screen": "h-27-1"
+   },
+   {
+    "say": "Rooms and rates stay in sync in AviQR, so you avoid double bookings.",
+    "text": "No *double bookings*",
+    "screen": "h-23-2"
+   }
+  ],
+  "title": "Hotel channel manager sync before holiday rush",
+  "keywords": [
+   "hotel channel manager",
+   "ota sync hotel",
+   "double booking hotel",
+   "hotel rate parity",
+   "hotel inventory sync"
+  ],
+  "date": "2027-07-19"
+ },
+ {
+  "id": "y1202",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Slow July? *Train staff* now, before August",
+  "beats": [
+   {
+    "say": "July is slow in many places. Use the slow weeks to train staff for the festival rush of August to December.",
+    "text": "Slow = *train now*"
+   },
+   {
+    "say": "Teach each person one role well. Billing, kitchen, or the floor.",
+    "text": "One role, *done well*"
+   },
+   {
+    "say": "Give each a separate login that shows only their screen, so they learn faster and cannot break things.",
+    "text": "Own login, *own screen*",
+    "screen": "w22-1"
+   },
+   {
+    "say": "Cashier, kitchen, manager and owner roles are built into AviQR.",
+    "text": "Four *roles*",
+    "screen": "w22-2"
+   }
+  ],
+  "title": "Restaurant staff training in off season",
+  "keywords": [
+   "restaurant staff training",
+   "slow season restaurant",
+   "staff roles restaurant",
+   "restaurant staff management",
+   "restaurant team"
+  ],
+  "date": "2027-07-22"
+ },
+ {
+  "id": "y1203",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "July review: *which channel* made you money?",
+  "beats": [
+   {
+    "say": "End of July, time to ask where your bookings came from. App, agent, or your own site?",
+    "text": "Where did *bookings* come from?"
+   },
+   {
+    "say": "Compare each channel's bookings, then subtract commission, so you see what you really kept.",
+    "text": "Revenue *minus commission*",
+    "screen": "h-28-1"
+   },
+   {
+    "say": "If you use travel agents, track their commission on each booking.",
+    "text": "Agent *commission*",
+    "screen": "h-29-1"
+   },
+   {
+    "say": "No spreadsheets needed, since AviQR does it per booking.",
+    "text": "No *spreadsheets*",
+    "screen": "h-29-2"
+   }
+  ],
+  "title": "Hotel channel performance review OTA vs direct",
+  "keywords": [
+   "hotel ota vs direct",
+   "hotel commission tracking",
+   "hotel channel review",
+   "hotel agent commission",
+   "hotel monthly report"
+  ],
+  "date": "2027-07-26"
+ },
+ {
+  "id": "y1204",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "July month-end: *4 reports* to read before August",
+  "beats": [
+   {
+    "say": "July is over on Saturday. Read four reports before August starts.",
+    "text": "July: *4 reports*"
+   },
+   {
+    "say": "Sales by day, top and bottom dishes, customer repeat rate and discounts given.",
+    "text": "Sales, dishes, *repeats*, discounts",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Then decide one change for August: a price, a dish or an offer.",
+    "text": "One *change* only"
+   },
+   {
+    "say": "Order history lets you search any date or customer in seconds.",
+    "text": "Search *any date*",
+    "screen": "o-history-1"
+   }
+  ],
+  "title": "Restaurant July month end reports checklist",
+  "keywords": [
+   "restaurant monthly reports",
+   "month end restaurant checklist",
+   "restaurant sales report",
+   "restaurant review",
+   "restaurant gst reports"
+  ],
+  "date": "2027-07-28"
+ },
+ {
+  "id": "y1205",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "August starts: *festival season* is 8 weeks away",
+  "beats": [
+   {
+    "say": "From Raksha Bandhan in mid-August to Diwali at the end of October, your busiest season runs for about ten weeks.",
+    "text": "August to *Diwali*"
+   },
+   {
+    "say": "Make a calendar of every festival, with a special menu and offer for each.",
+    "text": "One *calendar* for all"
+   },
+   {
+    "say": "Set the prices for each festival in advance. Dynamic pricing in AviQR switches them on by date.",
+    "text": "Prices set *in advance*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Then focus on service, not on editing the menu every day.",
+    "text": "Focus on *service*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Restaurant festival season preparation August",
+  "keywords": [
+   "festival season restaurant",
+   "august restaurant plan",
+   "restaurant festival preparation",
+   "diwali preparation restaurant",
+   "festive menu planning"
+  ],
+  "date": "2027-08-01"
+ },
+ {
+  "id": "y1206",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Hotel owners: the *Aug 14 to 17* window needs a plan",
+  "beats": [
+   {
+    "say": "Independence Day is Sunday 15 August, and Raksha Bandhan is Tuesday 17 August. Many people will take Monday off.",
+    "text": "15 and 17 August: *4-day* window"
+   },
+   {
+    "say": "Open the calendar and see how many rooms are still free from Saturday to Tuesday.",
+    "text": "Check the *window*",
+    "screen": "h-03-1"
+   },
+   {
+    "say": "Sell a three-night package. Add breakfast so guests see value, not just a rate.",
+    "text": "3-night *package*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Set the rates once in AviQR, and they apply on every channel.",
+    "text": "One rate, *all channels*",
+    "screen": "h-23-1"
+   }
+  ],
+  "title": "Hotel Independence Day and Raksha Bandhan weekend plan",
+  "keywords": [
+   "independence day hotel",
+   "raksha bandhan weekend hotel",
+   "august long weekend hotel",
+   "hotel occupancy planning",
+   "hotel offers august"
+  ],
+  "date": "2027-08-03"
+ },
+ {
+  "id": "y1207",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Independence Day is *Sunday*. Run it with a *time-limit* offer",
+  "beats": [
+   {
+    "say": "15 August falls on a Sunday this year. Families will be out anyway, so a tricolour special can stand out.",
+    "text": "15 Aug is *Sunday*"
+   },
+   {
+    "say": "Set a lunch offer for 12 to 3 pm and let dinner be full price.",
+    "text": "Lunch offer *only*"
+   },
+   {
+    "say": "With dynamic pricing, the offer stops by itself at 3 pm.",
+    "text": "Ends *at 3 pm*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "No staff has to remember to change the prices in AviQR.",
+    "text": "Nobody *forgets*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Independence Day restaurant offer on a Sunday",
+  "keywords": [
+   "independence day restaurant offer",
+   "15 august special menu",
+   "independence day cafe",
+   "sunday special offer",
+   "tricolour dish"
+  ],
+  "date": "2027-08-06"
+ },
+ {
+  "id": "y1208",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Raksha Bandhan is *Tuesday 17*. Sibling table offer",
+  "beats": [
+   {
+    "say": "Raksha Bandhan falls on Tuesday 17 August, and families meet for lunch. Many sisters travel to their brothers.",
+    "text": "Rakhi: *Tuesday 17 Aug*"
+   },
+   {
+    "say": "Offer a sibling set with a main and a dessert, and a small rakhi gift or a discount on the next visit.",
+    "text": "A *sibling* set",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "The discount on the next visit is where loyalty points help.",
+    "text": "Reward the *next visit*",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "Points on every order in AviQR, redeemed automatically.",
+    "text": "Points *redeemed*",
+    "screen": "w13-2"
+   }
+  ],
+  "title": "Raksha Bandhan restaurant offer for siblings",
+  "keywords": [
+   "raksha bandhan restaurant offer",
+   "rakhi special menu",
+   "sibling lunch offer",
+   "rakhi sweets cafe",
+   "raksha bandhan family lunch"
+  ],
+  "date": "2027-08-10"
+ },
+ {
+  "id": "y1209",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Raksha Bandhan *family stays*: group rooms and one bill",
+  "beats": [
+   {
+    "say": "Families use the Rakhi break to gather, and many want rooms next to each other.",
+    "text": "Families want *rooms together*"
+   },
+   {
+    "say": "Take it as one group booking with each room listed, so the front desk knows who is where.",
+    "text": "One group, *many rooms*",
+    "screen": "h-05-1"
+   },
+   {
+    "say": "At checkout, one folio covers food, spa and laundry.",
+    "text": "One *folio*",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "AviQR handles group bookings and folios together.",
+    "text": "Groups, *folios*",
+    "screen": "h-06-2"
+   }
+  ],
+  "title": "Hotel family group stay Raksha Bandhan",
+  "keywords": [
+   "raksha bandhan hotel",
+   "family reunion hotel stay",
+   "group booking hotel family",
+   "hotel family package",
+   "festival family stay"
+  ],
+  "date": "2027-08-12"
+ },
+ {
+  "id": "y1210",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Janmashtami is *25 August*. Plan sweets and a vrat menu",
+  "beats": [
+   {
+    "say": "Janmashtami is on Wednesday 25 August in most calendars, and some regions mark it on the 24th. Many guests fast until midnight.",
+    "text": "Janmashtami: *25 August*"
+   },
+   {
+    "say": "Offer a vrat menu without onion and garlic, plus sweets like makhan mishri or panjiri.",
+    "text": "A clean *vrat* menu",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "Make it easy for guests to filter veg dishes on the QR menu in one tap.",
+    "text": "Veg in *one tap*",
+    "screen": "w27-1"
+   },
+   {
+    "say": "It updates the moment you save it in AviQR.",
+    "text": "Live *instantly*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Janmashtami restaurant menu and vrat offers",
+  "keywords": [
+   "janmashtami restaurant menu",
+   "janmashtami vrat menu",
+   "krishna janmashtami sweets",
+   "festival fasting menu",
+   "janmashtami special thali"
+  ],
+  "date": "2027-08-17"
+ },
+ {
+  "id": "y1211",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Janmashtami: *Mathura and Vrindavan* stays fill early",
+  "beats": [
+   {
+    "say": "If your hotel is near a temple town, Janmashtami fills rooms weeks ahead.",
+    "text": "Temple towns *sell out*"
+   },
+   {
+    "say": "Raise the rate for the festival nights and set a minimum stay of two nights.",
+    "text": "Raise rate, *2-night* stay",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Add surcharges for peak dates so the price rises without you doing it per booking.",
+    "text": "Peak *surcharge*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Applied automatically in AviQR, so every booking gets the right price.",
+    "text": "Applied *automatically*",
+    "screen": "h-21-2"
+   }
+  ],
+  "title": "Hotel pricing for Janmashtami pilgrim season",
+  "keywords": [
+   "janmashtami hotel booking",
+   "pilgrim stay hotel",
+   "religious tourism hotel",
+   "hotel festival rates",
+   "vrindavan hotel"
+  ],
+  "date": "2027-08-19"
+ },
+ {
+  "id": "y1212",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Ganesh Chaturthi is *4 September*. Get the modak menu ready",
+  "beats": [
+   {
+    "say": "Ganesh Chaturthi is on Saturday 4 September. The ten-day festival fills restaurants in Maharashtra and beyond.",
+    "text": "Ganesh Chaturthi: *4 Sept*"
+   },
+   {
+    "say": "Offer a Maharashtrian thali with modak, puran poli and varan bhaat. Rotate one new special every few days.",
+    "text": "A *modak* thali",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Mark Marathi on the menu so guests read in their language.",
+    "text": "Menu in *Marathi*",
+    "screen": "w02-1"
+   },
+   {
+    "say": "AviQR menus translate automatically into nine Indian languages.",
+    "text": "Nine *languages*",
+    "screen": "c-language-1"
+   }
+  ],
+  "title": "Ganesh Chaturthi restaurant menu and offers",
+  "keywords": [
+   "ganesh chaturthi restaurant",
+   "modak menu",
+   "ganpati special thali",
+   "ganesh chaturthi offers",
+   "maharashtra festival food"
+  ],
+  "date": "2027-08-24"
+ },
+ {
+  "id": "y1213",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Ganesh Chaturthi stays: *10 days* of demand in a row",
+  "beats": [
+   {
+    "say": "Ganesh Chaturthi lasts about ten days. Guests visit, stay for darshan and leave.",
+    "text": "10 days of *visitors*"
+   },
+   {
+    "say": "Do not set a flat rate for all ten days. The first weekend and the last day are usually the highest.",
+    "text": "Not a *flat* rate",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Change them night by night in the calendar, and the log shows every change.",
+    "text": "Night by night, *logged*",
+    "screen": "h-20-1"
+   },
+   {
+    "say": "It is all in the AviQR rate calendar.",
+    "text": "One *calendar*",
+    "screen": "h-19-2"
+   }
+  ],
+  "title": "Hotel Ganesh Chaturthi 10 day demand plan",
+  "keywords": [
+   "ganesh chaturthi hotel",
+   "ganpati festival hotel",
+   "hotel 10 day festival",
+   "festival hotel rates",
+   "mumbai pune hotel festival"
+  ],
+  "date": "2027-08-26"
+ },
+ {
+  "id": "y1214",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "August month-end: *what a 5% food cost drop* is worth",
+  "beats": [
+   {
+    "say": "Month-end is a good time to check your food cost. Say you sell 8 lakh in a month.",
+    "text": "Say *8 lakh* a month"
+   },
+   {
+    "say": "If food cost is 35 percent, you spend 2.8 lakh. At 30 percent, it is 2.4 lakh. That is 40,000 saved every month.",
+    "text": "35% to 30% = *40,000*"
+   },
+   {
+    "say": "Where does 5 percent come from? Portions, wastage and supplier price changes.",
+    "text": "Portions, wastage, *suppliers*"
+   },
+   {
+    "say": "Recipe costing in AviQR shows the real cost per dish.",
+    "text": "Real cost per *dish*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Restaurant food cost reduction savings math",
+  "keywords": [
+   "reduce food cost restaurant",
+   "food cost percentage",
+   "restaurant savings",
+   "restaurant margin",
+   "recipe costing"
+  ],
+  "date": "2027-08-30"
+ },
+ {
+  "id": "y1215",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Month start: *festival season* needs this 5 point check",
+  "beats": [
+   {
+    "say": "It is 1 September. Ten weeks to Diwali. Five checks to do this week.",
+    "text": "Festive prep: *5 checks*"
+   },
+   {
+    "say": "Staff leaves and roles. Supplier orders for dry fruits and ghee.",
+    "text": "Staff and *suppliers*"
+   },
+   {
+    "say": "Menu photos updated, because festival guests eat with their eyes.",
+    "text": "Fresh *photos*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Loyalty and SMS campaigns planned. Prices set for each festival date.",
+    "text": "Campaigns and *prices*",
+    "screen": "o-campaigns-1"
+   }
+  ],
+  "title": "Restaurant festival season checklist September",
+  "keywords": [
+   "festival season checklist restaurant",
+   "september restaurant plan",
+   "restaurant festive prep",
+   "restaurant stock festival",
+   "navratri diwali prep restaurant"
+  ],
+  "date": "2027-09-01"
+ },
+ {
+  "id": "y1216",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Onam is *Sunday 12 September*. Is your sadya ready?",
+  "beats": [
+   {
+    "say": "Onam falls on Sunday 12 September in most calendars. Sadya on a banana leaf is the main attraction.",
+    "text": "Onam: *Sunday 12 Sept*"
+   },
+   {
+    "say": "Sell sadya as a fixed-price meal and take pre-orders, so you cook what you can sell.",
+    "text": "Sadya *pre-orders*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Keep a veg filter on, as most sadya items are veg.",
+    "text": "Veg *filter*",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "Customers see the menu on their phone with photos and prices in AviQR.",
+    "text": "Photos and *prices*",
+    "screen": "c-search-1"
+   }
+  ],
+  "title": "Onam sadya restaurant planning",
+  "keywords": [
+   "onam sadya restaurant",
+   "onam special menu",
+   "kerala restaurant onam",
+   "sadya pre booking",
+   "onam offers restaurant"
+  ],
+  "date": "2027-09-03"
+ },
+ {
+  "id": "y1217",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Navratri is *25 days* away. Order your vrat stock",
+  "beats": [
+   {
+    "say": "Navratri begins around 30 September. Vrat items like kuttu, singhara, sabudana and sendha namak are scarce close to the day.",
+    "text": "Navratri: *around 30 Sept*"
+   },
+   {
+    "say": "Order them two weeks early, and store them dry. Order what you can sell in nine days.",
+    "text": "Order *early*"
+   },
+   {
+    "say": "Add the items in your stock list, so you see what is running low.",
+    "text": "Track in *stock*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Low-stock alerts in AviQR warn you before a vrat item finishes.",
+    "text": "Alert *before* it ends",
+    "screen": "o-inventory-2"
+   }
+  ],
+  "title": "Navratri vrat stock ordering for restaurants",
+  "keywords": [
+   "navratri vrat menu stock",
+   "navratri restaurant preparation",
+   "kuttu atta restaurant",
+   "sabudana stock",
+   "vrat food restaurant"
+  ],
+  "date": "2027-09-06"
+ },
+ {
+  "id": "y1218",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Navratri and Durga Puja: *garba and pandal* stays",
+  "beats": [
+   {
+    "say": "Navratri and Durga Puja bring crowds to Gujarat, Bengal and many cities. Hotels near venues fill fast.",
+    "text": "Navratri crowds *need rooms*"
+   },
+   {
+    "say": "Sell a package with a pass, breakfast and a late checkout. Set a minimum stay for the peak nights.",
+    "text": "Package, *min stay*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Show the exact room and view guests will get on your booking site.",
+    "text": "Pick the *room*",
+    "screen": "b-view-1"
+   },
+   {
+    "say": "Everything stays in sync in AviQR, so you never double-sell a room.",
+    "text": "No *double sell*",
+    "screen": "h-23-2"
+   }
+  ],
+  "title": "Hotel Navratri Durga Puja stay packages",
+  "keywords": [
+   "navratri hotel packages",
+   "durga puja hotel",
+   "garba night hotel",
+   "festival stay package",
+   "hotel puja offer"
+  ],
+  "date": "2027-09-08"
+ },
+ {
+  "id": "y1219",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "*Vrat menu* vs *regular menu*: which sells more in Navratri?",
+  "beats": [
+   {
+    "say": "In Navratri, a big share of guests fast. Your regular menu does not serve them.",
+    "text": "Many guests *fast*"
+   },
+   {
+    "say": "A separate vrat section sells more, because guests do not have to ask what is allowed.",
+    "text": "Vrat section *sells*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Keep non-vrat dishes available for the rest, and show them clearly under a different category.",
+    "text": "Two clear *sections*"
+   },
+   {
+    "say": "Edit the menu once in AviQR, and every QR code shows both.",
+    "text": "Edit *once*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Navratri vrat menu vs regular menu restaurant",
+  "keywords": [
+   "navratri vrat menu",
+   "navratri restaurant strategy",
+   "vrat thali pricing",
+   "navratri menu ideas",
+   "festival menu design"
+  ],
+  "date": "2027-09-10"
+ },
+ {
+  "id": "y1220",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Onam is done. *Check your festival* results",
+  "beats": [
+   {
+    "say": "Onam was on 12 September. Before the next festival starts, check what worked.",
+    "text": "Festival *review*"
+   },
+   {
+    "say": "Compare sales on the festival day with an ordinary Sunday. Look at which dishes moved.",
+    "text": "Festival day *vs* Sunday",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Note the items that sold out and the ones that stayed on the shelf.",
+    "text": "What *sold out*?"
+   },
+   {
+    "say": "Revenue, items and customers sit in AviQR reports, ready for the next festival.",
+    "text": "Ready for the *next*",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Restaurant festival sales review after Onam",
+  "keywords": [
+   "festival sales review",
+   "restaurant festival report",
+   "post festival analysis",
+   "restaurant top dishes",
+   "restaurant sales report"
+  ],
+  "date": "2027-09-13"
+ },
+ {
+  "id": "y1221",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Tourist season starts *October*. Set rates now",
+  "beats": [
+   {
+    "say": "Peak tourist season runs from October to March. Rates set now will decide your next six months.",
+    "text": "Peak: *Oct to March*"
+   },
+   {
+    "say": "Block the best dates first: Dussehra, Diwali, Christmas and New Year.",
+    "text": "Block the *big dates*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Set higher rates for the weekends, and keep a base rate for the rest.",
+    "text": "Weekend *rates*"
+   },
+   {
+    "say": "Apply the whole season in AviQR's rate calendar once, instead of week by week.",
+    "text": "Plan *once*",
+    "screen": "h-19-2"
+   }
+  ],
+  "title": "Hotel tourist season preparation October to March",
+  "keywords": [
+   "hotel tourist season",
+   "hotel winter season rates",
+   "homestay winter season",
+   "hotel season planning",
+   "hotel rate calendar"
+  ],
+  "date": "2027-09-15"
+ },
+ {
+  "id": "y1222",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Navratri starts *30 September*. Text your regulars now",
+  "beats": [
+   {
+    "say": "Navratri begins on 30 September. Nine days where many guests plan meals around fasting.",
+    "text": "Navratri: *30 Sept*"
+   },
+   {
+    "say": "Message your regulars a week before with your vrat thali and its price.",
+    "text": "Message *one week* before",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Keep it simple: thali name, items, time, and how to order.",
+    "text": "Short and *clear*"
+   },
+   {
+    "say": "AviQR sends SMS to the customer groups you pick, so no list is lost.",
+    "text": "Pick the *group*",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "title": "Navratri SMS campaign for restaurants",
+  "keywords": [
+   "navratri sms campaign",
+   "navratri restaurant promotion",
+   "vrat thali offer",
+   "festival sms restaurant",
+   "navratri special offer"
+  ],
+  "date": "2027-09-17"
+ },
+ {
+  "id": "y1223",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Navratri crowds: *3 hotel desk mistakes* to avoid",
+  "beats": [
+   {
+    "say": "During Navratri, arrivals come in waves, and the front desk panics. Three mistakes to avoid.",
+    "text": "3 *desk* mistakes"
+   },
+   {
+    "say": "One, not knowing which rooms are ready. Check the housekeeping board before guests arrive.",
+    "text": "Rooms *ready?*",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "Two, answering requests by phone. Let guests ask from the QR in the room.",
+    "text": "Requests from the *room QR*",
+    "screen": "h-10-1"
+   },
+   {
+    "say": "Three, losing track of bills. Add room service and spa to the folio in AviQR.",
+    "text": "Charges to the *folio*",
+    "screen": "h-06-1"
+   }
+  ],
+  "title": "Hotel front desk mistakes during festival crowds",
+  "keywords": [
+   "hotel front desk mistakes",
+   "hotel festival check in",
+   "hotel arrival rush",
+   "hotel guest requests",
+   "hotel peak days"
+  ],
+  "date": "2027-09-24"
+ },
+ {
+  "id": "y1224",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Dussehra is *Saturday 9 October*. Plan the evening",
+  "beats": [
+   {
+    "say": "Dussehra falls on Saturday 9 October. People watch the Ravan dahan in the evening, then go for dinner.",
+    "text": "Dussehra: *Saturday 9 Oct*"
+   },
+   {
+    "say": "Expect a rush after 8 pm. Keep the menu short, with fast dishes and a festival thali.",
+    "text": "Short menu, *fast dishes*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Take orders on QR from the table so waiters can serve, not note.",
+    "text": "Scan and *order*",
+    "screen": "o-qr-2"
+   },
+   {
+    "say": "Orders go to the KOT screen the moment they are placed in AviQR.",
+    "text": "Straight to *KOT*",
+    "screen": "o-kot-1"
+   }
+  ],
+  "title": "Dussehra restaurant offers and menu",
+  "keywords": [
+   "dussehra restaurant offer",
+   "vijayadashami special menu",
+   "dussehra thali",
+   "festival dinner offer",
+   "dussehra family dinner"
+  ],
+  "date": "2027-09-27"
+ },
+ {
+  "id": "y1225",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Month-end: *September* review before the festive months",
+  "beats": [
+   {
+    "say": "September ends on Thursday. October to December is your biggest quarter, so check these first.",
+    "text": "Before *Q4*"
+   },
+   {
+    "say": "Sales and repeat customers for this month. Top items and wastage.",
+    "text": "Sales and *repeat guests*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Staff roles: does everyone have the right access for the rush?",
+    "text": "Right *access*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Everything is in AviQR. A ten minute check now saves a bad week later.",
+    "text": "10 minutes *now*",
+    "screen": "o-staff-2"
+   }
+  ],
+  "title": "Restaurant September month end review",
+  "keywords": [
+   "restaurant month end review",
+   "restaurant september report",
+   "pre festival review",
+   "restaurant sales analysis",
+   "restaurant checklist"
+  ],
+  "date": "2027-09-28"
+ },
+ {
+  "id": "y1226",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Gandhi Jayanti is *Saturday*: a long weekend that isn't",
+  "beats": [
+   {
+    "say": "Gandhi Jayanti falls on Saturday 2 October, so no extra day off. But it is still a weekend, and Dussehra is a week away.",
+    "text": "2 Oct is a *Saturday*"
+   },
+   {
+    "say": "Do not discount. Instead, sell the Dussehra weekend as a two-night stay.",
+    "text": "Sell the *Dussehra* weekend",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Keep the Friday rate lower to fill midweek and drive up the weekend.",
+    "text": "Friday *lower*, Saturday firm"
+   },
+   {
+    "say": "Every rate change is in the AviQR change log.",
+    "text": "Every change *logged*",
+    "screen": "h-20-1"
+   }
+  ],
+  "title": "Hotel Gandhi Jayanti weekend rate planning",
+  "keywords": [
+   "gandhi jayanti hotel",
+   "october weekend hotel",
+   "hotel weekend rates",
+   "2 october hotel offer",
+   "hotel october planning"
+  ],
+  "date": "2027-09-29"
+ },
+ {
+  "id": "y1227",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Month start: October is *your biggest month*. Prepare",
+  "beats": [
+   {
+    "say": "October has Navratri, Dussehra, Karwa Chauth and Diwali. This is your biggest month, not just a normal one.",
+    "text": "October: *4 festivals*"
+   },
+   {
+    "say": "Plan the stock for four weeks, not one, because suppliers raise prices before Diwali.",
+    "text": "Stock for *4 weeks*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Check your staff logins and who works which shift.",
+    "text": "Staff *shifts*",
+    "screen": "w22-1"
+   },
+   {
+    "say": "Then watch sales daily on your AviQR dashboard.",
+    "text": "Daily on the *dashboard*",
+    "screen": "o-dashboard-1"
+   }
+  ],
+  "title": "Restaurant October festive month preparation",
+  "keywords": [
+   "restaurant october plan",
+   "festive month restaurant",
+   "diwali month restaurant",
+   "restaurant staffing festival",
+   "restaurant month start"
+  ],
+  "date": "2027-10-01"
+ },
+ {
+  "id": "y1228",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Karwa Chauth is *Monday 18 October*. Couples' dinner",
+  "beats": [
+   {
+    "say": "Karwa Chauth is Monday 18 October. Couples go out for dinner after the moon rises, around 8 pm.",
+    "text": "Karwa Chauth: *18 Oct*"
+   },
+   {
+    "say": "Offer a couple's table with a fixed menu and a dessert, since many will break the fast.",
+    "text": "Fixed *couple's* menu",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Plan seating by slots, since most people arrive at the same time.",
+    "text": "Seat by *slots*"
+   },
+   {
+    "say": "Share the menu on your QR so guests choose before they reach the table.",
+    "text": "Menu *before* arrival",
+    "screen": "w01-1"
+   }
+  ],
+  "title": "Karwa Chauth restaurant couple dinner offer",
+  "keywords": [
+   "karwa chauth restaurant",
+   "karwa chauth dinner offer",
+   "couple dinner night",
+   "moon rise dinner",
+   "karwa chauth special menu"
+  ],
+  "date": "2027-10-04"
+ },
+ {
+  "id": "y1229",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Dussehra weekend: *3 days* to raise your rates",
+  "beats": [
+   {
+    "say": "Dussehra is this Saturday. If you are above 70 percent full, three days before is the time to raise your rate.",
+    "text": "3 days to go"
+   },
+   {
+    "say": "Last-minute guests are less price sensitive. Raise the rate for the remaining rooms.",
+    "text": "Raise *remaining* rooms",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "If you are sold out, put guests on the waitlist and call them if a room frees up.",
+    "text": "Waitlist the *rest*",
+    "screen": "h-07-1"
+   },
+   {
+    "say": "AviQR lets you change the rate in a tap and see it at once.",
+    "text": "Change in a *tap*",
+    "screen": "h-19-2"
+   }
+  ],
+  "title": "Hotel last minute rate increase Dussehra",
+  "keywords": [
+   "hotel last minute rates",
+   "dussehra weekend hotel",
+   "hotel rate increase",
+   "hotel demand pricing",
+   "hotel occupancy"
+  ],
+  "date": "2027-10-06"
+ },
+ {
+  "id": "y1230",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Diwali is *three weeks* away. Do this checklist now",
+  "beats": [
+   {
+    "say": "Diwali is on Friday 29 October. Three weeks is the right time to prepare, not the last week.",
+    "text": "Diwali: *Fri 29 Oct*"
+   },
+   {
+    "say": "Stock list, supplier orders, staff leave plan, and a festival menu with photos.",
+    "text": "Stock, staff, *menu*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Loyalty offers and an SMS plan for regulars.",
+    "text": "Loyalty and *SMS*",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "Then set the festival prices in AviQR dynamic pricing, so nothing is manual that week.",
+    "text": "Set *festival prices*",
+    "screen": "w09-1"
+   }
+  ],
+  "title": "Restaurant Diwali preparation checklist",
+  "keywords": [
+   "diwali restaurant preparation",
+   "diwali checklist restaurant",
+   "diwali menu planning",
+   "restaurant festival stock",
+   "diwali rush"
+  ],
+  "date": "2027-10-08"
+ },
+ {
+  "id": "y1231",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Karwa Chauth: sell a *couples' getaway*, not a room",
+  "beats": [
+   {
+    "say": "Karwa Chauth is on 18 October. Couples look for a quiet dinner and a nice room.",
+    "text": "Karwa Chauth: *18 Oct*"
+   },
+   {
+    "say": "Offer a package: a decorated room, a candle-light dinner, and a late checkout.",
+    "text": "Room, dinner, *late checkout*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Bundle the dinner as an outlet charge, so it goes to the room bill.",
+    "text": "Dinner to the *room*",
+    "screen": "h-11-1"
+   },
+   {
+    "say": "AviQR shows food, spa and more on one folio.",
+    "text": "One *folio*",
+    "screen": "h-06-2"
+   }
+  ],
+  "title": "Hotel Karwa Chauth couple package",
+  "keywords": [
+   "karwa chauth hotel package",
+   "couple getaway hotel",
+   "romantic stay package",
+   "hotel add ons couples",
+   "hotel package ideas"
+  ],
+  "date": "2027-10-10"
+ },
+ {
+  "id": "y1232",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Diwali gifting: *corporate orders* are your quiet jackpot",
+  "beats": [
+   {
+    "say": "Every Diwali, companies order sweets and meal boxes for their teams. Many restaurants miss it.",
+    "text": "Corporate = *quiet jackpot*"
+   },
+   {
+    "say": "Call ten nearby offices two weeks early with a clear box menu and a minimum quantity.",
+    "text": "Call *10 offices*"
+   },
+   {
+    "say": "Take an advance, and put the order in the system so it does not get lost.",
+    "text": "Advance and *record*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "AviQR keeps every order searchable by date, table or customer.",
+    "text": "Nothing *gets lost*",
+    "screen": "o-history-2"
+   }
+  ],
+  "title": "Restaurant Diwali corporate bulk orders",
+  "keywords": [
+   "diwali corporate orders",
+   "bulk order restaurant",
+   "diwali gift box food",
+   "corporate catering restaurant",
+   "festival bulk orders"
+  ],
+  "date": "2027-10-12"
+ },
+ {
+  "id": "y1233",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Diwali holidays: *families* start searching 3 weeks early",
+  "beats": [
+   {
+    "say": "Families plan Diwali trips about three weeks ahead. Your listing must be ready now.",
+    "text": "Searches start *early*"
+   },
+   {
+    "say": "Set a minimum stay for Diwali weekend nights, and show your rooms with live availability.",
+    "text": "Min stay and *live rooms*",
+    "screen": "l-rooms-2"
+   },
+   {
+    "say": "Offer an extra bed or breakfast as an add-on.",
+    "text": "Extras at *booking*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Guests book direct on your site, and the booking appears in AviQR at once.",
+    "text": "Booked *direct*",
+    "screen": "l-hero-2"
+   }
+  ],
+  "title": "Hotel Diwali holiday rates and booking tips",
+  "keywords": [
+   "diwali hotel booking",
+   "diwali holiday hotel rates",
+   "festival season hotel",
+   "diwali family vacation",
+   "hotel diwali offer"
+  ],
+  "date": "2027-10-14"
+ },
+ {
+  "id": "y1234",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Diwali week: your *loyalty* customers deserve a message",
+  "beats": [
+   {
+    "say": "Diwali is the one week customers expect to hear from you. Do not stay silent.",
+    "text": "Diwali: *speak first*"
+   },
+   {
+    "say": "Send a wish with a small offer, like double points on all orders this week.",
+    "text": "Double *points* week",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "Tiers from Bronze to Platinum make your best customers feel seen.",
+    "text": "Bronze to *Platinum*",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "Send it by SMS to the group you pick, from AviQR.",
+    "text": "SMS to the *right group*",
+    "screen": "o-campaigns-1"
+   }
+  ],
+  "title": "Diwali loyalty and SMS offers for restaurants",
+  "keywords": [
+   "diwali sms restaurant",
+   "diwali loyalty offer",
+   "festival loyalty points",
+   "customer retention diwali",
+   "restaurant diwali promotion"
+  ],
+  "date": "2027-10-16"
+ },
+ {
+  "id": "y1235",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Diwali pricing: set it *once*, relax all week",
+  "beats": [
+   {
+    "say": "Diwali week has different demand on different days. A flat price leaves money on the table.",
+    "text": "One price *all week*? No"
+   },
+   {
+    "say": "Set festival prices for the days before, and normal prices after. They switch by date.",
+    "text": "Switch *by date*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "No one needs to open the menu at midnight. It changes by itself.",
+    "text": "Changes *by itself*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "Dynamic pricing is built into AviQR, for happy hour, weekends and festivals.",
+    "text": "Happy hour, weekend, *festival*"
+   }
+  ],
+  "title": "Diwali festival pricing automation for restaurants",
+  "keywords": [
+   "diwali festival pricing",
+   "dynamic pricing diwali",
+   "restaurant festival rates",
+   "automatic price change",
+   "festival menu pricing"
+  ],
+  "date": "2027-10-19"
+ },
+ {
+  "id": "y1236",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Bhai Dooj is *Sunday 31 October*. Sibling lunch offer",
+  "beats": [
+   {
+    "say": "Bhai Dooj is on Sunday 31 October, two days after Diwali. Siblings meet for lunch, and the day is a Sunday.",
+    "text": "Bhai Dooj: *31 October*"
+   },
+   {
+    "say": "Offer a sibling set with a main and dessert. Keep it simple and quick to cook.",
+    "text": "A *sibling* set",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Give a coupon for next week, to bring them back after Diwali.",
+    "text": "Coupon for *next week*"
+   },
+   {
+    "say": "Loyalty points in AviQR make the repeat visit count.",
+    "text": "Points *count*",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "Bhai Dooj restaurant offer for siblings",
+  "keywords": [
+   "bhai dooj restaurant offer",
+   "bhai dooj lunch",
+   "sibling lunch offer",
+   "post diwali offer",
+   "bhai dooj special menu"
+  ],
+  "date": "2027-10-24"
+ },
+ {
+  "id": "y1237",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Diwali and Bhai Dooj: *5-night* family stays",
+  "beats": [
+   {
+    "say": "From Diwali on 29 October to Bhai Dooj on 31 October, many families take a long break.",
+    "text": "29 to 31 Oct *window*"
+   },
+   {
+    "say": "Sell it as a package with all meals included, and put every room in a group booking.",
+    "text": "Package, *group*",
+    "screen": "h-05-1"
+   },
+   {
+    "say": "Meals, spa and laundry go on the folio and settle at checkout.",
+    "text": "One *final bill*",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "AviQR handles it from booking to checkout.",
+    "text": "Booking to *checkout*",
+    "screen": "h-06-2"
+   }
+  ],
+  "title": "Hotel family Diwali stay package planning",
+  "keywords": [
+   "diwali family stay hotel",
+   "hotel 5 night package",
+   "family reunion hotel",
+   "festival long stay",
+   "hotel diwali package"
+  ],
+  "date": "2027-10-25"
+ },
+ {
+  "id": "y1238",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Diwali is in *two days*. Last checks for the kitchen",
+  "beats": [
+   {
+    "say": "Diwali is Friday. Do these last checks today, not tomorrow.",
+    "text": "Diwali: *Friday*"
+   },
+   {
+    "say": "Count the stock of ghee, sugar, dry fruits and packaging.",
+    "text": "Count *stock*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Test your kitchen screen and billing counter, and charge every device.",
+    "text": "Test the *screens*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "With AviQR, orders go from QR to kitchen in seconds, so the rush is calm.",
+    "text": "Rush stays *calm*",
+    "screen": "o-orders-1"
+   }
+  ],
+  "title": "Diwali kitchen last-minute checklist restaurant",
+  "keywords": [
+   "diwali kitchen checklist",
+   "last minute diwali restaurant",
+   "festival day kitchen",
+   "diwali rush kitchen",
+   "restaurant diwali day"
+  ],
+  "date": "2027-10-27"
+ },
+ {
+  "id": "y1239",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Post-Diwali slump: *fill* the first two weeks of November",
+  "beats": [
+   {
+    "say": "After Diwali, there is a short slump before wedding season. Do not panic.",
+    "text": "Short *slump*"
+   },
+   {
+    "say": "Offer a weekday package to local guests, with a late checkout.",
+    "text": "Weekday *local* offer",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Contact guests who stayed this year, with a message from your inbox.",
+    "text": "Message *past guests*",
+    "screen": "h-16-1"
+   },
+   {
+    "say": "Guest profiles in AviQR hold their stays and preferences.",
+    "text": "Guest *profiles*",
+    "screen": "h-08-1"
+   }
+  ],
+  "title": "Hotel post Diwali slump November strategy",
+  "keywords": [
+   "hotel november slump",
+   "post diwali hotel offers",
+   "hotel low demand",
+   "november hotel rates",
+   "hotel off peak weeks"
+  ],
+  "date": "2027-10-30"
+ },
+ {
+  "id": "y1240",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Wedding season starts. *Local* guests need your tables",
+  "beats": [
+   {
+    "say": "November and December bring wedding season. Out-of-town guests look for places to eat near the venue.",
+    "text": "Wedding season: *Nov and Dec*"
+   },
+   {
+    "say": "Make your menu quick to browse, and show prices and photos, so they decide fast.",
+    "text": "Photos and *prices*",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "Offer group sets for ten to twenty people, with advance orders.",
+    "text": "Group *sets*"
+   },
+   {
+    "say": "Guests can scan, browse and pay on their phone. No app, no login.",
+    "text": "No *app*",
+    "screen": "w29-1"
+   }
+  ],
+  "title": "Restaurant wedding season strategy November",
+  "keywords": [
+   "wedding season restaurant",
+   "november wedding restaurant",
+   "restaurant bulk bookings",
+   "wedding guests restaurant",
+   "restaurant wedding rush"
+  ],
+  "date": "2027-11-01"
+ },
+ {
+  "id": "y1241",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Wedding season: *room blocks* and the *group bill*",
+  "beats": [
+   {
+    "say": "Wedding families ask for ten to forty rooms, and then change names weeks later.",
+    "text": "Wedding = *many rooms*"
+   },
+   {
+    "say": "Keep the whole block as one group booking, and edit guests without losing the dates.",
+    "text": "One *group* booking",
+    "screen": "h-05-1"
+   },
+   {
+    "say": "Charges for food, laundry and spa go on each guest's folio, or the family bill.",
+    "text": "Folio per *room*",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "AviQR keeps the group managed together.",
+    "text": "Managed *together*",
+    "screen": "h-05-2"
+   }
+  ],
+  "title": "Hotel wedding room blocks and billing",
+  "keywords": [
+   "hotel wedding block",
+   "wedding guests hotel",
+   "hotel group billing",
+   "wedding season hotel",
+   "hotel group booking"
+  ],
+  "date": "2027-11-03"
+ },
+ {
+  "id": "y1242",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Tourist season: your *channel manager* must be clean",
+  "beats": [
+   {
+    "say": "Tourist season is when mismatches hurt the most. One wrong mapping can sell a suite at a standard room price.",
+    "text": "Wrong mapping = *wrong price*"
+   },
+   {
+    "say": "Check that each room type and rate plan matches on every app.",
+    "text": "Match *room types*",
+    "screen": "h-25-1"
+   },
+   {
+    "say": "Map once and stay in sync.",
+    "text": "Map *once*",
+    "screen": "h-24-1"
+   },
+   {
+    "say": "Then watch the sync log for errors in AviQR.",
+    "text": "Check the *log*",
+    "screen": "h-27-1"
+   }
+  ],
+  "title": "Hotel channel manager mapping for tourist season",
+  "keywords": [
+   "hotel channel mapping",
+   "ota room mapping",
+   "hotel channel manager setup",
+   "hotel rate plans mapping",
+   "hotel ota sync"
+  ],
+  "date": "2027-11-05"
+ },
+ {
+  "id": "y1243",
+  "fmt": "season",
+  "topic": "hotel",
+  "hook": "Hotel winter *homestay* guests want a view. Show it",
+  "beats": [
+   {
+    "say": "Winter guests choose homestays for the view. A photo is not enough.",
+    "text": "View sells *rooms*"
+   },
+   {
+    "say": "Let them pick the side of the building and the exact room.",
+    "text": "Pick the *exact room*",
+    "screen": "b-view-1"
+   },
+   {
+    "say": "Then walk through it in 3D before they pay.",
+    "text": "Walk through in *3D*",
+    "screen": "b-view-2"
+   },
+   {
+    "say": "Direct booking with no commission, on your own page.",
+    "text": "No *commission*",
+    "screen": "l-hero-2"
+   }
+  ],
+  "title": "Homestay winter booking page with room view",
+  "keywords": [
+   "homestay booking website",
+   "hotel room view booking",
+   "homestay direct booking",
+   "hill stay winter",
+   "3d room view hotel"
+  ],
+  "date": "2027-11-10"
+ },
+ {
+  "id": "y1244",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Direct vs OTA: *1 booking* difference in numbers",
+  "beats": [
+   {
+    "say": "Say a room night sells for 5,000 rupees. If an app takes 15 percent, you keep 4,250.",
+    "text": "5,000 - 15% = *4,250*"
+   },
+   {
+    "say": "Ten such bookings a month lose you 7,500 rupees. Over a season, that is much more.",
+    "text": "10 bookings = *7,500*"
+   },
+   {
+    "say": "Move even three of those to direct, and you keep it all.",
+    "text": "Move *three* to direct"
+   },
+   {
+    "say": "Your own booking page in AviQR makes that easy.",
+    "text": "Your own *page*",
+    "screen": "l-hero-1"
+   }
+  ],
+  "title": "Hotel OTA commission vs direct booking math",
+  "keywords": [
+   "hotel ota commission",
+   "direct booking savings",
+   "hotel commission math",
+   "hotel revenue",
+   "homestay commission"
+  ],
+  "date": "2027-11-12"
+ },
+ {
+  "id": "y1245",
+  "fmt": "stat",
+  "topic": "hotel",
+  "hook": "Hotel season: your *best nights* are probably underpriced",
+  "beats": [
+   {
+    "say": "If a night sells out three weeks ahead, your rate was too low. Check how fast your best dates go.",
+    "text": "Sold out *early*"
+   },
+   {
+    "say": "Look at the calendar for dates that filled fast, and raise next year's rate.",
+    "text": "Raise *similar* dates",
+    "screen": "h-03-2"
+   },
+   {
+    "say": "For this season, raise remaining rooms on busy nights by a few hundred rupees.",
+    "text": "Raise a *little*"
+   },
+   {
+    "say": "The rate change log keeps track of every change.",
+    "text": "Every change *logged*",
+    "screen": "h-20-2"
+   }
+  ],
+  "title": "Check hotel peak nights underpricing",
+  "keywords": [
+   "hotel pricing mistake",
+   "hotel underpriced",
+   "hotel peak rate",
+   "hotel revenue management",
+   "hotel rate calendar"
+  ],
+  "date": "2027-11-15"
+ },
+ {
+  "id": "y1246",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Christmas stays: *Goa, Kerala and hills* book by now",
+  "beats": [
+   {
+    "say": "Christmas and New Year stays are booked weeks in advance. Your rates must reflect the peak.",
+    "text": "Peak is *booked now*"
+   },
+   {
+    "say": "Set the highest rates for 24 to 26 December and 30 to 31 December.",
+    "text": "Top rates for *key dates*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Add a minimum stay of two or three nights for these dates.",
+    "text": "Minimum *stay*"
+   },
+   {
+    "say": "Sync once and the rates reach every OTA from AviQR.",
+    "text": "Rates reach *every OTA*",
+    "screen": "h-23-1"
+   }
+  ],
+  "title": "Hotel Christmas and New Year booking rates",
+  "keywords": [
+   "christmas hotel rates",
+   "new year hotel booking",
+   "goa hotel christmas",
+   "hotel december rates",
+   "christmas stay package"
+  ],
+  "date": "2027-11-22"
+ },
+ {
+  "id": "y1247",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Month-end: *November* review in 5 steps",
+  "beats": [
+   {
+    "say": "November ends on Tuesday. Five steps for a short review.",
+    "text": "November: *5 steps*"
+   },
+   {
+    "say": "Sales by day and week. Compare with last month to see the wedding season effect.",
+    "text": "Compare to *October*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Top dishes and which ones sold less.",
+    "text": "Top and *bottom* dishes",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Staff cost and wastage. Then set one goal for December using AviQR dashboard.",
+    "text": "One goal for *December*",
+    "screen": "o-dashboard-1"
+   }
+  ],
+  "title": "Restaurant November month end review",
+  "keywords": [
+   "restaurant month end",
+   "restaurant november report",
+   "wedding season report",
+   "restaurant monthly checklist",
+   "restaurant analytics"
+  ],
+  "date": "2027-11-25"
+ },
+ {
+  "id": "y1248",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "December: *school holidays* and Christmas. Update the menu",
+  "beats": [
+   {
+    "say": "December is a big month for families. School holidays begin in many states, and kids are out.",
+    "text": "Kids are *out*"
+   },
+   {
+    "say": "Add a kids' section with simple dishes, and highlight it on your QR menu.",
+    "text": "Kids *section*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Add Christmas specials under their own category.",
+    "text": "Christmas *category*"
+   },
+   {
+    "say": "Menu edits in AviQR reach every table QR instantly.",
+    "text": "Edit once, *live*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Restaurant December menu and school holidays",
+  "keywords": [
+   "restaurant december plan",
+   "school holiday restaurant",
+   "kids menu restaurant",
+   "christmas menu restaurant",
+   "family restaurant december"
+  ],
+  "date": "2027-11-29"
+ },
+ {
+  "id": "y1249",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "School winter holidays: *family rooms* first",
+  "beats": [
+   {
+    "say": "Winter school holidays begin mid to late December in many states. Families book family rooms first.",
+    "text": "Family rooms *go first*"
+   },
+   {
+    "say": "Show every room type with photos and live availability, so families pick fast.",
+    "text": "Every *room type*",
+    "screen": "l-rooms-1"
+   },
+   {
+    "say": "Offer an extra bed or a kids' meal as an add-on.",
+    "text": "Extra bed *add-on*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "AviQR applies add-ons automatically at booking.",
+    "text": "Applied *automatically*",
+    "screen": "h-21-2"
+   }
+  ],
+  "title": "Hotel winter school holiday family bookings",
+  "keywords": [
+   "hotel winter holidays",
+   "family room hotel",
+   "school holiday hotel",
+   "hotel december",
+   "family stay offer"
+  ],
+  "date": "2027-12-01"
+ },
+ {
+  "id": "y1250",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Christmas menu: *3 items* every cafe should add",
+  "beats": [
+   {
+    "say": "Christmas is Saturday 25 December. A short special menu works better than a long one.",
+    "text": "Short *Christmas* menu"
+   },
+   {
+    "say": "Three items: a festive drink, a roast or pasta dish, and a plum cake or dessert.",
+    "text": "Drink, main, *dessert*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Take photos, since people order what they can see.",
+    "text": "Photos *sell*",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "AviQR supports dish photos, short videos and even 3D previews on the QR menu.",
+    "text": "Videos and *3D*",
+    "screen": "w06-1"
+   }
+  ],
+  "title": "Christmas special menu for cafes and restaurants",
+  "keywords": [
+   "christmas menu restaurant",
+   "christmas special dishes",
+   "cafe christmas drinks",
+   "plum cake cafe",
+   "christmas dessert menu"
+  ],
+  "date": "2027-12-06"
+ },
+ {
+  "id": "y1251",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "New Year's Eve: *sell the party*, not just the room",
+  "beats": [
+   {
+    "say": "New Year's Eve is Friday 31 December. Guests pay for the experience, not the room.",
+    "text": "NYE: *Friday 31 Dec*"
+   },
+   {
+    "say": "Bundle a gala dinner, a party pass and a late checkout.",
+    "text": "Gala dinner, *party*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Set a higher rate and a two-night minimum for 30 and 31 December.",
+    "text": "Higher rate, *min stay*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Put the whole package on your booking page and take direct bookings.",
+    "text": "Direct *bookings*",
+    "screen": "l-steps-1"
+   }
+  ],
+  "title": "Hotel New Year's Eve package and pricing",
+  "keywords": [
+   "new year eve hotel package",
+   "nye hotel offer",
+   "hotel gala dinner",
+   "new year party hotel",
+   "hotel december 31"
+  ],
+  "date": "2027-12-08"
+ },
+ {
+  "id": "y1252",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "New Year's Eve: *pre-book* tables, don't just open the doors",
+  "beats": [
+   {
+    "say": "New Year's Eve is Friday 31 December. Guests expect a plan, a price and a table ready.",
+    "text": "NYE: *plan ahead*"
+   },
+   {
+    "say": "Offer two seating slots with a fixed price menu, and take advance payments.",
+    "text": "Two slots, *fixed price*",
+    "screen": "o-variations-2"
+   },
+   {
+    "say": "Set the price for 31 December with dynamic pricing, and switch back on 1 January.",
+    "text": "Price for *one date*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "It switches automatically in AviQR.",
+    "text": "Switches *by date*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Restaurant New Year's Eve planning and pre-booking",
+  "keywords": [
+   "new year eve restaurant",
+   "nye restaurant plan",
+   "new year dinner offer",
+   "restaurant new year party",
+   "december 31 restaurant"
+  ],
+  "date": "2027-12-10"
+ },
+ {
+  "id": "y1253",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Year end *hotel audit*: 6 reports before 31 December",
+  "beats": [
+   {
+    "say": "The year ends in two weeks. Hotel owners, collect your six year-end reports.",
+    "text": "Year end: *6 reports*"
+   },
+   {
+    "say": "Occupancy, revenue by channel, guest reviews, housekeeping and maintenance, and outlet revenue.",
+    "text": "Occupancy, revenue, *reviews*",
+    "screen": "h-35-1"
+   },
+   {
+    "say": "Close each night properly so the numbers are clean.",
+    "text": "Close each *night*",
+    "screen": "h-34-1"
+   },
+   {
+    "say": "AviQR gives you reports that are ready to share.",
+    "text": "Ready to *share*",
+    "screen": "h-35-2"
+   }
+  ],
+  "title": "Hotel year end reports and night audit",
+  "keywords": [
+   "hotel year end reports",
+   "hotel annual review",
+   "hotel audit",
+   "hotel night audit",
+   "hotel yearly performance"
+  ],
+  "date": "2027-12-15"
+ },
+ {
+  "id": "y1254",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Christmas long weekend: *25 to 27 December* rates",
+  "beats": [
+   {
+    "say": "Christmas is on Saturday, so the weekend runs 25 and 26 December, with Monday 27 as a travel day.",
+    "text": "Christmas *weekend*"
+   },
+   {
+    "say": "Fill the gap on Sunday night with a discount on a two-night stay.",
+    "text": "Fill the *Sunday* night",
+    "screen": "h-03-2"
+   },
+   {
+    "say": "Open a waitlist for sold-out nights.",
+    "text": "Waitlist the *full* nights",
+    "screen": "h-07-1"
+   },
+   {
+    "say": "Guests join in AviQR and you call them if a room frees up.",
+    "text": "Never lose a *guest*",
+    "screen": "h-07-2"
+   }
+  ],
+  "title": "Hotel Christmas long weekend rates and waitlist",
+  "keywords": [
+   "christmas weekend hotel",
+   "hotel december long weekend",
+   "hotel waitlist",
+   "hotel christmas rates",
+   "hotel demand weekend"
+  ],
+  "date": "2027-12-17"
+ },
+ {
+  "id": "y1255",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: *Christmas Eve*, 8 pm, every table full",
+  "beats": [
+   {
+    "say": "It is 24 December, 8 pm. Every table is full and the queue is out the door.",
+    "text": "Christmas Eve *rush*"
+   },
+   {
+    "say": "Guests scan the table QR and place orders themselves.",
+    "text": "Scan and *order*",
+    "screen": "o-qr-2"
+   },
+   {
+    "say": "Orders flow to the kitchen and the order list, and staff only deliver food.",
+    "text": "Orders go to *KOT*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Customers track their order live, so nobody keeps asking.",
+    "text": "Live *tracking*",
+    "screen": "w07-1"
+   }
+  ],
+  "title": "Restaurant Christmas Eve rush management",
+  "keywords": [
+   "christmas eve restaurant",
+   "restaurant rush hour",
+   "busy night restaurant",
+   "kitchen display restaurant",
+   "restaurant rush tips"
+  ],
+  "date": "2027-12-20"
+ },
+ {
+  "id": "y1256",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "NYE night: *6 checks* before doors open at 7 pm",
+  "beats": [
+   {
+    "say": "Friday is New Year's Eve. Here are six checks for the day.",
+    "text": "NYE: *6 checks*"
+   },
+   {
+    "say": "One, staff roles and shifts. Two, stock count by 5 pm.",
+    "text": "Staff and *stock*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Three, the NYE menu on the QR. Four, prices for the night.",
+    "text": "Menu and *prices*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Five, kitchen screen test. Six, bill printing and GSTIN on receipts.",
+    "text": "KOT and *receipts*",
+    "screen": "w26-1"
+   }
+  ],
+  "title": "New Year's Eve restaurant checklist",
+  "keywords": [
+   "nye restaurant checklist",
+   "new year eve prep",
+   "restaurant december 31 checklist",
+   "new year party restaurant",
+   "busy night checklist"
+  ],
+  "date": "2027-12-22"
+ },
+ {
+  "id": "y1257",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "NYE week: *guest messages* decide your reviews",
+  "beats": [
+   {
+    "say": "In New Year week, guests message about check-in times, parking and late checkout.",
+    "text": "Peak week *messages*"
+   },
+   {
+    "say": "Reply fast from one inbox, so nothing is lost between calls and chats.",
+    "text": "One *inbox*",
+    "screen": "h-16-1"
+   },
+   {
+    "say": "Fast replies earn good reviews, and reviews bring the next season's bookings.",
+    "text": "Replies become *reviews*",
+    "screen": "h-09-1"
+   },
+   {
+    "say": "Guest messaging and reviews sit together in AviQR.",
+    "text": "Reply *fast*",
+    "screen": "h-16-2"
+   }
+  ],
+  "title": "Hotel guest messaging during peak New Year week",
+  "keywords": [
+   "hotel guest messages",
+   "hotel reviews december",
+   "hotel guest communication",
+   "hotel inbox",
+   "new year hotel service"
+  ],
+  "date": "2027-12-26"
+ },
+ {
+  "id": "y1258",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Year-end: *5 reports* to save before 31 December",
+  "beats": [
+   {
+    "say": "Before 2028 begins, save five reports. They will guide your next year.",
+    "text": "Year end: *5 reports*"
+   },
+   {
+    "say": "Total sales by month, and the best and worst months.",
+    "text": "Sales by *month*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Top dishes of the year, and customer spend.",
+    "text": "Top *dishes*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Repeat customers, food cost and staff cost. All in AviQR reports.",
+    "text": "Repeat, cost, *staff*",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Restaurant year end reports and review",
+  "keywords": [
+   "restaurant year end review",
+   "restaurant annual report",
+   "yearly sales report restaurant",
+   "restaurant year review",
+   "restaurant 2028 planning"
+  ],
+  "date": "2027-12-28"
+ },
+ {
+  "id": "y1259",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "31 December: *close the year* with a clean hotel audit",
+  "beats": [
+   {
+    "say": "Tomorrow is the last night of the year. Hotels need a clean close.",
+    "text": "Last night of *2027*"
+   },
+   {
+    "say": "Settle every folio, then run the night audit.",
+    "text": "Settle *every* folio",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "Download the reports for the year and share them with your accountant.",
+    "text": "Reports for *accountant*",
+    "screen": "h-34-2"
+   },
+   {
+    "say": "It all lives in AviQR, from bookings to audit.",
+    "text": "Bookings to *audit*",
+    "screen": "h-34-1"
+   }
+  ],
+  "title": "Hotel year end night audit checklist",
+  "keywords": [
+   "hotel night audit year end",
+   "hotel 31 december",
+   "hotel year closing",
+   "hotel folio settlement",
+   "hotel reports year end"
+  ],
+  "date": "2027-12-30"
+ },
+ {
+  "id": "y1260",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Happy New Year. *3 resolutions* for your restaurant",
+  "beats": [
+   {
+    "say": "It is the last day of 2027. Three resolutions for your restaurant.",
+    "text": "3 *resolutions*"
+   },
+   {
+    "say": "One, know your numbers every week, not every year.",
+    "text": "Know your *numbers*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Two, reward your regulars, with points and offers.",
+    "text": "Reward *regulars*",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "Three, plan festivals early. Happy New Year from AviQR.",
+    "text": "Plan *early*",
+    "screen": "w09-1"
+   }
+  ],
+  "title": "Restaurant new year resolutions for owners",
+  "keywords": [
+   "restaurant new year resolutions",
+   "restaurant goals 2028",
+   "restaurant improvement ideas",
+   "restaurant owner tips",
+   "restaurant planning"
+  ],
+  "date": "2027-12-31"
+ }
+]

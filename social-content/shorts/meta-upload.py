@@ -24,7 +24,8 @@ Instagram/Facebook-only extras.
 
 Limits: Instagram allows 100 API posts per 24 hours; this posts about 6-8.
 """
-import argparse, datetime, glob, json, os, sys, time
+import argparse, re, datetime, glob, json, os, sys, time
+import seo  # search tags and hashtags (seo.py beside this file)
 
 SHORTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
 CONFIG = os.path.expanduser('~/.config/aviqr-meta')
@@ -151,7 +152,7 @@ def youtube_link(m):
 def make_caption(m):
     """Title, a DEMO reply prompt and the description in the Short's language, plus a follow line."""
     lang = m.get('lang') if m.get('lang') in ASK else 'en'
-    description = m['description'].rstrip() + ' ' + EXTRA_TAGS
+    description = seo.description(seo.vid_of(m.get('video', 'x.mp4')[:-4]), m, platform='instagram')
     watch = f"\u25B6 {youtube_link(m)}" if m.get('full') else None
     return '\n\n'.join(p for p in (m['title'], watch, ASK[lang], description, f"{FOLLOW[lang]} \u00B7 aviqr.com") if p)[:2200]
 
@@ -167,7 +168,11 @@ def due(late, ledger, start=None):
         hhmm = os.path.basename(meta)[:4]
         when = datetime.datetime.fromisoformat(f'{date}T{hhmm[:2]}:{hhmm[2:]}:00').replace(tzinfo=IST)
         # Full demos (reel:false) are not Reels: they go to Facebook as normal Page videos.
-        platforms = PLATFORMS if json.load(open(meta)).get('reel', True) else ('facebook',)
+        m = json.load(open(meta))
+        found = re.search(r'-(en|hi|ta|te|kn|ml|bn|mr|gu)\.json$', meta)
+        if (m.get('lang') or (found.group(1) if found else 'en')) != 'en':
+            continue  # English only since 2026-12-16
+        platforms = PLATFORMS if m.get('reel', True) else ('facebook',)
         todo = [p for p in platforms if p not in ledger.get(os.path.relpath(meta, SHORTS), {})]
         if now - datetime.timedelta(hours=late) <= when <= now and todo:
             out.append((meta, todo))

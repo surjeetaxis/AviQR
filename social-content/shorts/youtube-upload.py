@@ -16,6 +16,7 @@ Projects that have not passed YouTube's API audit can only upload private videos
 publishing needs the audit (https://support.google.com/youtube/contact/yt_api_form).
 """
 import argparse, datetime, glob, json, os, sys
+import seo  # search tags and hashtags (seo.py beside this file)
 
 SHORTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
 CONFIG = os.path.expanduser('~/.config/aviqr-youtube')
@@ -49,6 +50,27 @@ def credentials(interactive):
     return creds
 
 
+LANG_RE = r'-(en|hi|ta|te|kn|ml|bn|mr|gu)(?:\.json)?$'
+
+
+def lang_ok(m, meta_path, langs=('en',)):
+    """English only since 2026-12-16: a Short's language is its lang field, else its file name suffix, else English."""
+    import re
+    found = re.search(LANG_RE, os.path.basename(meta_path))
+    return (m.get('lang') or (found.group(1) if found else 'en')) in langs
+
+
+def thumb_for(meta_path, m):
+    """The designed thumbnail (cover.mjs): <stem>.thumb.jpg beside the video, or out/thumbs/<id>.thumb.jpg, else the cover."""
+    folder, stem = os.path.dirname(meta_path), os.path.basename(meta_path)[:-5]
+    vid_id = stem.split('-', 1)[1] if stem[:4].isdigit() else stem
+    for p in (os.path.join(folder, stem + '.thumb.jpg'), os.path.join(SHORTS, 'thumbs', vid_id + '.thumb.jpg'),
+              os.path.join(folder, m.get('cover', stem + '.png'))):
+        if os.path.exists(p):
+            return p
+    return None
+
+
 def due(ahead, ledger):
     """Metadata files for dates from today up to today+ahead that are not uploaded yet, oldest first."""
     today = datetime.datetime.now(IST).date()
@@ -57,7 +79,8 @@ def due(ahead, ledger):
     for meta in sorted(glob.glob(os.path.join(SHORTS, 'by-date', '*', '*.json'))):
         date = datetime.date.fromisoformat(os.path.basename(os.path.dirname(meta)))
         if today <= date <= last and os.path.relpath(meta, SHORTS) not in ledger:
-            if json.load(open(meta)).get('youtube', True):  # youtube:false = extra Instagram/Facebook-only Reels
+            m = json.load(open(meta))
+            if m.get('youtube', True) and lang_ok(m, meta):  # youtube:false = extra Instagram/Facebook-only Reels
                 out.append(meta)
     return out
 
@@ -86,7 +109,8 @@ def upload(youtube, meta_path):
         title = m['title']
     else:
         title = m['title'] if '#shorts' in m['title'].lower() else f"{m['title'][:91]} #shorts"
-    body = {'snippet': {'title': title[:100], 'description': m['description'][:5000], 'tags': m['tags'],
+    body = {'snippet': {'title': title[:100], 'description': seo.description(seo.vid_of(meta_path), m),
+                        'tags': seo.tags(seo.vid_of(meta_path), m),
                         'categoryId': '28', 'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
             'status': status}
     req = youtube.videos().insert(part='snippet,status', body=body,
@@ -94,10 +118,11 @@ def upload(youtube, meta_path):
     resp = None
     while resp is None:
         _, resp = req.next_chunk()
-    cover = os.path.join(folder, m['cover'])
-    if os.path.exists(cover):
+    cover = thumb_for(meta_path, m)
+    if cover:
         try:  # custom thumbnails need a verified channel; Shorts may ignore them
-            youtube.thumbnails().set(videoId=resp['id'], media_body=MediaFileUpload(cover, mimetype='image/png')).execute()
+            mime = 'image/jpeg' if cover.endswith('.jpg') else 'image/png'
+            youtube.thumbnails().set(videoId=resp['id'], media_body=MediaFileUpload(cover, mimetype=mime)).execute()
         except HttpError as e:
             print(f'  thumbnail skipped: {e.reason}')
     return resp['id'], when

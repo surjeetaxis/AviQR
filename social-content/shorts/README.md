@@ -23,6 +23,10 @@ Needs Chrome and ffmpeg. Output (git-ignored): `shorts/out/videos/` and `shorts/
 
 **Trailers:** `render-trailers.py --from <date>` makes a vertical trailer (first 55 s plus the spoken end card) of each planned full demo and links it into `by-date/` as `1700-trailer-<demo>` with `youtube: false`, so it only goes to Instagram and Facebook, with the demo's YouTube link in the caption. `--plan-only` relinks after a replan.
 
+**English only (since 2026-12-16):** both uploaders skip any Short whose `lang` (or `-hi`, `-ta`… file suffix) is not English, and `plan.mjs --langs en` plans English Shorts only, so there is one every slot instead of a gap.
+
+**Thumbnails:** `node shorts/cover.mjs [--lang en] [--only <id>…]` draws a click-worthy 9:16 thumbnail for each Short (the hook in huge type with the payoff words in yellow, the app screen in a tilted phone, a FREE sticker) as `out/videos/<id>.thumb.jpg`. `plan.mjs` links it into `by-date/` as the cover; the uploader also looks in `out/thumbs/<id>.thumb.jpg`. For Shorts already on YouTube, rsync `out/videos/*.thumb.jpg` to the server's `out/thumbs/` and run `set-thumbnails.py` (150 a day, the API quota).
+
 ## Publish (AviQR server)
 
 `youtube-upload.py` and `meta-upload.py` are the FirstWords uploaders, pointed at `shorts/out/` and their own config folders (`~/.config/aviqr-youtube`, `~/.config/aviqr-meta`). On the server they live in `/opt/aviqr-shorts/` with a `.venv` (`google-api-python-client google-auth-oauthlib requests`) and the rendered `out/by-date/` copied up with rsync.
@@ -32,3 +36,19 @@ Needs Chrome and ffmpeg. Output (git-ignored): `shorts/out/videos/` and `shorts/
 - Instagram @aviqr and the Aviqr Facebook Page (ID 1306724499192298): `meta-upload.py --setup --app-id <id> --page-id 1306724499192298` on the server. Cron every 30 minutes. Instagram downloads each Reel from `https://aviqr.com/ig-media/<random>.mp4`: the uploader hard-links the file into `out/ig-media/` only while Instagram fetches it (the direct upload route started rejecting most Reels over ~20 s in November 2026).
 
 The server's `uploaded.json` and `meta-uploaded.json` are the source of truth; never copy them back over.
+
+## 2027 series (from 2027-01-24, 4 a day)
+
+1,380 scripted English Shorts in `series/*.json` (ids y0001–y1380, rules in `series/BRIEF.md`, screens in `series/SCREENS.txt`,
+`node shorts/series-check.mjs` validates). Formats: mistakes, money math, myths, POV stories, tips, feature how-tos, hotel,
+business types, psychology, and 143 dated seasonal Shorts (festivals, IPL, wedding season…) that post on their date.
+
+```sh
+node shorts/series.mjs                                   # frames: out/series/<id>/{0..n,9}.png + thumb.jpg
+shorts/.venv/bin/python shorts/series.py --jobs 6        # voice (Chirp 3 HD, needs billing on aviqr-uploader-512005) + encode
+shorts/.venv/bin/python shorts/series.py --plan --start 2027-01-24 --per-day 4   # link into by-date at 09:30 13:00 17:30 21:30
+shorts/.venv/bin/python shorts/series.py --plan --per-day 4 --preview series/SCHEDULE-2027.csv   # schedule only
+```
+
+**Tags:** `seo.py` (used by both uploaders) adds topic search tags (up to ~480 chars) and 15 hashtags (#shorts on YouTube,
+#reels on Instagram) to every Short at upload. 4 uploads a day is ~6,600 of the 10,000 daily YouTube API units.

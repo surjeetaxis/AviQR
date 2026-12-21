@@ -3,7 +3,8 @@
 // (hard links), the folders youtube-upload.py and meta-upload.py read.
 //
 // Usage (from social-content/):
-//   node shorts/plan.mjs --start 2026-10-22 [--per-day 5] [--skip-uploaded uploaded.json]
+//   node shorts/plan.mjs --start 2026-10-22 [--per-day 5] [--skip-uploaded uploaded.json] [--langs en]
+// --langs keeps only those languages (comma-separated); the channel posts English only since 2026-12-16.
 // --skip-uploaded takes the SERVER's ledger (scp it down first) so a replan never re-uploads a Short.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(HERE, 'out');
 const VIDEOS = path.join(OUT, 'videos');
-const LANGS = ['en', 'hi', 'ta', 'te', 'kn', 'ml', 'bn', 'mr', 'gu'];
+const ALL_LANGS = ['en', 'hi', 'ta', 'te', 'kn', 'ml', 'bn', 'mr', 'gu'];
 const TIMES = ['09:30', '12:30', '15:30', '18:30', '21:00']; // IST
 
 const args = process.argv.slice(2);
@@ -21,6 +22,7 @@ const start = opt('--start');
 if (!start) { console.error('--start YYYY-MM-DD is required'); process.exit(1); }
 const perDay = Number(opt('--per-day', 5));
 const ledgerFile = opt('--skip-uploaded');
+const LANGS = opt('--langs', ALL_LANGS.join(',')).split(',');
 
 // Ledger keys look like by-date/<date>/<HHMM>-<id>.json; the id is what matters.
 const done = new Set(ledgerFile ? Object.keys(JSON.parse(fs.readFileSync(ledgerFile))).map(k => path.basename(k, '.json').replace(/^\d{4}-/, '')) : []);
@@ -32,6 +34,7 @@ for (const file of fs.readdirSync(VIDEOS).filter(f => f.endsWith('.mp4')).sort()
   if (done.has(id) || !fs.existsSync(path.join(VIDEOS, id + '.json'))) continue;
   const m = id.match(/^(.*)-(en|hi|ta|te|kn|ml|bn|mr|gu)$/);
   const lang = m ? m[2] : 'en';
+  if (!LANGS.includes(lang)) continue;
   const base = (m ? m[1] : id).replace(/^w-/, '');
   if (!groups.has(base)) groups.set(base, new Map());
   groups.get(base).set(lang, id);
@@ -59,9 +62,11 @@ order.forEach((id, n) => {
   fs.mkdirSync(folder, { recursive: true });
   const stem = `${time.replace(':', '')}-${id}`;
   fs.linkSync(path.join(VIDEOS, id + '.mp4'), path.join(folder, stem + '.mp4'));
-  if (fs.existsSync(path.join(VIDEOS, id + '.png'))) fs.linkSync(path.join(VIDEOS, id + '.png'), path.join(folder, stem + '.png'));
+  // cover.mjs's designed thumbnail when there is one, else the first screenshot
+  const thumb = fs.existsSync(path.join(VIDEOS, id + '.thumb.jpg')) ? '.thumb.jpg' : '.png';
+  if (fs.existsSync(path.join(VIDEOS, id + thumb))) fs.linkSync(path.join(VIDEOS, id + thumb), path.join(folder, stem + thumb));
   const meta = JSON.parse(fs.readFileSync(path.join(VIDEOS, id + '.json')));
-  fs.writeFileSync(path.join(folder, stem + '.json'), JSON.stringify({ date, time_ist: time, video: stem + '.mp4', cover: stem + '.png', ...meta }, null, 1));
+  fs.writeFileSync(path.join(folder, stem + '.json'), JSON.stringify({ date, time_ist: time, video: stem + '.mp4', cover: stem + thumb, ...meta }, null, 1));
 });
 // Full-length demos (../youtube/out/final/demo-*.mp4): one a day on YouTube, alternating tours and languages.
 const FINAL = path.join(HERE, '..', 'youtube', 'out', 'final');

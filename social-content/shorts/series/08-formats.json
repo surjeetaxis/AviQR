@@ -1,0 +1,4771 @@
+[
+ {
+  "id": "y0981",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "3 mistakes that *kill* a new cafe",
+  "beats": [
+   {
+    "say": "Opening a cafe feels exciting. Here are three mistakes that quietly kill it.",
+    "text": "3 mistakes that *kill* a cafe"
+   },
+   {
+    "say": "One: a huge menu. Sixty items means waste, slow kitchens and confused guests. Start with twenty things you do really well.",
+    "text": "Huge menu = *waste*"
+   },
+   {
+    "say": "Two: no costing. You price by feeling, not by recipe. Margins vanish on the best sellers.",
+    "text": "Pricing by *feeling*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Three: no repeat plan. Everyone loves opening month, then footfall dips. Collect numbers from day one.",
+    "text": "No *repeat* plan"
+   },
+   {
+    "say": "AviQR gives you recipe costing and loyalty points from week one. Start free.",
+    "text": "Cost it. *Keep* them.",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "Mistakes new cafe owners make",
+  "keywords": [
+   "new cafe mistakes",
+   "cafe business tips",
+   "starting a cafe in india",
+   "cafe owner mistakes",
+   "cafe startup"
+  ]
+ },
+ {
+  "id": "y0982",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Your cafe menu needs *fewer* items",
+  "beats": [
+   {
+    "say": "Most cafes carry too many items. Every extra item is stock that can expire.",
+    "text": "Every item is *stock*"
+   },
+   {
+    "say": "Cut anything that sells less than a few plates a week. Keep the dishes people post photos of.",
+    "text": "Cut the *slow* sellers"
+   },
+   {
+    "say": "Look at your top dishes in analytics before you cut. Data beats gut feeling.",
+    "text": "Check *top dishes* first",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "A tight menu means faster service, less wastage and easier training.",
+    "text": "Faster. Cheaper. *Simpler*."
+   },
+   {
+    "say": "Hide items in AviQR with one toggle if you are unsure.",
+    "text": "Toggle, don't *delete*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Cafe menu size tips for higher profit",
+  "keywords": [
+   "cafe menu size",
+   "how many items on cafe menu",
+   "cafe menu design",
+   "reduce cafe wastage",
+   "small menu cafe"
+  ]
+ },
+ {
+  "id": "y0983",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Cafe opening day *checklist*",
+  "beats": [
+   {
+    "say": "Opening a cafe next week? Run this checklist first.",
+    "text": "Opening day *checklist*"
+   },
+   {
+    "say": "One: menu live with photos and prices. Two: table QR codes printed and tested on two phones.",
+    "text": "Menu *and* QR tested",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Three: GST billing and receipt printing checked. Four: staff logins made, so nobody shares the owner login.",
+    "text": "GST bill + *staff logins*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Five: a test order from QR to kitchen screen. Fix the slow step now, not on a busy Saturday.",
+    "text": "Run a *test order*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "All of this sits in one AviQR dashboard. Start free.",
+    "text": "One *dashboard*"
+   }
+  ],
+  "title": "Cafe opening day checklist India",
+  "keywords": [
+   "cafe opening checklist",
+   "cafe launch checklist",
+   "open a cafe in india",
+   "cafe setup",
+   "cafe opening day"
+  ]
+ },
+ {
+  "id": "y0984",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Why a cafe needs *200 coffees* a day",
+  "beats": [
+   {
+    "say": "Let us do hypothetical math. Say your rent, salaries and power cost one lakh a month.",
+    "text": "Say fixed cost is *1 lakh*"
+   },
+   {
+    "say": "Say each coffee leaves you sixty rupees after ingredients. You need about seventeen hundred coffees a month just to break even.",
+    "text": "Margin ₹60 a cup"
+   },
+   {
+    "say": "That is around sixty a day, before any profit. Add food and the picture improves.",
+    "text": "~60 a day to *break even*"
+   },
+   {
+    "say": "Know your real margin per item, not a guess. AviQR recipe costing shows it.",
+    "text": "Know your *margin*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Cafe break even calculation example",
+  "keywords": [
+   "cafe break even",
+   "cafe profit calculation",
+   "cafe daily sales target",
+   "how much does a cafe earn",
+   "cafe business math"
+  ]
+ },
+ {
+  "id": "y0985",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: Sunday brunch, *no* QR menu",
+  "beats": [
+   {
+    "say": "POV: it is Sunday brunch. Every table wants a menu and two waiters are running.",
+    "text": "POV: Sunday *brunch*"
+   },
+   {
+    "say": "Guests wave. Menus are sticky. Orders get written wrong and the kitchen shouts.",
+    "text": "Guests *waiting*"
+   },
+   {
+    "say": "Now picture a QR on each table. They scan, order, and the ticket lands on the kitchen screen.",
+    "text": "Scan. Order. *Kitchen*.",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Your waiters serve food instead of taking orders. That is AviQR for cafes.",
+    "text": "Waiters *serve*, not note"
+   }
+  ],
+  "title": "POV Sunday brunch rush in a cafe",
+  "keywords": [
+   "cafe sunday rush",
+   "brunch rush cafe",
+   "cafe waiter shortage",
+   "qr menu for cafe",
+   "cafe weekend crowd"
+  ]
+ },
+ {
+  "id": "y0986",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Cafe tables, *no app* needed",
+  "beats": [
+   {
+    "say": "Cafe guests will not install an app to order a latte.",
+    "text": "No *app* for a latte"
+   },
+   {
+    "say": "With AviQR they scan the table QR with the phone camera and the menu opens in the browser.",
+    "text": "Camera. *Browser*. Done.",
+    "screen": "w01-1"
+   },
+   {
+    "say": "Photos, prices, veg filter and categories are right there.",
+    "text": "Photos, *veg filter*, search",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "No app, no login. Start free.",
+    "text": "Start *free*"
+   }
+  ],
+  "title": "QR menu for cafes no app download",
+  "keywords": [
+   "qr menu for cafe",
+   "cafe qr ordering",
+   "no app qr menu",
+   "contactless menu cafe",
+   "digital menu cafe"
+  ]
+ },
+ {
+  "id": "y0987",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Pastry case *sells* itself, if you do this",
+  "beats": [
+   {
+    "say": "Your pastry case is your best salesperson. Light it well and keep it full till closing.",
+    "text": "Light it. *Fill* it."
+   },
+   {
+    "say": "Put the desserts at the billing counter and price tags in large letters.",
+    "text": "Price tags *big*"
+   },
+   {
+    "say": "Add a dessert in your QR menu as a photo or a short video. People order what they can see.",
+    "text": "Show a *video*",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "Use add-ons like extra cream or a scoop of ice cream, each priced separately.",
+    "text": "Add-ons *add up*",
+    "screen": "o-variations-1"
+   }
+  ],
+  "title": "How to sell more pastries in a cafe",
+  "keywords": [
+   "sell more pastries",
+   "cafe upsell tips",
+   "cafe dessert sales",
+   "cafe counter display",
+   "increase cafe sales"
+  ]
+ },
+ {
+  "id": "y0988",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cafe owners, *stop* ignoring peak hours",
+  "beats": [
+   {
+    "say": "Many cafes roster staff evenly all day. But sales are never even.",
+    "text": "Sales are *not even*"
+   },
+   {
+    "say": "You may be paying three people at a quiet 3 pm and be short at 6 pm.",
+    "text": "Overstaffed at 3, *short* at 6"
+   },
+   {
+    "say": "Check your peak hours in analytics for a month. Then plan staff around the real rush.",
+    "text": "Plan around *peak hours*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "AviQR shows revenue by hour so you can roster by data.",
+    "text": "Roster by *data*"
+   }
+  ],
+  "title": "Cafe peak hours analysis mistakes",
+  "keywords": [
+   "cafe peak hours",
+   "cafe staffing",
+   "cafe rush hour",
+   "restaurant analytics",
+   "cafe staff scheduling"
+  ]
+ },
+ {
+  "id": "y0989",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "Add a *seasonal* drink in 2 minutes",
+  "beats": [
+   {
+    "say": "Want to launch a mango cold coffee today? It takes two minutes.",
+    "text": "Launch a drink in *2 min*"
+   },
+   {
+    "say": "Open menu management, add the item, set the price and upload a photo.",
+    "text": "Add item, price, *photo*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Save, and every table QR shows it instantly. No reprinting.",
+    "text": "Live on *every QR*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "When the season ends, switch it off. Your menu stays fresh.",
+    "text": "Switch it *off* later"
+   }
+  ],
+  "title": "How to add a seasonal menu item cafe",
+  "keywords": [
+   "add menu item cafe",
+   "seasonal menu cafe",
+   "update menu qr",
+   "cafe menu update",
+   "menu management"
+  ]
+ },
+ {
+  "id": "y0990",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: cafes don't need *billing software*",
+  "beats": [
+   {
+    "say": "Myth: a small cafe can run on a notebook and a calculator.",
+    "text": "Myth: *notebook* is enough"
+   },
+   {
+    "say": "Fact: handwritten bills lead to tax trouble, missed items and no data at all.",
+    "text": "No *data*, tax trouble"
+   },
+   {
+    "say": "A POS takes counter orders and prints a GST-ready bill in seconds.",
+    "text": "GST bill in *seconds*",
+    "screen": "w08-1"
+   },
+   {
+    "say": "Start with billing, add the rest later. AviQR is free to start.",
+    "text": "Start *free*"
+   }
+  ],
+  "title": "Does a small cafe need billing software",
+  "keywords": [
+   "cafe billing software",
+   "gst billing cafe",
+   "small cafe pos",
+   "cafe pos system",
+   "restaurant billing"
+  ]
+ },
+ {
+  "id": "y0991",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "5 things a *laptop cafe* needs",
+  "beats": [
+   {
+    "say": "Want freelancers and students as regulars? Give them these five things.",
+    "text": "Win the *laptop crowd*"
+   },
+   {
+    "say": "Reliable wifi, plenty of sockets, quiet music, comfortable chairs and a fair minimum order.",
+    "text": "Wifi, sockets, *calm*"
+   },
+   {
+    "say": "A cheap refill option keeps them ordering without feeling pushed.",
+    "text": "Cheap *refills*"
+   },
+   {
+    "say": "Loyalty points bring them back. AviQR tiers reward regulars from Bronze to Platinum.",
+    "text": "Reward *regulars*",
+    "screen": "o-loyalty-2"
+   }
+  ],
+  "title": "Laptop friendly cafe setup tips",
+  "keywords": [
+   "laptop cafe",
+   "work friendly cafe",
+   "cafe wifi power",
+   "cafe for freelancers",
+   "cafe niche"
+  ]
+ },
+ {
+  "id": "y0992",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "What a *regular* is really worth",
+  "beats": [
+   {
+    "say": "Say a regular spends two hundred rupees a visit and comes twice a week.",
+    "text": "Say ₹200, *twice a week*"
+   },
+   {
+    "say": "That is about eight hundred a week, over forty thousand a year, from one person.",
+    "text": "~₹40,000 a *year*"
+   },
+   {
+    "say": "Losing one regular costs more than a bad review. Track who comes back.",
+    "text": "Track *who returns*",
+    "screen": "o-analytics-2"
+   },
+   {
+    "say": "Loyalty in AviQR rewards them automatically.",
+    "text": "Points on *every order*",
+    "screen": "w13-1"
+   }
+  ],
+  "title": "Customer lifetime value for a cafe example",
+  "keywords": [
+   "customer lifetime value cafe",
+   "repeat customers cafe",
+   "cafe loyalty",
+   "retain customers",
+   "cafe regulars"
+  ]
+ },
+ {
+  "id": "y0993",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Birthday offers *fill* cafe tables",
+  "beats": [
+   {
+    "say": "A birthday brings a group of friends. That means more covers than one person.",
+    "text": "Birthday = *group visit*"
+   },
+   {
+    "say": "Send a birthday SMS with a free dessert on the table. Cost is small, goodwill is big.",
+    "text": "Free *dessert* offer"
+   },
+   {
+    "say": "Doing this by hand never lasts. Automate it.",
+    "text": "Manual never *lasts*"
+   },
+   {
+    "say": "AviQR sends birthday and anniversary wishes automatically.",
+    "text": "Sent *automatically*",
+    "screen": "w20-1"
+   }
+  ],
+  "title": "Birthday offers for cafe customers",
+  "keywords": [
+   "cafe birthday offer",
+   "birthday sms restaurant",
+   "cafe marketing",
+   "customer retention cafe",
+   "cafe promotions"
+  ]
+ },
+ {
+  "id": "y0994",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Your cafe *Wi-Fi* isn't the problem, your menu is",
+  "beats": [
+   {
+    "say": "Tables stay occupied too long and you blame the guests.",
+    "text": "Blaming *guests*"
+   },
+   {
+    "say": "Often it is the wait for menus, ordering and the bill. Each step adds ten minutes.",
+    "text": "Menu, order, bill = *waiting*"
+   },
+   {
+    "say": "Let guests order from the table QR and pay on their phone.",
+    "text": "Order and *pay* on phone",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Faster flow means more covers on the same chairs.",
+    "text": "More *covers*, same chairs"
+   }
+  ],
+  "title": "Slow table turnover cafe problems",
+  "keywords": [
+   "cafe table turnover",
+   "cafe slow service",
+   "cafe ordering delays",
+   "cafe efficiency",
+   "faster service cafe"
+  ]
+ },
+ {
+  "id": "y0995",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: the *coffee machine* queue",
+  "beats": [
+   {
+    "say": "POV: it is 9 am and your takeaway queue goes out the door.",
+    "text": "POV: *9 am* queue"
+   },
+   {
+    "say": "People shout names. Cups get mixed. Someone leaves angry.",
+    "text": "Cups get *mixed*"
+   },
+   {
+    "say": "With order codes, the customer shows a six digit code and picks up.",
+    "text": "Show the *code*",
+    "screen": "w24-1"
+   },
+   {
+    "say": "They can even watch the status live on their phone.",
+    "text": "Status *live*",
+    "screen": "w07-1"
+   }
+  ],
+  "title": "POV morning rush at a cafe counter",
+  "keywords": [
+   "cafe morning rush",
+   "takeaway cafe",
+   "cafe counter queue",
+   "pickup code cafe",
+   "order tracking cafe"
+  ]
+ },
+ {
+  "id": "y0996",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "A ₹20 price rise on cafe *lattes*",
+  "beats": [
+   {
+    "say": "Say you sell eighty lattes a day. Raise the price by twenty rupees.",
+    "text": "Say *80 lattes* a day"
+   },
+   {
+    "say": "That is sixteen hundred rupees more a day, and nearly fifty thousand a month, if nobody leaves.",
+    "text": "~₹48,000 a month"
+   },
+   {
+    "say": "Even if you lose a few customers, the math often still wins on popular items.",
+    "text": "Test the *popular* ones"
+   },
+   {
+    "say": "Change a price once in AviQR and it updates everywhere.",
+    "text": "Change *once*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Cafe price increase impact example",
+  "keywords": [
+   "cafe price increase",
+   "raise menu prices",
+   "cafe pricing strategy",
+   "menu pricing",
+   "coffee price"
+  ]
+ },
+ {
+  "id": "y0997",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "Set *happy hour* prices on autopilot",
+  "beats": [
+   {
+    "say": "Quiet afternoons? Run a happy hour without a staff member changing prices.",
+    "text": "Fix the *dead afternoon*"
+   },
+   {
+    "say": "Set a time window for coffee and snacks, say 3 to 5 pm, at a lower price.",
+    "text": "Set a *time window*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Prices switch on and off automatically.",
+    "text": "Switches *automatically*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "Your slow hours start filling up. Try it in AviQR.",
+    "text": "Fill *slow* hours"
+   }
+  ],
+  "title": "How to run cafe happy hour pricing",
+  "keywords": [
+   "cafe happy hour",
+   "dynamic pricing cafe",
+   "time based pricing",
+   "afternoon offer cafe",
+   "restaurant happy hour"
+  ]
+ },
+ {
+  "id": "y0998",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Cafe *photos* sell more than words",
+  "beats": [
+   {
+    "say": "People eat with their eyes first. A dish without a photo is a guess.",
+    "text": "Eyes first. *Always*."
+   },
+   {
+    "say": "Shoot near a window in daylight. Plain plate, plain background.",
+    "text": "Window *light*"
+   },
+   {
+    "say": "Keep one photo per item, same angle, same style.",
+    "text": "Same *style* every time"
+   },
+   {
+    "say": "Add them to your AviQR menu and customers see photos with prices.",
+    "text": "Photos with *prices*",
+    "screen": "c-search-2"
+   }
+  ],
+  "title": "Menu photos for cafes sell more",
+  "keywords": [
+   "cafe menu photos",
+   "food photography cafe",
+   "menu photos qr",
+   "dish photos sales",
+   "cafe instagram"
+  ]
+ },
+ {
+  "id": "y0999",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cafe owners *forget* this about GST",
+  "beats": [
+   {
+    "say": "Do not wing GST at your cafe. Bills must show your GSTIN and tax correctly.",
+    "text": "Don't wing *GST*"
+   },
+   {
+    "say": "Handwritten bills often miss tax lines, which causes trouble at filing time.",
+    "text": "Missing tax lines"
+   },
+   {
+    "say": "Use a billing system where taxes are set once in settings and applied on every bill.",
+    "text": "Set taxes *once*",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "Receipts show your logo, address and GSTIN.",
+    "text": "Branded *receipt*",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Ask your accountant to confirm your rates too.",
+    "text": "Confirm with your *CA*"
+   }
+  ],
+  "title": "GST mistakes cafe owners make",
+  "keywords": [
+   "cafe gst",
+   "gst on restaurant bill",
+   "restaurant gst india",
+   "gst billing mistakes",
+   "cafe tax"
+  ]
+ },
+ {
+  "id": "y1000",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Cafe *closing* checklist for owners",
+  "beats": [
+   {
+    "say": "Closing a cafe the same way every night saves surprises.",
+    "text": "Close the *same way*"
+   },
+   {
+    "say": "One: match cash and UPI with the sales report. Two: check low stock for tomorrow.",
+    "text": "Cash vs *report*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Three: log wastage. Four: clean the machine. Five: lock up and note anything odd.",
+    "text": "Log *wastage*"
+   },
+   {
+    "say": "Stock alerts in AviQR tell you what to reorder before opening.",
+    "text": "Low-stock *alerts*",
+    "screen": "o-inventory-1"
+   }
+  ],
+  "title": "Cafe closing checklist for staff",
+  "keywords": [
+   "cafe closing checklist",
+   "restaurant closing routine",
+   "daily cash reconciliation",
+   "end of day cafe",
+   "cafe operations"
+  ]
+ },
+ {
+  "id": "y1001",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: you finally *know* your best dish",
+  "beats": [
+   {
+    "say": "POV: you guessed that the sandwich was your hero. Then you open the report.",
+    "text": "POV: the *report* opens"
+   },
+   {
+    "say": "It is actually the cold coffee, by a mile. The sandwich barely moves.",
+    "text": "Surprise winner"
+   },
+   {
+    "say": "Now you know what to feature, what to cut and what to stock deeper.",
+    "text": "Feature. Cut. *Stock*."
+   },
+   {
+    "say": "Top dishes live inside AviQR analytics.",
+    "text": "Top dishes",
+    "screen": "o-analytics-1"
+   }
+  ],
+  "title": "POV owner sees top dishes analytics",
+  "keywords": [
+   "top selling dishes",
+   "cafe analytics",
+   "best selling menu items",
+   "menu engineering cafe",
+   "restaurant reports"
+  ]
+ },
+ {
+  "id": "y1002",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Turn *one-time* cafe guests into regulars",
+  "beats": [
+   {
+    "say": "Most cafe visitors never return, simply because nothing pulls them back.",
+    "text": "Nothing pulls them *back*"
+   },
+   {
+    "say": "Give a reason. Points on every order and a reward at the fifth visit.",
+    "text": "Reward the *fifth* visit"
+   },
+   {
+    "say": "Make it simple. No cards to carry, no app to download.",
+    "text": "No cards. No app."
+   },
+   {
+    "say": "Loyalty points and tiers are built into AviQR.",
+    "text": "Points and *tiers*",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "How to get repeat customers in a cafe",
+  "keywords": [
+   "repeat customers cafe",
+   "cafe loyalty program",
+   "customer retention",
+   "cafe regulars",
+   "loyalty points cafe"
+  ]
+ },
+ {
+  "id": "y1003",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Paper menu *vs* QR menu in a cafe",
+  "beats": [
+   {
+    "say": "Paper menu or QR menu? Compare on four things.",
+    "text": "Paper vs *QR*"
+   },
+   {
+    "say": "Updates: paper means reprint, QR means edit once. Cleanliness: QR needs no touching.",
+    "text": "Edit once, *no reprint*",
+    "screen": "w03-1"
+   },
+   {
+    "say": "Languages: paper has one, QR offers nine Indian languages.",
+    "text": "*9* languages",
+    "screen": "w02-1"
+   },
+   {
+    "say": "Keep a small paper menu for guests who ask. Use QR for everyone else.",
+    "text": "Keep *both*"
+   }
+  ],
+  "title": "Paper menu vs QR menu for cafes",
+  "keywords": [
+   "paper menu vs qr menu",
+   "digital menu cafe",
+   "qr menu benefits",
+   "menu reprint cost",
+   "cafe menu update"
+  ]
+ },
+ {
+  "id": "y1004",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Loyalty for *students* near campus",
+  "beats": [
+   {
+    "say": "Cafe near a college? Your customers are broke but loyal.",
+    "text": "Students: *broke*, loyal"
+   },
+   {
+    "say": "Make a combo at an easy price, like a sandwich and a chai. Keep it simple.",
+    "text": "One easy *combo*"
+   },
+   {
+    "say": "Give points so they feel they earn something on every visit.",
+    "text": "Earn on *every visit*",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "Run a quiet-hour offer during lecture breaks, not when you are full.",
+    "text": "Offer in *quiet* hours"
+   }
+  ],
+  "title": "Cafe near college student offers",
+  "keywords": [
+   "cafe near college",
+   "student discount cafe",
+   "college cafe",
+   "cafe offers",
+   "cafe marketing students"
+  ]
+ },
+ {
+  "id": "y1005",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: cafe *wastage* is normal",
+  "beats": [
+   {
+    "say": "Myth: some wastage is just part of the business.",
+    "text": "Myth: waste is *normal*"
+   },
+   {
+    "say": "Fact: most wastage comes from over ordering, not from guests.",
+    "text": "Mostly *over-ordering*"
+   },
+   {
+    "say": "Track each raw material and set a low-stock alert so you order what you use.",
+    "text": "Track *each ingredient*",
+    "screen": "w21-1"
+   },
+   {
+    "say": "Smaller, smarter orders mean milk and bread do not expire on the shelf.",
+    "text": "Less *expiry*"
+   }
+  ],
+  "title": "Cafe food wastage reduction tips",
+  "keywords": [
+   "cafe wastage",
+   "reduce food waste cafe",
+   "cafe inventory",
+   "stock control cafe",
+   "food cost cafe"
+  ]
+ },
+ {
+  "id": "y1006",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Customers see their *cafe order* live",
+  "beats": [
+   {
+    "say": "Did my coffee start yet? The customer keeps asking the counter.",
+    "text": "The same *question* again"
+   },
+   {
+    "say": "With AviQR, they see Confirmed, Preparing and Ready on their phone.",
+    "text": "Confirmed. Preparing. *Ready*.",
+    "screen": "w07-1"
+   },
+   {
+    "say": "Status also shows in order history, refreshed automatically.",
+    "text": "Also in *history*",
+    "screen": "w25-1"
+   },
+   {
+    "say": "Fewer questions, calmer counter.",
+    "text": "Calmer *counter*"
+   }
+  ],
+  "title": "Live order tracking for cafe customers",
+  "keywords": [
+   "order tracking cafe",
+   "live order status",
+   "cafe pickup code",
+   "qr ordering status",
+   "customer order tracking"
+  ]
+ },
+ {
+  "id": "y1007",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Add a *weekend* menu to your cafe",
+  "beats": [
+   {
+    "say": "Weekend guests stay longer and spend more. Give them a menu that fits.",
+    "text": "Weekends *are different*"
+   },
+   {
+    "say": "Add brunch items and a pitcher or two for groups.",
+    "text": "Brunch and *pitchers*"
+   },
+   {
+    "say": "Set weekend pricing to switch on automatically.",
+    "text": "Auto *weekend* prices",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Remove the quick weekday items that clog the kitchen on Saturday.",
+    "text": "Trim the *rush* items"
+   }
+  ],
+  "title": "Weekend special menu for cafes",
+  "keywords": [
+   "weekend menu cafe",
+   "cafe weekend special",
+   "dynamic pricing weekend",
+   "brunch menu",
+   "cafe pricing"
+  ]
+ },
+ {
+  "id": "y1008",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "The *coffee cost* you never calculated",
+  "beats": [
+   {
+    "say": "Do you know what one cappuccino costs you? Not the beans only, the whole cup.",
+    "text": "Cost of *one* cup?"
+   },
+   {
+    "say": "Beans, milk, sugar, cup, lid, sleeve and a bit of power. It adds up.",
+    "text": "Cup, lid, *milk*"
+   },
+   {
+    "say": "Without a recipe cost you may sell your best seller at a loss.",
+    "text": "Best seller at a *loss*?"
+   },
+   {
+    "say": "AviQR tracks raw materials and gives a real cost per recipe.",
+    "text": "Real *cost* per recipe",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "Cafe recipe costing mistake",
+  "keywords": [
+   "recipe costing cafe",
+   "coffee cost per cup",
+   "cafe food cost",
+   "menu costing",
+   "cafe margins"
+  ]
+ },
+ {
+  "id": "y1009",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Cafe *staff training* in 5 steps",
+  "beats": [
+   {
+    "say": "New hire on Monday? Train in five steps, not on the fly.",
+    "text": "Train in *5 steps*"
+   },
+   {
+    "say": "Menu knowledge, allergens, how to take and punch an order, handling complaints, closing routine.",
+    "text": "Menu. Orders. *Complaints*."
+   },
+   {
+    "say": "Give them their own login with only the screens they need.",
+    "text": "Own *login* only",
+    "screen": "o-staff-2"
+   },
+   {
+    "say": "A waiter sees orders, a cashier bills, a kitchen login sees only the KOT.",
+    "text": "Role-based *logins*",
+    "screen": "w22-1"
+   }
+  ],
+  "title": "Cafe staff training checklist",
+  "keywords": [
+   "cafe staff training",
+   "restaurant staff training",
+   "train new waiters",
+   "staff onboarding cafe",
+   "cafe team"
+  ]
+ },
+ {
+  "id": "y1010",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "A cafe that *fixed* its Saturday chaos",
+  "beats": [
+   {
+    "say": "Imagine a small cafe where Saturday meant shouting, lost slips and angry guests.",
+    "text": "Saturday *chaos*"
+   },
+   {
+    "say": "They moved to table QR ordering and a kitchen display.",
+    "text": "QR + *kitchen screen*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "Tickets no longer got lost, and the kitchen knew what to cook first.",
+    "text": "No lost *slips*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "This is an illustrative story, but the fix is real. Try it free.",
+    "text": "Try it *free*"
+   }
+  ],
+  "title": "Cafe fixes weekend chaos with QR ordering",
+  "keywords": [
+   "cafe weekend chaos",
+   "saturday rush cafe",
+   "cafe operations",
+   "qr ordering cafe",
+   "kitchen display cafe"
+  ]
+ },
+ {
+  "id": "y1011",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Offer *lunch combos* to boost cafe sales",
+  "beats": [
+   {
+    "say": "Mid day is cafe dead time. A good combo can fix it.",
+    "text": "Fix *midday*"
+   },
+   {
+    "say": "Pair a sandwich, a drink and a small dessert at one price.",
+    "text": "Sandwich + drink + *sweet*"
+   },
+   {
+    "say": "Name it clearly and keep it in a separate category on your menu.",
+    "text": "Own *category*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Track combo sales in reports and tweak every month.",
+    "text": "Track *combo* sales",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Lunch combo ideas for cafes",
+  "keywords": [
+   "cafe lunch combo",
+   "combo menu cafe",
+   "increase average bill",
+   "upsell cafe",
+   "cafe sales tips"
+  ]
+ },
+ {
+  "id": "y1012",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Cafe *rent* is not the problem",
+  "beats": [
+   {
+    "say": "Everyone blames rent. But look at it as a share of sales.",
+    "text": "Look at *% of sales*"
+   },
+   {
+    "say": "Say rent is fifty thousand and you sell five lakh. That is ten percent, healthy for many cafes.",
+    "text": "₹50k on ₹5 lakh = *10%*"
+   },
+   {
+    "say": "If sales are one lakh, the same rent is fifty percent and you are in trouble.",
+    "text": "Same rent, *50%*"
+   },
+   {
+    "say": "Grow sales per square foot with faster tables. AviQR helps you track revenue daily.",
+    "text": "Track sales *daily*",
+    "screen": "o-dashboard-1"
+   }
+  ],
+  "title": "Cafe rent to sales ratio explained",
+  "keywords": [
+   "cafe rent",
+   "restaurant rent to sales",
+   "cafe location",
+   "cafe cost structure",
+   "cafe profitability"
+  ]
+ },
+ {
+  "id": "y1013",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "How to sell *cold coffee* in winter",
+  "beats": [
+   {
+    "say": "Winter hits cold coffee sales. Do not just wait for summer.",
+    "text": "Winter *dip*"
+   },
+   {
+    "say": "Push hot chocolate, masala chai and warm desserts at the top of the menu.",
+    "text": "Hot items at the *top*"
+   },
+   {
+    "say": "Switch your featured category the day the weather turns.",
+    "text": "Update the *top* fast",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Your QR menu changes instantly. No reprints.",
+    "text": "No *reprints*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Winter menu ideas for cafes India",
+  "keywords": [
+   "winter cafe menu",
+   "seasonal menu",
+   "cafe winter offers",
+   "hot drinks menu",
+   "festival menu cafe"
+  ]
+ },
+ {
+  "id": "y1014",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "3 mistakes that *sink* a cloud kitchen",
+  "beats": [
+   {
+    "say": "Cloud kitchens look easy. No dining room, low rent. Yet many close in a year.",
+    "text": "Easy? Many *close*"
+   },
+   {
+    "say": "One: too many brands on one small kitchen. Two: heavy dependence on a single delivery app.",
+    "text": "One app = *one risk*"
+   },
+   {
+    "say": "Three: no idea of real food cost per dish after commissions.",
+    "text": "Real *cost* unknown",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Fix these three and you are ahead of most. AviQR tracks recipe costs and orders in one dashboard.",
+    "text": "One *dashboard*",
+    "screen": "o-dashboard-1"
+   }
+  ],
+  "title": "Cloud kitchen mistakes to avoid",
+  "keywords": [
+   "cloud kitchen mistakes",
+   "start cloud kitchen india",
+   "cloud kitchen tips",
+   "delivery kitchen business",
+   "ghost kitchen india"
+  ]
+ },
+ {
+  "id": "y1015",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Cloud kitchens: *own* your customers",
+  "beats": [
+   {
+    "say": "On delivery apps, the customer belongs to the app, not to you.",
+    "text": "They are *not* your customers"
+   },
+   {
+    "say": "Put a QR on every delivery bag that opens your own menu.",
+    "text": "QR on *every bag*"
+   },
+   {
+    "say": "Scan, order, pay, no app to install, no commission to a middleman.",
+    "text": "No app, no *middleman*",
+    "screen": "w01-1"
+   },
+   {
+    "say": "Now you own the phone number and can run loyalty and SMS campaigns.",
+    "text": "Own the *relationship*",
+    "screen": "o-campaigns-1"
+   }
+  ],
+  "title": "How cloud kitchens get direct orders",
+  "keywords": [
+   "cloud kitchen direct orders",
+   "own customer data",
+   "delivery app commission",
+   "cloud kitchen marketing",
+   "direct ordering"
+  ]
+ },
+ {
+  "id": "y1016",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Cloud kitchen *launch* checklist",
+  "beats": [
+   {
+    "say": "Launching a cloud kitchen? Check these before your first order.",
+    "text": "Before *order one*"
+   },
+   {
+    "say": "Licences and FSSAI, kitchen layout, packaging, and a tested delivery partner.",
+    "text": "FSSAI and *packaging*"
+   },
+   {
+    "say": "Menu live on every channel, with GST billing set up.",
+    "text": "Menu + *GST*",
+    "screen": "w08-1"
+   },
+   {
+    "say": "Kitchen display so no ticket gets lost, even on a busy night.",
+    "text": "Kitchen *display*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Do a dry run with ten fake orders. Time each one.",
+    "text": "Run *10 test orders*"
+   }
+  ],
+  "title": "Cloud kitchen launch checklist India",
+  "keywords": [
+   "cloud kitchen checklist",
+   "cloud kitchen setup",
+   "start cloud kitchen",
+   "cloud kitchen licence",
+   "fssai cloud kitchen"
+  ]
+ },
+ {
+  "id": "y1017",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "The *real* margin after delivery commission",
+  "beats": [
+   {
+    "say": "Say a biryani sells for three hundred rupees on a delivery app.",
+    "text": "Say biryani = *₹300*"
+   },
+   {
+    "say": "Say the app takes thirty percent. That is ninety rupees gone.",
+    "text": "Commission: *₹90*"
+   },
+   {
+    "say": "Food cost is maybe one hundred and twenty and packaging thirty. You are left with sixty. Before staff and rent.",
+    "text": "Left with *₹60*"
+   },
+   {
+    "say": "Know your numbers dish by dish. AviQR shows recipe cost.",
+    "text": "Dish by dish *costing*",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "Cloud kitchen margin after commission example",
+  "keywords": [
+   "delivery commission margin",
+   "cloud kitchen profit",
+   "swiggy zomato commission impact",
+   "food cost delivery",
+   "cloud kitchen math"
+  ]
+ },
+ {
+  "id": "y1018",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Sync your menu to *delivery apps*",
+  "beats": [
+   {
+    "say": "Updating three delivery app menus by hand wastes an hour every day.",
+    "text": "Hour wasted *daily*"
+   },
+   {
+    "say": "AviQR syncs your menu to Zomato and Swiggy from one POS.",
+    "text": "One POS, *all* apps",
+    "screen": "w16-1"
+   },
+   {
+    "say": "Out of an ingredient? Flip the item off right from the POS.",
+    "text": "Flip *item off*",
+    "screen": "w16-2"
+   },
+   {
+    "say": "No more cancelled orders for dishes you cannot make.",
+    "text": "No *cancellations*"
+   }
+  ],
+  "title": "Sync menu to Zomato and Swiggy from one POS",
+  "keywords": [
+   "sync menu zomato swiggy",
+   "delivery app menu sync",
+   "cloud kitchen pos",
+   "menu on off delivery apps",
+   "central menu"
+  ]
+ },
+ {
+  "id": "y1019",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: *Friday 9 pm* cloud kitchen",
+  "beats": [
+   {
+    "say": "POV: it is Friday 9 pm. Three tablets are ringing at once.",
+    "text": "Three tablets *ringing*"
+   },
+   {
+    "say": "Orders from different apps, a WhatsApp, a phone call. Someone is copying them onto paper.",
+    "text": "Paper *copies*"
+   },
+   {
+    "say": "Put them in one live list and one kitchen screen.",
+    "text": "One *list*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "The cook sees one queue and one order of cooking.",
+    "text": "One *queue*",
+    "screen": "o-kot-1"
+   }
+  ],
+  "title": "POV cloud kitchen friday night",
+  "keywords": [
+   "cloud kitchen rush",
+   "friday night orders",
+   "delivery rush kitchen",
+   "kot cloud kitchen",
+   "order management"
+  ]
+ },
+ {
+  "id": "y1020",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Start a *second brand* from your kitchen",
+  "beats": [
+   {
+    "say": "You already pay rent and staff. A second brand uses the same kitchen.",
+    "text": "Same kitchen, *new* brand"
+   },
+   {
+    "say": "Pick a menu that shares ingredients with your first one. Biryani and kebabs share a lot.",
+    "text": "Share *ingredients*"
+   },
+   {
+    "say": "Keep the menus separate so customers see a clear identity.",
+    "text": "Clear *identity*",
+    "screen": "o-areas-1"
+   },
+   {
+    "say": "Watch both in one dashboard.",
+    "text": "Both in *one* view",
+    "screen": "w23-1"
+   }
+  ],
+  "title": "Run multiple brands from one cloud kitchen",
+  "keywords": [
+   "virtual brand cloud kitchen",
+   "multi brand kitchen",
+   "second brand",
+   "cloud kitchen expansion",
+   "virtual restaurant"
+  ]
+ },
+ {
+  "id": "y1021",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cloud kitchens: *packaging* is margin",
+  "beats": [
+   {
+    "say": "Packaging is the hidden cost nobody counts.",
+    "text": "The *hidden* cost"
+   },
+   {
+    "say": "A box, a lid, cutlery, a sticker and a bag can cost thirty to fifty rupees an order.",
+    "text": "Box, lid, *bag*"
+   },
+   {
+    "say": "Add it to the recipe cost, otherwise your margin on paper is fake.",
+    "text": "Add it to *costing*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Track packaging as a raw material in AviQR and get stock alerts.",
+    "text": "Track as *raw material*",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "Cloud kitchen packaging cost mistakes",
+  "keywords": [
+   "cloud kitchen packaging",
+   "food packaging cost",
+   "delivery packaging",
+   "reduce packaging cost",
+   "cloud kitchen costing"
+  ]
+ },
+ {
+  "id": "y1022",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "Add a *combo* in under a minute",
+  "beats": [
+   {
+    "say": "Combos raise the average order value, and they are easy to build.",
+    "text": "Combos *raise* the bill"
+   },
+   {
+    "say": "Create the item, then add choices like a main, a side and a drink.",
+    "text": "Main, side, *drink*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Give each choice its own price so the extras add up.",
+    "text": "Each with a *price*",
+    "screen": "w15-1"
+   },
+   {
+    "say": "Save and the combo is live everywhere.",
+    "text": "Live *everywhere*"
+   }
+  ],
+  "title": "How to add a combo to a delivery menu",
+  "keywords": [
+   "add combo menu",
+   "combo meals cloud kitchen",
+   "increase average order",
+   "menu variations add ons",
+   "delivery combo"
+  ]
+ },
+ {
+  "id": "y1023",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Cloud kitchen *peak hours* are tiny",
+  "beats": [
+   {
+    "say": "Most cloud kitchens get the bulk of orders in two short windows.",
+    "text": "Two *windows*"
+   },
+   {
+    "say": "Lunch around one and dinner around nine, in many cases. Check yours.",
+    "text": "Check *yours*"
+   },
+   {
+    "say": "Roster cooks, packers and riders for those windows, not for the whole day.",
+    "text": "Roster for the *peak*"
+   },
+   {
+    "say": "AviQR analytics show peak hours and top items.",
+    "text": "Peak hours",
+    "screen": "w19-1"
+   }
+  ],
+  "title": "Cloud kitchen peak hours and staffing",
+  "keywords": [
+   "cloud kitchen peak hours",
+   "delivery order timing",
+   "kitchen staffing",
+   "lunch dinner delivery",
+   "restaurant analytics"
+  ]
+ },
+ {
+  "id": "y1024",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: cloud kitchens *don't* need a POS",
+  "beats": [
+   {
+    "say": "Myth: no customers inside, so no billing system needed.",
+    "text": "Myth: *no POS* needed"
+   },
+   {
+    "say": "Fact: you still need GST bills, orders from many channels and stock control.",
+    "text": "Still need *GST*"
+   },
+   {
+    "say": "A POS ties them together in one place, with delivery and takeaway orders listed.",
+    "text": "Delivery and *takeaway*",
+    "screen": "o-billing-1"
+   },
+   {
+    "say": "It also gives you real sales data. Start free.",
+    "text": "Real *data*"
+   }
+  ],
+  "title": "Does a cloud kitchen need a POS",
+  "keywords": [
+   "cloud kitchen pos",
+   "pos for delivery kitchen",
+   "billing software cloud kitchen",
+   "order management kitchen",
+   "gst billing"
+  ]
+ },
+ {
+  "id": "y1025",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cloud kitchens *overstaff* the wrong hours",
+  "beats": [
+   {
+    "say": "Labour is your biggest controllable cost, and most owners guess it.",
+    "text": "Labour: *guessing*"
+   },
+   {
+    "say": "Staff stand idle at 4 pm and panic at 9 pm.",
+    "text": "Idle at 4, *panic* at 9"
+   },
+   {
+    "say": "Check hourly orders for a month before you plan shifts.",
+    "text": "Hourly *orders*",
+    "screen": "o-analytics-2"
+   },
+   {
+    "say": "Give each person a role login so cooks only see the kitchen screen.",
+    "text": "Kitchen-only *login*",
+    "screen": "r-kitchen-1"
+   }
+  ],
+  "title": "Cloud kitchen staff cost mistakes",
+  "keywords": [
+   "cloud kitchen staff",
+   "kitchen labour cost",
+   "staff roster delivery",
+   "reduce staff cost",
+   "cloud kitchen operations"
+  ]
+ },
+ {
+  "id": "y1026",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Cut *delivery time* with one kitchen trick",
+  "beats": [
+   {
+    "say": "Late delivery earns bad reviews that hurt for months.",
+    "text": "Late = *bad* review"
+   },
+   {
+    "say": "Prep what you can before the rush: sauces, marinades, cut veg.",
+    "text": "Prep *before* rush"
+   },
+   {
+    "say": "Use a kitchen display showing New, Cooking and Ready so nothing sits too long.",
+    "text": "New. Cooking. *Ready*.",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Accept an order in one tap and start cooking.",
+    "text": "One *tap*",
+    "screen": "o-kot-2"
+   }
+  ],
+  "title": "How to speed up cloud kitchen delivery times",
+  "keywords": [
+   "faster delivery cloud kitchen",
+   "reduce prep time",
+   "kitchen order flow",
+   "delivery time tips",
+   "kot display"
+  ]
+ },
+ {
+  "id": "y1027",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Cloud kitchen: *own* site vs app only",
+  "beats": [
+   {
+    "say": "App only or own ordering? Compare three things.",
+    "text": "App vs *own page*"
+   },
+   {
+    "say": "Reach: apps win. Margin: your own page wins. Customer data: your own page wins again.",
+    "text": "Margin and *data*"
+   },
+   {
+    "say": "Use apps to get discovered, and your own QR to bring them back.",
+    "text": "Discover, then *convert*",
+    "screen": "w03-1"
+   },
+   {
+    "say": "Pay by UPI, card or cash on the same flow.",
+    "text": "UPI, card, cash",
+    "screen": "w12-1"
+   }
+  ],
+  "title": "Own ordering page vs delivery apps for cloud kitchens",
+  "keywords": [
+   "direct ordering vs delivery apps",
+   "own website ordering",
+   "cloud kitchen website",
+   "commission free orders",
+   "qr ordering delivery"
+  ]
+ },
+ {
+  "id": "y1028",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "One *repeat* order saves a commission",
+  "beats": [
+   {
+    "say": "Say a customer orders on an app and you pay ninety rupees commission.",
+    "text": "Say *₹90* commission"
+   },
+   {
+    "say": "If you move that same customer to your own QR for the next order, you keep that ninety.",
+    "text": "Next order: *keep it*"
+   },
+   {
+    "say": "Ten such customers each ordering four times a month is thirty-six hundred rupees saved.",
+    "text": "~₹3,600 a month"
+   },
+   {
+    "say": "Loyalty points in AviQR give them a reason to come direct.",
+    "text": "Reason to *come direct*",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "Direct repeat order saves commission example",
+  "keywords": [
+   "repeat customer cloud kitchen",
+   "reduce commission",
+   "direct order savings",
+   "customer retention",
+   "cloud kitchen loyalty"
+  ]
+ },
+ {
+  "id": "y1029",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Cloud kitchen *daily* routine checklist",
+  "beats": [
+   {
+    "say": "Run the same five checks every morning.",
+    "text": "5 checks, *every day*"
+   },
+   {
+    "say": "Stock level of top items, fridge temperature, and packaging count.",
+    "text": "Stock, fridge, *packaging*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Menu on and off per availability, and test one order.",
+    "text": "Menu *on/off*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Close with cash and UPI matched to reports.",
+    "text": "Match to *reports*",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Cloud kitchen daily opening checklist",
+  "keywords": [
+   "cloud kitchen daily checklist",
+   "kitchen opening routine",
+   "kitchen stock check",
+   "daily kitchen audit",
+   "cloud kitchen management"
+  ]
+ },
+ {
+  "id": "y1030",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Use *ratings* to pick what to cut",
+  "beats": [
+   {
+    "say": "Bad ratings usually come from two or three items, not your whole menu.",
+    "text": "2-3 items *hurt*"
+   },
+   {
+    "say": "Read the complaints and match them with the dishes. Fix or drop them.",
+    "text": "Fix or *drop*"
+   },
+   {
+    "say": "Take the item off in a tap while you improve it.",
+    "text": "Toggle it *off*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Keep your best five visible at the top.",
+    "text": "Best five on *top*"
+   }
+  ],
+  "title": "How to improve delivery ratings",
+  "keywords": [
+   "delivery ratings",
+   "food reviews",
+   "improve restaurant rating",
+   "cloud kitchen reviews",
+   "menu optimisation"
+  ]
+ },
+ {
+  "id": "y1031",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: an item *runs out* mid-service",
+  "beats": [
+   {
+    "say": "POV: you are out of paneer and three orders are already in.",
+    "text": "POV: *out of paneer*"
+   },
+   {
+    "say": "Cancel, apologise, lose the rating.",
+    "text": "Cancel. Apologise. *Lose*."
+   },
+   {
+    "say": "With stock alerts you order before it hits zero.",
+    "text": "Alert *before* zero",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "And you switch the dish off the menu, so nobody can order it.",
+    "text": "Switch it *off*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "POV when an ingredient runs out",
+  "keywords": [
+   "out of stock item",
+   "ingredient runs out",
+   "inventory alert",
+   "stock management restaurant",
+   "menu unavailable"
+  ]
+ },
+ {
+  "id": "y1032",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "Print a *QR* for your delivery bags",
+  "beats": [
+   {
+    "say": "Want customers to reorder directly? Put a QR on every bag.",
+    "text": "QR on *every bag*"
+   },
+   {
+    "say": "Take your menu link and make a printable QR with the free generator. No signup.",
+    "text": "Free, *no signup*",
+    "screen": "w28-1"
+   },
+   {
+    "say": "Print it on a sticker or a flyer. Add a line: scan for your next order.",
+    "text": "Scan for *next order*"
+   },
+   {
+    "say": "The QR never changes, even if your menu does.",
+    "text": "Print *once*",
+    "screen": "w03-2"
+   }
+  ],
+  "title": "How to make a QR code for delivery packaging",
+  "keywords": [
+   "qr code delivery bag",
+   "free qr code generator",
+   "menu qr code",
+   "qr for packaging",
+   "direct order qr"
+  ]
+ },
+ {
+  "id": "y1033",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cloud kitchens: *photo* quality loses orders",
+  "beats": [
+   {
+    "say": "Your customers cannot taste the food. They judge by the photo.",
+    "text": "Photo = *taste*"
+   },
+   {
+    "say": "Dark, blurry or stock pictures lose orders on the same dish.",
+    "text": "Blurry *loses*"
+   },
+   {
+    "say": "Shoot every top item in daylight, same background.",
+    "text": "Daylight, *same angle*"
+   },
+   {
+    "say": "Add a short video or a 3D view to show it off.",
+    "text": "Short *video*",
+    "screen": "w06-1"
+   }
+  ],
+  "title": "Cloud kitchen food photography tips",
+  "keywords": [
+   "cloud kitchen photos",
+   "food photos delivery",
+   "menu image quality",
+   "food photography",
+   "delivery menu"
+  ]
+ },
+ {
+  "id": "y1034",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Cloud kitchens: *price* by delivery area",
+  "beats": [
+   {
+    "say": "Demand changes through the week, so prices need not stay still.",
+    "text": "Prices can *move*"
+   },
+   {
+    "say": "Charge a little more on weekends and festivals when orders surge.",
+    "text": "Weekend and *festival*"
+   },
+   {
+    "say": "Automate it so nobody has to remember.",
+    "text": "Automate it",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Set rules once in AviQR and they run on their own.",
+    "text": "Runs on *autopilot*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Cloud kitchen pricing strategy by area",
+  "keywords": [
+   "cloud kitchen pricing",
+   "delivery pricing",
+   "menu price strategy",
+   "dynamic pricing",
+   "time based prices"
+  ]
+ },
+ {
+  "id": "y1035",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "The ₹100 *you didn't see* in each delivery",
+  "beats": [
+   {
+    "say": "Take one order and list every cost behind it.",
+    "text": "List *every cost*"
+   },
+   {
+    "say": "Ingredients, packaging, commission, discount, staff time, gas, and rider tip.",
+    "text": "Seven *costs*"
+   },
+   {
+    "say": "Say it adds up to two hundred and forty on a three hundred rupee order.",
+    "text": "₹240 on a *₹300* order"
+   },
+   {
+    "say": "Costing each recipe is step one. AviQR gives you the cost.",
+    "text": "Cost it *first*",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "Hidden costs per delivery order",
+  "keywords": [
+   "delivery order cost",
+   "hidden costs delivery",
+   "food delivery margin",
+   "cloud kitchen costing",
+   "per order profit"
+  ]
+ },
+ {
+  "id": "y1036",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Don't *discount* your way to a cloud kitchen",
+  "beats": [
+   {
+    "say": "Heavy discounts bring crowds who only come for the discount.",
+    "text": "Discount *hunters*"
+   },
+   {
+    "say": "When you stop, they leave and your margin was gone anyway.",
+    "text": "Margin gone, *they leave*"
+   },
+   {
+    "say": "Reward loyalty instead. Points go to customers who return.",
+    "text": "Reward the *return*",
+    "screen": "w13-1"
+   },
+   {
+    "say": "It costs less than buying a new customer each time.",
+    "text": "Cheaper than *new*"
+   }
+  ],
+  "title": "Cloud kitchen discount strategy mistakes",
+  "keywords": [
+   "cloud kitchen discounts",
+   "food delivery offers",
+   "discount strategy restaurant",
+   "customer acquisition cost",
+   "delivery promotions"
+  ]
+ },
+ {
+  "id": "y1037",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Order codes for *pickup* orders",
+  "beats": [
+   {
+    "say": "Pickup counters get confusing when twenty orders wait together.",
+    "text": "Twenty bags, *one* shelf"
+   },
+   {
+    "say": "AviQR gives each order a six digit code and QR.",
+    "text": "6-digit *code*",
+    "screen": "w24-1"
+   },
+   {
+    "say": "The customer shows it on their confirmation screen.",
+    "text": "Shown on the *phone*",
+    "screen": "w24-2"
+   },
+   {
+    "say": "Staff match the code, hand over, done.",
+    "text": "Match, hand, *done*"
+   }
+  ],
+  "title": "Pickup order codes for takeaway kitchens",
+  "keywords": [
+   "pickup order code",
+   "takeaway order",
+   "pay at counter code",
+   "contactless pickup",
+   "order code restaurant"
+  ]
+ },
+ {
+  "id": "y1038",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Hire your first *cloud kitchen* cook right",
+  "beats": [
+   {
+    "say": "One cook leaving should not break your kitchen.",
+    "text": "One cook *leaves*"
+   },
+   {
+    "say": "Write standard recipes with exact quantities and portion sizes.",
+    "text": "Standard *recipes*"
+   },
+   {
+    "say": "Save the recipes with costs so you can train and price at the same time.",
+    "text": "Recipe + *cost*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Give the cook a kitchen-only login.",
+    "text": "Kitchen *login*",
+    "screen": "r-kitchen-2"
+   }
+  ],
+  "title": "Hiring a cook for a cloud kitchen",
+  "keywords": [
+   "hire cook cloud kitchen",
+   "kitchen staff hiring",
+   "chef hiring",
+   "train kitchen staff",
+   "standard recipes"
+  ]
+ },
+ {
+  "id": "y1039",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Order *value* matters more than orders",
+  "beats": [
+   {
+    "say": "Say you get one hundred orders a day at two hundred rupees each.",
+    "text": "100 orders × *₹200*"
+   },
+   {
+    "say": "Raise the average to two hundred and thirty with add-ons and combos. That is three thousand more a day.",
+    "text": "₹230 = *+₹3,000* a day"
+   },
+   {
+    "say": "No extra orders, no extra riders.",
+    "text": "Same *orders*"
+   },
+   {
+    "say": "Set add-ons and variants in AviQR with separate prices.",
+    "text": "Add-ons",
+    "screen": "w15-2"
+   }
+  ],
+  "title": "Increase average order value cloud kitchen",
+  "keywords": [
+   "average order value",
+   "upsell restaurant",
+   "add ons menu",
+   "increase bill size",
+   "cloud kitchen revenue"
+  ]
+ },
+ {
+  "id": "y1040",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "A cloud kitchen that *killed* its extra tablet",
+  "beats": [
+   {
+    "say": "Picture a cloud kitchen with four tablets by the door.",
+    "text": "Four *tablets*"
+   },
+   {
+    "say": "Each ring, each order type, each different format.",
+    "text": "All *different*"
+   },
+   {
+    "say": "They moved to one list for dine-in, takeaway and delivery.",
+    "text": "One *list*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "This is an illustration, but you can set it up in AviQR today.",
+    "text": "Set up *today*"
+   }
+  ],
+  "title": "Cloud kitchen order management consolidation",
+  "keywords": [
+   "cloud kitchen order management",
+   "delivery tablets",
+   "single order screen",
+   "kitchen order screen",
+   "cloud kitchen tools"
+  ]
+ },
+ {
+  "id": "y1041",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "5 *packing* checks before the rider leaves",
+  "beats": [
+   {
+    "say": "Wrong or missing items cause most delivery complaints.",
+    "text": "Most complaints = *missing*"
+   },
+   {
+    "say": "Check: items match the bill, sauces, cutlery, seal, and the order number.",
+    "text": "Bill, sauce, *seal*"
+   },
+   {
+    "say": "Paste the printed bill on the bag.",
+    "text": "Bill on the *bag*"
+   },
+   {
+    "say": "Print GST bills with your logo from the same dashboard.",
+    "text": "Branded *bill*",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Two eyes on every order at peak.",
+    "text": "Two eyes at *peak*"
+   }
+  ],
+  "title": "Food delivery packing checklist",
+  "keywords": [
+   "food packing checklist",
+   "delivery packing tips",
+   "reduce wrong orders",
+   "restaurant delivery quality",
+   "order accuracy"
+  ]
+ },
+ {
+  "id": "y1042",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Winter *comfort* menu for cloud kitchens",
+  "beats": [
+   {
+    "say": "Cold weather means soups, khichdi and sweet dishes sell better.",
+    "text": "Cold weather *sells*"
+   },
+   {
+    "say": "Add a limited time category and put it at the top.",
+    "text": "Limited *category*",
+    "screen": "c-categories-2"
+   },
+   {
+    "say": "Take it down when the season ends.",
+    "text": "Remove *later*"
+   },
+   {
+    "say": "Edit it once and every QR updates.",
+    "text": "Edit once",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Cloud kitchen seasonal menu ideas",
+  "keywords": [
+   "seasonal cloud kitchen",
+   "winter delivery menu",
+   "festival menu delivery",
+   "menu update delivery",
+   "cloud kitchen ideas"
+  ]
+ },
+ {
+  "id": "y1043",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: cloud kitchens *never* need a loyalty plan",
+  "beats": [
+   {
+    "say": "Myth: delivery customers have no loyalty anyway.",
+    "text": "Myth: no *loyalty*"
+   },
+   {
+    "say": "Fact: a regular lunch order can come every week if you give a reason.",
+    "text": "A *weekly* habit"
+   },
+   {
+    "say": "Points on every order and tier rewards give that reason.",
+    "text": "Points + *tiers*",
+    "screen": "w13-2"
+   },
+   {
+    "say": "Customers redeem them on the next order, so they stay.",
+    "text": "Redeem on *next* order"
+   }
+  ],
+  "title": "Loyalty program for cloud kitchens",
+  "keywords": [
+   "loyalty program cloud kitchen",
+   "delivery loyalty",
+   "repeat orders",
+   "customer retention delivery",
+   "points rewards"
+  ]
+ },
+ {
+  "id": "y1044",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cloud kitchens: *skipping* inventory counts",
+  "beats": [
+   {
+    "say": "Many cloud kitchens guess their stock until the fridge is empty.",
+    "text": "Guessing *stock*"
+   },
+   {
+    "say": "That means emergency market runs at higher prices.",
+    "text": "Panic *buying*"
+   },
+   {
+    "say": "Track raw materials and set a minimum level for each.",
+    "text": "Set a *minimum*",
+    "screen": "w21-1"
+   },
+   {
+    "say": "Get alerts before you run out.",
+    "text": "Alerts",
+    "screen": "o-inventory-1"
+   }
+  ],
+  "title": "Inventory management for cloud kitchen",
+  "keywords": [
+   "cloud kitchen inventory",
+   "stock count",
+   "raw material tracking",
+   "food cost control",
+   "stock management"
+  ]
+ },
+ {
+  "id": "y1045",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "Food court vendors: *one QR* for every stall",
+  "beats": [
+   {
+    "say": "In a food court, customers walk from stall to stall just to compare menus.",
+    "text": "Walking stall to stall"
+   },
+   {
+    "say": "One QR at the table lets them browse every vendor from a single scan.",
+    "text": "One scan, *every stall*",
+    "screen": "m-5-1"
+   },
+   {
+    "say": "They order from different counters in one go.",
+    "text": "Many stalls, *one* cart",
+    "screen": "w11-1"
+   },
+   {
+    "say": "That is a food court run on AviQR.",
+    "text": "One *QR*",
+    "screen": "m-5-2"
+   }
+  ],
+  "title": "One QR code for a food court",
+  "keywords": [
+   "food court qr code",
+   "mall food court ordering",
+   "food court digital menu",
+   "food court technology",
+   "single qr food court"
+  ]
+ },
+ {
+  "id": "y1046",
+  "fmt": "mistake",
+  "topic": "foodcourt",
+  "hook": "3 mistakes *food court* operators make",
+  "beats": [
+   {
+    "say": "Running a food court is harder than running one restaurant. Here are three mistakes.",
+    "text": "3 *mistakes*"
+   },
+   {
+    "say": "One: tracking vendor sales on paper. Disputes follow every month end.",
+    "text": "Paper *disputes*"
+   },
+   {
+    "say": "Two: no clear commission rule. Three: no live view of how each stall performs.",
+    "text": "No *live view*",
+    "screen": "m-1-1"
+   },
+   {
+    "say": "AviQR gives one dashboard for every vendor and every order.",
+    "text": "Every *vendor*",
+    "screen": "m-2-1"
+   }
+  ],
+  "title": "Food court management mistakes",
+  "keywords": [
+   "food court management",
+   "mall food court operator",
+   "food court business",
+   "vendor management",
+   "food court mistakes"
+  ]
+ },
+ {
+  "id": "y1047",
+  "fmt": "math",
+  "topic": "foodcourt",
+  "hook": "Food court *revenue share* in 30 seconds",
+  "beats": [
+   {
+    "say": "Say a stall sells one lakh rupees in a month and the court takes fifteen percent.",
+    "text": "Say *₹1 lakh*, 15%"
+   },
+   {
+    "say": "That is fifteen thousand for the operator and eighty-five thousand for the vendor.",
+    "text": "₹15k and *₹85k*"
+   },
+   {
+    "say": "Now repeat that for twenty stalls by hand. Mistakes are certain.",
+    "text": "20 stalls by *hand*"
+   },
+   {
+    "say": "AviQR calculates revenue share per vendor automatically.",
+    "text": "Per vendor, *automatic*",
+    "screen": "m-4-1"
+   }
+  ],
+  "title": "Food court revenue share calculation example",
+  "keywords": [
+   "food court revenue share",
+   "mall commission vendors",
+   "food court commission",
+   "revenue sharing model",
+   "vendor settlement"
+  ]
+ },
+ {
+  "id": "y1048",
+  "fmt": "howto",
+  "topic": "foodcourt",
+  "hook": "Onboard a *new vendor* in minutes",
+  "beats": [
+   {
+    "say": "New stall opening next week? Onboard them without paperwork chaos.",
+    "text": "New stall, *no chaos*"
+   },
+   {
+    "say": "Add the vendor, set their commission and hours in one place.",
+    "text": "Vendor + *commission*",
+    "screen": "m-7-1"
+   },
+   {
+    "say": "Their menu is built by photo or typed in, then it goes live on the shared QR.",
+    "text": "Menu goes *live*",
+    "screen": "w04-1"
+   },
+   {
+    "say": "Track their revenue share from day one.",
+    "text": "Share from *day one*",
+    "screen": "m-4-2"
+   }
+  ],
+  "title": "How to onboard a food court vendor",
+  "keywords": [
+   "onboard vendor food court",
+   "add food court vendor",
+   "vendor setup",
+   "food court software",
+   "food court launch"
+  ]
+ },
+ {
+  "id": "y1049",
+  "fmt": "checklist",
+  "topic": "foodcourt",
+  "hook": "Food court *opening* checklist",
+  "beats": [
+   {
+    "say": "Opening a food court? Do these five things first.",
+    "text": "5 things *first*"
+   },
+   {
+    "say": "Vendors onboarded and menus live. Shared QR codes at every table.",
+    "text": "Menus and *QR*",
+    "screen": "m-5-2"
+   },
+   {
+    "say": "Commission rules set. A test order from each stall.",
+    "text": "Test *each stall*"
+   },
+   {
+    "say": "Reports ready, so owners can see sales by vendor and day.",
+    "text": "Sales by *vendor*",
+    "screen": "m-6-1"
+   },
+   {
+    "say": "Brief the vendors on how orders reach them.",
+    "text": "Brief the *vendors*"
+   }
+  ],
+  "title": "Food court opening checklist",
+  "keywords": [
+   "food court opening",
+   "food court launch checklist",
+   "mall food court setup",
+   "vendor onboarding checklist",
+   "food court operations"
+  ]
+ },
+ {
+  "id": "y1050",
+  "fmt": "pov",
+  "topic": "foodcourt",
+  "hook": "POV: *Saturday lunch* at the mall food court",
+  "beats": [
+   {
+    "say": "POV: Saturday lunch. Six queues, all long, all different.",
+    "text": "Six *queues*"
+   },
+   {
+    "say": "A family of four cannot all stand in line and also hold a table.",
+    "text": "Someone holds the *table*"
+   },
+   {
+    "say": "Scan one QR, order from three stalls, pay once.",
+    "text": "Three stalls, *one* pay",
+    "screen": "w11-1"
+   },
+   {
+    "say": "Pick up when the tickets are ready.",
+    "text": "Pickup *when ready*"
+   }
+  ],
+  "title": "POV mall food court lunch rush",
+  "keywords": [
+   "mall food court rush",
+   "food court weekend crowd",
+   "food court queues",
+   "food court ordering",
+   "mall food court tips"
+  ]
+ },
+ {
+  "id": "y1051",
+  "fmt": "feature",
+  "topic": "foodcourt",
+  "hook": "One dashboard for *every vendor*",
+  "beats": [
+   {
+    "say": "Operators, you do not need twenty logins to check twenty stalls.",
+    "text": "Twenty stalls, *one* login"
+   },
+   {
+    "say": "The food court dashboard shows every vendor and every order.",
+    "text": "Every *vendor*",
+    "screen": "m-1-1"
+   },
+   {
+    "say": "See which stalls lead and which lag.",
+    "text": "Leaders and *laggards*",
+    "screen": "m-1-2"
+   },
+   {
+    "say": "Decisions on data, not hunches.",
+    "text": "Data over *hunch*"
+   }
+  ],
+  "title": "Food court dashboard for operators",
+  "keywords": [
+   "food court dashboard",
+   "food court operator software",
+   "vendor sales overview",
+   "multi vendor orders",
+   "food court analytics"
+  ]
+ },
+ {
+  "id": "y1052",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "Vendors: stop *losing orders* in the mall rush",
+  "beats": [
+   {
+    "say": "As a food court vendor you fight for attention in a noisy crowd.",
+    "text": "Noisy *crowd*"
+   },
+   {
+    "say": "Make your menu short and your top items obvious.",
+    "text": "Short *menu*"
+   },
+   {
+    "say": "Let orders arrive on a kitchen screen so nothing gets shouted over the noise.",
+    "text": "Orders on *screen*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Fewer mistakes, faster pickup.",
+    "text": "Fewer *mistakes*"
+   }
+  ],
+  "title": "Tips for food court vendors during rush",
+  "keywords": [
+   "food court vendor tips",
+   "stall owner tips",
+   "mall stall rush",
+   "order management stall",
+   "fast service stall"
+  ]
+ },
+ {
+  "id": "y1053",
+  "fmt": "mistake",
+  "topic": "foodcourt",
+  "hook": "Food court *commission* arguments end here",
+  "beats": [
+   {
+    "say": "Commission disputes hurt trust between operator and vendor.",
+    "text": "Trust *breaks*"
+   },
+   {
+    "say": "The cause is usually unclear numbers, not bad people.",
+    "text": "Unclear *numbers*"
+   },
+   {
+    "say": "When every order is logged and the share is calculated automatically, there is one truth.",
+    "text": "One *truth*",
+    "screen": "m-4-1"
+   },
+   {
+    "say": "Reports by vendor and by day settle it in minutes.",
+    "text": "By vendor, *by day*",
+    "screen": "m-6-2"
+   }
+  ],
+  "title": "Food court commission disputes solved",
+  "keywords": [
+   "food court commission",
+   "vendor commission dispute",
+   "mall vendor settlement",
+   "food court billing",
+   "revenue share report"
+  ]
+ },
+ {
+  "id": "y1054",
+  "fmt": "stat",
+  "topic": "foodcourt",
+  "hook": "The vendor *report* every operator needs",
+  "beats": [
+   {
+    "say": "Say you run fifteen stalls. Which three bring you the most revenue?",
+    "text": "Which *three*?"
+   },
+   {
+    "say": "Most operators do not know, because data lives in fifteen notebooks.",
+    "text": "Fifteen *notebooks*"
+   },
+   {
+    "say": "A report by vendor and day shows the winners and the weak stalls.",
+    "text": "Winners and *weak*",
+    "screen": "m-6-1"
+   },
+   {
+    "say": "Share it with the vendor and agree on the next steps.",
+    "text": "Share and *agree*",
+    "screen": "m-6-2"
+   }
+  ],
+  "title": "Food court sales reports by vendor",
+  "keywords": [
+   "food court reports",
+   "vendor sales report",
+   "daily sales by vendor",
+   "food court analytics",
+   "food court revenue"
+  ]
+ },
+ {
+  "id": "y1055",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "Mall vendors: *own* your *regulars*",
+  "beats": [
+   {
+    "say": "Mall stalls depend on footfall they do not control.",
+    "text": "Footfall isn't *yours*"
+   },
+   {
+    "say": "Capture an order with a phone number and reward the repeat visit.",
+    "text": "Reward *repeat*"
+   },
+   {
+    "say": "Points on every order, in tiers, move customers to come back to your stall.",
+    "text": "Points and *tiers*",
+    "screen": "w13-1"
+   },
+   {
+    "say": "Send a message when you launch a new item.",
+    "text": "Launch *SMS*",
+    "screen": "o-campaigns-1"
+   }
+  ],
+  "title": "How mall stalls build repeat customers",
+  "keywords": [
+   "mall vendor loyalty",
+   "stall repeat customers",
+   "food court loyalty",
+   "customer retention stall",
+   "food stall marketing"
+  ]
+ },
+ {
+  "id": "y1056",
+  "fmt": "math",
+  "topic": "foodcourt",
+  "hook": "A food court *table* is worth how much?",
+  "beats": [
+   {
+    "say": "Say a table gets six turns a day at three hundred rupees a visit.",
+    "text": "Say *6 turns*, ₹300"
+   },
+   {
+    "say": "That is eighteen hundred rupees a day from one table, fifty thousand a month.",
+    "text": "~₹54,000 a month"
+   },
+   {
+    "say": "Speed up each turn by five minutes and you may add a seventh turn.",
+    "text": "Add *a turn*"
+   },
+   {
+    "say": "Faster ordering by QR helps.",
+    "text": "Order by *QR*",
+    "screen": "m-5-1"
+   }
+  ],
+  "title": "Food court seat turnover math example",
+  "keywords": [
+   "food court seat turnover",
+   "table turnover",
+   "food court revenue per seat",
+   "mall food court profit",
+   "food court layout"
+  ]
+ },
+ {
+  "id": "y1057",
+  "fmt": "mistake",
+  "topic": "foodcourt",
+  "hook": "Food courts: *shared menus* done wrong",
+  "beats": [
+   {
+    "say": "A shared QR that shows a messy mix of items confuses customers.",
+    "text": "Messy *mix*"
+   },
+   {
+    "say": "Group by stall, so customers can see who sells what.",
+    "text": "Group by *stall*",
+    "screen": "m-5-1"
+   },
+   {
+    "say": "Allow a veg filter, since many families need it.",
+    "text": "Veg *filter*",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "Customers can pick language too, from nine Indian languages.",
+    "text": "*9* languages",
+    "screen": "c-language-1"
+   }
+  ],
+  "title": "Food court shared menu mistakes",
+  "keywords": [
+   "food court menu",
+   "shared menu mall",
+   "food court qr menu",
+   "multi vendor menu",
+   "food court design"
+  ]
+ },
+ {
+  "id": "y1058",
+  "fmt": "howto",
+  "topic": "foodcourt",
+  "hook": "Pause a *stall* in one tap",
+  "beats": [
+   {
+    "say": "A stall closes early, or a vendor is on leave. You must stop orders to it.",
+    "text": "Stall *closed*"
+   },
+   {
+    "say": "Open the vendor list and switch the vendor off.",
+    "text": "Switch the *vendor off*",
+    "screen": "m-2-1"
+   },
+   {
+    "say": "Customers will not see their menu on the shared QR.",
+    "text": "Hidden on *QR*"
+   },
+   {
+    "say": "Turn it back on tomorrow.",
+    "text": "Back on *tomorrow*",
+    "screen": "m-2-2"
+   }
+  ],
+  "title": "How to pause a food court vendor",
+  "keywords": [
+   "pause vendor food court",
+   "vendor management",
+   "food court settings",
+   "disable stall",
+   "food court operations"
+  ]
+ },
+ {
+  "id": "y1059",
+  "fmt": "pov",
+  "topic": "foodcourt",
+  "hook": "POV: a *vendor* asks 'how much did I sell?'",
+  "beats": [
+   {
+    "say": "POV: a vendor storms into your office and says your numbers are wrong.",
+    "text": "Numbers *disputed*"
+   },
+   {
+    "say": "Open the report by vendor and day. Every order is there.",
+    "text": "Open the *report*",
+    "screen": "m-6-1"
+   },
+   {
+    "say": "Show the revenue share per order. Argument over.",
+    "text": "Argument *over*",
+    "screen": "m-4-2"
+   },
+   {
+    "say": "Transparency builds long contracts.",
+    "text": "Builds *trust*"
+   }
+  ],
+  "title": "POV food court vendor asks for sales",
+  "keywords": [
+   "vendor sales report",
+   "food court transparency",
+   "vendor sales",
+   "mall vendor reports",
+   "food court operator"
+  ]
+ },
+ {
+  "id": "y1060",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "Plan a *food court* with the right mix",
+  "beats": [
+   {
+    "say": "A food court of eight pizza stalls will starve seven of them.",
+    "text": "8 pizza stalls?"
+   },
+   {
+    "say": "Mix cuisines: North Indian, South Indian, Chinese, snacks, desserts and drinks.",
+    "text": "Mix the *cuisines*"
+   },
+   {
+    "say": "Add one or two healthy options and a coffee counter.",
+    "text": "One *healthy* stall"
+   },
+   {
+    "say": "Check category sales in analytics to adjust the mix.",
+    "text": "Adjust with *data*",
+    "screen": "m-6-1"
+   }
+  ],
+  "title": "Food court vendor mix planning",
+  "keywords": [
+   "food court vendor mix",
+   "plan food court",
+   "mall food court tenant mix",
+   "food court variety",
+   "food court concept"
+  ]
+ },
+ {
+  "id": "y1061",
+  "fmt": "checklist",
+  "topic": "foodcourt",
+  "hook": "Mall vendor *month-end* checklist",
+  "beats": [
+   {
+    "say": "Month end for a food court is chaotic. Use this checklist.",
+    "text": "Month end *calm*"
+   },
+   {
+    "say": "Pull sales by vendor and match against orders.",
+    "text": "Sales by *vendor*",
+    "screen": "m-6-1"
+   },
+   {
+    "say": "Check the revenue share for each stall.",
+    "text": "Revenue share",
+    "screen": "m-4-1"
+   },
+   {
+    "say": "Share the report with each vendor before payment.",
+    "text": "Share *first*"
+   },
+   {
+    "say": "Keep a copy for your accountant.",
+    "text": "Keep a *copy*"
+   }
+  ],
+  "title": "Food court vendor month end checklist",
+  "keywords": [
+   "food court month end",
+   "vendor settlement",
+   "mall vendor accounting",
+   "food court reports",
+   "revenue share statement"
+  ]
+ },
+ {
+  "id": "y1062",
+  "fmt": "myth",
+  "topic": "foodcourt",
+  "hook": "Myth: a food court *can't* go digital",
+  "beats": [
+   {
+    "say": "Myth: food courts are too messy for QR ordering.",
+    "text": "Myth: *too messy*"
+   },
+   {
+    "say": "Fact: a single QR can cover all vendors at one table.",
+    "text": "One QR, *all vendors*",
+    "screen": "w11-1"
+   },
+   {
+    "say": "No app, no login, just the phone camera.",
+    "text": "No *app*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "Vendors still receive their own orders.",
+    "text": "Own *orders*",
+    "screen": "m-3-1"
+   }
+  ],
+  "title": "Can a food court use QR ordering",
+  "keywords": [
+   "food court digital ordering",
+   "food court qr",
+   "go digital food court",
+   "food court tech",
+   "qr ordering mall"
+  ]
+ },
+ {
+  "id": "y1063",
+  "fmt": "vs",
+  "topic": "foodcourt",
+  "hook": "Counter queue *vs* QR order at a food court",
+  "beats": [
+   {
+    "say": "Counter queue or QR order? Compare it.",
+    "text": "Queue vs *QR*"
+   },
+   {
+    "say": "Queue: customers wait, vendors serve one at a time. QR: orders arrive while people sit.",
+    "text": "Wait vs *sit*"
+   },
+   {
+    "say": "Vendors see all orders in one list and can prepare ahead.",
+    "text": "One *list*",
+    "screen": "m-3-2"
+   },
+   {
+    "say": "Keep the counter for walk-ups and QR for tables.",
+    "text": "Both *work*"
+   }
+  ],
+  "title": "Counter ordering vs QR ordering food court",
+  "keywords": [
+   "food court counter queue",
+   "qr ordering vs counter",
+   "food court speed",
+   "mall food court experience",
+   "faster food court"
+  ]
+ },
+ {
+  "id": "y1064",
+  "fmt": "feature",
+  "topic": "foodcourt",
+  "hook": "All food court *orders* in one list",
+  "beats": [
+   {
+    "say": "Operators want to see the whole food court breathe in real time.",
+    "text": "Live *pulse*"
+   },
+   {
+    "say": "Every order from every stall in one live list.",
+    "text": "One *live list*",
+    "screen": "m-3-1"
+   },
+   {
+    "say": "Filter by vendor to find the busiest counters.",
+    "text": "Filter by *vendor*",
+    "screen": "m-3-2"
+   },
+   {
+    "say": "Spot a slow vendor before customers complain.",
+    "text": "Spot *slow* ones"
+   }
+  ],
+  "title": "Food court live orders",
+  "keywords": [
+   "food court orders",
+   "live orders food court",
+   "multi vendor orders",
+   "food court order management",
+   "mall orders"
+  ]
+ },
+ {
+  "id": "y1065",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "A *festival* day plan for the food court",
+  "beats": [
+   {
+    "say": "Festival weekends can double footfall. Plan for it.",
+    "text": "Footfall *doubles*"
+   },
+   {
+    "say": "Add special items, extend hours and brief vendors a week before.",
+    "text": "Hours + *specials*"
+   },
+   {
+    "say": "Set festival pricing to switch on at the right time.",
+    "text": "Festival *prices*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Review the sales report afterwards for next year.",
+    "text": "Review for *next year*",
+    "screen": "m-6-1"
+   }
+  ],
+  "title": "Food court festival and holiday planning",
+  "keywords": [
+   "food court festival",
+   "mall festival rush",
+   "diwali food court",
+   "holiday food court",
+   "festival menu"
+  ]
+ },
+ {
+  "id": "y1066",
+  "fmt": "mistake",
+  "topic": "foodcourt",
+  "hook": "Vendors, *don't* mix up the pickup tickets",
+  "beats": [
+   {
+    "say": "Wrong order to the wrong table is the most common food court complaint.",
+    "text": "Wrong *table*"
+   },
+   {
+    "say": "Paper tokens get lost and numbers repeat.",
+    "text": "Tokens *repeat*"
+   },
+   {
+    "say": "With a six digit pickup code, there is only one match.",
+    "text": "Six-digit *code*",
+    "screen": "w24-1"
+   },
+   {
+    "say": "Customers can also track their order status.",
+    "text": "Track *status*",
+    "screen": "w07-1"
+   }
+  ],
+  "title": "Food court order pickup mistakes",
+  "keywords": [
+   "order pickup mistakes",
+   "food court tickets",
+   "order collection food court",
+   "wrong order food court",
+   "pickup code"
+  ]
+ },
+ {
+  "id": "y1067",
+  "fmt": "howto",
+  "topic": "foodcourt",
+  "hook": "Set *food court hours* in one place",
+  "beats": [
+   {
+    "say": "Settings for a food court need one clean place.",
+    "text": "One clean *place*"
+   },
+   {
+    "say": "Open food court settings and set commission and hours.",
+    "text": "Commission + *hours*",
+    "screen": "m-7-1"
+   },
+   {
+    "say": "Update it whenever the mall changes timings.",
+    "text": "Update *anytime*",
+    "screen": "m-7-2"
+   },
+   {
+    "say": "All vendors follow the same rules.",
+    "text": "Same *rules*"
+   }
+  ],
+  "title": "How to set food court hours and commission",
+  "keywords": [
+   "food court settings",
+   "food court hours",
+   "set commission",
+   "food court setup",
+   "vendor settings"
+  ]
+ },
+ {
+  "id": "y1068",
+  "fmt": "story",
+  "topic": "foodcourt",
+  "hook": "The *food court* that fixed its monthly settlement",
+  "beats": [
+   {
+    "say": "Imagine a small food court that took three days to settle every month.",
+    "text": "3 days to *settle*"
+   },
+   {
+    "say": "They had eleven vendors and eleven different notebooks.",
+    "text": "Eleven *notebooks*"
+   },
+   {
+    "say": "With per-vendor revenue share in one place, settlement took an hour.",
+    "text": "Settle in an *hour*",
+    "screen": "m-4-1"
+   },
+   {
+    "say": "It is a made-up story, but the problem is real.",
+    "text": "Real *problem*"
+   }
+  ],
+  "title": "Food court settlement made simple",
+  "keywords": [
+   "food court settlement",
+   "monthly settlement",
+   "vendor payments",
+   "food court revenue",
+   "mall food court accounting"
+  ]
+ },
+ {
+  "id": "y1069",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "Food court *signage* that gets scanned",
+  "beats": [
+   {
+    "say": "A QR that nobody notices is a wasted print.",
+    "text": "Unseen QR = *waste*"
+   },
+   {
+    "say": "Put it on every table, big, with a short line: scan to order from every stall.",
+    "text": "Big and *clear*"
+   },
+   {
+    "say": "Add one at the entrance and near queues too.",
+    "text": "Entrance too"
+   },
+   {
+    "say": "Print once and keep it forever, since the QR does not change.",
+    "text": "Print *once*",
+    "screen": "w03-1"
+   }
+  ],
+  "title": "QR code placement tips food court",
+  "keywords": [
+   "qr placement",
+   "food court qr",
+   "table qr code",
+   "qr signage",
+   "food court table tent"
+  ]
+ },
+ {
+  "id": "y1070",
+  "fmt": "math",
+  "topic": "foodcourt",
+  "hook": "How *₹30* more per head adds up",
+  "beats": [
+   {
+    "say": "Say five hundred people visit your food court every day.",
+    "text": "500 visitors a *day*"
+   },
+   {
+    "say": "If each adds a thirty rupee drink or dessert, that is fifteen thousand a day.",
+    "text": "₹30 × 500 = *₹15,000*"
+   },
+   {
+    "say": "Cross-vendor browsing makes this easy, since customers see every stall at once.",
+    "text": "See *every stall*",
+    "screen": "m-5-1"
+   },
+   {
+    "say": "One cart, many stalls.",
+    "text": "One *cart*"
+   }
+  ],
+  "title": "Increase food court spend per customer",
+  "keywords": [
+   "food court average spend",
+   "upsell food court",
+   "add ons food court",
+   "combo food court",
+   "increase bill"
+  ]
+ },
+ {
+  "id": "y1071",
+  "fmt": "pov",
+  "topic": "foodcourt",
+  "hook": "POV: a *new vendor* joins mid-month",
+  "beats": [
+   {
+    "say": "POV: a new vendor joins on the 15th and wants to start tomorrow.",
+    "text": "Starts *tomorrow*"
+   },
+   {
+    "say": "Add them, build the menu by photo, and set commission.",
+    "text": "Add. Build. *Commission*.",
+    "screen": "m-2-2"
+   },
+   {
+    "say": "They show up on the shared QR immediately.",
+    "text": "Live on *shared QR*",
+    "screen": "m-5-2"
+   },
+   {
+    "say": "Their numbers start from the first order.",
+    "text": "Counted *from order one*"
+   }
+  ],
+  "title": "POV adding a vendor mid month food court",
+  "keywords": [
+   "add vendor mid month",
+   "food court new vendor",
+   "vendor management",
+   "food court software",
+   "vendor go live"
+  ]
+ },
+ {
+  "id": "y1072",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "Mall operators: *vendor* scorecards",
+  "beats": [
+   {
+    "say": "Review vendors with numbers, not feelings.",
+    "text": "Numbers, *not feelings*"
+   },
+   {
+    "say": "Compare revenue, orders and growth across stalls.",
+    "text": "Revenue and *orders*",
+    "screen": "m-6-1"
+   },
+   {
+    "say": "Share the data in a monthly meeting and agree on actions.",
+    "text": "Monthly *meeting*"
+   },
+   {
+    "say": "Reward good vendors and coach the weak ones.",
+    "text": "Coach *weak* stalls"
+   }
+  ],
+  "title": "Food court vendor performance review",
+  "keywords": [
+   "vendor scorecard",
+   "food court performance",
+   "vendor review",
+   "food court kpi",
+   "mall tenant review"
+  ]
+ },
+ {
+  "id": "y1073",
+  "fmt": "checklist",
+  "topic": "foodcourt",
+  "hook": "Food court *vendor* daily checklist",
+  "beats": [
+   {
+    "say": "Stall owners, five checks before you open.",
+    "text": "5 checks *before* open"
+   },
+   {
+    "say": "Menu on, prices right, stock counted.",
+    "text": "Menu, prices, *stock*"
+   },
+   {
+    "say": "Test the order screen with one order.",
+    "text": "Test *one* order",
+    "screen": "m-3-1"
+   },
+   {
+    "say": "At close, match the day's sales against cash and UPI.",
+    "text": "Match *sales*"
+   },
+   {
+    "say": "Note what ran out for tomorrow.",
+    "text": "Note *shortages*"
+   }
+  ],
+  "title": "Food court stall daily checklist",
+  "keywords": [
+   "stall daily checklist",
+   "food court daily routine",
+   "vendor opening",
+   "stall closing",
+   "food stall checklist"
+  ]
+ },
+ {
+  "id": "y1074",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "3 mistakes when *opening outlet two*",
+  "beats": [
+   {
+    "say": "Outlet one works, so outlet two should too. Not always.",
+    "text": "Outlet two *is different*"
+   },
+   {
+    "say": "One: you leave outlet one without a strong manager. Two: you copy the menu without checking local demand.",
+    "text": "Same menu, *new* area"
+   },
+   {
+    "say": "Three: you track both on separate sheets and lose sight of the numbers.",
+    "text": "Two *sheets*"
+   },
+   {
+    "say": "Put both on one brand dashboard.",
+    "text": "One *dashboard*",
+    "screen": "s-1-1"
+   }
+  ],
+  "title": "Mistakes when opening a second restaurant outlet",
+  "keywords": [
+   "open second outlet",
+   "restaurant expansion mistakes",
+   "second restaurant branch",
+   "multi outlet restaurant",
+   "scale restaurant"
+  ]
+ },
+ {
+  "id": "y1075",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Change a *price* in 12 outlets at once",
+  "beats": [
+   {
+    "say": "Ingredient costs went up and you need to raise the price of one dish.",
+    "text": "One *price change*"
+   },
+   {
+    "say": "Editing twelve outlets by hand takes an afternoon and someone always forgets.",
+    "text": "Someone *forgets*"
+   },
+   {
+    "say": "Change it once and sync across every outlet.",
+    "text": "Change *once*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Everywhere shows the same menu in minutes.",
+    "text": "Synced *everywhere*",
+    "screen": "s-3-2"
+   }
+  ],
+  "title": "Change menu price across all outlets",
+  "keywords": [
+   "sync menu across outlets",
+   "multi outlet menu",
+   "chain menu management",
+   "change price all outlets",
+   "franchise menu"
+  ]
+ },
+ {
+  "id": "y1076",
+  "fmt": "checklist",
+  "topic": "chain",
+  "hook": "Multi-outlet *monthly* review checklist",
+  "beats": [
+   {
+    "say": "Owning many outlets means one monthly review. Do these five.",
+    "text": "5 *checks*"
+   },
+   {
+    "say": "Compare sales by outlet side by side.",
+    "text": "Outlet *vs* outlet",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "Check top and bottom dishes per outlet, then food cost and wastage.",
+    "text": "Top and *bottom*"
+   },
+   {
+    "say": "Look at staff roles and logins. Remove old ones.",
+    "text": "Remove *old* logins",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Pick one action per weak outlet.",
+    "text": "One action each"
+   }
+  ],
+  "title": "Multi outlet restaurant monthly review",
+  "keywords": [
+   "multi outlet review",
+   "restaurant chain kpis",
+   "outlet performance",
+   "chain management",
+   "restaurant chain monthly review"
+  ]
+ },
+ {
+  "id": "y1077",
+  "fmt": "feature",
+  "topic": "chain",
+  "hook": "See *all outlets* in one live list",
+  "beats": [
+   {
+    "say": "Which outlet is busy right now? Calling managers is slow.",
+    "text": "Calling is *slow*"
+   },
+   {
+    "say": "AviQR shows orders from all outlets in one live list.",
+    "text": "One *live list*",
+    "screen": "s-4-1"
+   },
+   {
+    "say": "Brand-level view for the whole chain.",
+    "text": "For the *brand*",
+    "screen": "s-4-2"
+   },
+   {
+    "say": "Spot a stuck outlet instantly.",
+    "text": "Spot *stuck* ones"
+   }
+  ],
+  "title": "All outlet orders in one view",
+  "keywords": [
+   "all outlet orders",
+   "multi outlet orders",
+   "chain order management",
+   "live orders brand",
+   "restaurant chain dashboard"
+  ]
+ },
+ {
+  "id": "y1078",
+  "fmt": "math",
+  "topic": "chain",
+  "hook": "A *₹5* difference across 10 outlets",
+  "beats": [
+   {
+    "say": "Say outlet A makes a dish for sixty rupees and outlet B makes it for sixty-five.",
+    "text": "₹60 vs *₹65*"
+   },
+   {
+    "say": "Sell fifty a day at each of ten outlets. Five rupees extra is two and a half thousand a day.",
+    "text": "~₹2,500 *a day*"
+   },
+   {
+    "say": "That is over seventy thousand a month, from portion size alone.",
+    "text": "~₹75,000 a *month*"
+   },
+   {
+    "say": "Standard recipes with cost per recipe fix this.",
+    "text": "Recipe *costing*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Multi outlet food cost variance example",
+  "keywords": [
+   "food cost variance",
+   "multi outlet food cost",
+   "outlet comparison",
+   "standard recipes chain",
+   "restaurant chain costing"
+  ]
+ },
+ {
+  "id": "y1079",
+  "fmt": "howto",
+  "topic": "chain",
+  "hook": "Pause an *outlet* in one tap",
+  "beats": [
+   {
+    "say": "An outlet is under repair or closed for a holiday. You must stop its orders.",
+    "text": "Outlet *closed*"
+   },
+   {
+    "say": "Open outlet management and switch it off.",
+    "text": "Switch *off*",
+    "screen": "s-2-1"
+   },
+   {
+    "say": "Switch it back on when it is ready.",
+    "text": "Back on",
+    "screen": "s-2-2"
+   },
+   {
+    "say": "No calls, no confusion.",
+    "text": "No *calls*"
+   }
+  ],
+  "title": "How to pause a restaurant outlet",
+  "keywords": [
+   "pause outlet",
+   "activate deactivate outlet",
+   "multi outlet control",
+   "outlet management",
+   "restaurant chain control"
+  ]
+ },
+ {
+  "id": "y1080",
+  "fmt": "pov",
+  "topic": "chain",
+  "hook": "POV: you own *8 outlets* and one phone",
+  "beats": [
+   {
+    "say": "POV: you own eight outlets and it is Saturday night.",
+    "text": "Eight *outlets*"
+   },
+   {
+    "say": "You call managers one by one and nobody answers.",
+    "text": "Nobody *answers*"
+   },
+   {
+    "say": "Open the brand dashboard and see sales and orders across every outlet.",
+    "text": "Whole *brand*",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "One login. That is calm.",
+    "text": "One *login*",
+    "screen": "s-1-2"
+   }
+  ],
+  "title": "POV owner of eight restaurant outlets",
+  "keywords": [
+   "restaurant chain owner",
+   "multi outlet owner",
+   "manage many outlets",
+   "remote restaurant management",
+   "chain dashboard"
+  ]
+ },
+ {
+  "id": "y1081",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Franchise *consistency* starts with the menu",
+  "beats": [
+   {
+    "say": "Customers expect the same taste at every franchise outlet.",
+    "text": "Same taste, *everywhere*"
+   },
+   {
+    "say": "Control the menu from the brand level, so franchisees cannot drift.",
+    "text": "Brand-level *menu*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Set brand settings once and apply them everywhere.",
+    "text": "Brand *settings*",
+    "screen": "s-7-1"
+   },
+   {
+    "say": "That is how you protect your name.",
+    "text": "Protect the *brand*"
+   }
+  ],
+  "title": "How to keep franchise menus consistent",
+  "keywords": [
+   "franchise consistency",
+   "franchise menu control",
+   "franchise operations",
+   "restaurant franchise",
+   "brand consistency"
+  ]
+ },
+ {
+  "id": "y1082",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "Chains: *brand settings* done wrong",
+  "beats": [
+   {
+    "say": "Each outlet sets its own tax and receipt details, and soon no two bills match.",
+    "text": "No two bills *match*"
+   },
+   {
+    "say": "Set taxes, receipts and rules at the brand level once.",
+    "text": "Set *once*",
+    "screen": "s-7-1"
+   },
+   {
+    "say": "They apply to every outlet.",
+    "text": "Applies to *all*",
+    "screen": "s-7-2"
+   },
+   {
+    "say": "Fix it at the root.",
+    "text": "Fix the *root*"
+   }
+  ],
+  "title": "Brand settings mistakes for restaurant chains",
+  "keywords": [
+   "brand settings chain",
+   "restaurant chain setup",
+   "gst settings outlets",
+   "receipt branding",
+   "franchise settings"
+  ]
+ },
+ {
+  "id": "y1083",
+  "fmt": "stat",
+  "topic": "chain",
+  "hook": "Which *outlet* is really winning?",
+  "beats": [
+   {
+    "say": "Total chain sales hide a truth. One outlet may carry the rest.",
+    "text": "One carries the *rest*"
+   },
+   {
+    "say": "Compare outlets side by side on revenue and orders.",
+    "text": "Side by *side*",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "Then ask why the top outlet wins and copy it.",
+    "text": "Copy the *winner*",
+    "screen": "s-6-2"
+   },
+   {
+    "say": "Improve the bottom, do not just celebrate the top.",
+    "text": "Fix the *bottom*"
+   }
+  ],
+  "title": "Compare restaurant outlets side by side",
+  "keywords": [
+   "compare outlets",
+   "outlet performance",
+   "restaurant chain reports",
+   "multi outlet reports",
+   "best outlet"
+  ]
+ },
+ {
+  "id": "y1084",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "When to *open* the next outlet",
+  "beats": [
+   {
+    "say": "Do not rush the second outlet. First check three things.",
+    "text": "Check *three* things"
+   },
+   {
+    "say": "Outlet one runs well without you for a week.",
+    "text": "Runs *without you*"
+   },
+   {
+    "say": "Numbers are steady for six months, and food cost is under control.",
+    "text": "6 months *steady*"
+   },
+   {
+    "say": "Costing and reports from AviQR help you check these.",
+    "text": "Check the *numbers*",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "When to expand a restaurant to a second outlet",
+  "keywords": [
+   "when to expand restaurant",
+   "second outlet timing",
+   "restaurant expansion",
+   "scale restaurant business",
+   "franchise vs own outlet"
+  ]
+ },
+ {
+  "id": "y1085",
+  "fmt": "vs",
+  "topic": "chain",
+  "hook": "Own outlets *vs* franchise",
+  "beats": [
+   {
+    "say": "Own or franchise? Both can work, in different ways.",
+    "text": "Own or *franchise*"
+   },
+   {
+    "say": "Own: you control quality but need capital. Franchise: faster growth but less control.",
+    "text": "Control vs *speed*"
+   },
+   {
+    "say": "Either way you need one menu, one brand setting and clear reports per outlet.",
+    "text": "One *brand*",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "Pick the one that suits your cash and team.",
+    "text": "Fit your *cash*"
+   }
+  ],
+  "title": "Own outlets vs franchise model for restaurants",
+  "keywords": [
+   "own outlet vs franchise",
+   "franchise model",
+   "restaurant expansion model",
+   "franchise restaurant india",
+   "scale a restaurant brand"
+  ]
+ },
+ {
+  "id": "y1086",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "Chains: *different QR* at every outlet",
+  "beats": [
+   {
+    "say": "Each outlet prints its own QR with its own link. Chaos follows.",
+    "text": "Own link each?"
+   },
+   {
+    "say": "Manage QR codes centrally from the brand.",
+    "text": "Central *QR*",
+    "screen": "s-5-1"
+   },
+   {
+    "say": "Print once, since the QR does not change.",
+    "text": "Print *once*",
+    "screen": "s-5-2"
+   },
+   {
+    "say": "Menu edits flow through.",
+    "text": "Edits *flow*"
+   }
+  ],
+  "title": "Outlet QR code management for chains",
+  "keywords": [
+   "outlet qr codes",
+   "restaurant chain qr",
+   "multi outlet qr menu",
+   "qr code per outlet",
+   "central qr management"
+  ]
+ },
+ {
+  "id": "y1087",
+  "fmt": "checklist",
+  "topic": "chain",
+  "hook": "New *outlet* go-live checklist",
+  "beats": [
+   {
+    "say": "Launching a new outlet next month? Check these.",
+    "text": "Outlet *go-live*"
+   },
+   {
+    "say": "Add the outlet and sync the brand menu.",
+    "text": "Add + *sync*",
+    "screen": "s-2-1"
+   },
+   {
+    "say": "QR codes printed and tested, staff logins created.",
+    "text": "QR + *logins*",
+    "screen": "s-5-1"
+   },
+   {
+    "say": "Run test orders and check reports roll up.",
+    "text": "Reports *roll up*",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "Train the manager on their own dashboard.",
+    "text": "Train the *manager*",
+    "screen": "r-manager-1"
+   }
+  ],
+  "title": "New outlet launch checklist for restaurant chains",
+  "keywords": [
+   "new outlet checklist",
+   "outlet launch",
+   "restaurant branch opening",
+   "chain expansion",
+   "restaurant outlet setup"
+  ]
+ },
+ {
+  "id": "y1088",
+  "fmt": "myth",
+  "topic": "chain",
+  "hook": "Myth: *chains* need ten different tools",
+  "beats": [
+   {
+    "say": "Myth: a chain needs a separate tool for billing, kitchen, loyalty and reports.",
+    "text": "Myth: *ten* tools"
+   },
+   {
+    "say": "Fact: AviQR covers billing, KOT, QR ordering, loyalty and reports on one platform.",
+    "text": "One *platform*",
+    "screen": "w23-1"
+   },
+   {
+    "say": "Multi-outlet brands manage everything from one dashboard.",
+    "text": "One *dashboard*",
+    "screen": "w23-2"
+   },
+   {
+    "say": "Fewer tools, fewer logins.",
+    "text": "Fewer *logins*"
+   }
+  ],
+  "title": "Do restaurant chains need many tools",
+  "keywords": [
+   "restaurant chain software",
+   "multi outlet pos",
+   "one platform restaurant",
+   "chain tech stack",
+   "restaurant technology"
+  ]
+ },
+ {
+  "id": "y1089",
+  "fmt": "math",
+  "topic": "chain",
+  "hook": "Why *one bad outlet* costs the chain",
+  "beats": [
+   {
+    "say": "Say a chain has five outlets, four profitable and one losing fifty thousand a month.",
+    "text": "One *loses* ₹50k"
+   },
+   {
+    "say": "That is six lakh a year dragging the whole brand.",
+    "text": "₹6 lakh a *year*"
+   },
+   {
+    "say": "You need numbers to decide: fix, change the menu or close.",
+    "text": "Fix, change, *close*"
+   },
+   {
+    "say": "Compare outlets side by side.",
+    "text": "Compare",
+    "screen": "s-6-2"
+   }
+  ],
+  "title": "One underperforming outlet cost example",
+  "keywords": [
+   "underperforming outlet",
+   "restaurant chain losses",
+   "outlet profitability",
+   "chain finance",
+   "close an outlet"
+  ]
+ },
+ {
+  "id": "y1090",
+  "fmt": "story",
+  "topic": "chain",
+  "hook": "The *chain* that fixed its menu mess",
+  "beats": [
+   {
+    "say": "Picture a three-outlet brand where each outlet had a slightly different menu.",
+    "text": "Three *menus*"
+   },
+   {
+    "say": "Prices drifted and customers noticed.",
+    "text": "Prices *drift*"
+   },
+   {
+    "say": "They moved to a single synced menu with outlet-level control.",
+    "text": "One *synced* menu",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "An illustration, but a very common problem.",
+    "text": "Common *problem*"
+   }
+  ],
+  "title": "Multi outlet menu consistency story",
+  "keywords": [
+   "menu consistency",
+   "chain menu mess",
+   "franchise outlets menu",
+   "restaurant chain menu",
+   "outlet menu sync"
+  ]
+ },
+ {
+  "id": "y1091",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Give *outlet managers* the right login",
+  "beats": [
+   {
+    "say": "Outlet managers need to run the floor, not change your brand settings.",
+    "text": "Run floor, *not* settings"
+   },
+   {
+    "say": "Give them a manager login with daily operations only.",
+    "text": "Manager *login*",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "Without the owner's settings.",
+    "text": "No owner *settings*",
+    "screen": "r-manager-2"
+   },
+   {
+    "say": "Owner, manager, kitchen and cashier each see only what they need.",
+    "text": "Four *roles*",
+    "screen": "w22-1"
+   }
+  ],
+  "title": "Manager login for outlet managers",
+  "keywords": [
+   "manager login restaurant",
+   "outlet manager access",
+   "staff permissions",
+   "restaurant staff roles",
+   "role based access"
+  ]
+ },
+ {
+  "id": "y1092",
+  "fmt": "pov",
+  "topic": "chain",
+  "hook": "POV: *franchisee* calls about a wrong price",
+  "beats": [
+   {
+    "say": "POV: a franchisee calls. A dish shows a different price at their outlet.",
+    "text": "Price *mismatch*"
+   },
+   {
+    "say": "You check the brand menu and the sync, then fix it in one place.",
+    "text": "Fix in *one place*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "The call ends in two minutes.",
+    "text": "Two *minutes*"
+   },
+   {
+    "say": "Control at the brand level saves you hours.",
+    "text": "Saves *hours*"
+   }
+  ],
+  "title": "POV franchisee price mismatch call",
+  "keywords": [
+   "franchisee price mismatch",
+   "franchise pricing control",
+   "menu price outlets",
+   "franchise support",
+   "franchise operations"
+  ]
+ },
+ {
+  "id": "y1093",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Run *offers* across outlets, not per outlet",
+  "beats": [
+   {
+    "say": "Different offers at every outlet confuse customers.",
+    "text": "Mixed *offers*"
+   },
+   {
+    "say": "Run brand-wide loyalty and SMS campaigns for the whole customer base.",
+    "text": "Brand-wide *SMS*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Points earned at one outlet are valuable at the brand.",
+    "text": "Points at the *brand*",
+    "screen": "w13-1"
+   },
+   {
+    "say": "One message, many outlets.",
+    "text": "One *message*"
+   }
+  ],
+  "title": "Run chain wide promotions",
+  "keywords": [
+   "chain promotions",
+   "brand wide offers",
+   "restaurant offers",
+   "sms campaigns chain",
+   "loyalty chain"
+  ]
+ },
+ {
+  "id": "y1094",
+  "fmt": "checklist",
+  "topic": "chain",
+  "hook": "5 *reports* a chain owner opens daily",
+  "beats": [
+   {
+    "say": "Five minutes every morning is enough.",
+    "text": "5 minutes"
+   },
+   {
+    "say": "Yesterday's sales by outlet.",
+    "text": "Sales by *outlet*",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "Top dishes and customer spend.",
+    "text": "Top *dishes*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Low stock and any outlet paused.",
+    "text": "Low stock"
+   },
+   {
+    "say": "Then call only the outlet that is off track.",
+    "text": "Call *one* outlet"
+   }
+  ],
+  "title": "Daily reports for restaurant chain owners",
+  "keywords": [
+   "daily reports restaurant",
+   "chain owner dashboard",
+   "restaurant kpis",
+   "sales report daily",
+   "multi outlet reporting"
+  ]
+ },
+ {
+  "id": "y1095",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "Chains *copy* outlet one's staff plan",
+  "beats": [
+   {
+    "say": "Outlet two has different peak hours, yet you copy outlet one's roster.",
+    "text": "Different *peaks*"
+   },
+   {
+    "say": "Check hourly sales for each outlet.",
+    "text": "Hourly *sales*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Build the roster from that data.",
+    "text": "From *data*"
+   },
+   {
+    "say": "Your staff cost drops without hurting service.",
+    "text": "Cost *drops*"
+   }
+  ],
+  "title": "Staff planning mistake in new outlets",
+  "keywords": [
+   "staff planning outlet",
+   "restaurant roster",
+   "new outlet staffing",
+   "staff cost chain",
+   "restaurant staffing"
+  ]
+ },
+ {
+  "id": "y1096",
+  "fmt": "math",
+  "topic": "chain",
+  "hook": "Franchise *royalty* math in a minute",
+  "beats": [
+   {
+    "say": "Say a franchisee earns four lakh in a month and pays five percent royalty.",
+    "text": "Say ₹4 lakh, *5%*"
+   },
+   {
+    "say": "That is twenty thousand rupees. With twenty outlets, four lakh a month.",
+    "text": "20 outlets = *₹4 lakh*"
+   },
+   {
+    "say": "But only if sales numbers are accurate and not self-reported.",
+    "text": "Accurate *numbers*"
+   },
+   {
+    "say": "Outlet-wise reports from the same system keep it honest.",
+    "text": "Honest *reports*",
+    "screen": "s-6-1"
+   }
+  ],
+  "title": "Franchise royalty calculation example",
+  "keywords": [
+   "franchise royalty",
+   "royalty calculation",
+   "franchise fee",
+   "restaurant franchise income",
+   "franchise revenue share"
+  ]
+ },
+ {
+  "id": "y1097",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Add *one* new outlet type: the kiosk",
+  "beats": [
+   {
+    "say": "Not ready for a full restaurant? Open a kiosk with a shorter menu.",
+    "text": "Kiosk first"
+   },
+   {
+    "say": "Take your top ten dishes and sell them on a QR and counter.",
+    "text": "Top *ten*"
+   },
+   {
+    "say": "Add it as another outlet in the same brand.",
+    "text": "Same *brand*",
+    "screen": "s-2-1"
+   },
+   {
+    "say": "Learn the area before you invest big.",
+    "text": "Learn *first*"
+   }
+  ],
+  "title": "Small kiosk outlet expansion for restaurant brands",
+  "keywords": [
+   "kiosk outlet",
+   "small format outlet",
+   "restaurant kiosk",
+   "express outlet",
+   "low cost expansion"
+  ]
+ },
+ {
+  "id": "y1098",
+  "fmt": "myth",
+  "topic": "chain",
+  "hook": "Myth: *reports* are only for accountants",
+  "beats": [
+   {
+    "say": "Myth: only accountants read reports.",
+    "text": "Myth: *accountants* only"
+   },
+   {
+    "say": "Fact: managers use them to plan staff, stock and offers every week.",
+    "text": "Managers *plan*"
+   },
+   {
+    "say": "Compare outlets and spot patterns early.",
+    "text": "Spot *patterns*",
+    "screen": "s-6-2"
+   },
+   {
+    "say": "Reports are ready whenever you are.",
+    "text": "Always *ready*",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Reports for restaurant chain managers",
+  "keywords": [
+   "restaurant reports",
+   "multi outlet reports",
+   "sales analysis",
+   "restaurant analytics",
+   "manager reports"
+  ]
+ },
+ {
+  "id": "y1099",
+  "fmt": "feature",
+  "topic": "chain",
+  "hook": "One login for *every outlet*",
+  "beats": [
+   {
+    "say": "Different logins for each outlet slow the owner down.",
+    "text": "Many *logins*"
+   },
+   {
+    "say": "The brand dashboard shows sales and orders across the brand.",
+    "text": "Across the *brand*",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "Brand login, one place.",
+    "text": "One *login*",
+    "screen": "s-1-2"
+   },
+   {
+    "say": "Drill into any outlet when needed.",
+    "text": "Drill *in*"
+   }
+  ],
+  "title": "Multi outlet brand login",
+  "keywords": [
+   "multi outlet login",
+   "brand dashboard",
+   "restaurant chain software",
+   "one login outlets",
+   "central dashboard"
+  ]
+ },
+ {
+  "id": "y1100",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Pick *local* specials per outlet",
+  "beats": [
+   {
+    "say": "A chain should be consistent, yet locals want local flavours.",
+    "text": "Local *flavour*"
+   },
+   {
+    "say": "Keep a core menu everywhere and add one local special per outlet.",
+    "text": "Core + *local*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Track which locals sell and promote them.",
+    "text": "Track *sellers*"
+   },
+   {
+    "say": "Then try the best in other outlets.",
+    "text": "Try *elsewhere*"
+   }
+  ],
+  "title": "Local specials for restaurant chain outlets",
+  "keywords": [
+   "local menu specials",
+   "outlet specific menu",
+   "regional menu chain",
+   "city specific menu",
+   "restaurant localisation"
+  ]
+ },
+ {
+  "id": "y1101",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "Chains: *no standard recipes*",
+  "beats": [
+   {
+    "say": "Outlet kitchens each cook a little differently. Customers notice.",
+    "text": "Cooks *differ*"
+   },
+   {
+    "say": "Write recipes with quantities and cost.",
+    "text": "Quantities + *cost*",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "It controls portion size and margin together.",
+    "text": "Portion and *margin*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Train every outlet on the same sheet.",
+    "text": "Same *sheet*"
+   }
+  ],
+  "title": "Standard recipes for restaurant chains",
+  "keywords": [
+   "standard recipes",
+   "recipe costing chain",
+   "portion control",
+   "food consistency",
+   "chain kitchen"
+  ]
+ },
+ {
+  "id": "y1102",
+  "fmt": "stat",
+  "topic": "chain",
+  "hook": "3 numbers every *multi-outlet* owner tracks",
+  "beats": [
+   {
+    "say": "Do not drown in data. Track three numbers per outlet.",
+    "text": "3 *numbers*"
+   },
+   {
+    "say": "Sales per day, average bill, and food cost percent.",
+    "text": "Sales, bill, *food cost*"
+   },
+   {
+    "say": "Compare them side by side.",
+    "text": "Side by *side*",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "Whichever slips, fix that first.",
+    "text": "Fix the *slip*"
+   }
+  ],
+  "title": "Key numbers for multi outlet restaurant owners",
+  "keywords": [
+   "restaurant kpis",
+   "multi outlet kpi",
+   "restaurant metrics",
+   "average order value",
+   "chain performance"
+  ]
+ },
+ {
+  "id": "y1103",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "QSR: *shave 30 seconds* off every order",
+  "beats": [
+   {
+    "say": "In a quick service restaurant, seconds are money.",
+    "text": "Seconds = *money*"
+   },
+   {
+    "say": "Cashiers type less when every item has a short code.",
+    "text": "Short *codes*",
+    "screen": "o-shortcodes-1"
+   },
+   {
+    "say": "Thirty seconds saved on four hundred orders is over three hours of queue time.",
+    "text": "~3 *hours* saved",
+    "screen": "o-shortcodes-2"
+   },
+   {
+    "say": "Add QR ordering for the lunch rush.",
+    "text": "QR for the *rush*"
+   }
+  ],
+  "title": "Speed up QSR order time",
+  "keywords": [
+   "qsr tips",
+   "quick service restaurant",
+   "fast food billing",
+   "reduce order time",
+   "qsr counter speed"
+  ]
+ },
+ {
+  "id": "y1104",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "QSR owners *ignore* this at the counter",
+  "beats": [
+   {
+    "say": "One cashier handles billing, calls tokens and answers questions. That is the bottleneck.",
+    "text": "One *bottleneck*"
+   },
+   {
+    "say": "Split tasks: one bills, one hands over, and QR takes the rest.",
+    "text": "Split the *tasks*"
+   },
+   {
+    "say": "Show order status on the customer's phone, so fewer ask.",
+    "text": "Status on *phone*",
+    "screen": "w07-1"
+   },
+   {
+    "say": "Fewer questions mean a faster line.",
+    "text": "Faster *line*"
+   }
+  ],
+  "title": "QSR counter mistakes",
+  "keywords": [
+   "qsr mistakes",
+   "fast food counter",
+   "quick service restaurant tips",
+   "billing counter",
+   "qsr operations"
+  ]
+ },
+ {
+  "id": "y1105",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Bakery owners: *sell out* before closing",
+  "beats": [
+   {
+    "say": "Unsold cakes and breads at night are pure loss.",
+    "text": "Night *loss*"
+   },
+   {
+    "say": "Cut a price in the last two hours, so the case empties.",
+    "text": "Last-hours *price*"
+   },
+   {
+    "say": "Automate the time-based price.",
+    "text": "Time-based *price*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Customers get a deal, you recover cost.",
+    "text": "Win-*win*"
+   }
+  ],
+  "title": "Bakery tips to reduce unsold stock",
+  "keywords": [
+   "bakery tips",
+   "reduce bakery wastage",
+   "bakery unsold items",
+   "bakery pricing",
+   "bakery business india"
+  ]
+ },
+ {
+  "id": "y1106",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "A bakery *cake* margin in 30 seconds",
+  "beats": [
+   {
+    "say": "Say a one kilo cake costs three hundred in ingredients and boxes.",
+    "text": "Say cost *₹300*"
+   },
+   {
+    "say": "Your labour and power add another hundred.",
+    "text": "Labour *₹100*"
+   },
+   {
+    "say": "Selling at six hundred leaves two hundred, about thirty-three percent margin.",
+    "text": "Margin ~*33%*"
+   },
+   {
+    "say": "Cost each recipe precisely in AviQR.",
+    "text": "Recipe cost",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Bakery cake costing example",
+  "keywords": [
+   "bakery costing",
+   "cake pricing",
+   "bakery margin",
+   "recipe costing bakery",
+   "how to price cakes"
+  ]
+ },
+ {
+  "id": "y1107",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Bakery *custom cakes*: variations and add-ons",
+  "beats": [
+   {
+    "say": "Cakes come in half kilo, one kilo and two kilo. Do not create three items.",
+    "text": "3 *items*? No."
+   },
+   {
+    "say": "Add weight variations to one cake, each with its own price.",
+    "text": "One cake, *variations*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Add toppings or a message card as add-ons.",
+    "text": "Add-*ons*",
+    "screen": "w15-1"
+   },
+   {
+    "say": "Customers choose from their phone.",
+    "text": "Choose on *phone*"
+   }
+  ],
+  "title": "Bakery menu with variations and add-ons",
+  "keywords": [
+   "bakery menu",
+   "cake variations",
+   "half kg one kg price",
+   "menu add ons",
+   "custom cake ordering"
+  ]
+ },
+ {
+  "id": "y1108",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Pubs and *brewpubs*: sell the *story*",
+  "beats": [
+   {
+    "say": "A brewpub is not only beer. It is a place with a story.",
+    "text": "Sell the *story*"
+   },
+   {
+    "say": "Add short videos of your brewing or a signature dish on your menu.",
+    "text": "Add a *video*",
+    "screen": "w06-1"
+   },
+   {
+    "say": "Price weekend nights and happy hours differently.",
+    "text": "Happy hour *price*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "Then reward regulars with tiers.",
+    "text": "Reward *regulars*",
+    "screen": "o-loyalty-2"
+   }
+  ],
+  "title": "Brewpub menu and marketing tips",
+  "keywords": [
+   "brewpub tips",
+   "bar menu",
+   "pub business india",
+   "bar marketing",
+   "brewpub marketing"
+  ]
+ },
+ {
+  "id": "y1109",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Bar owners: the *bill split* mistake",
+  "beats": [
+   {
+    "say": "Eight friends, one table, and one big argument about the bill.",
+    "text": "One bill, *eight* people"
+   },
+   {
+    "say": "Hand-calculated splits cause mistakes and angry guests.",
+    "text": "Manual *errors*"
+   },
+   {
+    "say": "Use a billing system with discounts and service charge handled properly.",
+    "text": "Discounts and *service*",
+    "screen": "w08-2"
+   },
+   {
+    "say": "Print a clean branded bill.",
+    "text": "Clean *bill*",
+    "screen": "w26-1"
+   }
+  ],
+  "title": "Bar bill splitting problems",
+  "keywords": [
+   "bar bill split",
+   "bar billing",
+   "pub billing software",
+   "restaurant bill split",
+   "table billing"
+  ]
+ },
+ {
+  "id": "y1110",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Dhaba owners: *go digital* without losing charm",
+  "beats": [
+   {
+    "say": "Dhabas run on trust and taste, not fancy tech.",
+    "text": "Taste *first*"
+   },
+   {
+    "say": "But a QR menu in Hindi or your local language helps travellers.",
+    "text": "Menu in your *language*",
+    "screen": "w02-1"
+   },
+   {
+    "say": "Keep the same flavour, just add speed during rush.",
+    "text": "Same flavour, *faster*"
+   },
+   {
+    "say": "Your charm stays intact.",
+    "text": "Charm *intact*"
+   }
+  ],
+  "title": "Dhaba digital menu tips",
+  "keywords": [
+   "dhaba business",
+   "dhaba menu",
+   "highway dhaba",
+   "dhaba qr menu",
+   "dhaba billing"
+  ]
+ },
+ {
+  "id": "y1111",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: *highway dhaba* at 2 am",
+  "beats": [
+   {
+    "say": "POV: ten trucks pull in at once at 2 am.",
+    "text": "Ten *trucks*"
+   },
+   {
+    "say": "Tired drivers, no menus, just shouting.",
+    "text": "Just *shouting*"
+   },
+   {
+    "say": "Orders into a simple kitchen screen, bills printed in seconds.",
+    "text": "Simple *screen*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Everybody eats and leaves faster.",
+    "text": "Eat. Leave. *Happy*."
+   }
+  ],
+  "title": "POV highway dhaba night rush",
+  "keywords": [
+   "highway dhaba",
+   "dhaba night rush",
+   "truckers dhaba",
+   "dhaba management",
+   "dhaba orders"
+  ]
+ },
+ {
+  "id": "y1112",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Sweet shops: *festival* orders in advance",
+  "beats": [
+   {
+    "say": "For a sweet shop, Diwali is half the year.",
+    "text": "Diwali = *half* the year"
+   },
+   {
+    "say": "Open the festival menu early with box sizes and gift options.",
+    "text": "Early *festival* menu"
+   },
+   {
+    "say": "Set festival pricing to switch on automatically.",
+    "text": "Festival *price*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Send a message to past customers before the rush.",
+    "text": "SMS before *rush*",
+    "screen": "o-campaigns-1"
+   }
+  ],
+  "title": "Sweet shop festival planning",
+  "keywords": [
+   "sweet shop business",
+   "diwali sweets",
+   "mithai shop tips",
+   "festival sweets orders",
+   "sweet shop sales"
+  ]
+ },
+ {
+  "id": "y1113",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Sweet shop owners *skip* stock counts",
+  "beats": [
+   {
+    "say": "Ghee, khoya and dry fruits are costly. Even a small shortage hurts the festival.",
+    "text": "Costly *stock*"
+   },
+   {
+    "say": "Track raw materials and set low-stock levels.",
+    "text": "Set *levels*",
+    "screen": "w21-1"
+   },
+   {
+    "say": "Alerts come before you run out.",
+    "text": "Alert *early*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Order on time, at the right price.",
+    "text": "Order *on time*"
+   }
+  ],
+  "title": "Sweet shop stock management mistakes",
+  "keywords": [
+   "sweet shop stock",
+   "mithai inventory",
+   "ghee khoya stock",
+   "sweet shop mistakes",
+   "stock alert"
+  ]
+ },
+ {
+  "id": "y1114",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Bakery *morning* checklist",
+  "beats": [
+   {
+    "say": "Opening a bakery every morning? Check these five.",
+    "text": "5 *morning* checks"
+   },
+   {
+    "say": "Fresh batches counted and priced.",
+    "text": "Counted and *priced*"
+   },
+   {
+    "say": "Menu on for items that are ready, off for what is not.",
+    "text": "Menu *on/off*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Billing counter tested.",
+    "text": "Billing test",
+    "screen": "o-billing-1"
+   },
+   {
+    "say": "Low-stock list for tomorrow's bake.",
+    "text": "Low-stock list"
+   }
+  ],
+  "title": "Bakery opening checklist",
+  "keywords": [
+   "bakery opening checklist",
+   "bakery daily routine",
+   "bakery morning",
+   "bakery operations",
+   "bakery stock check"
+  ]
+ },
+ {
+  "id": "y1115",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "A *coffee kiosk* needs only this",
+  "beats": [
+   {
+    "say": "A coffee kiosk has two metres of space and no room for software clutter.",
+    "text": "Tiny *space*"
+   },
+   {
+    "say": "Billing shortcodes make cashiers lightning fast.",
+    "text": "Fast *codes*",
+    "screen": "w17-1"
+   },
+   {
+    "say": "A takeaway QR lets customers order from the queue.",
+    "text": "QR from *queue*",
+    "screen": "w24-1"
+   },
+   {
+    "say": "That is all you need.",
+    "text": "That's *all*"
+   }
+  ],
+  "title": "Coffee kiosk setup for small spaces",
+  "keywords": [
+   "coffee kiosk",
+   "small cafe kiosk",
+   "kiosk billing",
+   "tea stall setup",
+   "takeaway counter"
+  ]
+ },
+ {
+  "id": "y1116",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *small shops* can't use AI",
+  "beats": [
+   {
+    "say": "Myth: AI is only for big chains.",
+    "text": "Myth: AI is for *chains*"
+   },
+   {
+    "say": "Fact: AviQR has AI features inside the dashboard, like forecasting and an assistant.",
+    "text": "AI *inside*",
+    "screen": "w14-1"
+   },
+   {
+    "say": "Dynamic pricing and more in the same app.",
+    "text": "More *inside*",
+    "screen": "o-ai-1"
+   },
+   {
+    "say": "Small shops can use it too.",
+    "text": "Small *too*"
+   }
+  ],
+  "title": "AI for small restaurants",
+  "keywords": [
+   "ai for restaurants",
+   "restaurant ai features",
+   "demand forecasting restaurant",
+   "ai assistant restaurant",
+   "restaurant technology"
+  ]
+ },
+ {
+  "id": "y1117",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "A *sweet shop* that stopped losing festival orders",
+  "beats": [
+   {
+    "say": "Imagine a sweet shop where Diwali phone orders were scribbled on slips.",
+    "text": "Orders on *slips*"
+   },
+   {
+    "say": "Slips got lost and boxes went to wrong customers.",
+    "text": "Slips *lost*"
+   },
+   {
+    "say": "With all orders in one live list, nothing slipped.",
+    "text": "One live *list*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "A made-up story, but a true problem.",
+    "text": "True *problem*"
+   }
+  ],
+  "title": "Sweet shop festival order management",
+  "keywords": [
+   "sweet shop orders",
+   "festival order management",
+   "mithai pre orders",
+   "sweet shop qr",
+   "sweet shop billing"
+  ]
+ },
+ {
+  "id": "y1118",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Dine-in *vs* takeaway menu for QSRs",
+  "beats": [
+   {
+    "say": "One menu for sitting and takeaway? Maybe not.",
+    "text": "One menu?"
+   },
+   {
+    "say": "Takeaway needs sturdy items and combos. Dine-in can have fresh, plated dishes.",
+    "text": "Packable vs *plated*"
+   },
+   {
+    "say": "Set separate dine-in areas with their own menus and prices.",
+    "text": "Area-wise *menus*",
+    "screen": "w18-1"
+   },
+   {
+    "say": "Pricing control per area.",
+    "text": "Pricing per *area*",
+    "screen": "o-areas-2"
+   }
+  ],
+  "title": "Dine in vs takeaway menu strategy",
+  "keywords": [
+   "dine in vs takeaway",
+   "menu strategy qsr",
+   "separate area menus",
+   "restaurant pricing areas",
+   "qsr menu"
+  ]
+ },
+ {
+  "id": "y1119",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Bar *closing* checklist for owners",
+  "beats": [
+   {
+    "say": "Closing a bar the same way every night saves losses.",
+    "text": "Same close, *every night*"
+   },
+   {
+    "say": "Match sales and cash against the report.",
+    "text": "Match the *report*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Count stock and note any shortage.",
+    "text": "Count *stock*"
+   },
+   {
+    "say": "Review the order history if a number looks wrong.",
+    "text": "Check *history*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Set tomorrow's happy hour.",
+    "text": "Set *tomorrow*"
+   }
+  ],
+  "title": "Bar closing checklist",
+  "keywords": [
+   "bar closing checklist",
+   "pub closing",
+   "bar cash reconciliation",
+   "bar management",
+   "brewpub operations"
+  ]
+ },
+ {
+  "id": "y1120",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "QSR *combo* meals that lift the bill",
+  "beats": [
+   {
+    "say": "A burger alone is a small bill. A combo is a bigger one.",
+    "text": "Combo = *bigger* bill"
+   },
+   {
+    "say": "Pair a main, a side and a drink at one price, slightly cheaper than separate.",
+    "text": "Main + side + *drink*"
+   },
+   {
+    "say": "Build it with variations and add-ons, each with its own price.",
+    "text": "Each *priced*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Check combo sales in reports and tweak.",
+    "text": "Track *combos*",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "QSR combo meal ideas to raise average bill",
+  "keywords": [
+   "qsr combo",
+   "combo meal",
+   "increase average bill",
+   "fast food combos",
+   "qsr upsell"
+  ]
+ }
+]
