@@ -1,0 +1,1381 @@
+date,time_ist,id,format,topic,title,hook
+2027-01-24,09:30,y1121,season,restaurant,Republic Day restaurant offers and special menu,Republic Day is Tuesday. Is your menu ready?
+2027-01-24,13:00,y0001,mistake,restaurant,How to track food cost in a restaurant,You are not tracking food cost
+2027-01-24,17:30,y0028,pov,chain,Chain restaurant price consistency,POV: Outlet 4 sold at the old price
+2027-01-24,21:30,y0029,tip,foodcourt,Food court vendor revenue share tracking,Food court: track each vendor share
+2027-01-25,09:30,y0467,story,hotel,Hotel guest folio and billing at checkout,The checkout bill surprise
+2027-01-25,13:00,y0002,math,restaurant,Food wastage cost in a restaurant,"₹150 wasted daily = ₹54,750 a year"
+2027-01-25,17:30,y0003,mistake,restaurant,Restaurant discount abuse and how to stop it,Your cashier is giving free discounts
+2027-01-25,21:30,y0085,pov,chain,Staff role control for managers,POV: Manager changes your signature price
+2027-01-26,09:30,y0123,tip,foodcourt,Manage food court vendors,Food court: pause a stall in one tap
+2027-01-26,13:00,y0468,story,hotel,Hotel housekeeping board live status,Housekeeping didn't know the room was ready
+2027-01-26,17:30,y0005,math,restaurant,What a menu reprint really costs a restaurant,"Menu reprint: ₹6,000 every season"
+2027-01-26,21:30,y0006,mistake,restaurant,Find top selling dishes in your restaurant,You have no idea your top dishes
+2027-01-27,09:30,y1122,hotel,hotel,Hotel rates for peak tourist season in India,Peak tourist season ends in March. Raise rates now
+2027-01-27,13:00,y0122,stat,chain,Compare outlet revenue per order,Which outlet earns least per order?
+2027-01-27,17:30,y0173,tip,foodcourt,How to get more customers at a food court stall,Stall owners: how to get noticed in a food court
+2027-01-27,21:30,y0469,story,hotel,Avoid hotel double bookings with channel manager,The double booking at 11 pm
+2027-01-28,09:30,y0007,math,restaurant,Table turnover time and restaurant revenue,"Slow tables cost you ₹12,000 a week"
+2027-01-28,13:00,y0008,mistake,restaurant,Paper KOT problems in restaurants,Stop writing KOT on paper slips
+2027-01-28,17:30,y0138,pov,chain,Stock out multi outlet restaurant,POV: Outlet 6 runs out of gravy again
+2027-01-28,21:30,y0174,tip,foodcourt,Single QR code for mall food court benefits,Why one QR helps every stall
+2027-01-29,09:30,y1123,checklist,restaurant,Restaurant month-end review checklist,Month-end review: 5 numbers to check by Sunday
+2027-01-29,13:00,y0470,story,hotel,Hotel spa booking and room charges,The spa slot booked twice
+2027-01-29,17:30,y0009,checklist,restaurant,Where restaurants lose money checklist,5 places your restaurant leaks cash
+2027-01-29,21:30,y0010,math,restaurant,Billing mistakes in restaurants cost,"One missed item a day costs ₹36,500"
+2027-01-30,09:30,y0012,mistake,chain,Multi-outlet menu price control,Each outlet has a different price
+2027-01-30,13:00,y0265,vs,foodcourt,Food court QR vs paper menu flyers,Stall flyer vs food court QR
+2027-01-30,17:30,y0471,pov,hotel,Hotel laundry management pickup to delivery,POV: guest wants laundry by evening
+2027-01-30,21:30,y0004,tip,restaurant,How to update menu prices without reprinting,Fix your menu prices in one place
+2027-01-31,09:30,y0016,math,restaurant,Food cost percentage and monthly profit,Food cost 40% or 30%? It is ₹1 lakh
+2027-01-31,13:00,y0030,mistake,chain,Compare restaurant outlet performance,Comparing outlets with different data
+2027-01-31,17:30,y0275,story,foodcourt,Food court vendor success with one hero dish,The vendor who won the mall with one dish
+2027-01-31,21:30,y0510,pov,hotel,Hotel night audit and reports,POV: the night audit at 2 am
+2027-02-01,09:30,y1124,math,restaurant,Restaurant monthly sales target how to set,"Month start: set a target, not a hope"
+2027-02-01,13:00,y0011,vs,restaurant,Restaurant records notebook vs software,Notebook vs real data: which earns more
+2027-02-01,17:30,y0013,tip,restaurant,How to set festival and weekend menu prices,Festival pricing without reprinting
+2027-02-01,21:30,y0052,mistake,chain,Franchise menu compliance,Franchise outlet skips your menu
+2027-02-02,09:30,y0058,math,foodcourt,Food court commission disputes cost,"Food court: ₹2,000 disputed share a vendor"
+2027-02-02,13:00,y0504,story,hotel,In-room requests via QR code for hotels,"""Can you send more towels?"""
+2027-02-02,17:30,y0015,pov,restaurant,Saturday rush billing errors restaurant,POV: Saturday rush and the bill is wrong
+2027-02-02,21:30,y0018,tip,restaurant,Low stock alerts for restaurants,"Use low stock alerts, not memory"
+2027-02-03,09:30,y1125,season,restaurant,Restaurant iftar menu and Ramzan planning,Ramzan starts in five days. Plan iftar now
+2027-02-03,13:00,y0082,mistake,chain,Chain restaurant live reporting,Chain owners wait a month for outlet data
+2027-02-03,17:30,y0086,math,foodcourt,Food court stall downtime and lost orders,"One closed food court stall loses ₹3,000"
+2027-02-03,21:30,y0505,story,hotel,Group bookings for hotels many rooms one booking,The group of 20 rooms for a wedding
+2027-02-04,09:30,y0019,myth,restaurant,Do restaurant discounts really increase profit,"""Discounts bring customers"" is half true"
+2027-02-04,13:00,y0020,stat,restaurant,Use peak hour data to plan restaurant staff,Peak hours decide your staff cost
+2027-02-04,17:30,y0060,tip,chain,Set up a new restaurant outlet fast,Open a new outlet in one afternoon
+2027-02-04,21:30,y0087,mistake,foodcourt,Food court billing and QR ordering,Food court: one cashier for 8 stalls
+2027-02-05,09:30,y1126,hotel,hotel,Hotel Valentine's Day package ideas,"Valentine's weekend: sell the package, not the room"
+2027-02-05,13:00,y0506,story,hotel,Hotel waitlist management fill rooms,"Sold out, but a guest cancelled"
+2027-02-05,17:30,y0022,math,restaurant,Add-ons and upselling in a restaurant,Upselling add-ons adds ₹30 a bill
+2027-02-05,21:30,y0024,checklist,restaurant,Restaurant closing checklist for owners,Closing checklist that saves ₹1000s
+2027-02-06,09:30,y0084,tip,chain,Brand wide tax and settings for chains,Brand settings: set tax once
+2027-02-06,13:00,y0313,myth,foodcourt,One QR code for a food court,Myth: food courts can't share one QR
+2027-02-06,17:30,y0507,story,hotel,Reply to hotel guest reviews in one place,The bad review nobody replied to
+2027-02-06,21:30,y0014,mistake,restaurant,Unpaid orders and walkouts in restaurants,Pay later orders that never get paid
+2027-02-07,09:30,y0025,vs,restaurant,Accepting UPI and cash at restaurants,Cash only vs UPI plus cash
+2027-02-07,13:00,y0083,math,chain,Multi outlet small leaks add up,10 outlets x ₹500 leak = ₹1.5 lakh a month
+2027-02-07,17:30,y0266,tip,foodcourt,How food court vendors can get repeat customers,Vendors: get repeat mall customers
+2027-02-07,21:30,y0508,story,hotel,Hotel maintenance ticket tracking,The AC broke at 10 pm
+2027-02-08,09:30,y1127,tip,restaurant,Valentine's Day restaurant pricing and offers,Valentine's table is not free. Price it right
+2027-02-08,13:00,y0017,mistake,restaurant,Staff login mistakes in restaurants,Staff using one login for all
+2027-02-08,17:30,y0036,vs,restaurant,Printed menu vs QR menu cost comparison,Printed menu vs QR menu: the real cost
+2027-02-08,21:30,y0120,math,chain,Menu update across outlets cost,"5 outlets x ₹3,000 menu mistake"
+2027-02-09,09:30,y0267,tip,foodcourt,How food court managers grow sales using reports,Food court owners: grow with vendor data
+2027-02-09,13:00,y0509,story,hotel,Hotel guest profiles with preferences,"He loved the corner room, nobody remembered"
+2027-02-09,17:30,y0021,mistake,restaurant,Menu photos and food presentation sales,Your menu photos are costing sales
+2027-02-09,21:30,y0039,pov,restaurant,Stock mismatch at month end restaurant,POV: Month end and the stock is short
+2027-02-10,09:30,y1128,tip,restaurant,Valentine's Day SMS campaign for restaurants,Valentine's: text your regulars by Thursday
+2027-02-10,13:00,y0132,math,chain,Real-time data for restaurant chains,Chain: late stock news costs two hours
+2027-02-10,17:30,y0332,vs,foodcourt,Food court sales reports by vendor,Stall registers vs one food court report
+2027-02-10,21:30,y0511,story,hotel,Hotel direct booking website without commission,Why guests booked direct at last
+2027-02-11,09:30,y0023,mistake,restaurant,Different menu prices for dine-in areas,Same price in AC and non-AC area
+2027-02-11,13:00,y0033,tip,restaurant,How to remove slow dishes from a menu,Check your dead dishes this week
+2027-02-11,17:30,y0271,checklist,chain,Checklist to launch a new restaurant outlet,Opening a new outlet? Day one checks
+2027-02-11,21:30,y0139,math,foodcourt,Food court commission calculation,"Food court: 10% commission on ₹5 lakh = ₹50,000"
+2027-02-12,09:30,y1129,checklist,restaurant,Restaurant Valentine's Day rush checklist,Valentine's rush: 6 things before Sunday night
+2027-02-12,13:00,y0512,story,hotel,Track hotel agent commission per booking,"Agent commission, and a lost spreadsheet"
+2027-02-12,17:30,y0026,mistake,restaurant,Staff training and menu price errors,Training new staff on the wrong prices
+2027-02-12,21:30,y0041,tip,restaurant,Happy hour pricing for slow hours,Run a happy hour for dead afternoons
+2027-02-13,09:30,y0312,myth,chain,Managing multiple restaurant outlets from one login,Myth: multi-outlet means multiple headaches
+2027-02-13,13:00,y0333,vs,foodcourt,One QR vs separate QR for each food stall,Separate QR per stall vs one QR
+2027-02-13,17:30,y0551,pov,hotel,Hotel outlet charges to room folio,POV: the guest wants dinner on the room bill
+2027-02-13,21:30,y0027,math,restaurant,Small menu price increase profit math,"5% price rise on 200 plates = ₹3,000 a day"
+2027-02-14,09:30,y0032,mistake,restaurant,Cafe combo pricing mistakes,"Cafe owners, your combo may lose money"
+2027-02-14,13:00,y0171,tip,chain,How to run one offer across restaurant outlets,"One offer, ten outlets, zero chaos"
+2027-02-14,17:30,y0373,myth,foodcourt,Food court commission and revenue share,Myth: vendor commissions need a calculator
+2027-02-14,21:30,y0552,story,hotel,Guest self-service find booking hotel,A guest couldn't find his booking
+2027-02-15,09:30,y0031,math,restaurant,Cafe free refill cost math,"Cafe: one free refill = ₹18,000 a month"
+2027-02-15,13:00,y0034,mistake,restaurant,Waiter order errors and lost revenue,Your waiter forgets to punch the order
+2027-02-15,17:30,y0172,tip,chain,How to compare restaurant outlets performance,Compare outlets to find your growth gap
+2027-02-15,21:30,y0374,myth,foodcourt,Food court order management,Myth: food court orders get mixed up
+2027-02-16,09:30,y1130,pov,restaurant,Restaurant late night rush during Ramzan,POV: it's 9 pm in Ramzan and the kitchen is slammed
+2027-02-16,13:00,y0705,pov,hotel,Hotel guest requests without phone calls,POV: guest asks for towels for the third time
+2027-02-16,17:30,y0035,math,restaurant,Slow billing cost at the counter,"Lost customers from slow billing: ₹8,000"
+2027-02-16,21:30,y0037,mistake,restaurant,Menu item naming and sales,Bad menu names kill your best dish
+2027-02-17,09:30,y0226,story,chain,Chain restaurant fixes menu mismatch across outlets,"Three outlets, one menu, one headache fixed"
+2027-02-17,13:00,y0400,quiz,foodcourt,Food court vendor revenue report,Quiz: which vendor earns most?
+2027-02-17,17:30,y0703,myth,hotel,What is rate parity for hotels explained,Myth: rate parity means same price always
+2027-02-17,21:30,y0038,math,restaurant,Order taking time and table capacity,10 tables x 3 wasted minutes = a lost table
+2027-02-18,09:30,y1131,hotel,hotel,Hotel direct booking website to save commission,Hotels: stop paying OTA commission on repeat guests
+2027-02-18,13:00,y0040,mistake,restaurant,Bill rounding and tax errors restaurant,Never rounding off the bill wrongly
+2027-02-18,17:30,y0268,tip,chain,How to test restaurant offers before chain wide launch,Chains: test an offer in one outlet first
+2027-02-18,21:30,y0443,pov,foodcourt,Mall food court management software,POV: you run a mall food court
+2027-02-19,09:30,y0707,checklist,hotel,Hotel night audit checklist,Night audit checklist for small hotels
+2027-02-19,13:00,y0042,math,restaurant,Delivery app commission math restaurant,"Home delivery commission eats ₹3,000 a day"
+2027-02-19,17:30,y0043,mistake,restaurant,Sold out items on restaurant menu,Items showing on menu but sold out
+2027-02-19,21:30,y0269,tip,chain,How chains keep brand consistency across outlets,One brand look at every outlet
+2027-02-20,09:30,y1132,tip,restaurant,Restaurant plan for board exam season,Board exam season: your footfall dips. Plan for it
+2027-02-20,13:00,y0463,story,foodcourt,Food court revenue share per vendor,"The vendor who said ""you owe me"""
+2027-02-20,17:30,y0710,hotel,hotel,Hotel front desk management software,Front desk chaos? Try this one screen
+2027-02-20,21:30,y0044,checklist,restaurant,Before you raise restaurant menu prices,3 checks before you hike prices
+2027-02-21,09:30,y0045,stat,restaurant,Average bill value in restaurants,What is your average bill? Know it.
+2027-02-21,13:00,y0121,mistake,chain,New outlet cost control chain,Opening an outlet with no cost control
+2027-02-21,17:30,y0466,story,foodcourt,One QR for the whole food court,Why shoppers walked away from the food court
+2027-02-21,21:30,y0701,math,hotel,OTA commission vs direct booking for hotels,OTA commission is eating your room revenue
+2027-02-22,09:30,y0048,tip,restaurant,Digitise your menu from a photo,"Photograph your menu, skip the typing"
+2027-02-22,13:00,y0051,vs,restaurant,Remote restaurant monitoring dashboard,Owner on site vs owner with data
+2027-02-22,17:30,y0370,myth,chain,QR codes for restaurant chains,Myth: every outlet needs its own QR plan
+2027-02-22,21:30,y0501,story,foodcourt,Onboard food court vendors in one place,A new vendor joined on Monday
+2027-02-23,09:30,y1133,checklist,restaurant,Restaurant financial year end checklist India,Financial year ends in 5 weeks. Start this now
+2027-02-23,13:00,y0702,mistake,hotel,How to avoid overbooking in a hotel,"Hotel owners, stop overbooking by hand"
+2027-02-23,17:30,y0047,math,restaurant,Pilferage in restaurants cost,"1% staff pilferage = ₹10,000 on ₹10 lakh"
+2027-02-23,21:30,y0054,pov,restaurant,Unbilled items at restaurant closing,POV: Owner finds unbilled items at close
+2027-02-24,09:30,y0270,tip,chain,Loyalty program for multi outlet restaurants,Chain loyalty: points that travel
+2027-02-24,13:00,y0502,story,foodcourt,Food court commission and settings,Commission settings at the food court
+2027-02-24,17:30,y0706,mistake,hotel,How to reduce hotel check-in queue time,Your check-in queue is costing you reviews
+2027-02-24,21:30,y0050,math,restaurant,Cafe bakery wastage cost,"Cafe: 20 unsold cakes = ₹2,400 gone"
+2027-02-25,09:30,y0063,pov,restaurant,Payment disputes at the restaurant counter,"POV: Guest says ""I already paid"""
+2027-02-25,13:00,y0330,vs,chain,Monitor restaurant outlets without calling,Calling each outlet vs one dashboard
+2027-02-25,17:30,y1045,tip,foodcourt,One QR code for a food court,Food court vendors: one QR for every stall
+2027-02-25,21:30,y0712,mistake,hotel,How to manage hotel group bookings,Group bookings by WhatsApp will break you
+2027-02-26,09:30,y1134,math,restaurant,Restaurant food cost percentage month end,Month-end: this one number decides your profit
+2027-02-26,13:00,y0053,math,restaurant,Loyalty points vs discounts cost,Reward points cost less than 20% discounts
+2027-02-26,17:30,y0070,stat,restaurant,Find peak hours in a cafe or restaurant,Your busiest hour is not when you think
+2027-02-26,21:30,y0331,vs,chain,Update menu across all restaurant outlets,Price list per outlet vs sync once
+2027-02-27,09:30,y0503,pov,foodcourt,All food court orders in one live list,"POV: you're the food court manager, 1 pm"
+2027-02-27,13:00,y0704,tip,hotel,How to set weekend rates for a hotel,Weekend rates: stop guessing every Friday
+2027-02-27,17:30,y0046,mistake,restaurant,Cash handling mistakes restaurant owners,Mixing owner and staff money
+2027-02-27,21:30,y0056,math,restaurant,Chapati and bread wastage in restaurants,₹500 a day in roti waste = ₹1.8 lakh
+2027-02-28,09:30,y0371,myth,chain,Brand control without micromanaging outlets,Myth: brand control means micromanaging
+2027-02-28,13:00,y0548,pov,foodcourt,Launch a food court with one QR and vendor dashboard,POV: day one at a new food court
+2027-02-28,17:30,y0708,tip,hotel,How to reply to hotel guest reviews,Reply to every guest review in 24 hours
+2027-02-28,21:30,y0049,mistake,restaurant,Service charge disputes at restaurants,Hidden service charge arguments
+2027-03-01,09:30,y1135,season,restaurant,Maha Shivaratri vrat menu for restaurants,Maha Shivaratri is Saturday. Get your vrat menu ready
+2027-03-01,13:00,y0062,math,restaurant,Dead stock cost in restaurant kitchens,₹1 lakh unused stock sitting in your store
+2027-03-01,17:30,y0372,myth,chain,Compare restaurant outlet performance,Myth: outlet comparison needs a data team
+2027-03-01,21:30,y1048,howto,foodcourt,How to onboard a food court vendor,Onboard a new vendor in minutes
+2027-03-02,09:30,y1136,tip,restaurant,Restaurant owner month start routine,Month start: call 3 customers before you open
+2027-03-02,13:00,y0711,tip,hotel,Hotel upselling add-ons ideas,"Offer add-ons at booking, not at checkout"
+2027-03-02,17:30,y0057,mistake,restaurant,Stop reprinting your restaurant menu,You print a new menu for every price
+2027-03-02,21:30,y0065,math,restaurant,Cafe small waste adds up,"Cafe: 50 cups a day, ₹2 sugar waste each"
+2027-03-03,09:30,y1137,season,restaurant,Eid al-Fitr restaurant preparation and menu,Eid is next Wednesday. Prepare your restaurant now
+2027-03-03,13:00,y0399,quiz,chain,Find best performing restaurant outlet,Quiz: which outlet sells most?
+2027-03-03,17:30,y1049,checklist,foodcourt,Food court opening checklist,Food court opening checklist
+2027-03-03,21:30,y0713,tip,hotel,Hotel waitlist management ideas,A waitlist fills the rooms cancellations free
+2027-03-04,09:30,y1138,season,restaurant,Women's Day restaurant offer ideas,Women's Day is Monday. Don't do just a free dessert
+2027-03-04,13:00,y0059,mistake,restaurant,Weekend pricing for restaurants,"Weekend crowd, weekday prices"
+2027-03-04,17:30,y0068,math,restaurant,Cafe loyalty programme cost math,Cafe loyalty: 10th coffee free costs how much?
+2027-03-04,21:30,y0444,story,chain,Update menu across multiple outlets at once,Three outlets. One wrong price.
+2027-03-05,09:30,y1139,hotel,hotel,Hotel Eid long weekend offers and planning,Eid long weekend: fill the Wednesday-to-Sunday gap
+2027-03-05,13:00,y1050,pov,foodcourt,POV mall food court lunch rush,POV: Saturday lunch at the mall food court
+2027-03-05,17:30,y0716,tip,hotel,Hotel guest messaging inbox,"Guest messages in one inbox, not four apps"
+2027-03-05,21:30,y0061,mistake,restaurant,Restaurant sales report mistakes,Never checking your reports
+2027-03-06,09:30,y0072,math,restaurant,Packaging cost in takeaway pricing,Takeaway packaging: ₹12 a bill you forget
+2027-03-06,13:00,y0464,story,chain,Compare outlet performance restaurant chain,"Five outlets, one owner's headache"
+2027-03-06,17:30,y1051,feature,foodcourt,Food court dashboard for operators,One dashboard for every vendor
+2027-03-06,21:30,y0715,pov,hotel,How to increase hotel occupancy in monsoon,"POV: monsoon, three rooms booked this week"
+2027-03-07,09:30,y0055,tip,restaurant,Veg filter on restaurant menu,"Show the veg filter, sell more to veg guests"
+2027-03-07,13:00,y0064,mistake,restaurant,Cafe table occupancy and minimum spend,"Cafe owners: free Wi-Fi guests, no orders"
+2027-03-07,17:30,y0497,story,chain,Brand settings applied to every outlet,Franchise outlet changed the price
+2027-03-07,21:30,y1047,math,foodcourt,Food court revenue share calculation example,Food court revenue share in 30 seconds
+2027-03-08,09:30,y1140,tip,restaurant,Restaurant staff planning for festival leave,Eid week: your staff will ask for leave. Plan roles
+2027-03-08,13:00,y0717,myth,hotel,Do small hotels need a channel manager,Myth: only big hotels need a channel manager
+2027-03-08,17:30,y0066,tip,restaurant,Cafe size and variation pricing,Cafe: price every size separately
+2027-03-08,21:30,y0067,mistake,restaurant,Best selling items in a cafe,"Cafe owners, no data on top coffee"
+2027-03-09,09:30,y0465,pov,chain,Add and manage a new restaurant outlet,POV: a new outlet opens Friday
+2027-03-09,13:00,y1054,stat,foodcourt,Food court sales reports by vendor,The vendor report every operator needs
+2027-03-09,17:30,y0709,math,hotel,Hotel housekeeping turnaround time,"20 rooms, 15 minutes lost per turnaround"
+2027-03-09,21:30,y0073,tip,restaurant,Cancelled orders tracking restaurant,Count your cancelled orders daily
+2027-03-10,09:30,y1141,hotel,hotel,Hotel Holi group bookings management,"Holi group bookings: one booking, many rooms"
+2027-03-10,13:00,y0069,mistake,restaurant,Time based menu cafe,Cafe: same menu morning and evening
+2027-03-10,17:30,y0498,story,chain,Pause and activate restaurant outlets in a tap,The outlet that paused for repairs
+2027-03-10,21:30,y1058,howto,foodcourt,How to pause a food court vendor,Pause a stall in one tap
+2027-03-11,09:30,y0718,hotel,hotel,Homestay booking calendar management,Homestay owners: one calendar saves you
+2027-03-11,13:00,y0074,vs,restaurant,Restaurant purchase planning,Daily purchase vs weekly planning
+2027-03-11,17:30,y0071,mistake,restaurant,WhatsApp kitchen orders problems,Using WhatsApp for kitchen orders
+2027-03-11,21:30,y0499,pov,chain,All outlet orders in one live list for chains,POV: you're HQ watching 12 outlets
+2027-03-12,09:30,y1142,checklist,restaurant,Restaurant GST year end checklist,31 March GST rush: check these 5 things now
+2027-03-12,13:00,y1052,tip,foodcourt,Tips for food court vendors during rush,Vendors: stop losing orders in the mall rush
+2027-03-12,17:30,y0719,math,hotel,How to increase direct bookings hotel,10% direct bookings could change your month
+2027-03-12,21:30,y0081,checklist,restaurant,Restaurant owner daily metrics,4 numbers to check every morning
+2027-03-13,09:30,y0075,mistake,restaurant,Portion control in restaurants,Wrong portion sizes eat your margin
+2027-03-13,13:00,y0500,story,chain,Outlet QR codes managed centrally,"Same QR code, twelve outlets"
+2027-03-13,17:30,y1055,tip,foodcourt,How mall stalls build repeat customers,Mall vendors: own your regulars
+2027-03-13,21:30,y0724,pov,hotel,Hotel guest folio and room charges,POV: guest says we never ordered this
+2027-03-14,09:30,y0076,math,restaurant,Reputation and revenue restaurant,25 guests a week never come back
+2027-03-14,13:00,y0077,mistake,restaurant,Birthday campaign for restaurants,Birthday guests with no wish never return
+2027-03-14,17:30,y0549,story,chain,Multi-outlet brand dashboard saves travel,The regional manager who drives 400 km
+2027-03-14,21:30,y1060,tip,foodcourt,Food court vendor mix planning,Plan a food court with the right mix
+2027-03-15,09:30,y1143,season,restaurant,Holi special menu and pricing for restaurants,Holi is a Monday-Tuesday window. Price it right
+2027-03-15,13:00,y0722,checklist,hotel,Hotel peak weekend preparation checklist,5 things to check before every peak weekend
+2027-03-15,17:30,y0079,math,restaurant,Repeat customer value for restaurants,"₹250 average, 30% repeat: do the math"
+2027-03-15,21:30,y0080,mistake,restaurant,Different prices dine in and delivery,Mixing dine-in and delivery prices
+2027-03-16,09:30,y0592,feature,chain,Sync menu across restaurant outlets,Fix a price once for every outlet
+2027-03-16,13:00,y1059,pov,foodcourt,POV food court vendor asks for sales,POV: a vendor asks 'how much did I sell?'
+2027-03-16,17:30,y0721,tip,hotel,Hotel room photos that get bookings,Your hotel photos are your best salesperson
+2027-03-16,21:30,y0089,math,restaurant,Abandoned orders in rush hours,"Rush hour: 3 abandoned orders = ₹1,200"
+2027-03-17,09:30,y1144,checklist,restaurant,Holi day restaurant safety and operations tips,Holi day: 4 things that keep your restaurant safe
+2027-03-17,13:00,y0090,mistake,restaurant,Staff tip and cash settlement restaurant,Never recounting tips and cash shares
+2027-03-17,17:30,y0593,feature,chain,Multi outlet restaurant dashboard,One login for every outlet you own
+2027-03-17,21:30,y1061,checklist,foodcourt,Food court vendor month end checklist,Mall vendor month-end checklist
+2027-03-18,09:30,y1145,hotel,hotel,Hotel Good Friday long weekend rate strategy,Good Friday long weekend: fill your hotel by Sunday
+2027-03-18,13:00,y0723,tip,hotel,Hotel laundry billing system,"Settle laundry at checkout, not by arguing"
+2027-03-18,17:30,y0091,math,restaurant,Complimentary dishes tracking,"20 free ""chef specials"" a month = ₹8,000"
+2027-03-18,21:30,y0092,mistake,restaurant,Multilingual QR menu restaurant,Menu in 5 languages but 1 price list?
+2027-03-19,09:30,y0595,feature,chain,Live orders across restaurant outlets,All outlet orders in one live list
+2027-03-19,13:00,y1062,myth,foodcourt,Can a food court use QR ordering,Myth: a food court can't go digital
+2027-03-19,17:30,y0726,tip,hotel,How to import hotel reservations,Import your old bookings in minutes
+2027-03-19,21:30,y0094,math,restaurant,Permanent table QR code savings,"Table QR codes: ₹0 reprint, forever"
+2027-03-20,09:30,y1146,season,restaurant,IPL season plan for restaurants and cafes,IPL starts Saturday 27 March. Is your restaurant ready?
+2027-03-20,13:00,y0095,mistake,restaurant,Open orders left unclosed restaurant,Leaving old takeaway orders unclosed
+2027-03-20,17:30,y0596,feature,chain,Compare restaurant outlet performance,Compare outlets side by side
+2027-03-20,21:30,y1063,vs,foodcourt,Counter ordering vs QR ordering food court,Counter queue vs QR order at a food court
+2027-03-21,09:30,y0727,myth,hotel,Do hotel guests prefer calling the front desk,Myth: guests prefer calling the hotel
+2027-03-21,13:00,y0078,tip,restaurant,Counter security restaurant,Stop leaving your counter unattended
+2027-03-21,17:30,y0096,checklist,restaurant,Diwali preparation checklist for restaurants,Before Diwali: 5 money moves
+2027-03-21,21:30,y0597,howto,chain,Outlet QR codes for restaurant chains,Print outlet QR codes once for the whole brand
+2027-03-22,09:30,y1147,math,restaurant,IPL match night restaurant revenue math,IPL match night: the 10 pm order that makes money
+2027-03-22,13:00,y1046,mistake,foodcourt,Food court management mistakes,3 mistakes food court operators make
+2027-03-22,17:30,y0725,math,hotel,Hotel late checkout charges revenue,"One late checkout a day, hypothetically"
+2027-03-22,21:30,y0088,tip,restaurant,Billing shortcodes for restaurants,Use shortcodes for your top 20 items
+2027-03-23,09:30,y1148,hotel,hotel,Hotel night audit and year end reports,"Year end: hotel owners, close the night the right way"
+2027-03-23,13:00,y0100,vs,restaurant,Restaurant POS and orders in one place,Old POS vs one dashboard
+2027-03-23,17:30,y0643,feature,chain,One platform for multi outlet restaurant brands,Built for every kind of food business
+2027-03-23,21:30,y1053,mistake,foodcourt,Food court commission disputes solved,Food court commission arguments end here
+2027-03-24,09:30,y0731,hotel,hotel,Hotel travel agent commission tracking,Agents asking for commission details again?
+2027-03-24,13:00,y0093,tip,restaurant,3D and video dish previews restaurant,Make dish videos for top sellers only
+2027-03-24,17:30,y0098,math,restaurant,Lost add-on orders at tables,"No second round = ₹4,500 a night"
+2027-03-24,21:30,y0690,feature,chain,Monitor outlet performance live,"One outlet busy, another quiet? See both"
+2027-03-25,09:30,y1149,tip,restaurant,Easter brunch idea for restaurants and cafes,Easter brunch on Sunday 28 March. Sell it before
+2027-03-25,13:00,y1057,mistake,foodcourt,Food court shared menu mistakes,Food courts: shared menus done wrong
+2027-03-25,17:30,y0734,pov,hotel,Hotel direct booking website for festivals,POV: Diwali weekend and only apps list you
+2027-03-25,21:30,y0101,tip,restaurant,How to calculate cost per dish,Know your cost per dish in 10 minutes
+2027-03-26,09:30,y1150,stat,restaurant,Restaurant closing stock count at year end,Financial year end: count your closing stock
+2027-03-26,13:00,y0103,math,restaurant,Cost of remaking wrong orders,Wrong order remake costs 2x
+2027-03-26,17:30,y1076,checklist,chain,Multi outlet restaurant monthly review,Multi-outlet monthly review checklist
+2027-03-26,21:30,y1064,feature,foodcourt,Food court live orders,All food court orders in one list
+2027-03-27,09:30,y0714,mistake,hotel,Hotel maintenance ticket system,Broken AC tickets lost in WhatsApp groups
+2027-03-27,13:00,y0104,pov,restaurant,Missing payment records restaurant,POV: Morning report looks too low
+2027-03-27,17:30,y0105,myth,restaurant,Increase restaurant profit without more customers,"""More customers"" is not the fix"
+2027-03-27,21:30,y0594,tip,chain,Pause or activate a restaurant outlet,Pause a closed outlet in one tap
+2027-03-28,09:30,y1151,pov,restaurant,IPL match night kitchen rush KOT,"POV: IPL final over, 40 orders at once"
+2027-03-28,13:00,y1056,math,foodcourt,Food court seat turnover math example,A food court table is worth how much?
+2027-03-28,17:30,y0720,mistake,hotel,Hotel rate change log tracking,Not logging rate changes is asking for trouble
+2027-03-28,21:30,y0112,stat,restaurant,Identify best customers restaurant,Know your top 3 spenders by name
+2027-03-29,09:30,y1152,checklist,restaurant,Restaurant financial year end last-minute checklist,Last 2 days of the financial year: do this
+2027-03-29,13:00,y0116,checklist,restaurant,Weekly restaurant reports checklist,Weekly: 5 reports an owner must open
+2027-03-29,17:30,y0598,tip,chain,Brand settings for restaurant chains,Set tax and receipts once for every outlet
+2027-03-29,21:30,y1067,howto,foodcourt,How to set food court hours and commission,Set food court hours in one place
+2027-03-30,09:30,y1153,hotel,hotel,Hotel month end review checklist,March ends tomorrow. Hotel month-end review in 4 steps
+2027-03-30,13:00,y0729,mistake,hotel,Hotel channel sync logs and errors,Sending wrong rates to OTAs for a whole day
+2027-03-30,17:30,y0107,math,restaurant,Time saved with restaurant software,Saving 10 minutes a day is 60 hours a year
+2027-03-30,21:30,y0117,vs,restaurant,QR ordering vs waiter order taking,Waiter writes vs guest orders
+2027-03-31,09:30,y0691,tip,chain,Add a restaurant outlet to your brand,Add a new outlet without starting over
+2027-03-31,13:00,y1068,story,foodcourt,Food court settlement made simple,The food court that fixed its monthly settlement
+2027-03-31,17:30,y0733,mistake,hotel,Hotel inventory calendar mistakes,Selling rooms without an inventory calendar
+2027-03-31,21:30,y0110,math,restaurant,Why small percentages matter in restaurants,"₹60 lakh a year: 1% is ₹60,000"
+2027-04-01,09:30,y1154,tip,restaurant,Restaurant new financial year setup checklist,New financial year starts today. Do these 3 things
+2027-04-01,13:00,y1155,season,restaurant,Ugadi and Gudi Padwa restaurant menu ideas,Ugadi and Gudi Padwa are Wednesday. Menu check
+2027-04-01,17:30,y0126,pov,restaurant,Festival rush pricing restaurant,POV: Festival rush and the old prices
+2027-04-01,21:30,y1075,tip,chain,Change menu price across all outlets,Change a price in 12 outlets at once
+2027-04-02,09:30,y1156,tip,restaurant,Summer beverage menu ideas for restaurants,Summer is here. 3 drinks that earn more than food
+2027-04-02,13:00,y1073,checklist,foodcourt,Food court stall daily checklist,Food court vendor daily checklist
+2027-04-02,17:30,y0736,myth,hotel,Do hotels really need OTAs,Myth: OTAs bring all my guests
+2027-04-02,21:30,y0097,mistake,restaurant,How to price menu items correctly,Setting prices by copying the next shop
+2027-04-03,09:30,y0114,math,restaurant,Fixed costs in restaurants,"Idle kitchen at 3 pm costs ₹4,000 a day"
+2027-04-03,13:00,y1077,feature,chain,All outlet orders in one view,See all outlets in one live list
+2027-04-03,17:30,y1065,tip,foodcourt,Food court festival and holiday planning,A festival day plan for the food court
+2027-04-03,21:30,y0737,checklist,hotel,Hotel front desk shift handover checklist,Morning handover checklist for the front desk
+2027-04-04,09:30,y1157,hotel,hotel,Hotel school holidays family booking tips,"School holidays begin soon. Hotels, open your family rooms"
+2027-04-04,13:00,y0099,mistake,restaurant,Expired stock in restaurants,Throwing expired packs: no stock dates
+2027-04-04,17:30,y0118,math,restaurant,Hidden waste in food cost per plate,₹300 plate: ₹60 of that is pure waste?
+2027-04-04,21:30,y1079,howto,chain,How to pause a restaurant outlet,Pause an outlet in one tap
+2027-04-05,09:30,y1069,tip,foodcourt,QR code placement tips food court,Food court signage that gets scanned
+2027-04-05,13:00,y0740,pov,hotel,Hotel staff logins and permissions,POV: a new receptionist joins on Monday
+2027-04-05,17:30,y0102,mistake,restaurant,Seasonal menu planning,Never backing up what sells in season
+2027-04-05,21:30,y0125,math,restaurant,Cafe pricing by cost per cup,Cafe cold coffee: ₹20 profit or ₹60?
+2027-04-06,09:30,y1158,feature,restaurant,IPL happy hour pricing automation for restaurants,Mid-IPL: your happy hour should end by itself
+2027-04-06,13:00,y1083,stat,chain,Compare restaurant outlets side by side,Which outlet is really winning?
+2027-04-06,17:30,y1072,tip,foodcourt,Food court vendor performance review,Mall operators: vendor scorecards
+2027-04-06,21:30,y0742,hotel,hotel,Hotel check-in and check-out time settings,Is your check-in time hurting your sales?
+2027-04-07,09:30,y0106,mistake,restaurant,Large menu problems restaurant,Menu has 70 items. You need 25.
+2027-04-07,13:00,y0128,math,restaurant,Cost of complimentary add-ons,Free refills for table of 6 cost
+2027-04-07,17:30,y1080,pov,chain,POV owner of eight restaurant outlets,POV: you own 8 outlets and one phone
+2027-04-07,21:30,y1338,tip,foodcourt,Food court QR ordering psychology,"Food court guests browse first, then choose"
+2027-04-08,09:30,y1159,myth,restaurant,Festival menu planning for restaurants myth,Myth: festival days don't need a new menu
+2027-04-08,13:00,y0748,myth,hotel,Hotel low occupancy fix pricing,Myth: cheaper rooms fix low occupancy
+2027-04-08,17:30,y0108,mistake,restaurant,GST billing mistakes for restaurants,Wrong GST on takeaway bills
+2027-04-08,21:30,y0135,math,restaurant,Cafe staffing cost versus footfall,Cafe: 3 staff for 12 guests = ₹900 an hour
+2027-04-09,09:30,y1160,season,restaurant,Baisakhi Vishu Puthandu restaurant offers 14 April,"Baisakhi, Vishu, Puthandu: 14 April is a new year"
+2027-04-09,13:00,y1085,vs,chain,Own outlets vs franchise model for restaurants,Own outlets vs franchise
+2027-04-09,17:30,y1071,pov,foodcourt,POV adding a vendor mid month food court,POV: a new vendor joins mid-month
+2027-04-09,21:30,y0728,tip,hotel,Track hotel OTA bookings and sources,Know which OTA sends your best guests
+2027-04-10,09:30,y0674,season,restaurant,IPL night restaurant rush tips,IPL night: the kitchen will be busy
+2027-04-10,13:00,y0111,mistake,restaurant,Win back lapsed customers restaurant,Do not ignore slow-moving customers lists
+2027-04-10,17:30,y0140,checklist,restaurant,Restaurant billing audit checklist,Is your billing leaking? 4 quick checks
+2027-04-10,21:30,y1078,math,chain,Multi outlet food cost variance example,A ₹5 difference across 10 outlets
+2027-04-11,09:30,y1161,tip,restaurant,Restaurant menu changes for extreme heat,"Heatwave? Change your menu, not just the AC"
+2027-04-11,13:00,y0746,pov,hotel,Hotel room service ordering by QR,POV: guest wants breakfast in bed at 7 am
+2027-04-11,17:30,y1339,tip,foodcourt,Food court vendor management tips,How to keep vendors happy in a food court
+2027-04-11,21:30,y0113,mistake,restaurant,Own QR vs delivery apps margin,Paying every delivery order commission
+2027-04-12,09:30,y0142,checklist,restaurant,What to do after a first time customer visits restaurant,5 things to do after a first-time guest
+2027-04-12,13:00,y1088,myth,chain,Do restaurant chains need many tools,Myth: chains need ten different tools
+2027-04-12,17:30,y0735,math,hotel,Hotel empty room revenue loss calculation,Empty room tonight? That is ₹3500 gone
+2027-04-12,21:30,y0730,tip,hotel,Hotel OTA room mapping explained,Map your rooms to OTAs once
+2027-04-13,09:30,y1162,math,restaurant,Restaurant lunch offer for slow summer afternoons,Summer slow lunch? One offer can fix it
+2027-04-13,13:00,y1066,mistake,foodcourt,Food court order pickup mistakes,"Vendors, don't mix up the pickup tickets"
+2027-04-13,17:30,y0144,howto,restaurant,How to start a restaurant loyalty program,How to start a loyalty program in a day
+2027-04-13,21:30,y1087,checklist,chain,New outlet launch checklist for restaurant chains,New outlet go-live checklist
+2027-04-14,09:30,y0145,stat,restaurant,How Google reviews help a restaurant get more customers,Why Google reviews decide your Saturday
+2027-04-14,13:00,y0732,tip,hotel,Hotel guest profile preferences,Guest profiles remember the little things
+2027-04-14,17:30,y1070,math,foodcourt,Increase food court spend per customer,How ₹30 more per head adds up
+2027-04-14,21:30,y0115,mistake,restaurant,Restaurant staff permissions,You let new staff see all settings
+2027-04-15,09:30,y1163,hotel,hotel,Hill station hotel summer pricing strategy,Hill-station hotels: summer is your peak. Price it
+2027-04-15,13:00,y1090,story,chain,Multi outlet menu consistency story,The chain that fixed its menu mess
+2027-04-15,17:30,y0147,checklist,restaurant,Instagram bio checklist for restaurants,Instagram bio checklist for restaurants
+2027-04-15,21:30,y0738,tip,hotel,Hotel spa booking and charges to room,Charge the spa to the room automatically
+2027-04-16,09:30,y0744,math,hotel,Hotel housekeeping efficiency math,Housekeeping 10 minutes saved times 40 rooms
+2027-04-16,13:00,y0119,mistake,restaurant,Dine-in area menus and pricing control,Closing the wrong area at night
+2027-04-16,17:30,y1092,pov,chain,POV franchisee price mismatch call,POV: franchisee calls about a wrong price
+2027-04-16,21:30,y0152,vs,restaurant,Restaurant combo meals vs single items,Combo or single items? What sells more
+2027-04-17,09:30,y0741,tip,hotel,Hotel departures list for housekeeping,Share tomorrow's departures at 8 am
+2027-04-17,13:00,y0749,checklist,hotel,Hotel direct booking website checklist,Hotel website must have these 5 things
+2027-04-17,17:30,y0124,mistake,restaurant,Branded restaurant receipts,Your receipt looks like a rough note
+2027-04-17,21:30,y1089,math,chain,One underperforming outlet cost example,Why one bad outlet costs the chain
+2027-04-18,09:30,y1164,feature,restaurant,Restaurant delivery during IPL and online orders,IPL nights = delivery nights. Is your menu synced?
+2027-04-18,13:00,y0153,howto,restaurant,How to create a restaurant combo offer,How to build a combo that actually sells
+2027-04-18,17:30,y0743,tip,hotel,Hotel chain rate templates,Use rate templates if you own two hotels
+2027-04-18,21:30,y0754,pov,hotel,Hotel group booking changes wedding,POV: wedding group shifts rooms three times
+2027-04-19,09:30,y0127,mistake,restaurant,SMS campaigns targeting restaurants,Paying for SMS you send to nobody
+2027-04-19,13:00,y1094,checklist,chain,Daily reports for restaurant chain owners,5 reports a chain owner opens daily
+2027-04-19,17:30,y0159,story,restaurant,A cafe that grew repeat customers with loyalty points,A cafe owner doubled his repeat guests
+2027-04-19,21:30,y0747,tip,hotel,Hotel room QR code setup,Print the room QR once
+2027-04-20,09:30,y1165,tip,hotel,Hotel add-ons families buy during summer holidays,Summer holidays: 3 add-ons families actually buy
+2027-04-20,13:00,y0751,math,hotel,Hotel prices in multiple currencies,Foreign guests leave when prices confuse them
+2027-04-20,17:30,y0129,mistake,restaurant,Slow hours analysis restaurant,Ignoring low-selling hours entirely
+2027-04-20,21:30,y1098,myth,chain,Reports for restaurant chain managers,Myth: reports are only for accountants
+2027-04-21,09:30,y0157,checklist,restaurant,Ideas to fill a restaurant on a slow day,7 slow-day ideas that cost almost nothing
+2027-04-21,13:00,y0750,tip,hotel,Hotel guest self service booking lookup,Guests should find their own booking
+2027-04-21,17:30,y0756,hotel,hotel,Resort multiple outlets billing,"Resort owners, four outlets need one bill"
+2027-04-21,21:30,y0131,mistake,restaurant,Targeted discounts restaurant,"Discount for everyone, margin for no one"
+2027-04-22,09:30,y1166,stat,restaurant,Find peak hours in restaurant analytics,Check your busiest hour before the weekend
+2027-04-22,13:00,y1096,math,chain,Franchise royalty calculation example,Franchise royalty math in a minute
+2027-04-22,17:30,y0165,pov,restaurant,How restaurants stay in a customer's mind,POV: your guest remembers you next week
+2027-04-22,21:30,y0752,tip,hotel,Hotel destination page for direct bookings,Guests love discovering your hotel by place
+2027-04-23,09:30,y0759,myth,hotel,Homestay management software myths,Myth: homestays are too small for software
+2027-04-23,13:00,y0133,mistake,restaurant,Dynamic digital payments restaurant,Your UPI QR is a photo on the wall
+2027-04-23,17:30,y1099,feature,chain,Multi outlet brand login,One login for every outlet
+2027-04-23,21:30,y0166,checklist,restaurant,First time customer experience checklist restaurant,Your first-timer checklist for a perfect visit
+2027-04-24,09:30,y0755,tip,hotel,Hotel folio room charges,Don't double-charge guests for room extras
+2027-04-24,13:00,y0761,math,hotel,Hotel front desk time saving calls,Fewer calls = one hour back for each shift
+2027-04-24,17:30,y0134,mistake,restaurant,Cafe snack combo pricing,Cafe: no combo for the 5 pm snack rush
+2027-04-24,21:30,y1102,stat,chain,Key numbers for multi outlet restaurant owners,3 numbers every multi-outlet owner tracks
+2027-04-25,09:30,y0168,howto,restaurant,How to run a festival offer in your restaurant,How to run a festival offer without a mess
+2027-04-25,13:00,y0757,tip,hotel,Hotel restaurant table booking by guests,Track outlet table bookings in the hotel system
+2027-04-25,17:30,y0764,math,hotel,Hotel direct booking incentives not discounts,"Parity or not: ₹300 extra on direct, hypothetically"
+2027-04-25,21:30,y0137,mistake,restaurant,Hidden costs in cafes,Cafe: free table water bottles add up
+2027-04-26,09:30,y1167,checklist,restaurant,Restaurant April month-end review,Month-end: April review in 6 minutes
+2027-04-26,13:00,y0167,stat,restaurant,Why repeat customers matter for restaurants,Why a new guest costs more than a regular
+2027-04-26,17:30,y0170,quiz,restaurant,Restaurant quiz: know your most profitable dish,Quiz: which dish is your profit star?
+2027-04-26,21:30,y1081,tip,chain,How to keep franchise menus consistent,Franchise consistency starts with the menu
+2027-04-27,09:30,y0765,pov,hotel,Hotel room not ready at check-in,"POV: guest checks in, room isn't ready"
+2027-04-27,13:00,y0739,mistake,hotel,Hotel room view pricing sea view mountain view,Using one rate for every room view
+2027-04-27,17:30,y0178,checklist,restaurant,Restaurant menu checklist to increase sales,Is your menu ready to sell? 5 checks
+2027-04-27,21:30,y0181,vs,restaurant,Printed menu vs digital QR menu for restaurants,Printed menu vs digital: who sells more
+2027-04-28,09:30,y1168,season,restaurant,Restaurant bulk orders and group bookings April,Weddings and cancelled bookings: April has both
+2027-04-28,13:00,y1084,tip,chain,When to expand a restaurant to a second outlet,When to open the next outlet
+2027-04-28,17:30,y0767,myth,hotel,Why hotel reviews matter operations,Myth: reviews are only for marketing
+2027-04-28,21:30,y0745,mistake,hotel,Hotel guest feedback management,Waiting for guests to complain first
+2027-04-29,09:30,y0182,howto,restaurant,How to digitize a restaurant menu quickly,How to go from paper to digital menu fast
+2027-04-29,13:00,y0186,stat,restaurant,Why low priced dishes can cost restaurants money,Why your cheapest dish may be your costliest
+2027-04-29,17:30,y1091,tip,chain,Manager login for outlet managers,Give outlet managers the right login
+2027-04-29,21:30,y0766,checklist,hotel,Hotel OTA onboarding checklist,Checklist: before you open a new OTA listing
+2027-04-30,09:30,y0753,mistake,hotel,Hotel no show policy and waitlist,No-show guests with no follow-up plan
+2027-04-30,13:00,y0190,quiz,restaurant,Restaurant quiz: how many guests come back,Quiz: what is your repeat rate?
+2027-04-30,17:30,y0196,story,restaurant,A dhaba owner's trick to build regular customers,The 3 table trick that made a dhaba famous
+2027-04-30,21:30,y1093,tip,chain,Run chain wide promotions,"Run offers across outlets, not per outlet"
+2027-05-01,09:30,y1169,season,hotel,Hotel May occupancy planning and offers,May is here: summer peak or dead calendar?
+2027-05-01,13:00,y0770,math,hotel,Hotel cancellation recovery math,Cancellations: 4 a week adds up
+2027-05-01,17:30,y0758,mistake,hotel,Hotel daily reports for owners,Closing the day without reports
+2027-05-01,21:30,y0195,checklist,restaurant,Restaurant festival season preparation checklist,Before your festival rush: 5 steps
+2027-05-02,09:30,y0201,myth,restaurant,Do small restaurants need a loyalty program,Myth: loyalty programs are only for big chains
+2027-05-02,13:00,y1097,tip,chain,Small kiosk outlet expansion for restaurant brands,Add one new outlet type: the kiosk
+2027-05-02,17:30,y0771,pov,hotel,Hotel guest FAQ digital services,POV: third guest asks how to reach the pool
+2027-05-02,21:30,y0762,mistake,hotel,How to protect last room availability hotel,Selling the last room on every app
+2027-05-03,09:30,y1170,season,restaurant,Akshaya Tritiya restaurant and sweet shop offers,Akshaya Tritiya is Sunday 9 May. Sweet menu?
+2027-05-03,13:00,y0205,math,restaurant,How a small upsell adds up for a restaurant,"₹30 extra on every bill, what is that?"
+2027-05-03,17:30,y0202,myth,restaurant,Do discounts build restaurant customer loyalty,Myth: discounts bring loyal customers
+2027-05-03,21:30,y1100,tip,chain,Local specials for restaurant chain outlets,Pick local specials per outlet
+2027-05-04,09:30,y1171,hotel,hotel,Hotel room blocks for Akshaya Tritiya weddings,Akshaya Tritiya wedding dates: block rooms now
+2027-05-04,13:00,y0773,hotel,hotel,Boutique hotel room selling tips,Boutique hotel? Sell your best room first
+2027-05-04,17:30,y0769,mistake,hotel,Hotel monsoon season strategy,Treating monsoon like a dead season
+2027-05-04,21:30,y0206,math,restaurant,What a regular customer is worth to a restaurant,"Your regular is worth ₹50,000 a year"
+2027-05-05,09:30,y1172,season,restaurant,Mother's Day restaurant brunch and offer ideas,Mother's Day is Sunday 9 May. Not just a cake
+2027-05-05,13:00,y0203,myth,restaurant,Is SMS marketing still effective for restaurants,Myth: SMS is dead for restaurants
+2027-05-05,17:30,y1282,tip,chain,How to scale to a second restaurant outlet,Ready for outlet number two?
+2027-05-05,21:30,y0777,pov,hotel,Small hotel owner night shift,POV: you are both owner and night manager
+2027-05-06,09:30,y0774,mistake,hotel,Replace Excel hotel booking sheet,Using Excel for hotel arrivals
+2027-05-06,13:00,y0207,math,restaurant,Free dessert marketing math for restaurants,"Free dessert for ₹15, return of ₹1,200"
+2027-05-06,17:30,y0204,myth,restaurant,Do more menu items increase restaurant sales,Myth: more menu items means more sales
+2027-05-06,21:30,y1316,tip,chain,Maintain brand consistency across restaurant outlets,Same standard at every outlet
+2027-05-07,09:30,y1173,pov,restaurant,Restaurant Sunday lunch rush handling,"POV: Mother's Day lunch, 12 tables wait at once"
+2027-05-07,13:00,y0783,pov,hotel,Hotel night maintenance request,POV: guest complains at 2 am about AC
+2027-05-07,17:30,y0779,mistake,hotel,Hotel room inspection after housekeeping,Skipping inspections after cleaning
+2027-05-07,21:30,y0208,math,restaurant,Happy hour math for restaurants,"Slow 3 hours, 100 empty seats"
+2027-05-08,09:30,y0218,checklist,restaurant,Takeaway packaging checklist for restaurants,Your takeaway packaging checklist
+2027-05-08,13:00,y1335,tip,chain,Compare restaurant outlet performance,Your best outlet is not who you think
+2027-05-08,17:30,y0780,myth,hotel,Hotel guest requests tracking,Myth: WhatsApp is enough for guest requests
+2027-05-08,21:30,y0786,mistake,hotel,Hotel room types and rate plans setup,Pricing every room type separately by hand
+2027-05-09,09:30,y0209,pov,restaurant,POV a slow Tuesday at a restaurant owner,POV: it's Tuesday and you are empty
+2027-05-09,13:00,y0222,quiz,restaurant,Restaurant quiz: collect customer details,Quiz: when did you last ask for a number?
+2027-05-09,17:30,y1336,tip,chain,Outlet manager access in multi outlet restaurant,The outlet manager needs less than you think
+2027-05-09,21:30,y0776,math,hotel,Hotel night audit mistakes cost,"12 rooms, one late-night audit mistake"
+2027-05-10,09:30,y1174,season,restaurant,Bakrid Eid al-Adha restaurant menu and prep,Bakrid is next Monday. Plan the meat orders
+2027-05-10,13:00,y0785,checklist,hotel,Homestay guest arrival checklist,"Homestay arrival checklist, 5 steps"
+2027-05-10,17:30,y0150,mistake,restaurant,Menu mistakes that hide your best dishes,This menu mistake hides your best dish
+2027-05-10,21:30,y0210,pov,restaurant,POV guest orders after watching dish video,"POV: a guest scans, finds a video, orders"
+2027-05-11,09:30,y1337,tip,chain,Checklist before opening another restaurant outlet,Don't open the third outlet blind
+2027-05-11,13:00,y0782,math,hotel,Cost of a bad hotel review,"One bad review can cost bookings, hypothetically"
+2027-05-11,17:30,y0788,hotel,hotel,Resort activities add ons folio,Resort tip: activities belong on the bill
+2027-05-11,21:30,y0155,mistake,restaurant,Happy hour pricing mistake restaurants make,Forgetting to switch off happy hour prices
+2027-05-12,09:30,y1175,checklist,restaurant,IPL playoff night restaurant checklist,IPL playoffs are near: 5 things before the big nights
+2027-05-12,13:00,y0211,pov,restaurant,POV tourist family reads menu in their language,POV: tourist family finds the menu in Tamil
+2027-05-12,17:30,y1372,tip,chain,Manage multiple restaurant outlets as one brand,Run three outlets like one brand
+2027-05-12,21:30,y0789,math,hotel,Improve hotel occupancy without discounts,20% occupancy lift needs no discounts sometimes
+2027-05-13,09:30,y0794,myth,hotel,Do independent hotels need booking engine,Myth: booking engines are only for big chains
+2027-05-13,13:00,y0163,mistake,restaurant,Restaurant discount mistakes to avoid,Stop discounting every single day
+2027-05-13,17:30,y0223,quiz,restaurant,Restaurant quiz menu photos,Quiz: is your menu photo-ready?
+2027-05-13,21:30,y1373,tip,chain,Compare franchise and own outlet performance,Franchise or own outlet? Check the numbers first
+2027-05-14,09:30,y1176,hotel,hotel,Handling hotel cancellations in peak season,Hotel owners: summer cancellations hurt. Fix the gap
+2027-05-14,13:00,y0792,pov,hotel,Hotel laundry tracking for guests,POV: guest asks where their laundry is
+2027-05-14,17:30,y0797,math,hotel,Hotel outlet revenue per guest math,Say each guest spends ₹800 more at your outlets
+2027-05-14,21:30,y0176,mistake,restaurant,Restaurant menu photo mistakes,Your menu photos are lowering your sales
+2027-05-15,09:30,y0224,story,restaurant,Biryani restaurant fixes slow afternoon,How a biryani place fixed its 4 pm slump
+2027-05-15,13:00,y0109,tip,restaurant,Live order tracking for restaurant customers,"Let guests track their order, fewer calls"
+2027-05-15,17:30,y0798,pov,hotel,Hotel OTA rates out of sync,POV: OTA shows a price you never set
+2027-05-15,21:30,y0800,checklist,hotel,Resort end of day checklist,Close-of-day checklist for resorts
+2027-05-16,09:30,y1074,mistake,chain,Mistakes when opening a second restaurant outlet,3 mistakes when opening outlet two
+2027-05-16,13:00,y0225,story,restaurant,Remembering customer names in restaurants,He remembered a name and gained a regular
+2027-05-16,17:30,y0130,tip,restaurant,Kitchen login restaurant,Give the kitchen its own login
+2027-05-16,21:30,y0803,myth,hotel,Importance of replying to hotel messages,Myth: guests don't read your reply
+2027-05-17,09:30,y1177,vs,restaurant,Restaurant discount vs combo offer in summer,Summer discount vs summer combo: which earns more?
+2027-05-17,13:00,y0805,pov,hotel,Hotel find booking without login,POV: guest loses their booking confirmation
+2027-05-17,17:30,y1082,mistake,chain,Brand settings mistakes for restaurant chains,Chains: brand settings done wrong
+2027-05-17,21:30,y0227,stat,restaurant,Why dish photos increase restaurant orders,Why guests order more when they see photos
+2027-05-18,09:30,y0136,tip,restaurant,Cafe menu bestsellers display,Cafe: name the top 5 on your counter
+2027-05-18,13:00,y0806,hotel,hotel,Hill station hotel seasonal pricing,"Hill station hotels, weather swings your month"
+2027-05-18,17:30,y0807,math,hotel,OTA commission on five rooms per night,"Commission on just 5 rooms a night, hypothetically"
+2027-05-18,21:30,y1086,mistake,chain,Outlet QR code management for chains,Chains: different QR at every outlet
+2027-05-19,09:30,y1178,tip,hotel,Hotel monsoon off-season plan for owners,Monsoon is three weeks away. Your hotel off-season plan
+2027-05-19,13:00,y0228,stat,restaurant,How first impressions affect restaurant guests,The first 3 minutes shape the whole visit
+2027-05-19,17:30,y0141,tip,restaurant,How to get restaurant customers to come back,Your regulars are quietly leaving
+2027-05-19,21:30,y0811,pov,hotel,Hotel OTA mapping errors,POV: your OTA mapping is wrong
+2027-05-20,09:30,y0813,math,hotel,Early check-in fee hotel revenue,Early check-in fees add up quietly
+2027-05-20,13:00,y1095,mistake,chain,Staff planning mistake in new outlets,Chains copy outlet one's staff plan
+2027-05-20,17:30,y0229,stat,restaurant,How speed affects restaurant reviews,Why Google reviews love fast service
+2027-05-20,21:30,y0143,tip,restaurant,Birthday SMS for restaurants that brings guests,"Send this birthday SMS, fill your tables"
+2027-05-21,09:30,y1179,season,restaurant,Monsoon menu for restaurants chai pakoda,Monsoon food sells itself. Are you ready?
+2027-05-21,13:00,y0816,hotel,hotel,Guesthouse occupancy tracking,Guesthouse owners: occupancy at a glance
+2027-05-21,17:30,y0818,math,hotel,Time saved updating hotel rates,Bulk rate updates save 2 hours a week
+2027-05-21,21:30,y1101,mistake,chain,Standard recipes for restaurant chains,Chains: no standard recipes
+2027-05-22,09:30,y0230,checklist,restaurant,How to get more Google reviews for your restaurant,Ask for reviews the right way: 4 steps
+2027-05-22,13:00,y0146,tip,restaurant,When to ask restaurant customers for a Google review,The best time to ask for a review
+2027-05-22,17:30,y0819,pov,hotel,Hotel front desk calm day,"POV: busiest day, front desk screens are fine"
+2027-05-22,21:30,y0823,math,hotel,Hotel no-show impact hypothetical,Fewer no-shows means fewer empty rooms
+2027-05-23,09:30,y0184,mistake,restaurant,What to do when a menu item is sold out,Never tell a guest 'that's finished'
+2027-05-23,13:00,y0231,checklist,restaurant,Instagram content ideas for restaurants weekly,Instagram post ideas for the week
+2027-05-23,17:30,y0148,tip,restaurant,Instagram reel ideas for restaurants,Post this reel and watch bookings rise
+2027-05-23,21:30,y0825,pov,hotel,Hotel owner morning reports,POV: owner reads overnight reports with chai
+2027-05-24,09:30,y1180,feature,restaurant,IPL final night restaurant plan,IPL final is 30 May. Plan the night
+2027-05-24,13:00,y0829,hotel,hotel,Hotel chain management multiple properties,Multi-property owners: one login for all?
+2027-05-24,17:30,y0199,mistake,restaurant,Anniversary offers for restaurant customers,You are ignoring anniversary guests
+2027-05-24,21:30,y0232,checklist,restaurant,Weekend special menu checklist for restaurants,Weekend special checklist for your kitchen
+2027-05-25,09:30,y0149,tip,restaurant,Menu design tips that sell more food,"Your menu has a hot spot, use it"
+2027-05-25,13:00,y0830,myth,hotel,Hotel travel agent partnerships,Myth: travel agents are always costly
+2027-05-25,17:30,y0833,pov,hotel,Hotel family booking multiple rooms,"POV: family of six, three rooms, one bill"
+2027-05-25,21:30,y0233,feature,restaurant,AviQR birthday SMS campaign feature,Birthday wishes that send themselves
+2027-05-26,09:30,y0235,howto,restaurant,How to win back an unhappy restaurant customer,How to win back a guest who left angry
+2027-05-26,13:00,y0151,tip,restaurant,How to sell add-ons in a restaurant,Add-ons add money to every plate
+2027-05-26,17:30,y0791,mistake,hotel,Hotel staff roles for front desk and housekeeping,Training staff one by one on logins
+2027-05-26,21:30,y0831,checklist,hotel,Hotel website trust signals checklist,Hotel website trust checklist
+2027-05-27,09:30,y1181,math,restaurant,Restaurant month end menu engineering analysis,Month-end: the 10% leak in your menu
+2027-05-27,13:00,y0234,feature,restaurant,AviQR loyalty tiers feature,Points that climb from Bronze to Platinum
+2027-05-27,17:30,y0236,howto,restaurant,How to price a combo meal in a restaurant,How to price a combo in 3 steps
+2027-05-27,21:30,y0154,tip,restaurant,Happy hour pricing ideas for slow restaurant hours,Slow 4 pm? Try a happy hour
+2027-05-28,09:30,y0801,mistake,hotel,Hotel peak date pricing mistakes,Selling peak dates at normal rates
+2027-05-28,13:00,y0835,math,hotel,Cost of a hotel double booking,One double booking can cost a full stay and more
+2027-05-28,17:30,y0254,feature,restaurant,AviQR multi language QR menu,"Your menu in 9 languages, auto"
+2027-05-28,21:30,y0237,howto,restaurant,How to promote happy hour in your restaurant,How to name a happy hour that sells
+2027-05-29,09:30,y1182,hotel,hotel,Hotel monsoon pricing rules and rate calendar,Monsoon rate card: 3 rules for hotels
+2027-05-29,13:00,y0156,tip,restaurant,How to increase restaurant sales on weekdays,Make Tuesday your second Saturday
+2027-05-29,17:30,y0809,mistake,hotel,Hotel guest request QR benefits,Asking guests to call for a toothbrush
+2027-05-29,21:30,y0838,pov,hotel,Hotel wedding season preparation,POV: your wedding season starts next week
+2027-05-30,09:30,y0255,feature,restaurant,AviQR dish video and 3D preview,Show the dish before they order
+2027-05-30,13:00,y0238,howto,restaurant,How to get customers to scan restaurant QR code,How to get guests to scan your table QR
+2027-05-30,17:30,y0158,tip,restaurant,How to grow takeaway orders in a restaurant,Takeaway customers skip your dining room
+2027-05-30,21:30,y0815,mistake,hotel,Hotel rate review after peak,Skipping a rate review after a long weekend
+2027-05-31,09:30,y0839,hotel,hotel,Homestay guest messaging,"Homestay hosts, reply before you cook"
+2027-05-31,13:00,y0256,feature,restaurant,AviQR dynamic pricing happy hour festival,Weekend and festival prices on autopilot
+2027-05-31,17:30,y0239,howto,restaurant,How to create a festival combo menu,How to run a Diwali combo without confusion
+2027-05-31,21:30,y0160,tip,restaurant,Multi language menu for tourists in a restaurant,Tourists can't read your menu
+2027-06-01,09:30,y1183,season,restaurant,Monsoon delivery surge restaurant preparation,Monsoon is here: delivery orders will jump
+2027-06-01,13:00,y0821,mistake,hotel,Hotel standard check-out policy,Setting check-out time differently per staff
+2027-06-01,17:30,y0842,hotel,hotel,What is a PMS in hotel? Simple explanation,"What is a PMS? Hotel owners, listen"
+2027-06-01,21:30,y0257,feature,restaurant,AviQR AI features for restaurants,Your AI assistant for growth ideas
+2027-06-02,09:30,y1184,tip,restaurant,Restaurant monthly goals first of the month,Month start: 3 numbers to set for June
+2027-06-02,13:00,y0240,howto,restaurant,How to collect customer feedback in restaurants,How to ask guests for feedback without being awkward
+2027-06-02,17:30,y0161,tip,restaurant,How to explain dishes to tourists on a menu,Tell tourists what thali means
+2027-06-02,21:30,y0827,mistake,hotel,Hotel checkout delays folio,Guests wait because folios are unclear
+2027-06-03,09:30,y0843,hotel,hotel,What is a channel manager in a hotel?,What is a channel manager?
+2027-06-03,13:00,y0258,feature,restaurant,AviQR live order tracking,Order status guests actually watch
+2027-06-03,17:30,y0241,howto,restaurant,How to launch a new dish in a restaurant,How to launch a new dish in a week
+2027-06-03,21:30,y0162,tip,restaurant,Why dish videos help restaurants sell more,Dish videos sell better than words
+2027-06-04,09:30,y1185,hotel,hotel,Hotel rainy season weekend pricing and packages,Rainy weekends sell. Price them like it
+2027-06-04,13:00,y0836,mistake,hotel,Hotel booking calendar review,Never checking what sold on which night
+2027-06-04,17:30,y0844,hotel,hotel,What is rate parity in hotels explained,What is rate parity? Explained simply
+2027-06-04,21:30,y0259,stat,restaurant,Why restaurant sales data beats guesswork,Why Saturday teaches you more than a survey
+2027-06-05,09:30,y0262,vs,restaurant,Loyalty points vs discount for restaurants,Points or discount: which keeps guests?
+2027-06-05,13:00,y0164,tip,restaurant,How to treat your best customers in a restaurant,Treat your best guests like VIPs
+2027-06-05,17:30,y0841,feature,hotel,Hotel PMS dashboard for small hotels,Your hotel PMS on one screen
+2027-06-05,21:30,y0845,hotel,hotel,What is a folio in a hotel? Simple answer,What is a hotel folio?
+2027-06-06,09:30,y0249,mistake,restaurant,The best moment to market to restaurant customers,You are wasting your best marketing moment
+2027-06-06,13:00,y0260,stat,restaurant,Why speed increases restaurant revenue,Why a shorter wait means a bigger bill
+2027-06-06,17:30,y0169,tip,restaurant,How to reply to a bad Google review restaurant,Reply to a bad review like this
+2027-06-06,21:30,y0846,howto,hotel,Hotel booking calendar for every room,"See every room, every night"
+2027-06-07,09:30,y1186,tip,restaurant,Father's Day restaurant offer ideas,Father's Day is 20 June. A beer isn't the whole plan
+2027-06-07,13:00,y0847,feature,hotel,How to avoid double bookings in a hotel,Stop double bookings across OTAs
+2027-06-07,17:30,y0250,mistake,restaurant,Why Instagram followers do not become restaurant customers,Why your Instagram followers never order
+2027-06-07,21:30,y0261,stat,restaurant,Why personal touches build restaurant loyalty,Why small thank you notes work
+2027-06-08,09:30,y0175,tip,restaurant,Use table QR codes for restaurant marketing,Your table QR is a marketing poster
+2027-06-08,13:00,y0848,howto,hotel,Hotel front desk software for arrivals and departures,Run the front desk without chaos
+2027-06-08,17:30,y0849,feature,hotel,Group bookings in hotel software,"Group booking? One booking, many rooms"
+2027-06-08,21:30,y0251,mistake,restaurant,Instagram content mistakes for restaurants,Posting only food photos
+2027-06-09,09:30,y1187,season,hotel,Hotel monsoon maintenance and housekeeping tips,Monsoon staff problems: housekeeping and maintenance
+2027-06-09,13:00,y0263,vs,restaurant,SMS vs Instagram for restaurant promotions,SMS or Instagram: where to announce offers
+2027-06-09,17:30,y0177,tip,restaurant,How to name menu items to sell more,Name your dishes like a storyteller
+2027-06-09,21:30,y0856,howto,hotel,Hotel laundry management with billing,Laundry from pickup to folio
+2027-06-10,09:30,y0850,feature,hotel,Hotel waitlist management for full dates,Cancelled room? Fill it from the waitlist
+2027-06-10,13:00,y0252,mistake,restaurant,Menu discount mistake without knowing food cost,Discounting before you know your cost
+2027-06-10,17:30,y0264,vs,restaurant,Own QR ordering vs delivery apps for restaurants,Own QR ordering or only delivery apps?
+2027-06-10,21:30,y0179,tip,restaurant,How to organize menu categories in a restaurant,The 3 second rule for menu categories
+2027-06-11,09:30,y1188,tip,restaurant,Restaurant rainy day offer for empty tables,"Rainy day, empty tables? Do this at 5 pm"
+2027-06-11,13:00,y0860,howto,hotel,How to set up hotel rooms in software,"Set up rooms by floor, side and view"
+2027-06-11,17:30,y0851,feature,hotel,Hotel guest profiles and preferences,Know your guest before they arrive
+2027-06-11,21:30,y0253,mistake,restaurant,Why weekday regulars matter for restaurants,Ignoring your weekday regulars
+2027-06-12,09:30,y0272,checklist,restaurant,Monthly restaurant growth review checklist,Your monthly growth review: 5 numbers
+2027-06-12,13:00,y0180,tip,restaurant,Why a veg filter helps restaurant sales,A veg filter gets you more families
+2027-06-12,17:30,y0862,howto,hotel,Hotel rates and inventory calendar,Change a rate for any night in a tap
+2027-06-12,21:30,y0852,feature,hotel,Manage hotel guest reviews in one place,"Every hotel review, one place"
+2027-06-13,09:30,y0274,story,restaurant,Cafe that grew with birthday wishes,The cafe that remembered every birthday
+2027-06-13,13:00,y0273,checklist,restaurant,Restaurant offer launch checklist,"Before you launch any offer, check these"
+2027-06-13,17:30,y0183,tip,restaurant,How faster service helps restaurant sales,"Make guests wait less, order more"
+2027-06-13,21:30,y0865,howto,hotel,Import hotel reservations into new software,Move your old bookings in minutes
+2027-06-14,09:30,y1189,checklist,hotel,Hotel front desk Father's Day weekend checklist,Father's Day weekend: 6 checks at the front desk
+2027-06-14,13:00,y0853,feature,hotel,In-room guest requests without phone calls,Guests ask for towels. No phone call.
+2027-06-14,17:30,y0276,quiz,restaurant,Restaurant rainy day offers quiz,Quiz: which offer works on a rainy day?
+2027-06-14,21:30,y0279,stat,restaurant,Why menu simplicity increases restaurant orders,Why hungry guests choose fast menus
+2027-06-15,09:30,y0185,tip,restaurant,How to promote slow selling menu items,Use slow items to feed your best sellers
+2027-06-15,13:00,y0866,howto,hotel,How to connect OTAs to a hotel channel manager,Connect your OTAs once
+2027-06-15,17:30,y0854,feature,hotel,Charge outlets and spa to the guest room,Spa and food on the room bill
+2027-06-15,21:30,y0281,myth,restaurant,QR menu for small restaurants: is it worth it,Myth: QR menus are only for big restaurants
+2027-06-16,09:30,y0290,vs,restaurant,Paper menu vs QR menu for restaurants,Paper menu vs QR menu
+2027-06-16,13:00,y0187,tip,restaurant,How to use weekend pricing in a restaurant,"Weekend surge pricing, done fairly"
+2027-06-16,17:30,y0867,hotel,hotel,What is OTA mapping in hotel channel manager,What are OTA mappings?
+2027-06-16,21:30,y0855,feature,hotel,Hotel housekeeping board and room status,"Housekeeping: clean, dirty, inspected"
+2027-06-17,09:30,y1190,math,restaurant,Restaurant revenue math for group tables,Father's Day: 4 guests per table changes your math
+2027-06-17,13:00,y0282,myth,restaurant,Do customers like scanning a QR menu,Myth: customers hate scanning
+2027-06-17,17:30,y0291,vs,restaurant,Calculator billing vs restaurant POS,Calculator billing vs POS billing
+2027-06-17,21:30,y0188,tip,restaurant,Different menu prices for rooftop and indoor dining,Separate menus for rooftop and indoor
+2027-06-18,09:30,y0871,hotel,hotel,OTA commission explained for hotel owners,"What is OTA commission, really?"
+2027-06-18,13:00,y0857,feature,hotel,Hotel spa booking management,Spa bookings without the notebook
+2027-06-18,17:30,y0283,myth,restaurant,Can elderly customers use a QR menu,Myth: old people can't use QR
+2027-06-18,21:30,y0292,vs,restaurant,Phone orders vs QR ordering in a restaurant,Phone orders vs QR ordering
+2027-06-19,09:30,y0189,tip,restaurant,How to find your peak and slow hours in a restaurant,Fix your worst hour first
+2027-06-19,13:00,y0877,quiz,hotel,Hotel direct booking commission quiz,Quiz: who pays when a guest books via OTA?
+2027-06-19,17:30,y0858,feature,hotel,Hotel maintenance tickets and tracking,Fix rooms faster with maintenance tickets
+2027-06-19,21:30,y0284,myth,restaurant,Is restaurant software expensive for small owners,Myth: restaurant software is too expensive
+2027-06-20,09:30,y0293,vs,restaurant,Register notebook vs restaurant dashboard,Register notebook vs dashboard
+2027-06-20,13:00,y0191,tip,restaurant,How to bring customers back with QR menus,Make them scan again tomorrow
+2027-06-20,17:30,y0879,howto,hotel,Hotel online booking flow in five steps,How guests book your hotel in five steps
+2027-06-20,21:30,y0859,feature,hotel,Hotel guest messaging inbox,One inbox for every guest message
+2027-06-21,09:30,y0285,myth,restaurant,How to train restaurant staff on new software,Myth: my staff can't learn software
+2027-06-21,13:00,y0294,vs,restaurant,WhatsApp orders vs live order tracking,WhatsApp orders vs order tracking
+2027-06-21,17:30,y0192,tip,restaurant,Small gestures that make restaurant guests return,Say thank you with a dessert
+2027-06-21,21:30,y0888,hotel,hotel,What is a hotel booking engine explained,What is a booking engine?
+2027-06-22,09:30,y1191,tip,restaurant,Reduce wrong delivery orders restaurant,Delivery orders wrong? Fix these 3 things
+2027-06-22,13:00,y0861,feature,hotel,Hotel room types and rates setup,Room types and rates: set once
+2027-06-22,17:30,y0286,myth,restaurant,Paper KOT vs digital kitchen display,Myth: paper KOT is fine
+2027-06-22,21:30,y0295,quiz,restaurant,How often to update a restaurant menu,Quiz: how often should a menu update?
+2027-06-23,09:30,y0193,tip,restaurant,How to grow a cloud kitchen with repeat orders,Cloud kitchen? Your brand is the packaging
+2027-06-23,13:00,y0889,vs,hotel,Booking engine vs channel manager difference,Booking engine vs channel manager
+2027-06-23,17:30,y0863,feature,hotel,Hotel rate change log and audit trail,Who changed that rate? The log knows
+2027-06-23,21:30,y0287,myth,restaurant,Why you need restaurant sales reports,Myth: I know my numbers by memory
+2027-06-24,09:30,y0308,quiz,restaurant,Cheapest way to get restaurant customers,Quiz: what is the cheapest new customer?
+2027-06-24,13:00,y0194,tip,restaurant,How to move delivery app customers to direct orders,Turn Zomato regulars into direct guests
+2027-06-24,17:30,y0890,vs,hotel,Hotel register vs PMS software,Register vs PMS: what changes?
+2027-06-24,21:30,y0864,feature,hotel,Hotel surcharges discounts and add-ons,"Extra bed, breakfast, surcharges on autopilot"
+2027-06-25,09:30,y1192,hotel,hotel,Hotel half yearly review and planning,"H1 ends 30 June. Hotel owners, review your half year"
+2027-06-25,13:00,y0288,myth,restaurant,Excel vs inventory software for restaurants,Myth: Excel is enough for stock
+2027-06-25,17:30,y0323,quiz,restaurant,How to find your best selling dish,Quiz: what is your best-selling dish?
+2027-06-25,21:30,y0197,tip,restaurant,How to send a thank you message to restaurant customers,Why WhatsApp-style thank you works
+2027-06-26,09:30,y0893,hotel,hotel,Hotel owner daily checklist in PMS,"Hotel owners, check this today"
+2027-06-26,13:00,y0868,feature,hotel,Hotel channel calendar for all OTAs,One calendar for every OTA
+2027-06-26,17:30,y0289,myth,restaurant,Loyalty program for a single restaurant,Myth: loyalty is only for chains
+2027-06-26,21:30,y0300,vs,restaurant,Waiter order taking vs customer self order,Waiter takes order vs customer orders
+2027-06-27,09:30,y0198,tip,restaurant,How to bring back customers who stopped visiting,Win back guests who vanished for 2 months
+2027-06-27,13:00,y0891,quiz,hotel,Hotel terms quiz folio,Quiz: what is a guest's running bill called?
+2027-06-27,17:30,y0869,feature,hotel,Hotel channel sync logs explained,Did the rate reach the OTA? Check the log
+2027-06-27,21:30,y0296,myth,restaurant,Does a QR menu hurt hospitality,Myth: QR menus kill the personal touch
+2027-06-28,09:30,y1193,checklist,restaurant,Restaurant half year review checklist,H1 ends Wednesday: your half-year restaurant review
+2027-06-28,13:00,y0306,vs,restaurant,Handwritten bill vs branded restaurant receipt,Handwritten bills vs branded receipts
+2027-06-28,17:30,y0200,tip,restaurant,How to feature top dishes on your restaurant menu,Your top 5 dishes deserve the spotlight
+2027-06-28,21:30,y0892,quiz,hotel,Hotel room status quiz housekeeping,Quiz: which room is ready?
+2027-06-29,09:30,y0870,feature,hotel,See all OTA bookings in one place,OTA bookings land in one place
+2027-06-29,13:00,y0297,myth,restaurant,Does a QR menu need good internet,Myth: QR menus need fast internet
+2027-06-29,17:30,y0311,vs,restaurant,Calling the kitchen vs a kitchen display,Phone call to kitchen vs KOT screen
+2027-06-29,21:30,y0212,tip,restaurant,How to prepare restaurant menu for tourist season,Translate your menu to win tourist season
+2027-06-30,09:30,y0894,pov,hotel,Hotel check-in rush management,POV: Saturday check-in rush
+2027-06-30,13:00,y0872,feature,hotel,Track travel agent commission in a hotel,Agent commission without spreadsheets
+2027-06-30,17:30,y0298,myth,restaurant,Will digital menu lose regular customers,Myth: I'll lose regulars if I go digital
+2027-06-30,21:30,y0318,vs,restaurant,Stock register vs restaurant inventory alerts,Stock register vs low-stock alerts
+2027-07-01,09:30,y1194,tip,restaurant,Restaurant second half of year reset,Month start: the second half begins. Reset 3 things
+2027-07-01,13:00,y0213,tip,restaurant,How to grow breakfast sales in a restaurant,Make mornings your second shift
+2027-07-01,17:30,y0895,story,hotel,Hotel group booking mistake story,The hotel that lost a group booking
+2027-07-01,21:30,y0873,feature,hotel,Hotel chain rate templates for all properties,"One rate template, every property"
+2027-07-02,09:30,y0299,myth,restaurant,What if the QR code on my table gets damaged,Myth: a printed QR is permanent
+2027-07-02,13:00,y0319,vs,restaurant,Different menu prices for restaurant areas,Dine-in rate vs rooftop rate
+2027-07-02,17:30,y0214,tip,restaurant,How to attract office lunch customers to a restaurant,Win the office lunch crowd
+2027-07-02,21:30,y0896,mistake,hotel,Hotel rate mistakes to avoid,3 mistakes every small hotel makes with rates
+2027-07-03,09:30,y1195,hotel,hotel,Hotel monsoon direct booking offers,Monsoon is slow? Book-direct offers fill rooms
+2027-07-03,13:00,y0874,feature,hotel,Hotel outlet bookings for restaurants and spa,Guests book your outlets. You track it.
+2027-07-03,17:30,y0301,myth,restaurant,Automatic GST billing for restaurants,Myth: GST billing is too hard to automate
+2027-07-03,21:30,y0320,vs,restaurant,Convert printed menu to digital menu fast,Retyping your menu vs one photo
+2027-07-04,09:30,y0215,tip,restaurant,How to manage weekend brunch rush in a restaurant,Why your Sunday brunch needs a pre-order
+2027-07-04,13:00,y0898,math,hotel,Hotel OTA commission math example,"One OTA booking, one commission"
+2027-07-04,17:30,y0875,feature,hotel,Hotel room QR code for guest orders,Room QR: order without calling
+2027-07-04,21:30,y0302,myth,restaurant,Do restaurant discounts increase profit,Myth: discounts always bring profit
+2027-07-05,09:30,y0321,vs,restaurant,Live order tracking for restaurant customers,Customer asks status vs tracks it
+2027-07-05,13:00,y0216,tip,restaurant,How to attract families with children to a restaurant,Make your kids the marketing team
+2027-07-05,17:30,y0900,checklist,hotel,Hotel daily operations checklist software,Hotel opening checklist in one tool
+2027-07-05,21:30,y0876,feature,hotel,Direct booking website for your hotel,Your hotel's own booking website
+2027-07-06,09:30,y1196,tip,restaurant,Reduce stock spoilage in monsoon restaurants,Monsoon stock spoilage: 3 fixes for restaurant owners
+2027-07-06,13:00,y0303,myth,restaurant,Does a small cafe need a KOT system,Myth: a cafe doesn't need KOT
+2027-07-06,17:30,y0322,vs,restaurant,Restaurant staff roles and permissions,Owner approves everything vs roles
+2027-07-06,21:30,y0217,tip,restaurant,How to use half portions to increase restaurant sales,Offer a half plate and sell more
+2027-07-07,09:30,y0905,hotel,hotel,What is night audit in a hotel explained,What is a night audit?
+2027-07-07,13:00,y0878,feature,hotel,Show hotel room types with live availability,Show every room type with live availability
+2027-07-07,17:30,y0304,myth,restaurant,Does a bigger menu sell more,Myth: more menu items sell more
+2027-07-07,21:30,y0324,quiz,restaurant,How to find slowest hour of restaurant,Quiz: when is your slowest hour?
+2027-07-08,09:30,y1197,feature,restaurant,Birthday SMS offers for restaurants,Free birthday offers that bring families back
+2027-07-08,13:00,y0219,tip,restaurant,Pay at counter order codes for restaurants,The pay-at-counter code that speeds you up
+2027-07-08,17:30,y0907,howto,hotel,Hotel settings check-in time and taxes,Set check-in times and taxes once
+2027-07-08,21:30,y0880,feature,hotel,Hotel location map on booking website,Put your hotel on a live map
+2027-07-09,09:30,y0305,myth,restaurant,Do dish photos increase restaurant orders,Myth: my menu photos don't matter
+2027-07-09,13:00,y0325,quiz,restaurant,How to count repeat customers in a restaurant,Quiz: how many regulars do you have?
+2027-07-09,17:30,y0220,tip,restaurant,Payment options that help restaurant sales,"Take UPI, card or cash, lose no sale"
+2027-07-09,21:30,y0908,hotel,hotel,What is hotel occupancy rate explained,What is occupancy? Hotel owners should know
+2027-07-10,09:30,y1198,hotel,hotel,Hotel review response during monsoon season,Bad review in monsoon? Reply in 24 hours
+2027-07-10,13:00,y0881,feature,hotel,Guest self-service for hotel bookings,Let guests find their booking themselves
+2027-07-10,17:30,y0307,myth,restaurant,Reduce billing leaks in restaurants,Myth: staff theft is just luck
+2027-07-10,21:30,y0326,quiz,restaurant,Cost of a wrong KOT in a restaurant,Quiz: what does one wrong KOT cost?
+2027-07-11,09:30,y0221,tip,restaurant,How to use restaurant bills for branding,Make your receipt work as an ad
+2027-07-11,13:00,y0909,hotel,hotel,What is hotel inventory in channel manager,What is inventory in a hotel?
+2027-07-11,17:30,y0882,feature,hotel,Book a hotel room by view,Book the exact room by view
+2027-07-11,21:30,y0309,myth,restaurant,Off-peak hours restaurant strategy,Myth: peak hour is all my profit
+2027-07-12,09:30,y0355,vs,restaurant,Daily revenue tracking for restaurants,Counting cash at night vs live revenue
+2027-07-12,13:00,y0242,tip,restaurant,Where to place items on a restaurant menu,Put your best item at the end of the section
+2027-07-12,17:30,y0910,hotel,hotel,What is a rate plan in hotels,What is a rate plan?
+2027-07-12,21:30,y0883,feature,hotel,Choose hotel room side and 3D walkthrough,"Pick a side of the building, then walk through it"
+2027-07-13,09:30,y1199,myth,restaurant,Restaurant loyalty program for small restaurants,Myth: loyalty is only for big chains
+2027-07-13,13:00,y0310,myth,restaurant,Can QR menu take payment from customers,Myth: a QR menu can't take payment
+2027-07-13,17:30,y0356,vs,restaurant,Demand forecasting for restaurant prep,Guessing prep vs demand forecast
+2027-07-13,21:30,y0243,tip,restaurant,Menu pricing psychology for restaurants,Drop the price column from your menu
+2027-07-14,09:30,y0911,hotel,hotel,What is RevPAR in simple words for hotels,What is RevPAR? A simple way
+2027-07-14,13:00,y0884,feature,hotel,Hotel prices in any currency for foreign guests,Hotel prices in any currency
+2027-07-14,17:30,y0314,myth,restaurant,Sync restaurant menu with delivery apps,Myth: delivery app menus can't stay in sync
+2027-07-14,21:30,y0357,vs,restaurant,Recipe costing and stock together,Wrong stock count vs recipe-linked stock
+2027-07-15,09:30,y1200,quiz,restaurant,Restaurant peak hour quiz and analytics,Quiz: which of these is your real peak hour?
+2027-07-15,13:00,y0244,tip,restaurant,How to improve veg menu in a restaurant,Make vegetarians feel first class
+2027-07-15,17:30,y0912,hotel,hotel,Handling hotel walk-in guests,What is a walk-in guest? What to do
+2027-07-15,21:30,y0885,feature,hotel,Hotel discovery by destination for guests,Guests find stays by destination
+2027-07-16,09:30,y0315,myth,restaurant,How to calculate recipe cost for a dish,Myth: recipe cost is just guesswork
+2027-07-16,13:00,y0358,vs,restaurant,Pay from phone at restaurant table,Waiting for the bill vs pay from phone
+2027-07-16,17:30,y0245,tip,restaurant,How to sell more beverages in a restaurant,Why your tea should have 3 sizes
+2027-07-16,21:30,y0913,hotel,hotel,Hotel early check-in how to handle,What is an early check-in and how to handle it
+2027-07-17,09:30,y0886,feature,hotel,Recommended hotel stays in guest app,Recommended stays that fit the guest
+2027-07-17,13:00,y0316,myth,restaurant,AI features for restaurant owners,Myth: AI is not for restaurants
+2027-07-17,17:30,y0359,vs,restaurant,Single price list for restaurant staff,Memorised prices vs shared price list
+2027-07-17,21:30,y0246,tip,restaurant,How to sell more desserts in a restaurant,The dessert question that adds ₹100
+2027-07-18,09:30,y0914,hotel,hotel,What is a no show in hotel booking,What is no-show? Protect your rooms
+2027-07-18,13:00,y0887,feature,hotel,Manage hotel booking without login,Guests manage bookings with no login
+2027-07-18,17:30,y0317,myth,restaurant,SMS campaigns for restaurants that work,Myth: SMS campaigns are spam
+2027-07-18,21:30,y0360,vs,restaurant,Find old orders and bills quickly,Toss the stub vs searchable history
+2027-07-19,09:30,y1201,hotel,hotel,Hotel channel manager sync before holiday rush,Before Rakhi and Independence Day: sync your channels
+2027-07-19,13:00,y0247,tip,restaurant,Staff upselling script for restaurants,Train your staff to say one line
+2027-07-19,17:30,y0915,hotel,hotel,What is OTA in hotel industry,What is an OTA? Simple answer
+2027-07-19,21:30,y0903,feature,hotel,Hotel staff logins and access,"Your hotel staff, own login each"
+2027-07-20,09:30,y0327,myth,restaurant,Restaurant marketing for small owners,Myth: good food needs no marketing
+2027-07-20,13:00,y0361,vs,restaurant,Mark dish unavailable instantly on menu,Dishes in your head vs a live menu
+2027-07-20,17:30,y0248,tip,restaurant,Cashier tips for customer loyalty in restaurants,Cashiers: three seconds make a regular
+2027-07-20,21:30,y0916,hotel,hotel,Hotel company billing and direct billing basics,What is a city ledger? Quick idea
+2027-07-21,09:30,y0904,feature,hotel,Hotel night audit software,Night audit: close the day properly
+2027-07-21,13:00,y0328,myth,restaurant,Should a restaurant accept UPI and cards,Myth: cash only is simpler
+2027-07-21,17:30,y0362,vs,restaurant,Restaurant manager login for operations,Manager on the floor vs manager login
+2027-07-21,21:30,y0277,tip,restaurant,How to make bestsellers easy to find on a digital menu,Make your bestseller easier to find
+2027-07-22,09:30,y1202,tip,restaurant,Restaurant staff training in off season,"Slow July? Train staff now, before August"
+2027-07-22,13:00,y0917,hotel,hotel,Why hotels keep a rate change log,What is a rate change log for?
+2027-07-22,17:30,y0906,feature,hotel,Hotel reports ready to share,"Hotel reports, ready to share"
+2027-07-22,21:30,y0329,myth,restaurant,Table QR code maintenance for restaurants,Myth: table QR codes are a hassle
+2027-07-23,09:30,y0363,vs,restaurant,Menu editor role for restaurant staff,Menu editor shares password vs own role
+2027-07-23,13:00,y0278,tip,restaurant,One question to ask restaurant guests to improve service,Ask every table one question
+2027-07-23,17:30,y0920,mistake,hotel,Hotel housekeeping mistakes to avoid,Housekeeping mistake: guessing room status
+2027-07-23,21:30,y0918,feature,hotel,Hotel reservations list search and filter,Reservations list: search any booking in seconds
+2027-07-24,09:30,y0334,myth,restaurant,Itemised restaurant bill for service charge and discount,Myth: itemised bills confuse customers
+2027-07-24,13:00,y0364,vs,restaurant,Customer self ordering with QR menu,Wait for the waiter vs scan and order
+2027-07-24,17:30,y0280,tip,restaurant,How to give regulars early access to new dishes,Tell regulars before the crowd does
+2027-07-24,21:30,y0921,mistake,hotel,Hotel maintenance mistakes to avoid,Maintenance mistake: verbal complaints
+2027-07-25,09:30,y0923,story,hotel,Hotel laundry tracking story,A guest asked for laundry. It vanished.
+2027-07-25,13:00,y0335,myth,restaurant,Veg filter on QR menu,Myth: veg guests find things easily
+2027-07-25,17:30,y0365,quiz,restaurant,Find restaurant dishes that lose money,Quiz: which dish loses money?
+2027-07-25,21:30,y0336,tip,restaurant,Stop shouting orders in the restaurant kitchen,Old habit to drop: shouting orders
+2027-07-26,09:30,y1203,hotel,hotel,Hotel channel performance review OTA vs direct,July review: which channel made you money?
+2027-07-26,13:00,y0925,pov,hotel,Hotel late checkout handling,POV: A guest wants a late checkout
+2027-07-26,17:30,y0924,story,hotel,Hotel spa double booking story,The spa clash nobody saw coming
+2027-07-26,21:30,y0339,myth,restaurant,Why track every order in a small cafe,Myth: small orders aren't worth tracking
+2027-07-27,09:30,y0366,quiz,restaurant,Know your top customers restaurant,Quiz: do you know who ordered most?
+2027-07-27,13:00,y0337,tip,restaurant,Stop reprinting restaurant menus,Old habit to drop: reprinting menus
+2027-07-27,17:30,y0926,pov,hotel,Hotel OTA sync check after outage,POV: The OTA crashed last night
+2027-07-27,21:30,y0928,checklist,hotel,Checklist before selling a hotel on OTAs,"Before you sell on OTAs, check these 4"
+2027-07-28,09:30,y1204,checklist,restaurant,Restaurant July month end reports checklist,July month-end: 4 reports to read before August
+2027-07-28,13:00,y0340,myth,restaurant,Takeaway order management for restaurants,Myth: takeaway doesn't need a system
+2027-07-28,17:30,y0367,quiz,restaurant,See pending restaurant orders at a glance,Quiz: how many orders are still pending?
+2027-07-28,21:30,y0338,tip,restaurant,Stop guessing restaurant inventory,Old habit to drop: guessing stock
+2027-07-29,09:30,y0927,pov,hotel,Hotel staff access and roles,POV: Your manager is on leave
+2027-07-29,13:00,y0929,checklist,hotel,Hotel folio checklist for guests,4 things every hotel folio should show
+2027-07-29,17:30,y0341,myth,restaurant,Promote new dishes to regular customers,Myth: regulars already know the new dishes
+2027-07-29,21:30,y0368,quiz,restaurant,Make restaurant menu easy to search,Quiz: can a guest find your dish fast?
+2027-07-30,09:30,y0385,vs,restaurant,Reduce queue at restaurant counter,Counter queue vs QR at the table
+2027-07-30,13:00,y0760,tip,hotel,Hotel extra guest surcharge setup,Set surcharges for extra guests once
+2027-07-30,17:30,y0930,checklist,hotel,Hotel night audit checklist steps,Hotel night audit checklist: 4 steps
+2027-07-30,21:30,y0342,myth,restaurant,Multilingual QR menu for restaurants,Myth: everyone reads English menus
+2027-07-31,09:30,y0369,quiz,restaurant,Menu printing cost for restaurants,Quiz: what does one reprint cost?
+2027-07-31,13:00,y0386,vs,restaurant,Menu for each restaurant zone,One shared menu vs menu per area
+2027-07-31,17:30,y0763,tip,hotel,Hotel channel calendar view,See your OTA and direct bookings on one calendar
+2027-07-31,21:30,y0931,checklist,hotel,Hotel guest profile checklist,What a good guest profile has
+2027-08-01,09:30,y1205,tip,restaurant,Restaurant festival season preparation August,August starts: festival season is 8 weeks away
+2027-08-01,13:00,y0343,myth,restaurant,Are 3D and video dish previews worth it,Myth: 3D dish previews are a gimmick
+2027-08-01,17:30,y0395,quiz,restaurant,How to know restaurant food cost percentage,Quiz: what is your food cost today?
+2027-08-01,21:30,y0387,vs,restaurant,Happy hour pricing without reprinting,Rate card on the wall vs dynamic prices
+2027-08-02,09:30,y0768,tip,hotel,Hotel pre-arrival guest communication,Message guests before they arrive
+2027-08-02,13:00,y0936,feature,hotel,Hotel dashboard pending guest requests,Hotel dashboard: requests first
+2027-08-02,17:30,y0344,myth,restaurant,Menu variations and add-ons billing,Myth: add-ons complicate billing
+2027-08-02,21:30,y0396,quiz,restaurant,Keep restaurant menu updated everywhere,Quiz: is your menu live everywhere?
+2027-08-03,09:30,y1206,hotel,hotel,Hotel Independence Day and Raksha Bandhan weekend plan,Hotel owners: the Aug 14 to 17 window needs a plan
+2027-08-03,13:00,y0388,vs,restaurant,Low stock alerts for restaurants,Sticky notes vs real alerts
+2027-08-03,17:30,y0772,tip,hotel,Hotel arrival time planning,Know your top 3 busiest check-in hours
+2027-08-03,21:30,y0937,feature,hotel,Wedding group booking in hotel software,"Many rooms, one wedding booking"
+2027-08-04,09:30,y0345,myth,restaurant,Speed up restaurant counter billing,Myth: a counter needs a long queue to work
+2027-08-04,13:00,y0397,quiz,restaurant,Restrict billing access in restaurants,Quiz: who sees your billing?
+2027-08-04,17:30,y0389,vs,restaurant,Promote restaurant offers by SMS,Offer on a board vs offer by SMS
+2027-08-04,21:30,y0775,tip,hotel,Hotel airport pickup upsell,Sell airport pickup as an add-on
+2027-08-05,09:30,y0938,feature,hotel,Hotel waitlist for festival peak dates,Waitlist for festival dates
+2027-08-05,13:00,y0346,myth,restaurant,Restaurant reports every owner should read,Myth: reports are for accountants
+2027-08-05,17:30,y0398,quiz,restaurant,What to do when menu item runs out,Quiz: what happens when an item runs out?
+2027-08-05,21:30,y0390,vs,restaurant,Digital loyalty vs punch card for cafes,Punch card vs loyalty points
+2027-08-06,09:30,y1207,feature,restaurant,Independence Day restaurant offer on a Sunday,Independence Day is Sunday. Run it with a time-limit offer
+2027-08-06,13:00,y0778,tip,hotel,Hotel rate change history,Keep a rate log for your sanity
+2027-08-06,17:30,y0939,feature,hotel,Import hotel reservations and go live,"Import bookings, then go live fast"
+2027-08-06,21:30,y0347,myth,restaurant,Kitchen staff using a kitchen display screen,Myth: my kitchen can't use a screen
+2027-08-07,09:30,y0420,quiz,restaurant,What a guest sees after scanning a QR menu,Quiz: what do guests see after scanning?
+2027-08-07,13:00,y0391,vs,restaurant,Excel billing vs restaurant POS,Excel bill totals vs auto totals
+2027-08-07,17:30,y0781,tip,hotel,Reduce hotel paperwork digital booking,Print fewer confirmation slips
+2027-08-07,21:30,y0940,feature,hotel,Hotel outlets post charges to guest room,Hotel outlets and room charges
+2027-08-08,09:30,y0348,myth,restaurant,Will QR ordering replace waiters,Myth: waiters will be replaced by QR
+2027-08-08,13:00,y0421,pov,restaurant,Restaurant Saturday night rush management,POV: Saturday 9 pm rush
+2027-08-08,17:30,y0392,vs,restaurant,Check restaurant sales from anywhere,Visit the outlet vs check from phone
+2027-08-08,21:30,y0784,tip,hotel,Hotel guest profile repeat offers,Use guest profiles for birthday offers
+2027-08-09,09:30,y0941,feature,hotel,Room QR code ordering food hotel,Guests order from the room QR
+2027-08-09,13:00,y0349,myth,restaurant,Free restaurant software what to expect,Myth: free tools are enough
+2027-08-09,17:30,y0422,story,restaurant,Fast billing shortcodes for restaurant cashiers,The cashier's worst day ever
+2027-08-09,21:30,y0393,vs,restaurant,Add more languages to restaurant menu,Menu in two languages vs nine
+2027-08-10,09:30,y1208,season,restaurant,Raksha Bandhan restaurant offer for siblings,Raksha Bandhan is Tuesday 17. Sibling table offer
+2027-08-10,13:00,y0787,tip,hotel,Show live room availability hotel website,Show live availability on your site
+2027-08-10,17:30,y0942,quiz,hotel,Channel manager quiz double booking,Quiz: what does a channel manager stop?
+2027-08-10,21:30,y0350,myth,restaurant,How long does restaurant software setup take,Myth: we're too busy to set up software
+2027-08-11,09:30,y0423,pov,restaurant,Let customers track their restaurant order,POV: your table has waited 25 minutes
+2027-08-11,13:00,y0394,vs,restaurant,Clear receipts for restaurant refunds and disputes,Manual refund notes vs clear receipts
+2027-08-11,17:30,y0790,tip,hotel,Hotel agent commission payout tracking,"Agents can sell for you, track what you owe"
+2027-08-11,21:30,y0943,quiz,hotel,Hotel rate log quiz,Quiz: who sees your rate change history?
+2027-08-12,09:30,y1209,hotel,hotel,Hotel family group stay Raksha Bandhan,Raksha Bandhan family stays: group rooms and one bill
+2027-08-12,13:00,y0351,myth,restaurant,Customer SMS for single restaurant,Myth: discount SMS only works for chains
+2027-08-12,17:30,y0424,story,restaurant,Avoid wrong orders in a restaurant kitchen,Why table 7 got the wrong order
+2027-08-12,21:30,y0417,vs,restaurant,Why restaurants need recorded data,Owner memory vs recorded history
+2027-08-13,09:30,y0793,tip,hotel,Hotel dashboard daily routine,Use the dashboard before every shift
+2027-08-13,13:00,y0944,quiz,hotel,Direct booking savings quiz,Quiz: guests book direct. What do you save?
+2027-08-13,17:30,y0352,myth,restaurant,Complex menus on a QR menu,Myth: my menu is too complex for QR
+2027-08-13,21:30,y0425,story,restaurant,What to do when a paper KOT gets lost,The kitchen lost a paper KOT
+2027-08-14,09:30,y0418,vs,restaurant,Table tent cards vs table QR codes,Printed table tent vs table QR
+2027-08-14,13:00,y0795,tip,hotel,Hotel location map on website,Add a map to your hotel site
+2027-08-14,17:30,y0945,quiz,hotel,OTA bookings in PMS quiz,Quiz: where do OTA bookings go in AviQR?
+2027-08-14,21:30,y0353,myth,restaurant,Festival and weekend pricing on autopilot,Myth: festival prices mean manual work
+2027-08-15,09:30,y0426,pov,restaurant,Reduce where is my order questions restaurant,"Customer: ""Where is my order?"""
+2027-08-15,13:00,y0419,vs,restaurant,Ask your restaurant data with an assistant,Guess the label vs ask your data
+2027-08-15,17:30,y0796,tip,hotel,What to do when a hotel is overbooked,Handle double-booked guests like this
+2027-08-15,21:30,y0946,quiz,hotel,Hotel surcharge vs add-on quiz,Quiz: which is a surcharge?
+2027-08-16,09:30,y0354,myth,restaurant,Staff logins for small cafe,Myth: small cafes can't afford staff logins
+2027-08-16,13:00,y0427,story,restaurant,Check restaurant sales from your phone,"Owner on vacation, checking sales"
+2027-08-16,17:30,y0436,pov,restaurant,One live order list for restaurant,"POV: three orders, one list"
+2027-08-16,21:30,y0799,tip,hotel,Hotel transparent pricing booking,Don't hide extra charges until checkout
+2027-08-17,09:30,y1210,season,restaurant,Janmashtami restaurant menu and vrat offers,Janmashtami is 25 August. Plan sweets and a vrat menu
+2027-08-17,13:00,y0932,vs,hotel,Room QR requests vs phone calls hotel,Phone calls vs room QR for requests
+2027-08-17,17:30,y0375,myth,restaurant,In-house restaurant for hotels with QR,Myth: hotel restaurants aren't restaurants
+2027-08-17,21:30,y0428,story,restaurant,Staff training with order viewer login restaurant,A waiter's first day goes wrong
+2027-08-18,09:30,y0435,quiz,restaurant,Restaurant rush hour quiz kitchen display,Quiz: kitchen is slammed. What now?
+2027-08-18,13:00,y0802,tip,hotel,Hotel corporate group offsite bookings,Use group bookings for team offsites
+2027-08-18,17:30,y0933,vs,hotel,Agent commission tracking Excel vs software,Excel vs agent commission tracking
+2027-08-18,21:30,y0376,myth,restaurant,QR and POS for cloud kitchens,Myth: cloud kitchens don't need QR
+2027-08-19,09:30,y1211,hotel,hotel,Hotel pricing for Janmashtami pilgrim season,Janmashtami: Mathura and Vrindavan stays fill early
+2027-08-19,13:00,y0429,story,restaurant,Mark menu item out of stock instantly,Butter chicken ran out mid-service
+2027-08-19,17:30,y0439,pov,restaurant,Daily restaurant sales report on your phone,"POV: the owner asks ""how was today?"""
+2027-08-19,21:30,y0804,tip,hotel,Hotel room setup floor side view,Room floor and side decide the price
+2027-08-20,09:30,y0934,vs,hotel,Manual OTA updates vs channel manager sync,Manual OTA updates vs channel sync
+2027-08-20,13:00,y0377,myth,restaurant,Analytics for small cafes,Myth: my cafe is too small for analytics
+2027-08-20,17:30,y0430,story,restaurant,Birthday SMS for restaurant regulars,A regular's birthday nobody remembered
+2027-08-20,21:30,y0447,quiz,restaurant,Order status quiz restaurant customers,"Quiz: ""Is my food late?"" Who answers?"
+2027-08-21,09:30,y0808,tip,hotel,Hotel spa slots management,Spa slots sell out if they're visible
+2027-08-21,13:00,y0935,vs,hotel,Own hotel website vs OTA listing,Own website vs OTA listing
+2027-08-21,17:30,y0378,myth,restaurant,Do QR menus make a restaurant look cheap,Myth: QR codes look cheap
+2027-08-21,21:30,y0431,story,restaurant,Split bills for large groups in a restaurant,"A group of 12, with 12 separate bills"
+2027-08-22,09:30,y0449,pov,restaurant,Veg filter QR menu for restaurants,POV: a customer can't find a veg dish
+2027-08-22,13:00,y0810,tip,hotel,Hotel guest notes and preferences,Add a notes habit to every guest profile
+2027-08-22,17:30,y0947,quiz,hotel,Hotel room ready check quiz,Quiz: rooms ready by when?
+2027-08-22,21:30,y0379,myth,restaurant,Do customers use order tracking,Myth: customers won't wait for the order to track
+2027-08-23,09:30,y0432,story,restaurant,Festival pricing on autopilot restaurant,"Festival crowd, wrong prices"
+2027-08-23,13:00,y0454,pov,restaurant,GST bill restaurant POS printing,"POV: ""Can I get a GST bill?"""
+2027-08-23,17:30,y0812,tip,hotel,Hotel recommended stays direct booking,Show your guests recommended stays
+2027-08-23,21:30,y0948,howto,hotel,How to build a rate template for a hotel chain,How to build a rate template for a chain
+2027-08-24,09:30,y1212,season,restaurant,Ganesh Chaturthi restaurant menu and offers,Ganesh Chaturthi is 4 September. Get the modak menu ready
+2027-08-24,13:00,y0380,myth,restaurant,Why keep restaurant order history,Myth: we don't need order history
+2027-08-24,17:30,y0433,story,restaurant,Cloud kitchen order management lunch peak,Cloud kitchen lunch peak
+2027-08-24,21:30,y0456,pov,restaurant,Video and 3D dish previews on QR menu,POV: you can see the dish before ordering
+2027-08-25,09:30,y0814,tip,hotel,Hotel reservations single list,Use one inbox for OTA and direct bookings
+2027-08-25,13:00,y0949,howto,hotel,How to map OTA room types to your rooms,How to map an OTA room type
+2027-08-25,17:30,y0381,myth,restaurant,Set up restaurant GST and taxes,Myth: tax settings are scary
+2027-08-25,21:30,y0434,story,restaurant,Multilingual QR menu for tourists,The tourist who couldn't read the menu
+2027-08-26,09:30,y1213,hotel,hotel,Hotel Ganesh Chaturthi 10 day demand plan,Ganesh Chaturthi stays: 10 days of demand in a row
+2027-08-26,13:00,y0458,pov,restaurant,Pay at counter order code restaurant,"POV: ""I'll pay at the counter"""
+2027-08-26,17:30,y0817,tip,hotel,Late checkout and housekeeping coordination,Housekeeping should know about late checkouts
+2027-08-26,21:30,y0950,howto,hotel,How to do night audit in hotel software,How to close the day in a hotel
+2027-08-27,09:30,y0382,myth,restaurant,Increase restaurant table turnover,Myth: table turnover is only about speed
+2027-08-27,13:00,y0437,story,restaurant,Table QR codes reduce service errors,"Right dish, wrong table"
+2027-08-27,17:30,y0462,pov,restaurant,Search and categories on a QR menu,POV: your menu is eight pages
+2027-08-27,21:30,y0820,tip,hotel,Hotel post-stay communication,Take messages from guests after checkout too
+2027-08-28,09:30,y0951,howto,hotel,How to import reservations into hotel PMS,How to import your reservations
+2027-08-28,13:00,y0383,myth,restaurant,Handle lunch rush in a restaurant,Myth: lunch rush can't be fixed
+2027-08-28,17:30,y0438,story,restaurant,Handle sudden crowd in restaurant after event,The unexpected rush after a cricket match
+2027-08-28,21:30,y0478,quiz,restaurant,Update menu prices without reprinting quiz,Quiz: price changed. What's the cheapest fix?
+2027-08-29,09:30,y0822,tip,hotel,Import hotel reservations and guests,Import past guests into your records
+2027-08-29,13:00,y0952,howto,hotel,How to track travel agent commission hotel,How to track agent commission
+2027-08-29,17:30,y0384,myth,restaurant,Quick cashier training for restaurant POS,Myth: cashiers need training for weeks
+2027-08-29,21:30,y0440,story,restaurant,Fix menu price typo instantly QR menu,Ananya's cafe and the menu typo
+2027-08-30,09:30,y1214,math,restaurant,Restaurant food cost reduction savings math,August month-end: what a 5% food cost drop is worth
+2027-08-30,13:00,y0479,quiz,restaurant,Paper KOT vs kitchen display restaurant quiz,Quiz: what does a paper KOT cost you?
+2027-08-30,17:30,y0824,tip,hotel,Hotel OTA room type matching,Match your OTA room names to yours
+2027-08-30,21:30,y0953,howto,hotel,How to set up room QR codes in a hotel,How to give guests a room QR
+2027-08-31,09:30,y0401,myth,restaurant,Veg and non veg menu filters,Myth: every guest wants the same menu
+2027-08-31,13:00,y0441,story,restaurant,Turn a printed menu into a digital QR menu,He photographed his menu and went live
+2027-08-31,17:30,y0481,pov,restaurant,What customers see after scanning a QR menu,POV: ordering without a waiter
+2027-08-31,21:30,y0826,tip,hotel,Hotel midweek business travellers,Fill midweek with corporate stays
+2027-09-01,09:30,y1215,checklist,restaurant,Restaurant festival season checklist September,Month start: festival season needs this 5 point check
+2027-09-01,13:00,y0954,howto,hotel,How to respond to hotel guest reviews,How to reply to reviews the right way
+2027-09-01,17:30,y0402,myth,restaurant,Switching restaurant POS without disruption,Myth: a new POS means a new kitchen
+2027-09-01,21:30,y0442,story,restaurant,Customer loyalty points restaurant story,Why Priya stopped ordering from home
+2027-09-02,09:30,y0483,pov,restaurant,Morning rush cafe pickup code order tracking,POV: 7 am tea and sandwich rush
+2027-09-02,13:00,y0828,tip,hotel,Hotel preventive maintenance tickets,Keep a maintenance ticket for every small fix
+2027-09-02,17:30,y0955,howto,hotel,How to spot rate mismatch across OTAs,How to spot a rate mismatch on OTAs
+2027-09-02,21:30,y0403,myth,restaurant,Let your team edit the restaurant menu,Myth: owner must do the menu edits
+2027-09-03,09:30,y1216,season,restaurant,Onam sadya restaurant planning,Onam is Sunday 12 September. Is your sadya ready?
+2027-09-03,13:00,y0445,story,restaurant,Low stock alerts for restaurant inventory,Monday morning: stock was zero
+2027-09-03,17:30,y0486,pov,restaurant,Permanent table QR codes never reprint,POV: your table QR is faded and torn
+2027-09-03,21:30,y0832,tip,hotel,Hotel channel sync log review,Review your OTA sync log weekly
+2027-09-04,09:30,y0965,math,hotel,Hotel spa slot revenue math,A spa slot unused is money lost
+2027-09-04,13:00,y0404,myth,restaurant,QR menu for traditional cafes and tea shops,Myth: QR menus hurt older neighbourhood cafes
+2027-09-04,17:30,y0446,story,restaurant,Staff roles and cashier login restaurant,The cashier who was always short
+2027-09-04,21:30,y0488,pov,restaurant,Create a digital menu in minutes for a new cafe,POV: you open a cafe in 5 minutes
+2027-09-05,09:30,y0834,tip,hotel,Faster hotel check-in process tips,Make check-in a two minute job
+2027-09-05,13:00,y0966,math,hotel,Hotel discount vs empty room math,Empty night vs discounted night
+2027-09-05,17:30,y0405,myth,restaurant,Do you need an app for restaurant ordering,Myth: no app means no orders
+2027-09-05,21:30,y0448,story,restaurant,Different menus for each dine-in area,"Karan's cafe, four menus, one mess"
+2027-09-06,09:30,y1217,tip,restaurant,Navratri vrat stock ordering for restaurants,Navratri is 25 days away. Order your vrat stock
+2027-09-06,13:00,y0490,pov,restaurant,End of day restaurant report on dashboard,POV: it's midnight and you're closing
+2027-09-06,17:30,y0837,tip,hotel,Hotel in-room dining ordering,Let guests order dinner to the room
+2027-09-06,21:30,y0967,math,hotel,Hotel group booking revenue math,"Group of 10 rooms, 2 nights: what's the bill?"
+2027-09-07,09:30,y0406,myth,restaurant,Why a small restaurant needs data,Myth: data only matters for chains
+2027-09-07,13:00,y0450,story,restaurant,SMS campaigns to bring customers back restaurant,"Rainy day, empty cafe, one SMS"
+2027-09-07,17:30,y0513,quiz,restaurant,Staff role permissions quiz restaurant,Quiz: who should see the cash report?
+2027-09-07,21:30,y0840,tip,hotel,Daily screens every hotel owner should check,Hotel owners: three screens to check daily
+2027-09-08,09:30,y1218,hotel,hotel,Hotel Navratri Durga Puja stay packages,Navratri and Durga Puja: garba and pandal stays
+2027-09-08,13:00,y0968,stat,hotel,Hotel dashboard what to check daily,Four things your dashboard shows first
+2027-09-08,17:30,y0407,myth,restaurant,Reduce staff order mistakes,Myth: staff mistakes are just part of business
+2027-09-08,21:30,y0451,story,restaurant,Manager login for daily operations restaurant,"Late night, the manager was alone"
+2027-09-09,09:30,y0514,quiz,restaurant,One place for all restaurant orders quiz,Quiz: how many places hold your orders?
+2027-09-09,13:00,y0897,tip,hotel,Fill weekday gaps in hotel occupancy,Fill weekday gaps using your calendar
+2027-09-09,17:30,y0969,feature,hotel,Hotel management reports for owners,Hotel reports every owner needs
+2027-09-09,21:30,y0408,myth,restaurant,Do customers want discounts or experience,Myth: my customers only want discounts
+2027-09-10,09:30,y1219,vs,restaurant,Navratri vrat menu vs regular menu restaurant,Vrat menu vs regular menu: which sells more in Navratri?
+2027-09-10,13:00,y0452,story,restaurant,Restaurant QR menu inside a hotel,"Hotel guest, no menu in sight"
+2027-09-10,17:30,y0515,quiz,restaurant,One tap veg filter QR menu quiz,Quiz: what stops a veg customer leaving?
+2027-09-10,21:30,y0899,tip,hotel,Hotel add-ons to increase revenue,"Add breakfast as an add-on, not a discount"
+2027-09-11,09:30,y0970,feature,hotel,Hotel chain management with templates,"Chain owner? One login, many hotels"
+2027-09-11,13:00,y0409,myth,restaurant,Simple restaurant dashboard for owners,Myth: dashboards are too techy
+2027-09-11,17:30,y0453,story,restaurant,Itemised discounts and service charge on bills,The discount the cashier forgot
+2027-09-11,21:30,y0524,pov,restaurant,Rooftop cafe QR ordering,"POV: rooftop cafe, sunset, 30 tables"
+2027-09-12,09:30,y0919,tip,hotel,Hotel calendar check before sold out,Check your calendar before saying sold out
+2027-09-12,13:00,y0971,feature,hotel,Hotel settings for check-in tax and more,Hotel settings: set it once
+2027-09-12,17:30,y0410,myth,restaurant,Wrong menu price mistakes restaurant,Myth: one wrong price isn't a big deal
+2027-09-12,21:30,y0455,story,restaurant,Recipe costing and food cost for restaurants,"His food cost was 40%, he didn't know"
+2027-09-13,09:30,y1220,stat,restaurant,Restaurant festival sales review after Onam,Onam is done. Check your festival results
+2027-09-13,13:00,y0528,pov,restaurant,Restaurant owner dashboard on mobile,POV: the owner checks phone in a meeting
+2027-09-13,17:30,y0922,tip,hotel,Reply to hotel guest messages quickly,Reply to guests in under five minutes
+2027-09-13,21:30,y0972,feature,hotel,Hotel Instagram link to direct booking,Guests book direct from your Instagram
+2027-09-14,09:30,y0411,myth,restaurant,Pay at counter order code,Myth: our guests won't use pickup codes
+2027-09-14,13:00,y0457,story,restaurant,QR menu in Kannada Tamil Telugu Hindi,"He took the order in English, she spoke Kannada"
+2027-09-14,17:30,y0534,pov,restaurant,Cashier and kitchen workflow Friday night,"POV: it's Friday 8 pm, the cashier is lost"
+2027-09-14,21:30,y0956,tip,hotel,Hotel website tips to get direct bookings,Make your website your best salesperson
+2027-09-15,09:30,y1221,hotel,hotel,Hotel tourist season preparation October to March,Tourist season starts October. Set rates now
+2027-09-15,13:00,y0973,feature,hotel,Guest requests and messages in one view hotel,One place for every hotel message and request
+2027-09-15,17:30,y0412,myth,restaurant,Clean menu categories for restaurants,Myth: a messy menu is charming
+2027-09-15,21:30,y0459,story,restaurant,UPI card cash payments QR menu checkout,"UPI, card or cash? The fight over change"
+2027-09-16,09:30,y0538,pov,restaurant,Customer retention restaurant loyalty and SMS,POV: your customers love you but forget you
+2027-09-16,13:00,y0957,tip,hotel,Show hotel prices in guest currency tip,Offer foreign guests their own currency
+2027-09-16,17:30,y0974,hotel,hotel,Guest folio vs invoice in a hotel,What is a guest folio vs an invoice?
+2027-09-16,21:30,y0413,myth,restaurant,Old restaurant adopting technology,Myth: tech is for new restaurants only
+2027-09-17,09:30,y1222,tip,restaurant,Navratri SMS campaign for restaurants,Navratri starts 30 September. Text your regulars now
+2027-09-17,13:00,y0460,story,restaurant,Restaurant analytics top selling items,Which dish really makes money?
+2027-09-17,17:30,y0541,quiz,restaurant,Faster billing at the restaurant counter quiz,Quiz: what saves the most time at billing?
+2027-09-17,21:30,y0958,tip,hotel,Sell premium view rooms hotel tip,Let guests pick the best view room
+2027-09-18,09:30,y0975,hotel,hotel,What is a hotel rate calendar explained,What is a rate calendar? Why use one
+2027-09-18,13:00,y0414,myth,restaurant,Plan restaurant festival season demand,Myth: holiday rush can't be planned
+2027-09-18,17:30,y0461,story,restaurant,Happy hour pricing for slow hours restaurant,"Tuesday 4 pm, empty cafe"
+2027-09-18,21:30,y0542,quiz,restaurant,Out of stock item quiz restaurant menu,Quiz: your item is out. What do you do first?
+2027-09-19,09:30,y0959,tip,hotel,Hotel peak weekend rate tip,Peak weekend? Raise only those nights
+2027-09-19,13:00,y0976,hotel,hotel,What is a waitlist in hotel booking,What is a waitlist in a hotel?
+2027-09-19,17:30,y0415,myth,restaurant,Menu photos and search vs long paper menu,Myth: customers never read the whole menu
+2027-09-19,21:30,y0472,story,restaurant,Branded restaurant receipts with logo and GSTIN,Whose receipt is this?
+2027-09-20,09:30,y0543,quiz,restaurant,Menu search vs long menu quiz QR menu,"Quiz: which is better, 8 pages or search?"
+2027-09-20,13:00,y0960,tip,hotel,Hotel ancillary revenue spa laundry,Spa and laundry are extra revenue
+2027-09-20,17:30,y0977,feature,hotel,Hotel booking site with map and rooms,A booking site that shows where you are
+2027-09-20,21:30,y0416,myth,restaurant,WhatsApp ordering problems for restaurants,Myth: WhatsApp is a fine order system
+2027-09-21,09:30,y0473,story,restaurant,Menu editor role restaurant staff login,Who edited the menu at 2 am?
+2027-09-21,13:00,y0544,quiz,restaurant,Order tracking in order history quiz,Quiz: when do customers track their order?
+2027-09-21,17:30,y1311,tip,hotel,Hotel first impression direct booking website,Your hotel's first impression is the website
+2027-09-21,21:30,y0978,feature,hotel,Hotel booking app currency and destination,"Your hotel in dozens of currencies, one site"
+2027-09-22,09:30,y0545,pov,restaurant,Staff roles let owner delegate restaurant,POV: staff need a day off and it's fine
+2027-09-22,13:00,y0474,story,restaurant,Kitchen login with only the KOT screen,The cook who just wanted the KOT
+2027-09-22,17:30,y0559,quiz,restaurant,Digital menu setup time quiz,Quiz: how long to set up a digital menu?
+2027-09-22,21:30,y0901,myth,hotel,Channel manager for small hotels myth,Myth: a channel manager is only for big hotels
+2027-09-23,09:30,y0979,feature,hotel,Reduce hotel front desk calls with guest self-service,Fewer phone calls at your front desk
+2027-09-23,13:00,y0554,pov,restaurant,Dish recommendations menu search restaurant,"POV: a customer says ""surprise me"""
+2027-09-23,17:30,y0475,story,restaurant,Search restaurant order history by date table customer,"""I never ordered that"" at 1 am"
+2027-09-23,21:30,y0562,howto,restaurant,How to use a kitchen display KOT screen,3 taps from new order to ready on the KOT
+2027-09-24,09:30,y1223,hotel,hotel,Hotel front desk mistakes during festival crowds,Navratri crowds: 3 hotel desk mistakes to avoid
+2027-09-24,13:00,y0902,myth,hotel,Get more direct hotel bookings myth,Myth: direct bookings are hard to get
+2027-09-24,17:30,y0980,feature,hotel,Hotel maintenance and housekeeping coordination,"Hotel maintenance and housekeeping, linked"
+2027-09-24,21:30,y0556,pov,restaurant,Train seasonal restaurant staff fast,POV: you hired 10 new staff for peak season
+2027-09-25,09:30,y0476,story,restaurant,Menu variations and add-ons with separate prices,Half plate? Extra cheese? The chaos
+2027-09-25,13:00,y0564,tip,restaurant,Update restaurant menu prices instantly,"Change a price once, update every table QR"
+2027-09-25,17:30,y0961,myth,hotel,Housekeeping software for hotels myth,Myth: housekeeping needs no software
+2027-09-25,21:30,y0561,feature,restaurant,Kitchen display system for restaurants,Your kitchen never misses an order again
+2027-09-26,09:30,y0566,howto,restaurant,Convert printed menu to digital menu with AI,Turn your printed menu into digital in 5 minutes
+2027-09-26,13:00,y0477,story,restaurant,AI demand forecasting for restaurants,Sunday's crowd he didn't see coming
+2027-09-26,17:30,y1312,tip,hotel,Let guests choose room view on hotel booking,Make guests pick their exact room
+2027-09-26,21:30,y0962,myth,hotel,OTA bookings copy by hand myth,Myth: OTA bookings must be copied by hand
+2027-09-27,09:30,y1224,season,restaurant,Dussehra restaurant offers and menu,Dussehra is Saturday 9 October. Plan the evening
+2027-09-27,13:00,y0563,feature,restaurant,Live order tracking for restaurant customers,Stop being asked where is my food
+2027-09-27,17:30,y0599,pov,restaurant,Restaurant rush hour kitchen management,POV: Saturday rush and the kitchen is calm
+2027-09-27,21:30,y0480,story,restaurant,Free QR code generator for restaurant menu,"A tiny stall, no budget, big QR"
+2027-09-28,09:30,y1225,checklist,restaurant,Restaurant September month end review,Month-end: September review before the festive months
+2027-09-28,13:00,y1313,tip,hotel,Reply fast to hotel guest messages,Hotel guests hate waiting for answers
+2027-09-28,17:30,y0963,myth,hotel,Guests and room QR code myth,Myth: guests won't use a room QR
+2027-09-28,21:30,y0565,feature,restaurant,Permanent QR code for restaurant menu,Print your table QR once. Never again
+2027-09-29,09:30,y1226,hotel,hotel,Hotel Gandhi Jayanti weekend rate planning,Gandhi Jayanti is Saturday: a long weekend that isn't
+2027-09-29,13:00,y0600,vs,restaurant,Paper KOT vs digital kitchen display,Paper chits vs kitchen screen: who wins?
+2027-09-29,17:30,y0482,story,restaurant,Is a QR menu right for a small restaurant,He thought QR menus were for big places
+2027-09-29,21:30,y1314,tip,hotel,How to reply to hotel guest reviews,"Answer reviews like a human, not a template"
+2027-09-30,09:30,y0964,myth,hotel,Rate parity myth hotel pricing,Myth: one price on all sites is boring
+2027-09-30,13:00,y0567,feature,restaurant,Video and 3D dish previews for a QR menu,Show the dish before they order it
+2027-09-30,17:30,y0601,vs,restaurant,Printed menu vs QR menu for restaurants,Printed menu vs QR menu: the price test
+2027-09-30,21:30,y0484,story,restaurant,Manage bulk takeaway orders in a restaurant,An office order of 30 lunch boxes
+2027-10-01,09:30,y1227,tip,restaurant,Restaurant October festive month preparation,Month start: October is your biggest month. Prepare
+2027-10-01,13:00,y1315,tip,hotel,Hotel guest profiles for repeat stays,"Remember the guest, not just the booking"
+2027-10-01,17:30,y0604,mistake,restaurant,Restaurant menu photos mistakes,Why your menu photos are costing you sales
+2027-10-01,21:30,y0568,feature,restaurant,Multilingual QR menu for Indian restaurants,A menu that speaks 9 Indian languages
+2027-10-02,09:30,y0602,vs,restaurant,Automatic customer SMS vs manual follow-up,Manual birthday calls vs automatic SMS
+2027-10-02,13:00,y0485,story,restaurant,Sync menu to food delivery apps from POS,Swiggy said available. The kitchen said no.
+2027-10-02,17:30,y1340,tip,hotel,Hotel check-in experience tips,The check-in desk is your stage
+2027-10-02,21:30,y0609,howto,restaurant,How to set up a table QR code for a restaurant,How to set up your first table QR today
+2027-10-03,09:30,y0569,feature,restaurant,QR menu without app download,No app. No login. Guests just scan and order
+2027-10-03,13:00,y0603,vs,restaurant,Restaurant inventory register vs software,Register stock vs live stock alerts
+2027-10-03,17:30,y0487,story,restaurant,Digital orders instead of handwritten slips,The cook couldn't read the handwriting
+2027-10-03,21:30,y1341,tip,hotel,Hotel housekeeping first impression,Guests judge cleanliness before anything else
+2027-10-04,09:30,y1228,season,restaurant,Karwa Chauth restaurant couple dinner offer,Karwa Chauth is Monday 18 October. Couples' dinner
+2027-10-04,13:00,y0611,myth,restaurant,Are QR menus only for big restaurants,Myth: QR menus are only for fancy places
+2027-10-04,17:30,y0571,feature,restaurant,GST billing software for restaurants,"Bills with your GSTIN and logo, automatically"
+2027-10-04,21:30,y0612,math,restaurant,Cost of reprinting restaurant menus,Say you reprint menus 4 times a year
+2027-10-05,09:30,y0489,story,restaurant,Set taxes and receipts in restaurant settings,"The tax rate changed, the bill didn't"
+2027-10-05,13:00,y1342,tip,hotel,In-room hotel service requests via QR,Let guests ask without calling
+2027-10-05,17:30,y0613,mistake,restaurant,Restaurant staff login mistakes,Mistake: one login for every staff member
+2027-10-05,21:30,y0572,feature,restaurant,Happy hour dynamic pricing for restaurants,Happy hour prices that switch on by themselves
+2027-10-06,09:30,y1229,hotel,hotel,Hotel last minute rate increase Dussehra,Dussehra weekend: 3 days to raise your rates
+2027-10-06,13:00,y0614,checklist,restaurant,Daily restaurant owner checklist,3 screens every restaurant owner should open daily
+2027-10-06,17:30,y0491,story,restaurant,Loyalty tiers Bronze to Platinum for restaurants,A Platinum customer was treated like a stranger
+2027-10-06,21:30,y1343,tip,hotel,Hotel billing transparency guests,The guest folio is the last thing they see
+2027-10-07,09:30,y0616,quiz,restaurant,Restaurant menu quiz about dish previews,Quiz: can a menu show a 3D dish?
+2027-10-07,13:00,y0573,feature,restaurant,Menu variations and add-ons for restaurants,"Add-ons that raise your bill, without asking"
+2027-10-07,17:30,y0622,howto,restaurant,Takeaway billing in a restaurant POS,Takeaway bill in five taps
+2027-10-07,21:30,y0492,story,restaurant,Anniversary SMS campaign restaurant,Their anniversary was your best sale
+2027-10-08,09:30,y1230,checklist,restaurant,Restaurant Diwali preparation checklist,Diwali is three weeks away. Do this checklist now
+2027-10-08,13:00,y1344,tip,hotel,Hotel direct booking trust,Why direct booking feels safer to guests
+2027-10-08,17:30,y0629,stat,restaurant,How fast is AI menu digitization,Under 5 minutes to a digital menu
+2027-10-08,21:30,y0574,feature,restaurant,Different menus and prices for dine-in areas,"Rooftop and AC hall different prices, one menu"
+2027-10-09,09:30,y0624,howto,restaurant,How to start a loyalty program in a cafe,3 steps to loyalty points in your cafe
+2027-10-09,13:00,y0493,story,restaurant,Segment SMS campaigns for lapsed restaurant customers,He texted only customers who'd gone quiet
+2027-10-09,17:30,y1368,tip,hotel,Hotel repeat guest tips,Why guests book again: the little things
+2027-10-09,21:30,y0630,checklist,restaurant,Check your menu after AI scanning,4 things to check after AI reads your menu
+2027-10-10,09:30,y1231,hotel,hotel,Hotel Karwa Chauth couple package,"Karwa Chauth: sell a couples' getaway, not a room"
+2027-10-10,13:00,y0575,feature,restaurant,Recipe costing software for restaurants,Know your real cost per dish in one screen
+2027-10-10,17:30,y0632,howto,restaurant,How to add a cashier login in a restaurant,How to add a cashier in 3 steps
+2027-10-10,21:30,y0494,story,restaurant,Dish photos on a QR menu help customers order,Grandma couldn't see the dish
+2027-10-11,09:30,y1369,tip,hotel,Hotel waitlist for fully booked dates,Don't lose a guest to a sold out page
+2027-10-11,13:00,y0635,mistake,restaurant,Restaurant dashboard access mistakes,Mistake: giving your helper the whole dashboard
+2027-10-11,17:30,y0576,feature,restaurant,Low stock alerts for restaurants,Get warned before the paneer runs out
+2027-10-11,21:30,y0633,howto,restaurant,How to set up a kitchen display tablet,How to add a kitchen tablet in 3 steps
+2027-10-12,09:30,y1232,tip,restaurant,Restaurant Diwali corporate bulk orders,Diwali gifting: corporate orders are your quiet jackpot
+2027-10-12,13:00,y0495,story,restaurant,Track raw material stock restaurant,The raw material sheet nobody trusted
+2027-10-12,17:30,y1370,tip,hotel,Hotel booking calendar management,The calendar that calms a hotel owner
+2027-10-12,21:30,y0636,pov,restaurant,Waiter order status screen,POV: A waiter checks if table 5's order is ready
+2027-10-13,09:30,y0577,feature,restaurant,Automatic birthday SMS for restaurants,Birthday wishes that bring them back
+2027-10-13,13:00,y0638,math,restaurant,Restaurant dish margin and recipe costing,Say a dish costs ₹80 to make and sells at ₹120
+2027-10-13,17:30,y0496,story,restaurant,Reduce kitchen wastage with stock tracking,Where did the 10 kg of onions go?
+2027-10-13,21:30,y1371,tip,hotel,Prevent double bookings in hotels,Stop double bookings before guests find out
+2027-10-14,09:30,y1233,hotel,hotel,Hotel Diwali holiday rates and booking tips,Diwali holidays: families start searching 3 weeks early
+2027-10-14,13:00,y0637,pov,restaurant,Check restaurant sales remotely,POV: You check sales from a wedding hall
+2027-10-14,17:30,y0578,feature,restaurant,Restaurant loyalty program with points and tiers,Make guests earn their way back
+2027-10-14,21:30,y0639,myth,restaurant,Inventory software for small restaurants,Myth: inventory software is for big chains
+2027-10-15,09:30,y0516,story,restaurant,New Year's Eve restaurant rush management,"New Year's Eve: 400 covers, one pad"
+2027-10-15,13:00,y0570,tip,restaurant,Quick bill shortcodes for restaurant cashiers,Make your cashier twice as fast at the counter
+2027-10-15,17:30,y0640,quiz,restaurant,Restaurant staff roles quiz,Quiz: which three roles sit in AviQR?
+2027-10-15,21:30,y0579,feature,restaurant,Staff roles and logins for restaurants,Give each staff member only what they need
+2027-10-16,09:30,y1234,feature,restaurant,Diwali loyalty and SMS offers for restaurants,Diwali week: your loyalty customers deserve a message
+2027-10-16,13:00,y0649,checklist,restaurant,Kitchen display checklist,5 things your kitchen display should show
+2027-10-16,17:30,y0517,story,restaurant,Iftar rush restaurant order management,Iftar hour: everyone orders at 6:45
+2027-10-16,21:30,y0605,tip,restaurant,QR menu search and categories,Help guests find a dish in two seconds
+2027-10-17,09:30,y0653,mistake,restaurant,Billing mistakes at the restaurant counter,Mistake: typing prices at the billing counter
+2027-10-17,13:00,y0580,feature,restaurant,Cashier login for restaurant POS,A login that shows the cashier only billing
+2027-10-17,17:30,y0650,checklist,restaurant,QR menu readiness checklist,Is your QR menu ready? Check these 4
+2027-10-17,21:30,y0518,story,restaurant,Veg filter for Navratri restaurant customers,"Navratri: only veg, and they wanted proof"
+2027-10-18,09:30,y0606,tip,restaurant,Veg filter on restaurant QR menu,Vegetarian guests will love this one button
+2027-10-18,13:00,y0654,mistake,restaurant,Restaurant stock mistakes,Mistake: letting low stock surprise you
+2027-10-18,17:30,y0581,feature,restaurant,Kitchen login for restaurant staff,Your cook sees only the kitchen screen
+2027-10-18,21:30,y0658,howto,restaurant,Find best selling dishes in your restaurant,How to find yesterday's best sellers
+2027-10-19,09:30,y1235,feature,restaurant,Diwali festival pricing automation for restaurants,"Diwali pricing: set it once, relax all week"
+2027-10-19,13:00,y0519,story,restaurant,Brunch rush restaurant stock and menu control,Christmas brunch sold out at 11
+2027-10-19,17:30,y0610,tip,restaurant,Free QR code generator for restaurant menu,Make a free QR for your menu in one minute
+2027-10-19,21:30,y0655,mistake,restaurant,Restaurant customer retention mistakes,Mistake: forgetting your regulars
+2027-10-20,09:30,y0582,feature,restaurant,Manager login for restaurants,Let your manager run the floor without your settings
+2027-10-20,13:00,y0662,vs,restaurant,Waiter order vs QR order,Waiter takes order vs guest orders: speed test
+2027-10-20,17:30,y0520,story,restaurant,Festival special pricing restaurant,Holi: the thandai was priced right
+2027-10-20,21:30,y0617,tip,restaurant,Mark menu items unavailable instantly,Change your menu mid-service without a fuss
+2027-10-21,09:30,y0664,pov,restaurant,Dish photos increase orders,POV: Your menu photo makes them order twice
+2027-10-21,13:00,y0583,feature,restaurant,Menu editor login for restaurants,"Let one person edit the menu, and nothing else"
+2027-10-21,17:30,y0663,vs,restaurant,Accepting UPI and cards in a restaurant,Cash only vs UPI and cards: guests choose
+2027-10-21,21:30,y0521,story,restaurant,Reduce customer wait times restaurant,Eid biryani: the wait nobody counted
+2027-10-22,09:30,y0619,tip,restaurant,Use restaurant analytics for staffing,The one number that tells you when to hire
+2027-10-22,13:00,y0665,pov,restaurant,Easy staff training with role logins,"POV: New staff, first day, no training"
+2027-10-22,17:30,y0584,feature,restaurant,Order viewer login for waiters,Waiters see orders without touching billing
+2027-10-22,21:30,y0666,checklist,restaurant,Good QR menu checklist,What a good QR menu needs: 5 checks
+2027-10-23,09:30,y0522,story,restaurant,Student canteen fast billing shortcodes,"College canteen, exam day, 400 students"
+2027-10-23,13:00,y0620,tip,restaurant,Demand forecasting for restaurants,Stop guessing how much to prep tomorrow
+2027-10-23,17:30,y0668,math,restaurant,Rush hour order handling math,Say a rush hour adds 60 orders
+2027-10-23,21:30,y0585,feature,restaurant,Restaurant owner dashboard,"Your whole day at a glance, no spreadsheets"
+2027-10-24,09:30,y1236,season,restaurant,Bhai Dooj restaurant offer for siblings,Bhai Dooj is Sunday 31 October. Sibling lunch offer
+2027-10-24,13:00,y0667,checklist,restaurant,Pre-opening restaurant checks,"Before opening, check 3 live screens"
+2027-10-24,17:30,y0523,story,restaurant,Highway dhaba order and billing system,"Highway dhaba, midnight, truckers"
+2027-10-24,21:30,y0623,tip,restaurant,QR menu language tips for tourist spots,Welcome guests with the right language
+2027-10-25,09:30,y1237,hotel,hotel,Hotel family Diwali stay package planning,Diwali and Bhai Dooj: 5-night family stays
+2027-10-25,13:00,y0669,math,restaurant,Loyalty program return math,Say a loyalty tier brings 1 extra visit a month
+2027-10-25,17:30,y0586,feature,restaurant,One live order list for restaurants,"Dine-in, takeaway and delivery in one live list"
+2027-10-25,21:30,y0670,stat,restaurant,Menu language count for restaurants,"9 languages, zero extra typing"
+2027-10-26,09:30,y0525,story,restaurant,Bakery inventory low stock alerts,The bakery that ran out of cakes by noon
+2027-10-26,13:00,y0625,tip,restaurant,Win back lapsed restaurant customers,Win back guests who stopped coming
+2027-10-26,17:30,y0679,howto,restaurant,How to add menu add-ons,How to add add-ons to a dish in 3 steps
+2027-10-26,21:30,y0587,feature,restaurant,Searchable restaurant order history,Find any old order in seconds
+2027-10-27,09:30,y1238,season,restaurant,Diwali kitchen last-minute checklist restaurant,Diwali is in two days. Last checks for the kitchen
+2027-10-27,13:00,y0671,stat,restaurant,AI features in a restaurant POS,11 AI features inside one restaurant dashboard
+2027-10-27,17:30,y0526,story,restaurant,Offer and discount billing at the counter,The juice bar forgot to apply the offer
+2027-10-27,21:30,y0628,tip,restaurant,Weekly QR menu check for restaurants,Test your menu like a customer every Monday
+2027-10-28,09:30,y0680,howto,restaurant,How to set happy hour pricing,How to set happy hour prices in 3 steps
+2027-10-28,13:00,y0588,feature,restaurant,Restaurant analytics for top dishes,See your top dishes without any counting
+2027-10-28,17:30,y0672,stat,restaurant,QR menu checkout speed,30 seconds from scan to paid
+2027-10-28,21:30,y0527,story,restaurant,Order history for disputes in restaurants,The late-night biryani shop and its refund
+2027-10-29,09:30,y0673,season,restaurant,Diwali restaurant menu pricing,Diwali week: prices that change themselves
+2027-10-29,13:00,y0641,tip,restaurant,QR ordering reduces waiter wait,Let guests order without waiting for a waiter
+2027-10-29,17:30,y0681,howto,restaurant,How to send SMS campaigns for a restaurant,How to start SMS campaigns in 3 steps
+2027-10-29,21:30,y0589,feature,restaurant,Restaurant sales reports,Sales reports ready before you ask
+2027-10-30,09:30,y1239,tip,hotel,Hotel post Diwali slump November strategy,Post-Diwali slump: fill the first two weeks of November
+2027-10-30,13:00,y0685,myth,restaurant,Kitchen display for small kitchens,Myth: kitchen displays are only for big kitchens
+2027-10-30,17:30,y0529,story,restaurant,Separate cashier logins for restaurant billing,"Two cashiers, one tablet, endless fights"
+2027-10-30,21:30,y0644,tip,restaurant,Terrace seating menu and pricing,Set a different menu for your terrace
+2027-10-31,09:30,y0682,howto,restaurant,How to add a new table QR code,How to make a new table QR in 2 minutes
+2027-10-31,13:00,y0590,feature,restaurant,Restaurant settings in one dashboard,"One place for hours, taxes and receipts"
+2027-10-31,17:30,y0686,myth,restaurant,Do customers like QR menus,Myth: customers do not like scanning menus
+2027-10-31,21:30,y0530,story,restaurant,Waiter order viewer login see orders live,A waiter's tip for a perfect order
+2027-11-01,09:30,y1240,season,restaurant,Restaurant wedding season strategy November,Wedding season starts. Local guests need your tables
+2027-11-01,13:00,y0645,tip,restaurant,Upsell with size variants and add-ons,The size and add-on trick for higher bills
+2027-11-01,17:30,y0683,howto,restaurant,Turn off an out of stock menu item,How to pause one item instantly
+2027-11-01,21:30,y0591,feature,restaurant,AI assistant for restaurant owners,Ask your dashboard a question in plain words
+2027-11-02,09:30,y0687,quiz,restaurant,Restaurant dashboard quiz,Quiz: what shows up on your dashboard first?
+2027-11-02,13:00,y0531,story,restaurant,Add photos to QR menu to increase orders,Why the menu photos sold the dish
+2027-11-02,17:30,y0646,tip,restaurant,Festival pricing for restaurants,Get your festival menu live at midnight
+2027-11-02,21:30,y0981,mistake,restaurant,Mistakes new cafe owners make,3 mistakes that kill a new cafe
+2027-11-03,09:30,y1241,hotel,hotel,Hotel wedding room blocks and billing,Wedding season: room blocks and the group bill
+2027-11-03,13:00,y0607,feature,restaurant,Pay at counter order code for restaurants,Pay-at-counter guests get a code to show
+2027-11-03,17:30,y0688,quiz,restaurant,Restaurant login permissions quiz,Quiz: which login can edit prices?
+2027-11-03,21:30,y0532,story,restaurant,Kitchen display built into POS dashboard,"His kitchen had three screens, no peace"
+2027-11-04,09:30,y0647,tip,restaurant,Find peak hours in your restaurant,Know your rush hour before it hits
+2027-11-04,13:00,y0983,checklist,restaurant,Cafe opening day checklist India,Cafe opening day checklist
+2027-11-04,17:30,y0608,feature,restaurant,QR menu checkout with UPI card and cash,"Take UPI, card or cash in 30 seconds"
+2027-11-04,21:30,y0984,math,restaurant,Cafe break even calculation example,Why a cafe needs 200 coffees a day
+2027-11-05,09:30,y1242,hotel,hotel,Hotel channel manager mapping for tourist season,Tourist season: your channel manager must be clean
+2027-11-05,13:00,y0533,story,restaurant,Multilingual QR menu for tourist restaurants,A tourist tried to order in French
+2027-11-05,17:30,y0661,tip,restaurant,Kitchen tablet tips for small restaurants,Use one tablet as your kitchen's brain
+2027-11-05,21:30,y0985,pov,restaurant,POV Sunday brunch rush in a cafe,"POV: Sunday brunch, no QR menu"
+2027-11-06,09:30,y0618,feature,restaurant,Sync restaurant menu to delivery apps,Sync your menu to delivery apps from one POS
+2027-11-06,13:00,y0988,mistake,restaurant,Cafe peak hours analysis mistakes,"Cafe owners, stop ignoring peak hours"
+2027-11-06,17:30,y0535,story,restaurant,Use analytics to find peak and quiet hours,A quiet Monday turned into the best day
+2027-11-06,21:30,y0676,tip,restaurant,Handle daily specials on your QR menu,Never run out of specials mid-service
+2027-11-07,09:30,y0989,howto,restaurant,How to add a seasonal menu item cafe,Add a seasonal drink in 2 minutes
+2027-11-07,13:00,y0621,feature,restaurant,Itemised restaurant bills with discounts and service charge,Make your customers' bill break-up crystal clear
+2027-11-07,17:30,y0990,myth,restaurant,Does a small cafe need billing software,Myth: cafes don't need billing software
+2027-11-07,21:30,y0536,story,restaurant,Takeaway order codes for school lunch pickups,Lunch box chaos at school gate
+2027-11-08,09:30,y0678,tip,restaurant,Restaurant opening hours setup,Keep your opening hours right online
+2027-11-08,13:00,y0991,checklist,restaurant,Laptop friendly cafe setup tips,5 things a laptop cafe needs
+2027-11-08,17:30,y0626,feature,restaurant,Live order status in order history,Order status that refreshes itself for guests
+2027-11-08,21:30,y0992,stat,restaurant,Customer lifetime value for a cafe example,What a regular is really worth
+2027-11-09,09:30,y0537,story,restaurant,Run two cafes with one menu sync,He opened a second cafe and kept one menu
+2027-11-09,13:00,y0684,tip,restaurant,Keep delivery menus in sync,Stop double-checking the delivery menu
+2027-11-09,17:30,y0994,mistake,restaurant,Slow table turnover cafe problems,"Your cafe Wi-Fi isn't the problem, your menu is"
+2027-11-09,21:30,y0627,feature,restaurant,What customers see after scanning a QR menu,What your guests see after they scan
+2027-11-10,09:30,y1243,season,hotel,Homestay winter booking page with room view,Hotel winter homestay guests want a view. Show it
+2027-11-10,13:00,y0995,pov,restaurant,POV morning rush at a cafe counter,POV: the coffee machine queue
+2027-11-10,17:30,y0539,story,restaurant,Switch to QR menu to save printing costs,He printed 500 menus and then moved
+2027-11-10,21:30,y0689,tip,restaurant,Reduce waiter trips to the kitchen,Cut the waiter walk to the kitchen
+2027-11-11,09:30,y0996,math,restaurant,Cafe price increase impact example,A ₹20 price rise on cafe lattes
+2027-11-11,13:00,y0631,feature,restaurant,Owner login and role access in restaurants,"Your owner login is for you, not everyone"
+2027-11-11,17:30,y0997,howto,restaurant,How to run cafe happy hour pricing,Set happy hour prices on autopilot
+2027-11-11,21:30,y0540,story,restaurant,Sunday brunch order management restaurant,Sunday brunch: the ID of every plate
+2027-11-12,09:30,y1244,math,hotel,Hotel OTA commission vs direct booking math,Direct vs OTA: 1 booking difference in numbers
+2027-11-12,13:00,y0693,tip,restaurant,Keep kitchen and counter in sync,Your kitchen and counter should see the same orders
+2027-11-12,17:30,y0999,mistake,restaurant,GST mistakes cafe owners make,Cafe owners forget this about GST
+2027-11-12,21:30,y0634,feature,restaurant,Manager login access in restaurants,"Your manager can fix a bill, not your settings"
+2027-11-13,09:30,y1000,checklist,restaurant,Cafe closing checklist for staff,Cafe closing checklist for owners
+2027-11-13,13:00,y0546,story,restaurant,Dashboard menu management on the go,Ananya updated the happy hour from bed
+2027-11-13,17:30,y0695,tip,restaurant,Menu categories to boost sales,Order your top 3 dishes first on the menu
+2027-11-13,21:30,y1001,pov,restaurant,POV owner sees top dishes analytics,POV: you finally know your best dish
+2027-11-14,09:30,y0642,feature,restaurant,One QR for your whole restaurant,Your whole restaurant behind one QR
+2027-11-14,13:00,y1003,vs,restaurant,Paper menu vs QR menu for cafes,Paper menu vs QR menu in a cafe
+2027-11-14,17:30,y0547,story,restaurant,Restaurant sales reports revenue items customers,How Rahul found his best week
+2027-11-14,21:30,y0982,tip,restaurant,Cafe menu size tips for higher profit,Your cafe menu needs fewer items
+2027-11-15,09:30,y1245,stat,hotel,Check hotel peak nights underpricing,Hotel season: your best nights are probably underpriced
+2027-11-15,13:00,y1005,myth,restaurant,Cafe food wastage reduction tips,Myth: cafe wastage is normal
+2027-11-15,17:30,y0648,feature,restaurant,Fraud detection for restaurant billing,Spot fraud before it hurts
+2027-11-15,21:30,y1008,mistake,restaurant,Cafe recipe costing mistake,The coffee cost you never calculated
+2027-11-16,09:30,y0550,story,restaurant,Fix slow service with order tracking and KOT,"Five-star food, one-star wait"
+2027-11-16,13:00,y0987,tip,restaurant,How to sell more pastries in a cafe,"Pastry case sells itself, if you do this"
+2027-11-16,17:30,y1009,checklist,restaurant,Cafe staff training checklist,Cafe staff training in 5 steps
+2027-11-16,21:30,y0656,feature,restaurant,Admin assistant AI for restaurants,The chat with your data feature
+2027-11-17,09:30,y1012,math,restaurant,Cafe rent to sales ratio explained,Cafe rent is not the problem
+2027-11-17,13:00,y0553,story,restaurant,First day with a QR menu restaurant,"Ravi's cafe, day one with a QR menu"
+2027-11-17,17:30,y0993,tip,restaurant,Birthday offers for cafe customers,Birthday offers fill cafe tables
+2027-11-17,21:30,y1014,mistake,restaurant,Cloud kitchen mistakes to avoid,3 mistakes that sink a cloud kitchen
+2027-11-18,09:30,y0657,feature,restaurant,Find old restaurant bills fast,Settle a billing dispute in one minute
+2027-11-18,13:00,y1016,checklist,restaurant,Cloud kitchen launch checklist India,Cloud kitchen launch checklist
+2027-11-18,17:30,y0555,story,restaurant,Replace spreadsheets with restaurant reports,The owner who hated spreadsheets
+2027-11-18,21:30,y0998,tip,restaurant,Menu photos for cafes sell more,Cafe photos sell more than words
+2027-11-19,09:30,y1017,math,restaurant,Cloud kitchen margin after commission example,The real margin after delivery commission
+2027-11-19,13:00,y0659,feature,restaurant,Customer spend analysis for restaurants,Know who your big spenders are
+2027-11-19,17:30,y1019,pov,restaurant,POV cloud kitchen friday night,POV: Friday 9 pm cloud kitchen
+2027-11-19,21:30,y0557,story,restaurant,Edit restaurant menu from anywhere,He changed combo prices from a train
+2027-11-20,09:30,y0675,season,restaurant,Restaurant tips for wedding season,Wedding season: bulk orders without chaos
+2027-11-20,13:00,y1002,tip,restaurant,How to get repeat customers in a cafe,Turn one-time cafe guests into regulars
+2027-11-20,17:30,y1021,mistake,restaurant,Cloud kitchen packaging cost mistakes,Cloud kitchens: packaging is margin
+2027-11-20,21:30,y0660,feature,restaurant,Simple counter screens for restaurants,Your counter staff only need two screens
+2027-11-21,09:30,y1022,howto,restaurant,How to add a combo to a delivery menu,Add a combo in under a minute
+2027-11-21,13:00,y0558,story,restaurant,Delivery orders rush restaurant order list,Meena's rainy-day rush on delivery
+2027-11-21,17:30,y1004,tip,restaurant,Cafe near college student offers,Loyalty for students near campus
+2027-11-21,21:30,y1023,stat,restaurant,Cloud kitchen peak hours and staffing,Cloud kitchen peak hours are tiny
+2027-11-22,09:30,y1246,hotel,hotel,Hotel Christmas and New Year booking rates,"Christmas stays: Goa, Kerala and hills book by now"
+2027-11-22,13:00,y0677,feature,restaurant,Branded restaurant receipts,Bills with your brand on every table
+2027-11-22,17:30,y1024,myth,restaurant,Does a cloud kitchen need a POS,Myth: cloud kitchens don't need a POS
+2027-11-22,21:30,y0560,story,restaurant,Chain restaurant smooth Friday night multi outlet,The Friday the whole chain went smooth
+2027-11-23,09:30,y1007,tip,restaurant,Weekend special menu for cafes,Add a weekend menu to your cafe
+2027-11-23,13:00,y1025,mistake,restaurant,Cloud kitchen staff cost mistakes,Cloud kitchens overstaff the wrong hours
+2027-11-23,17:30,y0692,feature,restaurant,3D dish models on QR menus,Guests see the dish move before they order
+2027-11-23,21:30,y1027,vs,restaurant,Own ordering page vs delivery apps for cloud kitchens,Cloud kitchen: own site vs app only
+2027-11-24,09:30,y0615,story,restaurant,Cafe kitchen order management story,A cafe owner stopped shouting at the kitchen
+2027-11-24,13:00,y1011,tip,restaurant,Lunch combo ideas for cafes,Offer lunch combos to boost cafe sales
+2027-11-24,17:30,y1028,math,restaurant,Direct repeat order saves commission example,One repeat order saves a commission
+2027-11-24,21:30,y0694,feature,restaurant,Table QR codes restaurant owners,"Every table gets its own QR, same menu"
+2027-11-25,09:30,y1247,checklist,restaurant,Restaurant November month end review,Month-end: November review in 5 steps
+2027-11-25,13:00,y1029,checklist,restaurant,Cloud kitchen daily opening checklist,Cloud kitchen daily routine checklist
+2027-11-25,17:30,y0651,story,restaurant,Update many menu prices quickly,He changed 31 prices in one afternoon
+2027-11-25,21:30,y1013,tip,restaurant,Winter menu ideas for cafes India,How to sell cold coffee in winter
+2027-11-26,09:30,y1031,pov,restaurant,POV when an ingredient runs out,POV: an item runs out mid-service
+2027-11-26,13:00,y0696,feature,restaurant,Counter billing for cafes,Cafe owners: bill a queue in minutes
+2027-11-26,17:30,y1032,howto,restaurant,How to make a QR code for delivery packaging,Print a QR for your delivery bags
+2027-11-26,21:30,y0652,story,restaurant,Cloud kitchen order management,A cloud kitchen owner finally saw the orders
+2027-11-27,09:30,y1015,tip,restaurant,How cloud kitchens get direct orders,Cloud kitchens: own your customers
+2027-11-27,13:00,y1033,mistake,restaurant,Cloud kitchen food photography tips,Cloud kitchens: photo quality loses orders
+2027-11-27,17:30,y0697,feature,restaurant,All orders at a glance for managers,Make every table's order status visible to you
+2027-11-27,21:30,y1035,stat,restaurant,Hidden costs per delivery order,The ₹100 you didn't see in each delivery
+2027-11-28,09:30,y0698,story,restaurant,Navratri menu update without reprinting,He stopped reprinting menus at Navratri
+2027-11-28,13:00,y1020,tip,restaurant,Run multiple brands from one cloud kitchen,Start a second brand from your kitchen
+2027-11-28,17:30,y1036,mistake,restaurant,Cloud kitchen discount strategy mistakes,Don't discount your way to a cloud kitchen
+2027-11-28,21:30,y0699,feature,restaurant,Menu management for restaurants,Control every price from one screen
+2027-11-29,09:30,y1248,season,restaurant,Restaurant December menu and school holidays,December: school holidays and Christmas. Update the menu
+2027-11-29,13:00,y1039,math,restaurant,Increase average order value cloud kitchen,Order value matters more than orders
+2027-11-29,17:30,y1010,story,restaurant,Cafe fixes weekend chaos with QR ordering,A cafe that fixed its Saturday chaos
+2027-11-29,21:30,y1026,tip,restaurant,How to speed up cloud kitchen delivery times,Cut delivery time with one kitchen trick
+2027-11-30,09:30,y1041,checklist,restaurant,Food delivery packing checklist,5 packing checks before the rider leaves
+2027-11-30,13:00,y0700,feature,restaurant,Loyalty tiers for restaurants,Your regulars climb from Bronze to Platinum
+2027-11-30,17:30,y1043,myth,restaurant,Loyalty program for cloud kitchens,Myth: cloud kitchens never need a loyalty plan
+2027-11-30,21:30,y1040,story,restaurant,Cloud kitchen order management consolidation,A cloud kitchen that killed its extra tablet
+2027-12-01,09:30,y1249,hotel,hotel,Hotel winter school holiday family bookings,School winter holidays: family rooms first
+2027-12-01,13:00,y1030,tip,restaurant,How to improve delivery ratings,Use ratings to pick what to cut
+2027-12-01,17:30,y1044,mistake,restaurant,Inventory management for cloud kitchen,Cloud kitchens: skipping inventory counts
+2027-12-01,21:30,y0986,feature,restaurant,QR menu for cafes no app download,"Cafe tables, no app needed"
+2027-12-02,09:30,y1106,math,restaurant,Bakery cake costing example,A bakery cake margin in 30 seconds
+2027-12-02,13:00,y1111,pov,restaurant,POV highway dhaba night rush,POV: highway dhaba at 2 am
+2027-12-02,17:30,y1034,tip,restaurant,Cloud kitchen pricing strategy by area,Cloud kitchens: price by delivery area
+2027-12-02,21:30,y1104,mistake,restaurant,QSR counter mistakes,QSR owners ignore this at the counter
+2027-12-03,09:30,y1006,feature,restaurant,Live order tracking for cafe customers,Customers see their cafe order live
+2027-12-03,13:00,y1114,checklist,restaurant,Bakery opening checklist,Bakery morning checklist
+2027-12-03,17:30,y1116,myth,restaurant,AI for small restaurants,Myth: small shops can't use AI
+2027-12-03,21:30,y1038,tip,restaurant,Hiring a cook for a cloud kitchen,Hire your first cloud kitchen cook right
+2027-12-04,09:30,y1109,mistake,restaurant,Bar bill splitting problems,Bar owners: the bill split mistake
+2027-12-04,13:00,y1018,feature,restaurant,Sync menu to Zomato and Swiggy from one POS,Sync your menu to delivery apps
+2027-12-04,17:30,y1117,story,restaurant,Sweet shop festival order management,A sweet shop that stopped losing festival orders
+2027-12-04,21:30,y1118,vs,restaurant,Dine in vs takeaway menu strategy,Dine-in vs takeaway menu for QSRs
+2027-12-05,09:30,y1042,tip,restaurant,Cloud kitchen seasonal menu ideas,Winter comfort menu for cloud kitchens
+2027-12-05,13:00,y1113,mistake,restaurant,Sweet shop stock management mistakes,Sweet shop owners skip stock counts
+2027-12-05,17:30,y1037,feature,restaurant,Pickup order codes for takeaway kitchens,Order codes for pickup orders
+2027-12-05,21:30,y1119,checklist,restaurant,Bar closing checklist,Bar closing checklist for owners
+2027-12-06,09:30,y1250,season,restaurant,Christmas special menu for cafes and restaurants,Christmas menu: 3 items every cafe should add
+2027-12-06,13:00,y1263,myth,restaurant,Does a bigger menu increase restaurant sales,Myth: a bigger menu means more sales
+2027-12-06,17:30,y1103,tip,restaurant,Speed up QSR order time,QSR: shave 30 seconds off every order
+2027-12-06,21:30,y1264,stat,restaurant,Decoy pricing on a restaurant menu explained,Did you know the decoy price trick?
+2027-12-07,09:30,y1107,feature,restaurant,Bakery menu with variations and add-ons,Bakery custom cakes: variations and add-ons
+2027-12-07,13:00,y1265,quiz,restaurant,Do ending prices like 199 sell more than 200,"Quiz: ₹199 or ₹200, which sells more?"
+2027-12-07,17:30,y1271,story,restaurant,Why customers come back to a restaurant,"Why guests come back, and it is not food"
+2027-12-07,21:30,y1105,tip,restaurant,Bakery tips to reduce unsold stock,Bakery owners: sell out before closing
+2027-12-08,09:30,y1251,hotel,hotel,Hotel New Year's Eve package and pricing,"New Year's Eve: sell the party, not just the room"
+2027-12-08,13:00,y1268,stat,restaurant,Why dish photos increase restaurant orders,Did you know guests eat with their eyes?
+2027-12-08,17:30,y1270,feature,restaurant,One tap veg filter for restaurant QR menu,Veg or non-veg? Let guests decide in one tap
+2027-12-08,21:30,y1274,myth,restaurant,Why restaurant service is slow and how to fix it,Myth: slow service is a kitchen problem
+2027-12-09,09:30,y1275,checklist,restaurant,Restaurant numbers every owner should track daily,5 numbers every owner must know daily
+2027-12-09,13:00,y1108,tip,restaurant,Brewpub menu and marketing tips,Pubs and brewpubs: sell the story
+2027-12-09,17:30,y1277,stat,restaurant,Why repeat customers matter more than new ones,Did you know regulars are cheaper to serve?
+2027-12-09,21:30,y1280,pov,restaurant,Run your restaurant from your phone,POV: you finally left the counter on a Saturday
+2027-12-10,09:30,y1252,season,restaurant,Restaurant New Year's Eve planning and pre-booking,"New Year's Eve: pre-book tables, don't just open the doors"
+2027-12-10,13:00,y1283,quiz,restaurant,New customer or regular customer which is worth more,Quiz: which customer is worth more?
+2027-12-10,17:30,y1281,checklist,restaurant,Checklist before opening a new restaurant,Starting a restaurant? Check these 6 first
+2027-12-10,21:30,y1110,tip,restaurant,Dhaba digital menu tips,Dhaba owners: go digital without losing charm
+2027-12-11,09:30,y1286,myth,restaurant,Do discounts create loyal restaurant customers,Myth: discounts always bring loyal guests
+2027-12-11,13:00,y1291,stat,restaurant,Scarcity marketing for restaurant specials,Did you know scarcity sells dishes?
+2027-12-11,17:30,y1293,quiz,restaurant,What do customers judge first in a restaurant,Quiz: what do guests judge first?
+2027-12-11,21:30,y1287,checklist,restaurant,Restaurant menu audit checklist,5 menu checks before you print
+2027-12-12,09:30,y1112,tip,restaurant,Sweet shop festival planning,Sweet shops: festival orders in advance
+2027-12-12,13:00,y1289,myth,restaurant,Do restaurant customers only care about price,Myth: customers only care about price
+2027-12-12,17:30,y1296,story,restaurant,Billing mistakes that lose restaurant customers,He lost a regular over one wrong bill
+2027-12-12,21:30,y1304,pov,restaurant,Kitchen display system for busy restaurants,POV: the kitchen screen is calm in the rush
+2027-12-13,09:30,y1295,checklist,restaurant,Why is my restaurant table not getting served fast,Slow table? Run this 4 step check
+2027-12-13,13:00,y1115,tip,restaurant,Coffee kiosk setup for small spaces,A coffee kiosk needs only this
+2027-12-13,17:30,y1301,myth,restaurant,Does good food alone make a restaurant succeed,Myth: good food alone grows a restaurant
+2027-12-13,21:30,y1307,story,restaurant,Cafe owner working long hours tips,She was always the last to leave the cafe
+2027-12-14,09:30,y1309,stat,restaurant,Choice overload in restaurant menus,Did you know choice overload is real?
+2027-12-14,13:00,y1302,checklist,restaurant,Weekly restaurant review checklist for owners,Know your numbers: the weekly review
+2027-12-14,17:30,y1120,tip,restaurant,QSR combo meal ideas to raise average bill,QSR combo meals that lift the bill
+2027-12-14,21:30,y1319,myth,restaurant,Is a cheaper menu better for restaurant business,Myth: cheap means busy
+2027-12-15,09:30,y1253,hotel,hotel,Hotel year end reports and night audit,Year end hotel audit: 6 reports before 31 December
+2027-12-15,13:00,y1322,quiz,restaurant,How long before a restaurant guest feels ignored,Quiz: when does a guest feel ignored?
+2027-12-15,17:30,y1323,story,restaurant,Peak hour analysis restaurant story,The rush hour that finally made sense
+2027-12-15,21:30,y1318,checklist,restaurant,Should I increase menu prices in my restaurant,"Before you raise prices, check 4 things"
+2027-12-16,09:30,y1261,tip,restaurant,How to find star dishes on your restaurant menu,Your star dishes need to be seen first
+2027-12-16,13:00,y1326,pov,restaurant,Run restaurant billing when cashier is absent,POV: the cashier called in sick
+2027-12-16,17:30,y1328,myth,restaurant,Do small restaurants need sales reports,Myth: only big places need reports
+2027-12-16,21:30,y1330,stat,restaurant,Ambience psychology in restaurants,Did you know smell and sound sell food?
+2027-12-17,09:30,y1254,hotel,hotel,Hotel Christmas long weekend rates and waitlist,Christmas long weekend: 25 to 27 December rates
+2027-12-17,13:00,y1325,checklist,restaurant,Daily restaurant owner routine from phone,Owner's morning phone check: 4 minutes
+2027-12-17,17:30,y1262,tip,restaurant,What is a puzzle dish in menu engineering,"The puzzle dish: great profit, nobody orders"
+2027-12-17,21:30,y1348,story,restaurant,Restaurant owner holiday delegate story,The owner who never took a holiday
+2027-12-18,09:30,y1346,myth,restaurant,Importance of veg options in Indian restaurants,Myth: veg guests are a small crowd
+2027-12-18,13:00,y1350,quiz,restaurant,Why restaurant sales drop on some days,Quiz: why did Friday sales drop?
+2027-12-18,17:30,y1334,checklist,restaurant,Avoid running out of stock in a restaurant,The 3 AM mistake: running out of stock
+2027-12-18,21:30,y1266,tip,restaurant,Restaurant menu layout tips that increase sales,Where guests look first on your menu
+2027-12-19,09:30,y1355,stat,restaurant,Peak end rule in restaurants,Did you know peak-end shapes memory?
+2027-12-19,13:00,y1358,myth,restaurant,Can small restaurants run loyalty programs,Myth: loyalty programs are only for chains
+2027-12-19,17:30,y1379,pov,restaurant,Restaurant sales reports owner experience,POV: you open the report and smile
+2027-12-19,21:30,y1352,checklist,restaurant,Restaurant grand opening checklist,Opening day: 5 things guests will notice
+2027-12-20,09:30,y1255,pov,restaurant,Restaurant Christmas Eve rush management,"POV: Christmas Eve, 8 pm, every table full"
+2027-12-20,13:00,y1267,tip,restaurant,How to write dish descriptions that sell,Describe dishes so they sell themselves
+2027-12-20,17:30,y1269,tip,restaurant,Use dish videos on a QR menu to sell more,A 10 second video can sell your signature dish
+2027-12-20,21:30,y1377,myth,restaurant,Does hiring more staff fix slow restaurant service,Myth: more staff fixes slow service
+2027-12-21,09:30,y1375,checklist,restaurant,Restaurant owner mindset checklist,The owner mindset checklist
+2027-12-21,13:00,y1272,tip,restaurant,How to reduce perceived waiting time in a restaurant,Make waiting feel shorter than it is
+2027-12-21,17:30,y1273,tip,restaurant,First impressions in a restaurant that matter,The first 30 seconds decide the whole visit
+2027-12-21,21:30,y1276,tip,restaurant,How to use peak hours data in a restaurant,Your peak hours hold the real money
+2027-12-22,09:30,y1256,checklist,restaurant,New Year's Eve restaurant checklist,NYE night: 6 checks before doors open at 7 pm
+2027-12-22,13:00,y1278,tip,restaurant,How restaurant owners can avoid burnout,Owner burnout starts when you do everything
+2027-12-22,17:30,y1279,tip,restaurant,How to delegate in a restaurant safely,How to delegate without losing control
+2027-12-22,21:30,y1284,tip,restaurant,Bad menu photos can hurt restaurant sales,Why your menu photos may be hurting you
+2027-12-23,09:30,y1285,tip,restaurant,How to design restaurant combos that make profit,Your combo is a hidden profit lever
+2027-12-23,13:00,y1288,tip,restaurant,Price anchoring on a restaurant menu,Put a price anchor on your menu
+2027-12-23,17:30,y1290,tip,restaurant,Menu price layout psychology for restaurants,Never let prices form a neat column
+2027-12-23,21:30,y1292,tip,restaurant,Remove sold out dishes from QR menu,Why a sold out dish on the menu hurts
+2027-12-24,09:30,y1294,tip,restaurant,How to handle late orders in a restaurant,Say sorry the right way when food is late
+2027-12-24,13:00,y1297,tip,restaurant,How to name dishes on your restaurant menu,Use names guests can say out loud
+2027-12-24,17:30,y1298,tip,restaurant,Make restaurant checkout a good experience,Make the bill the happiest moment
+2027-12-24,21:30,y1299,tip,restaurant,Loyalty tiers psychology for restaurants,Why tiers make guests come back
+2027-12-25,09:30,y1300,tip,restaurant,Send thank you messages to restaurant customers,A thank you SMS beats ten ads
+2027-12-25,13:00,y1303,tip,restaurant,Use demand forecasting to reduce food wastage,Stop guessing what to cook tomorrow
+2027-12-25,17:30,y1305,tip,restaurant,Speed up restaurant billing at the counter,The 3 tap rule for your cashier
+2027-12-25,21:30,y1306,tip,restaurant,Time based pricing for restaurants,Your menu should change with the clock
+2027-12-26,09:30,y1257,tip,hotel,Hotel guest messaging during peak New Year week,NYE week: guest messages decide your reviews
+2027-12-26,13:00,y1308,tip,restaurant,Show menu videos and 3D dishes to build trust,Guests trust what they can see
+2027-12-26,17:30,y1310,tip,restaurant,Upsell with add-ons on your restaurant menu,Price your add-ons smartly
+2027-12-26,21:30,y1317,tip,restaurant,Find your top selling dishes in a restaurant,Your top 5 dishes are your real menu
+2027-12-27,09:30,y1320,tip,restaurant,QR menu at table improves guest experience,Greet fast: the table QR does it for you
+2027-12-27,13:00,y1321,tip,restaurant,Slow digital menus lose restaurant orders,Why guests abandon a slow menu
+2027-12-27,17:30,y1324,tip,restaurant,Use slow hours to test new restaurant ideas,The slowest hour is your best test
+2027-12-27,21:30,y1327,tip,restaurant,How to train restaurant staff quickly on software,"Train staff on one screen, not ten"
+2027-12-28,09:30,y1258,checklist,restaurant,Restaurant year end reports and review,Year-end: 5 reports to save before 31 December
+2027-12-28,13:00,y1329,tip,restaurant,Recognise regular customers at restaurants,Make a regular feel like a regular
+2027-12-28,17:30,y1331,tip,restaurant,Order tracking for restaurant customers,Stop the where is my order question
+2027-12-28,21:30,y1332,tip,restaurant,Reduce phone order mistakes in restaurants,Too many phone calls for orders?
+2027-12-29,09:30,y1333,tip,restaurant,How to find the real cost of a recipe,Know your real cost per dish
+2027-12-29,13:00,y1345,tip,restaurant,Promote your signature dish on the menu,Make your signature dish impossible to miss
+2027-12-29,17:30,y1347,tip,restaurant,Why a quiet kitchen display can mean lost orders,The sound of silence on your order screen
+2027-12-29,21:30,y1349,tip,restaurant,Average bill value restaurant tips,"Look at your average bill, not just sales"
+2027-12-30,09:30,y1259,hotel,hotel,Hotel year end night audit checklist,31 December: close the year with a clean hotel audit
+2027-12-30,13:00,y1351,tip,restaurant,Staff morale and guest experience in restaurants,The mood of your staff reaches the table
+2027-12-30,17:30,y1353,tip,restaurant,Convert printed menu to digital menu,Turn your printed menu digital in minutes
+2027-12-30,21:30,y1354,tip,restaurant,Show loyalty points to customers,Why guests love to see their points
+2027-12-31,09:30,y1260,tip,restaurant,Restaurant new year resolutions for owners,Happy New Year. 3 resolutions for your restaurant
+2027-12-31,13:00,y1356,tip,restaurant,Dessert upselling strategy for restaurants,Use dessert to end on a high
+2027-12-31,17:30,y1357,tip,restaurant,Prepare for weekend rush in restaurants,Handle the Sunday rush before it hits
+2027-12-31,21:30,y1359,tip,restaurant,Birthday SMS for restaurant customers,Wish them happy birthday before anyone else
+2028-01-01,09:30,y1360,tip,restaurant,Respond to bad restaurant reviews,The fastest way to fix a bad review
+2028-01-01,13:00,y1361,tip,restaurant,Use order history to improve restaurant service,Your order history is a gold mine
+2028-01-01,17:30,y1362,tip,restaurant,Different dine-in areas with different pricing,Make every table feel like the best one
+2028-01-01,21:30,y1363,tip,restaurant,Manage delivery app orders from one dashboard,Order from Zomato and Swiggy without chaos
+2028-01-02,09:30,y1364,tip,restaurant,Daily revenue tracking for restaurant owners,Start the day with one number
+2028-01-02,13:00,y1365,tip,restaurant,Menu cleanliness and trust in restaurants,A clean menu feels like a clean kitchen
+2028-01-02,17:30,y1366,tip,restaurant,Menu in local languages restaurant,Language is hospitality
+2028-01-02,21:30,y1367,tip,restaurant,Keep a calm kitchen during rush hour,Keep your kitchen calm in the rush
+2028-01-03,09:30,y1374,tip,restaurant,Reduce queue frustration at restaurants,Make waiting in line feel shorter
+2028-01-03,13:00,y1376,tip,restaurant,Online ordering customer experience restaurant,Greet online guests like walk-ins
+2028-01-03,17:30,y1378,tip,restaurant,Restrict who can edit restaurant menu prices,Two logins that protect your menu
+2028-01-03,21:30,y1380,tip,restaurant,Branding your restaurant receipts and menu,Your brand colours are part of the taste

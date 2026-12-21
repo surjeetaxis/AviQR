@@ -1,0 +1,4214 @@
+[
+ {
+  "id": "y1261",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Your *star* dishes need to be seen first",
+  "beats": [
+   {
+    "say": "Every menu has stars. These are dishes that sell a lot and earn well. Most owners never name them.",
+    "text": "Name your *stars*"
+   },
+   {
+    "say": "Find your top sellers, then check which ones leave you the best margin. The overlap is your star list.",
+    "text": "Top sellers plus good margin",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Put stars where eyes land first, give them a photo, and never let them go out of stock.",
+    "text": "Photo, position, always available",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "AviQR analytics shows your top dishes, so you stop guessing what to promote.",
+    "text": "See top dishes in analytics",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "title": "How to find star dishes on your restaurant menu",
+  "keywords": [
+   "star dishes menu",
+   "menu engineering india",
+   "best selling dishes restaurant",
+   "restaurant menu design",
+   "high profit dishes"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1262",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "The *puzzle* dish: great profit, nobody orders",
+  "beats": [
+   {
+    "say": "A puzzle is a dish that earns well but sells slowly. It is quietly hiding on your menu.",
+    "text": "High profit, low sales"
+   },
+   {
+    "say": "Usually the reason is simple. Bad name, no photo, or buried at the bottom of a long category.",
+    "text": "Name, photo, position"
+   },
+   {
+    "say": "Fix one thing at a time. Add a photo, rewrite the name, move it up. Then watch if orders change.",
+    "text": "Change one thing, then watch",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Update the dish live in AviQR and the change reaches every QR code instantly.",
+    "text": "Live update, no reprint",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "What is a puzzle dish in menu engineering",
+  "keywords": [
+   "puzzle dish menu",
+   "menu engineering",
+   "low selling high profit dish",
+   "restaurant menu analysis",
+   "how to sell more of a dish"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1263",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: a bigger menu means *more sales*",
+  "beats": [
+   {
+    "say": "Many owners think more items means more choice and more sales. Often it does the opposite.",
+    "text": "More items, more sales?"
+   },
+   {
+    "say": "When guests face too many options, they take longer to decide, or just order the safe thing they already know.",
+    "text": "Too many choices slow them down"
+   },
+   {
+    "say": "Trim slow dishes, keep the winners, and group items into clear categories.",
+    "text": "Trim and group",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Check which dishes barely sell in AviQR reports, then hide them with one tap.",
+    "text": "Hide slow dishes in a tap",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Does a bigger menu increase restaurant sales",
+  "keywords": [
+   "big menu myth",
+   "too many menu items",
+   "restaurant menu size",
+   "simplify restaurant menu",
+   "menu paralysis"
+  ],
+  "cta": "Follow for more menu tips"
+ },
+ {
+  "id": "y1264",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Did you know the *decoy* price trick?",
+  "beats": [
+   {
+    "say": "Here is a widely known pricing principle. A third option can make another option look like the better deal.",
+    "text": "The decoy effect"
+   },
+   {
+    "say": "Say a small pizza and a large pizza are close in price. Guests pick large, because the gap feels small.",
+    "text": "Make the big one feel smart"
+   },
+   {
+    "say": "Use variants on a dish, small, medium, large, so the bigger size looks like value.",
+    "text": "Size variants with prices",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "AviQR lets every variant carry its own price. Set once, used at every table.",
+    "text": "Each variant, its own price",
+    "screen": "o-variations-2"
+   }
+  ],
+  "title": "Decoy pricing on a restaurant menu explained",
+  "keywords": [
+   "decoy pricing restaurant",
+   "menu pricing psychology",
+   "price anchoring menu",
+   "how to price menu items",
+   "upsell pricing"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1265",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: ₹199 or ₹200, which *sells more*?",
+  "beats": [
+   {
+    "say": "Quick quiz. One dish is priced at 199 rupees, the other at 200. Which one feels cheaper to guests?",
+    "text": "199 or 200?"
+   },
+   {
+    "say": "The 199 one. Our brain reads the first digit first, so it feels like a hundred something, not two hundred.",
+    "text": "The first digit wins"
+   },
+   {
+    "say": "But premium places often use round prices to feel calm and classy. Pick the style that matches your brand.",
+    "text": "Match price style to brand"
+   },
+   {
+    "say": "Test it. Change a price in AviQR, check reports after a week, and keep what works.",
+    "text": "Test, then check reports",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Do ending prices like 199 sell more than 200",
+  "keywords": [
+   "charm pricing menu",
+   "199 vs 200 pricing",
+   "price ending psychology",
+   "menu price psychology india",
+   "how to set menu prices"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1266",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Where guests *look first* on your menu",
+  "beats": [
+   {
+    "say": "Guests do not read a menu top to bottom. They scan, and the first few items in a category get the most attention.",
+    "text": "Top of each category wins"
+   },
+   {
+    "say": "Put your star dish first and your best margin dish second. Keep very cheap items out of the top spot.",
+    "text": "Stars first, margin second"
+   },
+   {
+    "say": "On a QR menu, categories are the new pages. Keep them short and in the order guests think.",
+    "text": "Short categories, logical order",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Reorder items in AviQR any time. Everyone sees the new order instantly.",
+    "text": "Reorder live",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Restaurant menu layout tips that increase sales",
+  "keywords": [
+   "menu layout",
+   "menu design tips",
+   "where to place dishes on menu",
+   "digital menu order",
+   "sweet spot menu"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1267",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Describe dishes so they *sell themselves*",
+  "beats": [
+   {
+    "say": "Compare paneer tikka with smoky, charcoal grilled paneer, marinated in hung curd and spices. Same dish, very different pull.",
+    "text": "Same dish, better words"
+   },
+   {
+    "say": "Use sensory words. Crispy, smoky, slow cooked, fresh. Mention origin or cooking method, not fancy nonsense.",
+    "text": "Sensory words, honest claims"
+   },
+   {
+    "say": "Keep it to one or two lines. People are reading on a phone while hungry.",
+    "text": "One or two short lines",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "Add the description once in AviQR, and every QR scan shows it with the photo and price.",
+    "text": "Description, photo, price",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "How to write dish descriptions that sell",
+  "keywords": [
+   "menu descriptions",
+   "how to write menu descriptions",
+   "restaurant copywriting",
+   "dish description examples",
+   "sell more dishes"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1268",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Did you know guests *eat with their eyes*?",
+  "beats": [
+   {
+    "say": "It is a widely known principle. People judge food by sight first, long before the first bite.",
+    "text": "Eyes first, mouth second"
+   },
+   {
+    "say": "A dish with a clear photo feels safer to order, especially for new guests who have never tried it.",
+    "text": "Photos reduce doubt",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "Shoot near a window, shoot from slightly above, and keep the background clean. Your phone is enough.",
+    "text": "Window light, clean background"
+   },
+   {
+    "say": "Upload photos in AviQR menu management and every dish looks ready to order.",
+    "text": "Add photos in menu manager",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Why dish photos increase restaurant orders",
+  "keywords": [
+   "dish photos menu",
+   "food photography restaurant",
+   "qr menu with photos",
+   "menu with pictures sells more",
+   "food photo tips"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1269",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "A *10 second video* can sell your signature dish",
+  "beats": [
+   {
+    "say": "Sizzling brownie, flaming dessert, stretchy cheese pull. Some dishes are theatre, and a photo cannot show that.",
+    "text": "Show the theatre"
+   },
+   {
+    "say": "A short video makes guests say, I want that. Even a rotatable 3D model of the dish works.",
+    "text": "Video or 3D model",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "Pick two or three signature dishes only. Do not make videos for everything.",
+    "text": "Only your signatures"
+   },
+   {
+    "say": "AviQR supports short videos and 3D previews on the menu. Customers see what is coming before they order.",
+    "text": "Preview before ordering",
+    "screen": "w06-1"
+   }
+  ],
+  "title": "Use dish videos on a QR menu to sell more",
+  "keywords": [
+   "dish video menu",
+   "3d dish preview",
+   "restaurant video menu",
+   "signature dish promotion",
+   "qr menu video"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1270",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Veg or non-veg? Let guests *decide in one tap*",
+  "beats": [
+   {
+    "say": "In India, a lot of guests know right away if they can eat a dish. Hunting through a long menu annoys them.",
+    "text": "Veg guests hate hunting"
+   },
+   {
+    "say": "A one-tap veg filter shows only vegetarian dishes. The whole menu changes at once.",
+    "text": "One tap, only veg",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "Then they can browse by starters, mains and breads without worry.",
+    "text": "Browse by category",
+    "screen": "c-veg-2"
+   },
+   {
+    "say": "It is built into the AviQR QR menu. Mark each dish veg or non-veg once.",
+    "text": "Mark once, filter forever",
+    "screen": "w27-1"
+   }
+  ],
+  "title": "One tap veg filter for restaurant QR menu",
+  "keywords": [
+   "veg filter menu",
+   "veg non veg menu",
+   "qr menu veg filter",
+   "pure veg customers",
+   "restaurant menu india"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1271",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "Why guests *come back*, and it is not food",
+  "beats": [
+   {
+    "say": "A cafe owner told me his food was good, but regulars kept drifting away. The food was never the problem.",
+    "text": "Good food, lost regulars"
+   },
+   {
+    "say": "Guests remember how they were treated. Were they greeted, was the wait explained, was the bill right?",
+    "text": "Feeling beats flavour"
+   },
+   {
+    "say": "He started saying thank you with points on every order, and a birthday message once a year.",
+    "text": "Points and birthday wishes",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "Regulars started returning because someone remembered them. AviQR does that in the background.",
+    "text": "Be remembered",
+    "screen": "o-campaigns-1"
+   }
+  ],
+  "title": "Why customers come back to a restaurant",
+  "keywords": [
+   "customer retention restaurant",
+   "why customers return",
+   "repeat customers restaurant",
+   "restaurant loyalty",
+   "customer experience"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1272",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Make waiting *feel shorter* than it is",
+  "beats": [
+   {
+    "say": "Here is a known idea. Uncertain waiting feels longer than waiting you understand.",
+    "text": "Unknown waits feel long"
+   },
+   {
+    "say": "Guests who see their order moving, confirmed, preparing, ready, relax. Silence makes them restless.",
+    "text": "Show progress",
+    "screen": "w07-1"
+   },
+   {
+    "say": "Give an honest time. Say fifteen minutes and deliver in twelve, rather than the other way round.",
+    "text": "Under-promise, over-deliver"
+   },
+   {
+    "say": "AviQR gives customers live order tracking, so nobody has to ask the waiter where their food is.",
+    "text": "Live tracking, fewer questions",
+    "screen": "w07-2"
+   }
+  ],
+  "title": "How to reduce perceived waiting time in a restaurant",
+  "keywords": [
+   "waiting time perception",
+   "restaurant waiting time",
+   "customer waiting psychology",
+   "order tracking customers",
+   "reduce wait complaints"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1273",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "The *first 30 seconds* decide the whole visit",
+  "beats": [
+   {
+    "say": "Before the food arrives, guests have already formed an opinion. It starts at the door.",
+    "text": "Opinion forms at the door"
+   },
+   {
+    "say": "Greet within seconds, give water and a menu fast. A smile does more than an expensive interior.",
+    "text": "Greeting, water, menu"
+   },
+   {
+    "say": "With a QR on the table, they can browse the moment they sit. No waiting for a printed menu.",
+    "text": "Menu in their hands at once",
+    "screen": "w01-1"
+   },
+   {
+    "say": "Scan, browse, order. No app, no login.",
+    "text": "No app, no login",
+    "screen": "c-scan-1"
+   }
+  ],
+  "title": "First impressions in a restaurant that matter",
+  "keywords": [
+   "restaurant first impression",
+   "customer experience restaurant",
+   "greeting guests",
+   "restaurant service tips",
+   "table service basics"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1274",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: slow service is a *kitchen* problem",
+  "beats": [
+   {
+    "say": "Owners blame the kitchen when service is slow. Very often the delay happened before the order even reached the kitchen.",
+    "text": "Delay starts before the kitchen"
+   },
+   {
+    "say": "A waiter walking to the pass, shouting an order, a note that gets lost. Every step steals minutes.",
+    "text": "Every handoff steals time"
+   },
+   {
+    "say": "When orders land on the kitchen screen the instant they are placed, the chef can start at once.",
+    "text": "Orders reach the kitchen instantly",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "That is KOT in AviQR. New, cooking, ready, all in one view.",
+    "text": "New, cooking, ready",
+    "screen": "w05-1"
+   }
+  ],
+  "title": "Why restaurant service is slow and how to fix it",
+  "keywords": [
+   "slow service restaurant",
+   "speed of service",
+   "kitchen order delays",
+   "restaurant order flow",
+   "reduce order delays"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1275",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "5 numbers every owner must *know daily*",
+  "beats": [
+   {
+    "say": "First, today's revenue. Second, number of orders and average bill.",
+    "text": "Revenue, orders, average bill",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Third, your top five dishes. Fourth, your slowest hours.",
+    "text": "Top dishes and slow hours",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Fifth, how many guests returned. If you cannot answer these, you are guessing.",
+    "text": "Returning guests"
+   },
+   {
+    "say": "AviQR puts these on one dashboard that refreshes on its own.",
+    "text": "One live dashboard",
+    "screen": "o-dashboard-2"
+   }
+  ],
+  "title": "Restaurant numbers every owner should track daily",
+  "keywords": [
+   "restaurant kpis",
+   "daily sales report",
+   "know your numbers restaurant",
+   "restaurant metrics",
+   "restaurant owner tips"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1276",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Your *peak hours* hold the real money",
+  "beats": [
+   {
+    "say": "Most restaurants make a big share of their day in just two or three hours. Do you know yours?",
+    "text": "Know your rush"
+   },
+   {
+    "say": "Check peak hours in analytics. Then staff up before the rush, not during it.",
+    "text": "Staff before the rush",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Slow hours are an opportunity too. Try a happy hour offer to fill empty tables.",
+    "text": "Fill the slow hours"
+   },
+   {
+    "say": "AviQR dynamic pricing can switch happy hour prices automatically by time.",
+    "text": "Happy hour on autopilot",
+    "screen": "w09-1"
+   }
+  ],
+  "title": "How to use peak hours data in a restaurant",
+  "keywords": [
+   "peak hours restaurant",
+   "restaurant rush hour",
+   "staff scheduling restaurant",
+   "restaurant analytics",
+   "busy hours report"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1277",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Did you know *regulars* are cheaper to serve?",
+  "beats": [
+   {
+    "say": "It is a well known business principle. Winning a new customer usually costs more than keeping an old one.",
+    "text": "Keep is cheaper than win"
+   },
+   {
+    "say": "A regular already trusts you. They order faster, spend comfortably, and tell friends.",
+    "text": "Regulars trust and refer"
+   },
+   {
+    "say": "Give them a reason to return. Points, tiers and small rewards go a long way.",
+    "text": "Points and tiers",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "AviQR loyalty is built in. Points on every order, Bronze to Platinum.",
+    "text": "Bronze to Platinum",
+    "screen": "w13-1"
+   }
+  ],
+  "title": "Why repeat customers matter more than new ones",
+  "keywords": [
+   "repeat customers",
+   "customer retention",
+   "restaurant regulars",
+   "loyalty program restaurant",
+   "customer lifetime value"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1278",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Owner burnout starts when *you do everything*",
+  "beats": [
+   {
+    "say": "If you are the cashier, the manager and the menu editor, you are not an owner. You are an unpaid employee.",
+    "text": "You are doing every job"
+   },
+   {
+    "say": "Hand out jobs by role. Cashier bills, kitchen cooks, manager runs the floor.",
+    "text": "Give each job a role",
+    "screen": "w22-1"
+   },
+   {
+    "say": "Delegation only works if people see just what they need, nothing more.",
+    "text": "Each role sees only its screens",
+    "screen": "o-staff-2"
+   },
+   {
+    "say": "AviQR staff logins give each person their own access, so you can step back safely.",
+    "text": "Step back, stay in control",
+    "screen": "o-staff-1"
+   }
+  ],
+  "title": "How restaurant owners can avoid burnout",
+  "keywords": [
+   "restaurant owner burnout",
+   "delegate restaurant work",
+   "restaurant staff roles",
+   "owner stress restaurant",
+   "manage restaurant easily"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1279",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "How to delegate *without losing control*",
+  "beats": [
+   {
+    "say": "Owners fear delegation because they fear mistakes with money or menu prices. That fear is fair.",
+    "text": "Fear of mistakes is real"
+   },
+   {
+    "say": "The answer is access. A manager can run the floor without touching owner settings.",
+    "text": "Manager, no owner settings",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "A menu editor edits the menu and nothing else. A waiter only views orders.",
+    "text": "Menu editor and viewer roles",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "Give trust in small, safe pieces. AviQR roles make that easy.",
+    "text": "Safe trust, in pieces",
+    "screen": "r-order-viewer-1"
+   }
+  ],
+  "title": "How to delegate in a restaurant safely",
+  "keywords": [
+   "delegate restaurant",
+   "restaurant manager login",
+   "staff access control",
+   "restaurant staff permissions",
+   "trust staff restaurant"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1280",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: you finally *left the counter* on a Saturday",
+  "beats": [
+   {
+    "say": "It is Saturday night. Instead of standing at the counter, you are at your cousin's wedding.",
+    "text": "At a wedding, not the counter"
+   },
+   {
+    "say": "You open your phone. Revenue so far, active orders, new customers. All live.",
+    "text": "Live numbers on your phone",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "The cashier is billing, the kitchen is cooking, you are eating gulab jamun.",
+    "text": "Team runs, you relax",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "That freedom is what AviQR is built for.",
+    "text": "Run it from anywhere",
+    "screen": "o-dashboard-2"
+   }
+  ],
+  "title": "Run your restaurant from your phone",
+  "keywords": [
+   "manage restaurant from phone",
+   "restaurant owner mobile dashboard",
+   "remote restaurant management",
+   "restaurant live sales",
+   "owner freedom restaurant"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1281",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Starting a restaurant? *Check these 6* first",
+  "beats": [
+   {
+    "say": "One, a menu you can cook consistently. Two, costs worked out per dish before you set prices.",
+    "text": "Consistent menu, known costs",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Three, billing with GST sorted. Four, a kitchen flow so orders do not get lost.",
+    "text": "GST billing, kitchen flow",
+    "screen": "o-billing-2"
+   },
+   {
+    "say": "Five, a QR menu so guests can order from day one. Six, a way to see your numbers every day.",
+    "text": "QR menu and daily numbers",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "AviQR covers menu, billing, KOT and reports in one dashboard. You can start free.",
+    "text": "All six, one dashboard",
+    "screen": "o-dashboard-1"
+   }
+  ],
+  "title": "Checklist before opening a new restaurant",
+  "keywords": [
+   "start a restaurant checklist",
+   "open restaurant india",
+   "new restaurant tips",
+   "restaurant opening checklist",
+   "first time restaurant owner"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1282",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Ready for *outlet number two*?",
+  "beats": [
+   {
+    "say": "Opening a second outlet is not a copy paste. The first one must run without you before you open the next.",
+    "text": "First must run without you"
+   },
+   {
+    "say": "Write down your menu, recipes and prices so any outlet follows the same standard.",
+    "text": "Same standard everywhere",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Then watch both outlets side by side. Sales, orders, which one needs help.",
+    "text": "Compare outlets",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "AviQR brand dashboard shows every outlet from one login.",
+    "text": "One login, every outlet",
+    "screen": "s-1-1"
+   }
+  ],
+  "title": "How to scale to a second restaurant outlet",
+  "keywords": [
+   "open second outlet",
+   "scale restaurant business",
+   "multi outlet restaurant",
+   "restaurant expansion",
+   "second restaurant branch"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1283",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: which customer is *worth more*?",
+  "beats": [
+   {
+    "say": "Customer A visits once, orders big, never returns. Customer B orders small, but comes every week.",
+    "text": "A big once, B small weekly"
+   },
+   {
+    "say": "After three months, who gave you more? Usually the regular, and they cost you nothing to attract again.",
+    "text": "Regulars add up"
+   },
+   {
+    "say": "So treat the small weekly guest like gold. Remember them, reward them.",
+    "text": "Reward the weekly guest",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "AviQR customers report shows who spends and who returns.",
+    "text": "Know who returns",
+    "screen": "o-analytics-1"
+   }
+  ],
+  "title": "New customer or regular customer which is worth more",
+  "keywords": [
+   "customer value restaurant",
+   "regular vs new customer",
+   "repeat customers",
+   "restaurant loyalty quiz",
+   "customer retention"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1284",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Why your *menu photos* may be hurting you",
+  "beats": [
+   {
+    "say": "A blurry, dark photo is worse than no photo. It makes good food look unsafe.",
+    "text": "Bad photo, bad signal"
+   },
+   {
+    "say": "Skip the flash. Use daylight, a clean plate, and one hero shot per dish.",
+    "text": "Daylight, clean plate, one shot"
+   },
+   {
+    "say": "Start with your top ten dishes. You do not need every item photographed on day one.",
+    "text": "Start with the top ten",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "Replace photos anytime in AviQR and every QR menu updates at once.",
+    "text": "Replace anytime",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Bad menu photos can hurt restaurant sales",
+  "keywords": [
+   "menu photos mistakes",
+   "bad food photos",
+   "restaurant photography tips",
+   "improve menu photos",
+   "qr menu photos"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1285",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Your *combo* is a hidden profit lever",
+  "beats": [
+   {
+    "say": "A combo does two things. It makes the guest feel they got a deal, and it quietly raises your average bill.",
+    "text": "Deal for them, profit for you"
+   },
+   {
+    "say": "Pair a high margin item with a popular one. Do not combine two slow sellers.",
+    "text": "Popular plus high margin"
+   },
+   {
+    "say": "Know your real cost per dish first, so the combo does not eat your profit.",
+    "text": "Check cost first",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "AviQR recipe costing shows the real cost per recipe.",
+    "text": "Real cost per recipe",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "How to design restaurant combos that make profit",
+  "keywords": [
+   "restaurant combo meals",
+   "combo pricing",
+   "upsell restaurant",
+   "increase average bill",
+   "bundle pricing"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1286",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *discounts* always bring loyal guests",
+  "beats": [
+   {
+    "say": "Many owners cut prices to attract guests. But discount hunters leave the moment the discount ends.",
+    "text": "Discount hunters leave"
+   },
+   {
+    "say": "Loyalty is built by recognition. Remembering a guest, rewarding repeat visits, saying happy birthday.",
+    "text": "Recognition builds loyalty"
+   },
+   {
+    "say": "Use rewards that grow with visits, not blanket offers that shrink your margin.",
+    "text": "Rewards grow with visits",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "AviQR sends birthday and anniversary wishes automatically.",
+    "text": "Automatic birthday wishes",
+    "screen": "w20-1"
+   }
+  ],
+  "title": "Do discounts create loyal restaurant customers",
+  "keywords": [
+   "restaurant discounts myth",
+   "discount strategy restaurant",
+   "loyalty vs discount",
+   "restaurant offers",
+   "customer loyalty"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1287",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "5 menu checks *before you print*",
+  "beats": [
+   {
+    "say": "One, does every top dish have a clear photo and a short description?",
+    "text": "Photo and description",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Two, are your categories short and in a logical order? Three, are prices current?",
+    "text": "Short categories, current prices",
+    "screen": "c-categories-2"
+   },
+   {
+    "say": "Four, are sold out items marked off? Five, can a veg guest find their dishes fast?",
+    "text": "Availability and veg filter",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "Run this check monthly. AviQR lets you fix any of these live.",
+    "text": "Fix it live",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Restaurant menu audit checklist",
+  "keywords": [
+   "menu audit",
+   "restaurant menu checklist",
+   "improve restaurant menu",
+   "menu review",
+   "digital menu tips"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1288",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Put a *price anchor* on your menu",
+  "beats": [
+   {
+    "say": "One expensive dish makes the others look reasonable. That is called anchoring.",
+    "text": "One high price frames the rest"
+   },
+   {
+    "say": "Add a premium platter or a chef special near the top. Not everyone will order it, and that is fine.",
+    "text": "Premium item sets the scale"
+   },
+   {
+    "say": "Your regular dishes now feel fair, and some guests happily upgrade.",
+    "text": "Others feel fair",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Set the premium item with its own variant price in AviQR.",
+    "text": "Variants with own prices",
+    "screen": "o-variations-1"
+   }
+  ],
+  "title": "Price anchoring on a restaurant menu",
+  "keywords": [
+   "price anchoring menu",
+   "anchor price restaurant",
+   "premium dish menu",
+   "menu pricing tips",
+   "increase average order value"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1289",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: customers *only care about price*",
+  "beats": [
+   {
+    "say": "Owners often think guests choose the cheapest option. In reality, guests choose what feels safe and worth it.",
+    "text": "Safe and worth it"
+   },
+   {
+    "say": "A clear photo, a good description and a short wait make a higher price feel fair.",
+    "text": "Clarity makes price fair",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "Many guests happily pay more for a place that feels clean, quick and honest.",
+    "text": "Clean, quick, honest"
+   },
+   {
+    "say": "Price is only one part. Fix the experience first, then the price.",
+    "text": "Fix experience first"
+   }
+  ],
+  "title": "Do restaurant customers only care about price",
+  "keywords": [
+   "price sensitivity restaurant",
+   "customer value perception",
+   "restaurant pricing myth",
+   "why customers pay more",
+   "menu pricing psychology"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1290",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Never let prices form a *neat column*",
+  "beats": [
+   {
+    "say": "Here is a common menu design principle. When prices are lined up in a neat column, guests compare prices and pick the cheapest.",
+    "text": "Neat column, cheapest wins"
+   },
+   {
+    "say": "Place the price quietly next to the dish description, in the same size and font.",
+    "text": "Price next to description"
+   },
+   {
+    "say": "On a QR menu, keep the price small but readable, under the dish name.",
+    "text": "Small but readable",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "The goal is to sell the dish first and the price second.",
+    "text": "Dish first, price second"
+   }
+  ],
+  "title": "Menu price layout psychology for restaurants",
+  "keywords": [
+   "menu price format",
+   "menu design psychology",
+   "how to show prices on menu",
+   "restaurant menu tips",
+   "menu layout prices"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1291",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Did you know *scarcity* sells dishes?",
+  "beats": [
+   {
+    "say": "It is a known principle. People want things more when they feel they may run out.",
+    "text": "Limited feels special"
+   },
+   {
+    "say": "Try a daily special that is only available till stock lasts, and say so honestly.",
+    "text": "Honest limited specials"
+   },
+   {
+    "say": "When it is done, switch it off. Guests learn that your specials are real.",
+    "text": "Switch off when sold out",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "In AviQR, mark any dish unavailable in a tap. The QR menu updates instantly.",
+    "text": "Unavailable in a tap",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Scarcity marketing for restaurant specials",
+  "keywords": [
+   "scarcity marketing restaurant",
+   "limited special dish",
+   "today's special menu",
+   "urgency restaurant",
+   "restaurant promotion ideas"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1292",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Why a *sold out* dish on the menu hurts",
+  "beats": [
+   {
+    "say": "Guest orders a dish. Waiter comes back and says it is not available. The mood drops right there.",
+    "text": "The disappointment moment"
+   },
+   {
+    "say": "That one moment feels like poor management, even if the food is great.",
+    "text": "Feels like poor management"
+   },
+   {
+    "say": "Mark items off the moment they run out. Guests then pick something else happily.",
+    "text": "Mark off in real time",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "With AviQR, changes reach every QR code instantly. No reprint, no confusion.",
+    "text": "Instant on every QR",
+    "screen": "w03-2"
+   }
+  ],
+  "title": "Remove sold out dishes from QR menu",
+  "keywords": [
+   "sold out menu items",
+   "menu availability",
+   "qr menu out of stock",
+   "guest disappointment restaurant",
+   "update menu live"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1293",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: what do guests *judge first*?",
+  "beats": [
+   {
+    "say": "Is it the taste, the price, or the waiting? Think for a second.",
+    "text": "Taste, price or wait?"
+   },
+   {
+    "say": "It is usually the wait and how they are treated. Taste comes only after the food arrives.",
+    "text": "The wait, then the welcome"
+   },
+   {
+    "say": "So shorten the pre-food experience. Quick greeting, quick menu, clear order status.",
+    "text": "Shorten the pre-food time",
+    "screen": "w07-1"
+   },
+   {
+    "say": "AviQR order tracking tells guests what is happening, in real time.",
+    "text": "Tell them what is happening",
+    "screen": "o-orders-2"
+   }
+  ],
+  "title": "What do customers judge first in a restaurant",
+  "keywords": [
+   "customer first impression",
+   "restaurant first impressions",
+   "guest experience",
+   "restaurant service quality",
+   "customer experience restaurant"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1294",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Say *sorry* the right way when food is late",
+  "beats": [
+   {
+    "say": "Late orders happen to everyone. What matters is what you do in the first two minutes.",
+    "text": "The first two minutes"
+   },
+   {
+    "say": "Go to the table before they ask. Say the reason honestly and give a new time.",
+    "text": "Go first, be honest"
+   },
+   {
+    "say": "A small gesture, like a free drink or dessert, turns anger into loyalty.",
+    "text": "Small gesture, big effect"
+   },
+   {
+    "say": "Check the live order list in AviQR to spot slow orders before guests complain.",
+    "text": "Spot slow orders early",
+    "screen": "o-orders-1"
+   }
+  ],
+  "title": "How to handle late orders in a restaurant",
+  "keywords": [
+   "late order complaint",
+   "restaurant service recovery",
+   "handle complaints restaurant",
+   "delayed order apology",
+   "customer service restaurant"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1295",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Slow table? Run this *4 step check*",
+  "beats": [
+   {
+    "say": "Step one, was the order actually placed? Check the live orders list.",
+    "text": "Check the order list",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Step two, did the kitchen accept it? See if it says new, cooking or ready.",
+    "text": "Check KOT status",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Step three, is it ready but waiting to be picked up? Step four, was the table told?",
+    "text": "Ready but not served?"
+   },
+   {
+    "say": "One look at AviQR tells you where the order is stuck.",
+    "text": "Find where it is stuck",
+    "screen": "o-kot-2"
+   }
+  ],
+  "title": "Why is my restaurant table not getting served fast",
+  "keywords": [
+   "slow table service",
+   "restaurant service checklist",
+   "table waiting time",
+   "kitchen delay checklist",
+   "improve service speed"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1296",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "He *lost a regular* over one wrong bill",
+  "beats": [
+   {
+    "say": "A guest came every Friday for two years. One day the bill had a wrong tax line and a missing discount.",
+    "text": "A two year regular, one bad bill"
+   },
+   {
+    "say": "He did not complain. He just never came back.",
+    "text": "He just vanished"
+   },
+   {
+    "say": "Billing mistakes feel like cheating to guests, even if accidental.",
+    "text": "Mistakes feel like cheating"
+   },
+   {
+    "say": "GST ready billing with itemised discounts and service charge keeps it clean.",
+    "text": "Clean itemised bills",
+    "screen": "o-billing-2"
+   }
+  ],
+  "title": "Billing mistakes that lose restaurant customers",
+  "keywords": [
+   "wrong bill restaurant",
+   "billing errors restaurant",
+   "restaurant customer trust",
+   "gst bill restaurant",
+   "accurate billing"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1297",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Use *names* guests can say out loud",
+  "beats": [
+   {
+    "say": "A guest who cannot pronounce a dish will not order it. They will point at something safe instead.",
+    "text": "Hard names lose orders"
+   },
+   {
+    "say": "Keep the name simple and put the fancy name in the description.",
+    "text": "Simple name, fancy detail"
+   },
+   {
+    "say": "Offer your menu in the guest's own language so they feel at ease.",
+    "text": "Menu in their language",
+    "screen": "c-language-1"
+   },
+   {
+    "say": "AviQR menus can be shown in nine Indian languages. Customers pick theirs.",
+    "text": "9 Indian languages",
+    "screen": "w02-1"
+   }
+  ],
+  "title": "How to name dishes on your restaurant menu",
+  "keywords": [
+   "menu naming tips",
+   "dish names restaurant",
+   "name menu items",
+   "menu wording",
+   "how to name dishes"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1298",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Make the *bill* the happiest moment",
+  "beats": [
+   {
+    "say": "People remember the end of a meal more than the middle. The last impression sticks.",
+    "text": "The ending is remembered"
+   },
+   {
+    "say": "Waiting ten minutes for the bill ruins a great dinner. Let guests pay the way they like.",
+    "text": "Do not make them wait"
+   },
+   {
+    "say": "UPI, card or cash. Quick, itemised, and on a branded receipt with your logo.",
+    "text": "UPI, card or cash",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Your logo, address and GSTIN on every receipt, with the full tax break-up.",
+    "text": "Branded receipt",
+    "screen": "w26-1"
+   }
+  ],
+  "title": "Make restaurant checkout a good experience",
+  "keywords": [
+   "restaurant checkout",
+   "payment experience restaurant",
+   "upi payment restaurant",
+   "fast billing",
+   "last impression restaurant"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1299",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Why *tiers* make guests come back",
+  "beats": [
+   {
+    "say": "Humans love progress. A guest near the next level will often visit one more time to reach it.",
+    "text": "Progress pulls people"
+   },
+   {
+    "say": "Bronze, Silver, Gold, Platinum. Each step feels like a small win.",
+    "text": "Small wins, repeat visits",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "Make sure rewards are worth reaching, not tiny token points.",
+    "text": "Rewards worth reaching"
+   },
+   {
+    "say": "AviQR gives points on every order and redeems them automatically.",
+    "text": "Automatic redemption",
+    "screen": "w13-2"
+   }
+  ],
+  "title": "Loyalty tiers psychology for restaurants",
+  "keywords": [
+   "loyalty tiers",
+   "restaurant loyalty program",
+   "gamification restaurant",
+   "repeat customers",
+   "reward program restaurant"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1300",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "A *thank you* SMS beats ten ads",
+  "beats": [
+   {
+    "say": "Ads bring strangers. A thank you message brings back people who already like you.",
+    "text": "Warm guests, warm results"
+   },
+   {
+    "say": "Send a short note a day after their visit, or a gentle nudge when they have been away a while.",
+    "text": "Short and timely",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Keep it personal and keep it rare. Too many messages feel like spam.",
+    "text": "Personal and rare"
+   },
+   {
+    "say": "AviQR SMS campaigns run to customer groups without manual follow-up.",
+    "text": "No manual follow-up",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "title": "Send thank you messages to restaurant customers",
+  "keywords": [
+   "restaurant sms marketing",
+   "thank you message customers",
+   "customer follow up restaurant",
+   "sms campaigns",
+   "win back customers"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1301",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *good food* alone grows a restaurant",
+  "beats": [
+   {
+    "say": "Many owners say, our food is good, customers will come. Food opens the door, but systems keep it open.",
+    "text": "Food opens the door"
+   },
+   {
+    "say": "Billing accuracy, wait times, stock control and repeat customer care decide if you last.",
+    "text": "Systems keep it open"
+   },
+   {
+    "say": "Treat the restaurant like a business with numbers, not just a kitchen.",
+    "text": "Numbers, not just a kitchen",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "AviQR brings those numbers into one dashboard.",
+    "text": "One dashboard",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Does good food alone make a restaurant succeed",
+  "keywords": [
+   "restaurant success factors",
+   "run a restaurant business",
+   "restaurant growth tips",
+   "business of restaurant",
+   "restaurant owner mindset"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1302",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Know your numbers: the *weekly review*",
+  "beats": [
+   {
+    "say": "Every Sunday, spend twenty minutes on four things. Sales trend, top dishes, slow dishes, average bill.",
+    "text": "Four things, twenty minutes"
+   },
+   {
+    "say": "Look at which day and hour were strongest. Plan next week's staff around that.",
+    "text": "Strongest day and hour",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Pick one slow dish to fix and one star dish to push.",
+    "text": "One fix, one push",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Reports in AviQR are ready whenever you are.",
+    "text": "Ready whenever you are",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Weekly restaurant review checklist for owners",
+  "keywords": [
+   "weekly review restaurant",
+   "restaurant reports",
+   "owner review checklist",
+   "restaurant sales analysis",
+   "manage restaurant numbers"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1303",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Stop *guessing* what to cook tomorrow",
+  "beats": [
+   {
+    "say": "Over-prepping wastes food. Under-prepping loses sales. Both come from guessing.",
+    "text": "Guessing hurts both ways"
+   },
+   {
+    "say": "Look at the same weekday over the past weeks. Patterns repeat more than you think.",
+    "text": "Weekdays repeat"
+   },
+   {
+    "say": "AI forecasting can help estimate demand so your prep list is based on data.",
+    "text": "Forecasting from your data",
+    "screen": "w14-1"
+   },
+   {
+    "say": "It is built into the AviQR dashboard, with an admin assistant too.",
+    "text": "AI inside the dashboard",
+    "screen": "o-ai-1"
+   }
+  ],
+  "title": "Use demand forecasting to reduce food wastage",
+  "keywords": [
+   "demand forecasting restaurant",
+   "reduce food wastage",
+   "plan prep restaurant",
+   "ai restaurant tools",
+   "forecast restaurant sales"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1304",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: the *kitchen screen* is calm in the rush",
+  "beats": [
+   {
+    "say": "It is nine pm on a Saturday. Tickets used to fly everywhere. Today the screen is calm.",
+    "text": "Calm at nine pm"
+   },
+   {
+    "say": "New orders appear. The chef taps accept, starts cooking, then marks ready.",
+    "text": "Accept, cook, ready",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "No shouting, no lost chits, no confusion about who ordered what.",
+    "text": "No lost chits"
+   },
+   {
+    "say": "That is the AviQR kitchen display.",
+    "text": "Built in KOT",
+    "screen": "w05-2"
+   }
+  ],
+  "title": "Kitchen display system for busy restaurants",
+  "keywords": [
+   "kitchen display system",
+   "kot screen",
+   "calm kitchen",
+   "restaurant rush hour",
+   "kitchen order management"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1305",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "The *3 tap* rule for your cashier",
+  "beats": [
+   {
+    "say": "A queue at the counter makes new guests walk away, and regulars grumble.",
+    "text": "Queues cost guests"
+   },
+   {
+    "say": "Give your cashier a short code for every dish. Type the code, add the item, done.",
+    "text": "A code for every dish",
+    "screen": "o-shortcodes-1"
+   },
+   {
+    "say": "Three taps to a bill is a good target.",
+    "text": "Three taps to a bill"
+   },
+   {
+    "say": "Quick bill shortcodes in AviQR make counter checkout faster for staff and customers.",
+    "text": "Faster checkout",
+    "screen": "w17-1"
+   }
+  ],
+  "title": "Speed up restaurant billing at the counter",
+  "keywords": [
+   "fast billing counter",
+   "quick bill shortcodes",
+   "restaurant cashier tips",
+   "counter billing speed",
+   "reduce queue billing"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1306",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Your *menu* should change with the clock",
+  "beats": [
+   {
+    "say": "Lunch crowd, evening rush, late night. Each has a different mood and budget.",
+    "text": "Different hours, different guests"
+   },
+   {
+    "say": "A small happy hour offer in a slow window fills tables without touching your peak prices.",
+    "text": "Offer only in slow hours"
+   },
+   {
+    "say": "Weekend and festival prices can run on their own too.",
+    "text": "Weekend and festival prices"
+   },
+   {
+    "say": "AviQR dynamic pricing switches by time and date automatically.",
+    "text": "Switches automatically",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Time based pricing for restaurants",
+  "keywords": [
+   "happy hour pricing",
+   "dynamic pricing restaurant",
+   "time based menu",
+   "lunch pricing",
+   "weekend pricing"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1307",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "She was *always the last* to leave the cafe",
+  "beats": [
+   {
+    "say": "A cafe owner closed the shutters at midnight every night. She counted cash, checked stock, updated the menu.",
+    "text": "Midnight, every night"
+   },
+   {
+    "say": "She was tired, and the cafe could not run without her.",
+    "text": "Cafe could not run without her"
+   },
+   {
+    "say": "She gave her manager a login for the floor and her cashier a login for billing.",
+    "text": "Roles for each person",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "Within weeks she left by eight. Staff roles in AviQR gave her a life back.",
+    "text": "Her evenings came back",
+    "screen": "o-staff-1"
+   }
+  ],
+  "title": "Cafe owner working long hours tips",
+  "keywords": [
+   "cafe owner long hours",
+   "restaurant owner work life balance",
+   "delegate cafe",
+   "cafe management",
+   "owner burnout cafe"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1308",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Guests trust *what they can see*",
+  "beats": [
+   {
+    "say": "Guests hesitate when they do not know what a dish looks like or how big it is.",
+    "text": "Doubt kills orders"
+   },
+   {
+    "say": "A short video or rotatable 3D model removes that doubt before they order.",
+    "text": "Remove the doubt",
+    "screen": "c-media-2"
+   },
+   {
+    "say": "Fewer surprise looks at the table, more confident orders.",
+    "text": "More confident orders"
+   },
+   {
+    "say": "Add them for your signature dishes in AviQR.",
+    "text": "Add for signatures",
+    "screen": "w06-2"
+   }
+  ],
+  "title": "Show menu videos and 3D dishes to build trust",
+  "keywords": [
+   "3d dish preview",
+   "menu video",
+   "qr menu trust",
+   "show dish before ordering",
+   "restaurant digital menu"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1309",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Did you know *choice overload* is real?",
+  "beats": [
+   {
+    "say": "Psychologists describe it as choice overload. Too many options and people freeze or pick the familiar.",
+    "text": "Too many options freeze people"
+   },
+   {
+    "say": "That is why the best menus feel curated, with a clear starting point.",
+    "text": "Curated beats crowded"
+   },
+   {
+    "say": "Use clear categories so guests narrow down fast before they scroll.",
+    "text": "Categories narrow it down",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Search helps too. Guests find a dish in seconds.",
+    "text": "Search the whole menu",
+    "screen": "c-search-1"
+   }
+  ],
+  "title": "Choice overload in restaurant menus",
+  "keywords": [
+   "choice overload restaurant",
+   "paradox of choice menu",
+   "simplify menu",
+   "menu categories",
+   "digital menu design"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1310",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Price your *add-ons* smartly",
+  "beats": [
+   {
+    "say": "An extra cheese, a butter naan, a bigger glass. Small add-ons add up across hundreds of orders.",
+    "text": "Small add-ons add up"
+   },
+   {
+    "say": "Offer them right when the guest picks the dish, not at the end.",
+    "text": "Offer at the moment of choice"
+   },
+   {
+    "say": "Keep add-on prices small so saying yes feels easy.",
+    "text": "Small enough to say yes"
+   },
+   {
+    "say": "AviQR variants and add-ons each have their own price. Set once, used at every table.",
+    "text": "Own price, every table",
+    "screen": "w15-1"
+   }
+  ],
+  "title": "Upsell with add-ons on your restaurant menu",
+  "keywords": [
+   "menu add-ons",
+   "upsell restaurant",
+   "extra cheese add on",
+   "increase average bill",
+   "variations and add-ons"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1311",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Your hotel's *first impression* is the website",
+  "beats": [
+   {
+    "say": "Guests judge your hotel before they ever arrive. The first look is your booking page.",
+    "text": "The first look is online"
+   },
+   {
+    "say": "Clean photos, clear rooms, live availability, and your own brand colours.",
+    "text": "Your brand, your colours",
+    "screen": "l-hero-1"
+   },
+   {
+    "say": "Show every room type with what is actually free.",
+    "text": "Every room, live availability",
+    "screen": "l-rooms-1"
+   },
+   {
+    "say": "A direct booking site on AviQR means guests book with you, not through someone else.",
+    "text": "Book direct",
+    "screen": "l-hero-2"
+   }
+  ],
+  "title": "Hotel first impression direct booking website",
+  "keywords": [
+   "hotel website first impression",
+   "hotel direct booking",
+   "hotel branding",
+   "book direct hotel",
+   "hotel guest experience"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1312",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Make guests *pick their exact room*",
+  "beats": [
+   {
+    "say": "Booking a hotel often feels like a gamble. Which side? Which view? Which floor?",
+    "text": "Booking feels like a gamble"
+   },
+   {
+    "say": "When guests pick the exact room and view, they feel in control, and they trust you more.",
+    "text": "Control builds trust",
+    "screen": "b-hero-1"
+   },
+   {
+    "say": "A 3D walkthrough lets them see the room before paying.",
+    "text": "See the room in 3D",
+    "screen": "b-view-2"
+   },
+   {
+    "say": "That is built into the AviQR booking engine.",
+    "text": "Pick the side of the building",
+    "screen": "b-view-1"
+   }
+  ],
+  "title": "Let guests choose room view on hotel booking",
+  "keywords": [
+   "choose room view hotel",
+   "hotel booking experience",
+   "room selection",
+   "3d room tour",
+   "direct booking engine"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1313",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Hotel guests hate *waiting for answers*",
+  "beats": [
+   {
+    "say": "A guest messages about early check-in. If you reply tomorrow, they have already booked elsewhere.",
+    "text": "Slow replies lose bookings"
+   },
+   {
+    "say": "Speed signals care. A quick, friendly answer wins trust before the stay even starts.",
+    "text": "Speed signals care"
+   },
+   {
+    "say": "Keep every message in one inbox so nothing falls through.",
+    "text": "One inbox for all messages",
+    "screen": "h-16-1"
+   },
+   {
+    "say": "Reply fast from the AviQR guest messaging screen.",
+    "text": "Reply fast",
+    "screen": "h-16-2"
+   }
+  ],
+  "title": "Reply fast to hotel guest messages",
+  "keywords": [
+   "hotel guest messaging",
+   "hotel customer service",
+   "hotel guest inbox",
+   "guest response time hotel",
+   "hotel guest communication"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1314",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Answer *reviews* like a human, not a template",
+  "beats": [
+   {
+    "say": "Future guests read your replies, not just the reviews. Your reply is a public sample of your service.",
+    "text": "Replies are public"
+   },
+   {
+    "say": "Thank the happy ones by name. For complaints, say sorry, state the fix, and keep it short.",
+    "text": "Sorry, fix, short"
+   },
+   {
+    "say": "Never argue. Calm replies convince more readers than clever ones.",
+    "text": "Never argue"
+   },
+   {
+    "say": "See all reviews in one place in AviQR, then reply and improve.",
+    "text": "Reply and improve",
+    "screen": "h-09-1"
+   }
+  ],
+  "title": "How to reply to hotel guest reviews",
+  "keywords": [
+   "reply hotel reviews",
+   "hotel reputation",
+   "guest reviews hotel",
+   "respond to bad review",
+   "hotel review management"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1315",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Remember the *guest*, not just the booking",
+  "beats": [
+   {
+    "say": "A guest who gets the same quiet room and pillow they asked for last time feels special.",
+    "text": "Remembering feels special"
+   },
+   {
+    "say": "That needs history. Past stays, preferences, and notes in one place.",
+    "text": "History in one place",
+    "screen": "h-08-1"
+   },
+   {
+    "say": "Small touches create loyal guests who book direct next time.",
+    "text": "Small touches, loyal guests"
+   },
+   {
+    "say": "AviQR guest profiles keep stays and preferences together.",
+    "text": "Preferences in one profile",
+    "screen": "h-08-2"
+   }
+  ],
+  "title": "Hotel guest profiles for repeat stays",
+  "keywords": [
+   "hotel guest profile",
+   "repeat guests hotel",
+   "guest preferences hotel",
+   "personalised hotel service",
+   "hotel crm"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1316",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Same *standard* at every outlet",
+  "beats": [
+   {
+    "say": "Guests expect the same taste and price at every outlet. When it differs, trust drops.",
+    "text": "Consistency is trust"
+   },
+   {
+    "say": "Change the menu once and let it sync across all outlets.",
+    "text": "Change once, sync everywhere",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Apply brand level settings so every outlet follows the same rules.",
+    "text": "Brand settings for all",
+    "screen": "s-7-1"
+   },
+   {
+    "say": "AviQR gives chains one place to keep every outlet in line.",
+    "text": "One place for the brand",
+    "screen": "s-3-2"
+   }
+  ],
+  "title": "Maintain brand consistency across restaurant outlets",
+  "keywords": [
+   "brand consistency restaurant",
+   "multi outlet management",
+   "restaurant chain menu",
+   "same menu all outlets",
+   "chain restaurant standards"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1317",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Your *top 5 dishes* are your real menu",
+  "beats": [
+   {
+    "say": "Most owners think they sell fifty things. In reality, a handful of dishes bring most of the orders.",
+    "text": "A few dishes carry you"
+   },
+   {
+    "say": "Find those five. Make sure they are always in stock, always consistent, always fast.",
+    "text": "Protect the top five",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Then look at the tail. Dishes that rarely sell may be wasting stock and kitchen time.",
+    "text": "Check the tail"
+   },
+   {
+    "say": "AviQR reports show items and customers side by side.",
+    "text": "Items and customers",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Find your top selling dishes in a restaurant",
+  "keywords": [
+   "top selling dishes",
+   "best sellers restaurant",
+   "menu analytics",
+   "restaurant item report",
+   "dish performance"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1318",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Before you *raise prices*, check 4 things",
+  "beats": [
+   {
+    "say": "One, know your real cost per dish. Raising price without knowing cost is blind.",
+    "text": "Know the real cost",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Two, raise your stars slightly, not everything at once. Three, improve a visible thing, like a photo or portion.",
+    "text": "Raise stars gently"
+   },
+   {
+    "say": "Four, watch orders for two weeks after the change.",
+    "text": "Watch for two weeks",
+    "screen": "o-reports-2"
+   },
+   {
+    "say": "Edit prices live in AviQR and every QR shows the new price at once.",
+    "text": "Live price edit",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Should I increase menu prices in my restaurant",
+  "keywords": [
+   "increase menu prices",
+   "raise prices restaurant",
+   "price hike restaurant",
+   "food cost menu pricing",
+   "menu pricing strategy"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1319",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *cheap* means busy",
+  "beats": [
+   {
+    "say": "Some owners cut prices to fill tables. But low prices can make guests doubt quality.",
+    "text": "Cheap can signal low quality"
+   },
+   {
+    "say": "Guests look for value, not the lowest number. Portion, taste, service and ambience all count.",
+    "text": "Value is the full picture"
+   },
+   {
+    "say": "Test a small change before cutting everything. Use reports to read the result.",
+    "text": "Test small, read the result",
+    "screen": "o-analytics-2"
+   },
+   {
+    "say": "AviQR shows what works so you decide with data.",
+    "text": "Decide with data"
+   }
+  ],
+  "title": "Is a cheaper menu better for restaurant business",
+  "keywords": [
+   "cheap menu myth",
+   "low price restaurant",
+   "value perception restaurant",
+   "price vs quality guests",
+   "restaurant positioning"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1320",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Greet fast: the *table QR* does it for you",
+  "beats": [
+   {
+    "say": "On a busy night, guests wait to catch a waiter's eye. That waiting is where patience dies.",
+    "text": "Waiting for the waiter"
+   },
+   {
+    "say": "With a table QR, they scan and see the menu in seconds. No app and no login.",
+    "text": "Scan, no app",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "Your staff then focuses on serving, not carrying menus and taking every order.",
+    "text": "Staff serve, not shuffle"
+   },
+   {
+    "say": "Print once, never reprint. One QR for each table.",
+    "text": "Print once",
+    "screen": "o-qr-1"
+   }
+  ],
+  "title": "QR menu at table improves guest experience",
+  "keywords": [
+   "table qr code menu",
+   "qr menu restaurant",
+   "reduce waiter dependency",
+   "guest experience qr",
+   "restaurant table qr"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1321",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Why guests *abandon* a slow menu",
+  "beats": [
+   {
+    "say": "If a menu takes too long to open, hungry guests give up and wave for the waiter.",
+    "text": "Slow loading loses patience"
+   },
+   {
+    "say": "Keep photos light, categories tidy, and the menu simple to scan on any phone.",
+    "text": "Light, tidy, simple"
+   },
+   {
+    "say": "Search helps too. A guest types paneer and sees every paneer dish.",
+    "text": "Search saves time",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "AviQR menus open straight in the phone browser.",
+    "text": "Opens in the browser",
+    "screen": "w01-2"
+   }
+  ],
+  "title": "Slow digital menus lose restaurant orders",
+  "keywords": [
+   "slow qr menu",
+   "menu loading speed",
+   "digital menu mistakes",
+   "guest patience",
+   "qr menu browser"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1322",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: when does a guest *feel ignored*?",
+  "beats": [
+   {
+    "say": "Is it after sitting, after ordering, or after the food arrives with no check-in?",
+    "text": "Sit, order or serve?"
+   },
+   {
+    "say": "It is usually right after sitting. Guests who are not acknowledged feel invisible quickly.",
+    "text": "Right after sitting"
+   },
+   {
+    "say": "A quick hello, water and a visible menu change the whole mood.",
+    "text": "Hello, water, menu"
+   },
+   {
+    "say": "A table QR gets them started even before the waiter arrives.",
+    "text": "QR starts them early",
+    "screen": "o-qr-2"
+   }
+  ],
+  "title": "How long before a restaurant guest feels ignored",
+  "keywords": [
+   "guest feels ignored",
+   "restaurant service timing",
+   "first order time",
+   "waiter response",
+   "customer patience restaurant"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1323",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "The *rush hour* that finally made sense",
+  "beats": [
+   {
+    "say": "An owner thought lunch was his busiest time. He staffed heavily from noon to three.",
+    "text": "Staffed for lunch"
+   },
+   {
+    "say": "Then he checked peak hours. The real rush was seven to nine in the evening.",
+    "text": "Evening was the rush",
+    "screen": "w19-1"
+   },
+   {
+    "say": "He moved two staff to the evening shift. Complaints dropped.",
+    "text": "Moved two staff"
+   },
+   {
+    "say": "He stopped guessing. He started reading AviQR analytics.",
+    "text": "Read the numbers",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "title": "Peak hour analysis restaurant story",
+  "keywords": [
+   "peak hour restaurant",
+   "rush hour staffing",
+   "restaurant analytics story",
+   "staff schedule",
+   "busy hours report"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1324",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "The *slowest hour* is your best test",
+  "beats": [
+   {
+    "say": "The slow hour is risk free. Few guests, so a failed idea costs little.",
+    "text": "Low risk, low cost"
+   },
+   {
+    "say": "Try a new dish, a new combo or a new offer only in that window.",
+    "text": "New idea, slow window"
+   },
+   {
+    "say": "Check reports after a week. Keep what sells, drop what does not.",
+    "text": "Keep what sells",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Happy hour pricing in AviQR can switch on by itself.",
+    "text": "Auto happy hour",
+    "screen": "w09-1"
+   }
+  ],
+  "title": "Use slow hours to test new restaurant ideas",
+  "keywords": [
+   "slow hours restaurant",
+   "test new dish",
+   "restaurant experiments",
+   "happy hour",
+   "low traffic hours"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1325",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Owner's *morning phone check*: 4 minutes",
+  "beats": [
+   {
+    "say": "Open the dashboard. Yesterday's revenue and orders first.",
+    "text": "Yesterday's numbers",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Then check low stock alerts so today does not start with a shortage.",
+    "text": "Low stock alerts",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Last, glance at the top dishes and any sold out items to switch off.",
+    "text": "Top dishes, availability",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Four minutes, and you walk in already informed.",
+    "text": "Walk in informed"
+   }
+  ],
+  "title": "Daily restaurant owner routine from phone",
+  "keywords": [
+   "owner daily routine",
+   "restaurant morning check",
+   "check restaurant from phone",
+   "restaurant owner habit",
+   "daily dashboard"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1326",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: the *cashier called in sick*",
+  "beats": [
+   {
+    "say": "Your cashier is out. The new helper has never billed before.",
+    "text": "The new helper steps in"
+   },
+   {
+    "say": "A simple cashier login shows billing front and centre, nothing else to confuse them.",
+    "text": "Billing front and centre",
+    "screen": "r-cashier-1"
+   },
+   {
+    "say": "With shortcodes and a clean screen, they learn in minutes.",
+    "text": "Learn in minutes",
+    "screen": "o-shortcodes-2"
+   },
+   {
+    "say": "That is how a simple POS saves a busy day.",
+    "text": "Calm day saved",
+    "screen": "o-billing-1"
+   }
+  ],
+  "title": "Run restaurant billing when cashier is absent",
+  "keywords": [
+   "cashier absent restaurant",
+   "restaurant staff roles",
+   "billing training staff",
+   "simple pos",
+   "restaurant backup staff"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1327",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Train staff on *one screen*, not ten",
+  "beats": [
+   {
+    "say": "New staff get overwhelmed when they see everything. They fear touching the wrong button.",
+    "text": "Too many buttons scare people"
+   },
+   {
+    "say": "Give each person only the screen for their job. Kitchen sees the KOT. Waiter sees orders.",
+    "text": "Own screen per job",
+    "screen": "r-kitchen-1"
+   },
+   {
+    "say": "Training goes from days to hours.",
+    "text": "Days become hours"
+   },
+   {
+    "say": "AviQR roles show each person only what they need.",
+    "text": "Only what they need",
+    "screen": "w22-2"
+   }
+  ],
+  "title": "How to train restaurant staff quickly on software",
+  "keywords": [
+   "train restaurant staff",
+   "staff onboarding restaurant",
+   "simple restaurant software",
+   "restaurant staff roles",
+   "new staff training"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1328",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: only *big places* need reports",
+  "beats": [
+   {
+    "say": "A small cafe thinks reports are for chains. But small places have the thinnest margins.",
+    "text": "Small margins need more care"
+   },
+   {
+    "say": "A few clear numbers tell you what to cook, when to staff and which dish to drop.",
+    "text": "A few numbers go far"
+   },
+   {
+    "say": "No spreadsheets, just open the report.",
+    "text": "No spreadsheets",
+    "screen": "o-reports-2"
+   },
+   {
+    "say": "AviQR gives every size of food business revenue, items and customer views.",
+    "text": "Revenue, items, customers",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Do small restaurants need sales reports",
+  "keywords": [
+   "small restaurant reports",
+   "cafe sales report",
+   "know your numbers",
+   "restaurant data",
+   "small business reports"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1329",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Make a *regular* feel like a regular",
+  "beats": [
+   {
+    "say": "The best compliment is, the usual? That tells a guest they matter.",
+    "text": "The usual feeling"
+   },
+   {
+    "say": "Order history lets you see what a returning guest likes and when they last visited.",
+    "text": "See their history",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Use it gently. A small remembered detail beats a big discount.",
+    "text": "Small detail, big effect"
+   },
+   {
+    "say": "Loyalty points in AviQR add a reason to keep coming.",
+    "text": "Points keep them coming",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "Recognise regular customers at restaurants",
+  "keywords": [
+   "recognise regulars",
+   "restaurant customer recognition",
+   "customer history restaurant",
+   "order history",
+   "personal service"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1330",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Did you know *smell and sound* sell food?",
+  "beats": [
+   {
+    "say": "It is widely noted that music tempo and smell shape how guests feel and how long they stay.",
+    "text": "Senses shape the stay"
+   },
+   {
+    "say": "Slow music tends to relax tables. Faster music suits quick service spots.",
+    "text": "Match music to model"
+   },
+   {
+    "say": "Fix the senses, then the screen. A calm room and a clear menu work together.",
+    "text": "Calm room, clear menu",
+    "screen": "c-scan-2"
+   },
+   {
+    "say": "Keep the digital side easy so the room stays calm.",
+    "text": "Easy digital, calm room"
+   }
+  ],
+  "title": "Ambience psychology in restaurants",
+  "keywords": [
+   "restaurant ambience",
+   "music in restaurant",
+   "restaurant atmosphere",
+   "dining experience",
+   "customer mood restaurant"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1331",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Stop the *where is my order* question",
+  "beats": [
+   {
+    "say": "Every time a guest asks where is my food, a waiter walks to the kitchen and back.",
+    "text": "The same question again and again"
+   },
+   {
+    "say": "Let guests see it themselves. Confirmed, preparing, ready, served.",
+    "text": "Confirmed to served",
+    "screen": "w25-1"
+   },
+   {
+    "say": "It refreshes every few seconds in their order history.",
+    "text": "Refreshes by itself",
+    "screen": "w25-2"
+   },
+   {
+    "say": "Fewer questions, calmer service. That is AviQR order tracking.",
+    "text": "Calmer service",
+    "screen": "w07-1"
+   }
+  ],
+  "title": "Order tracking for restaurant customers",
+  "keywords": [
+   "order tracking restaurant",
+   "where is my order",
+   "live order status",
+   "reduce waiter questions",
+   "customer order status"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1332",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Too many *phone calls* for orders?",
+  "beats": [
+   {
+    "say": "Phone orders mean noisy lines, wrong spellings and forgotten add-ons.",
+    "text": "Phone orders create errors"
+   },
+   {
+    "say": "Let customers order from the menu themselves, with variants and add-ons chosen exactly.",
+    "text": "They choose exactly",
+    "screen": "w15-2"
+   },
+   {
+    "say": "Everything lands in one live list with dine-in, takeaway and delivery.",
+    "text": "One live list",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Fewer mistakes, and your staff talk less.",
+    "text": "Fewer mistakes"
+   }
+  ],
+  "title": "Reduce phone order mistakes in restaurants",
+  "keywords": [
+   "phone orders restaurant",
+   "takeaway orders",
+   "order mistakes",
+   "restaurant order management",
+   "phone call orders"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1333",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Know your *real cost* per dish",
+  "beats": [
+   {
+    "say": "Selling a dish without knowing its cost is like driving without a fuel gauge.",
+    "text": "No cost, no control"
+   },
+   {
+    "say": "List each raw material in the recipe with its price. The sum is your real cost.",
+    "text": "Add raw material costs",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Now you know which star dish is truly a star.",
+    "text": "Which stars are real",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "AviQR tracks raw materials and recipe cost together.",
+    "text": "Track both together",
+    "screen": "w21-1"
+   }
+  ],
+  "title": "How to find the real cost of a recipe",
+  "keywords": [
+   "recipe costing",
+   "food cost per dish",
+   "restaurant food cost",
+   "how to cost a recipe",
+   "raw material tracking"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1334",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "The *3 AM mistake*: running out of stock",
+  "beats": [
+   {
+    "say": "Running out of a key ingredient in the middle of service loses orders and trust.",
+    "text": "Out of stock mid service"
+   },
+   {
+    "say": "Track stock for your top dishes first, not every little item.",
+    "text": "Track the top dishes first",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Set alerts so you hear before you run out, not after.",
+    "text": "Alerts before shortage",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "AviQR inventory sits right next to your orders.",
+    "text": "Next to your orders",
+    "screen": "w21-2"
+   }
+  ],
+  "title": "Avoid running out of stock in a restaurant",
+  "keywords": [
+   "restaurant stock alerts",
+   "low stock alert",
+   "inventory management restaurant",
+   "stock out",
+   "restaurant inventory tips"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1335",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Your best outlet is *not who you think*",
+  "beats": [
+   {
+    "say": "When you run two or more outlets, averages hide problems. Compare each outlet directly.",
+    "text": "Averages hide problems"
+   },
+   {
+    "say": "Look at sales, orders and busy hours for each location.",
+    "text": "Each outlet, each hour",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "Ask why the weaker one is weaker. Staff, location or menu?",
+    "text": "Ask why"
+   },
+   {
+    "say": "AviQR multi-outlet reports put outlets side by side.",
+    "text": "Side by side",
+    "screen": "s-6-2"
+   }
+  ],
+  "title": "Compare restaurant outlet performance",
+  "keywords": [
+   "compare outlets",
+   "multi outlet reports",
+   "restaurant chain analytics",
+   "outlet performance",
+   "which outlet performs best"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1336",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "The *outlet manager* needs less than you think",
+  "beats": [
+   {
+    "say": "Many owners hesitate to hand over outlets because managers see everything.",
+    "text": "Fear of giving access"
+   },
+   {
+    "say": "Give the manager what runs the floor, and keep brand settings with you.",
+    "text": "Floor yes, settings no",
+    "screen": "r-manager-2"
+   },
+   {
+    "say": "Pause or activate an outlet from the brand dashboard when needed.",
+    "text": "Control from the top",
+    "screen": "s-2-1"
+   },
+   {
+    "say": "Trust grows when access is simple.",
+    "text": "Simple access, steady trust"
+   }
+  ],
+  "title": "Outlet manager access in multi outlet restaurant",
+  "keywords": [
+   "outlet manager role",
+   "multi outlet staff",
+   "restaurant chain management",
+   "manager permissions",
+   "delegate outlet"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1337",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Don't open the *third outlet* blind",
+  "beats": [
+   {
+    "say": "Before outlet three, ask if outlet two runs smoothly without you at all.",
+    "text": "Does outlet two run alone"
+   },
+   {
+    "say": "Check your numbers. Profit per outlet, staff turnover, and customer return rate.",
+    "text": "Profit, staff, return rate",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "If the systems hold, scale. If not, fix first.",
+    "text": "Fix first"
+   },
+   {
+    "say": "One brand dashboard keeps every outlet visible.",
+    "text": "One dashboard",
+    "screen": "s-1-2"
+   }
+  ],
+  "title": "Checklist before opening another restaurant outlet",
+  "keywords": [
+   "open third outlet",
+   "restaurant expansion checklist",
+   "scale restaurant chain",
+   "multi outlet checklist",
+   "growing restaurant brand"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1338",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "Food court guests *browse first*, then choose",
+  "beats": [
+   {
+    "say": "In a food court, guests wander before they decide. That wandering is lost sales for vendors.",
+    "text": "Wandering loses sales"
+   },
+   {
+    "say": "One QR lets them see every stall and choose in one place.",
+    "text": "Every stall, one scan",
+    "screen": "m-5-1"
+   },
+   {
+    "say": "Vendors get orders without shouting for attention.",
+    "text": "No shouting needed"
+   },
+   {
+    "say": "AviQR supports one QR for a whole mall food court.",
+    "text": "One QR for all",
+    "screen": "w11-1"
+   }
+  ],
+  "title": "Food court QR ordering psychology",
+  "keywords": [
+   "food court qr code",
+   "mall food court ordering",
+   "vendor discovery",
+   "food court customers",
+   "single qr food court"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1339",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "How to keep *vendors happy* in a food court",
+  "beats": [
+   {
+    "say": "Vendors stay when payouts are clear. Hidden calculations breed arguments.",
+    "text": "Clear numbers keep vendors"
+   },
+   {
+    "say": "Track revenue share for each vendor automatically.",
+    "text": "Automatic revenue share",
+    "screen": "m-4-1"
+   },
+   {
+    "say": "Keep reports ready by vendor and day.",
+    "text": "Reports by vendor",
+    "screen": "m-6-1"
+   },
+   {
+    "say": "Happy vendors, steady food court.",
+    "text": "Steady food court",
+    "screen": "m-2-1"
+   }
+  ],
+  "title": "Food court vendor management tips",
+  "keywords": [
+   "food court vendor management",
+   "revenue share vendor",
+   "food court operator",
+   "vendor payments",
+   "mall food court tips"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1340",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "The *check-in desk* is your stage",
+  "beats": [
+   {
+    "say": "Guests arrive tired. A long check-in makes every promise on your website feel false.",
+    "text": "Tired guests, long queue"
+   },
+   {
+    "say": "Know today's arrivals before they walk in, and have rooms ready.",
+    "text": "Know arrivals early",
+    "screen": "h-04-1"
+   },
+   {
+    "say": "A ready room at a glance means no waiting in the lobby.",
+    "text": "Rooms ready at a glance",
+    "screen": "h-04-2"
+   },
+   {
+    "say": "A smooth arrival sets the tone for the whole stay.",
+    "text": "Smooth arrival, better stay"
+   }
+  ],
+  "title": "Hotel check-in experience tips",
+  "keywords": [
+   "hotel check in experience",
+   "front desk tips",
+   "hotel arrival",
+   "hotel guest first impression",
+   "hotel front desk"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1341",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Guests judge *cleanliness* before anything else",
+  "beats": [
+   {
+    "say": "Surveys aside, owners know it. A dirty room ruins a review faster than any other thing.",
+    "text": "Dirty room, bad review"
+   },
+   {
+    "say": "Track every room as clean, dirty or inspected, updated live.",
+    "text": "Clean, dirty, inspected",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "The front desk knows what is ready without calling housekeeping.",
+    "text": "No calls needed",
+    "screen": "h-12-2"
+   },
+   {
+    "say": "That keeps arrivals smooth.",
+    "text": "Smooth arrivals"
+   }
+  ],
+  "title": "Hotel housekeeping first impression",
+  "keywords": [
+   "hotel cleanliness",
+   "housekeeping board",
+   "hotel housekeeping",
+   "room ready status",
+   "hotel guest reviews"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1342",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Let guests ask *without calling*",
+  "beats": [
+   {
+    "say": "Guests dislike calling reception for a towel or laundry pickup. It feels like an effort.",
+    "text": "Calling feels like effort"
+   },
+   {
+    "say": "A QR in the room lets them request housekeeping, laundry, spa or room service.",
+    "text": "Scan, request, done",
+    "screen": "w10-1"
+   },
+   {
+    "say": "The front desk sees every request on one dashboard.",
+    "text": "Front desk sees all",
+    "screen": "h-10-1"
+   },
+   {
+    "say": "Faster service, fewer calls.",
+    "text": "Fewer calls",
+    "screen": "h-32-1"
+   }
+  ],
+  "title": "In-room hotel service requests via QR",
+  "keywords": [
+   "in room requests hotel",
+   "hotel room qr",
+   "room service request",
+   "hotel guest service",
+   "reduce front desk calls"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1343",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "The *guest folio* is the last thing they see",
+  "beats": [
+   {
+    "say": "A surprise on the final bill undoes a great stay.",
+    "text": "Surprises sour a stay"
+   },
+   {
+    "say": "Show room, food and spa charges on one clear folio.",
+    "text": "One clear folio",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "Settle everything at checkout in one go.",
+    "text": "Settle once",
+    "screen": "h-06-2"
+   },
+   {
+    "say": "Clear bills build trust and repeat bookings.",
+    "text": "Trust brings repeat stays"
+   }
+  ],
+  "title": "Hotel billing transparency guests",
+  "keywords": [
+   "hotel guest folio",
+   "hotel bill transparency",
+   "hotel checkout",
+   "room charges bill",
+   "hotel billing"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1344",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Why *direct booking* feels safer to guests",
+  "beats": [
+   {
+    "say": "Guests want to know their booking is real. Your own site with live availability proves it.",
+    "text": "Real availability builds trust",
+    "screen": "l-rooms-2"
+   },
+   {
+    "say": "A five step flow keeps it simple. Dates, room, extras, details, confirm.",
+    "text": "Five simple steps",
+    "screen": "l-steps-1"
+   },
+   {
+    "say": "Guests can find their booking again without a login.",
+    "text": "Find a booking easily",
+    "screen": "b-trips-2"
+   },
+   {
+    "say": "And you keep the commission you would have paid.",
+    "text": "Book direct, no commission",
+    "screen": "l-hero-2"
+   }
+  ],
+  "title": "Hotel direct booking trust",
+  "keywords": [
+   "direct booking hotel",
+   "book direct no commission",
+   "hotel booking trust",
+   "hotel own website",
+   "hotel guest self service"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1345",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Make your *signature dish* impossible to miss",
+  "beats": [
+   {
+    "say": "Every great restaurant is known for one dish. Is yours obvious in the first ten seconds?",
+    "text": "One dish, famous"
+   },
+   {
+    "say": "Give it the best photo, the first spot, and a short story in the description.",
+    "text": "Best photo, first spot",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Add a video so guests see why it is special.",
+    "text": "Add a short video",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "Update it live in AviQR whenever you tweak the recipe.",
+    "text": "Update live",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Promote your signature dish on the menu",
+  "keywords": [
+   "signature dish",
+   "menu highlight",
+   "promote best dish",
+   "restaurant branding",
+   "star dish photo"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1346",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *veg guests* are a small crowd",
+  "beats": [
+   {
+    "say": "Many owners treat veg options as an afterthought. In India, many tables are mixed, and one veg guest decides where the group eats.",
+    "text": "One veg guest decides"
+   },
+   {
+    "say": "If they cannot find veg dishes fast, the whole group may walk out.",
+    "text": "Hard to find, group leaves"
+   },
+   {
+    "say": "A one-tap veg filter makes your menu friendly to everyone.",
+    "text": "One-tap veg filter",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "Mark dishes once in AviQR and the filter does the rest.",
+    "text": "Mark once",
+    "screen": "w27-2"
+   }
+  ],
+  "title": "Importance of veg options in Indian restaurants",
+  "keywords": [
+   "veg menu india",
+   "vegetarian customers",
+   "veg filter",
+   "restaurant menu veg",
+   "pure veg guests"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1347",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "The *sound of silence* on your order screen",
+  "beats": [
+   {
+    "say": "A silent kitchen during peak hour is scary. Either no orders are coming, or orders are not reaching the kitchen.",
+    "text": "Silent can mean trouble"
+   },
+   {
+    "say": "Watch your live order list. If orders are coming but the kitchen is quiet, something is broken.",
+    "text": "Compare list and kitchen",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "On a kitchen display, every new order appears the moment it is placed.",
+    "text": "Instant new orders",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "That removes the guesswork.",
+    "text": "No guesswork"
+   }
+  ],
+  "title": "Why a quiet kitchen display can mean lost orders",
+  "keywords": [
+   "kitchen screen alerts",
+   "order notification restaurant",
+   "lost orders",
+   "kot alerts",
+   "kitchen display tips"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1348",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "The owner who *never took a holiday*",
+  "beats": [
+   {
+    "say": "For six years, one owner never took a holiday. He believed nothing would run without him.",
+    "text": "Six years, no holiday"
+   },
+   {
+    "say": "Then he gave roles to his team and checked the dashboard twice a day from his phone.",
+    "text": "Roles plus a phone",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "He went on a four day trip. Revenue and orders stayed on track.",
+    "text": "Business ran on"
+   },
+   {
+    "say": "The lesson, build the system, not the dependency.",
+    "text": "Build the system",
+    "screen": "o-staff-1"
+   }
+  ],
+  "title": "Restaurant owner holiday delegate story",
+  "keywords": [
+   "owner never takes holiday",
+   "restaurant owner burnout story",
+   "delegate restaurant",
+   "run restaurant remotely",
+   "take a break restaurant owner"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1349",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Look at your *average bill*, not just sales",
+  "beats": [
+   {
+    "say": "Sales can rise while profit stays flat. Look at average bill per order.",
+    "text": "Sales is not the whole story"
+   },
+   {
+    "say": "A rising average bill means guests add starters, drinks and desserts.",
+    "text": "Add-ons lift the bill"
+   },
+   {
+    "say": "Suggest a side or a drink at the right moment, not at random.",
+    "text": "Suggest at the right moment"
+   },
+   {
+    "say": "AviQR dashboard shows revenue and orders so you can see the trend.",
+    "text": "Revenue and orders",
+    "screen": "o-dashboard-2"
+   }
+  ],
+  "title": "Average bill value restaurant tips",
+  "keywords": [
+   "average bill restaurant",
+   "average order value",
+   "increase average bill",
+   "restaurant sales analysis",
+   "ticket size"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1350",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: why did *Friday sales drop*?",
+  "beats": [
+   {
+    "say": "Friday sales fell. Was it weather, the menu, staff, or a slow kitchen?",
+    "text": "Weather, menu or staff?"
+   },
+   {
+    "say": "Do not guess. Check if orders fell or if the average bill fell.",
+    "text": "Orders or bill size?"
+   },
+   {
+    "say": "Then check which hours dipped, and which dishes slipped.",
+    "text": "Which hours, which dishes",
+    "screen": "o-analytics-2"
+   },
+   {
+    "say": "Clear reports turn a worry into a fix.",
+    "text": "Reports turn worry into a fix",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Why restaurant sales drop on some days",
+  "keywords": [
+   "sales drop restaurant",
+   "why sales fall",
+   "restaurant diagnosis",
+   "analyse restaurant sales",
+   "reports for owners"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1351",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "The *mood* of your staff reaches the table",
+  "beats": [
+   {
+    "say": "Guests feel the mood of your staff within seconds. Stressed staff means stressed tables.",
+    "text": "Stress is contagious"
+   },
+   {
+    "say": "Remove daily friction. Clear roles, simple screens, fewer shouted orders.",
+    "text": "Remove friction"
+   },
+   {
+    "say": "When the kitchen sees tickets on a screen, shouting goes down.",
+    "text": "Less shouting",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "Calmer team, calmer guests.",
+    "text": "Calmer team, calmer guests"
+   }
+  ],
+  "title": "Staff morale and guest experience in restaurants",
+  "keywords": [
+   "staff morale restaurant",
+   "team culture restaurant",
+   "restaurant service quality",
+   "reduce staff stress",
+   "happy staff happy guests"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1352",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Opening day: *5 things* guests will notice",
+  "beats": [
+   {
+    "say": "One, a menu that loads fast and shows photos. Two, a clean table QR in each seat.",
+    "text": "Fast menu, table QR",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Three, bills that are correct with GST and your branding.",
+    "text": "Correct branded bills",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Four, a kitchen that gets orders instantly. Five, a friendly greeting.",
+    "text": "Kitchen sync, friendly greeting",
+    "screen": "w05-1"
+   },
+   {
+    "say": "Get these right and your first week sets the tone.",
+    "text": "First week sets the tone"
+   }
+  ],
+  "title": "Restaurant grand opening checklist",
+  "keywords": [
+   "restaurant opening day",
+   "grand opening tips",
+   "new cafe opening",
+   "launch restaurant",
+   "opening day checklist"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1353",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Turn your printed menu digital in *minutes*",
+  "beats": [
+   {
+    "say": "Many owners delay a digital menu because typing fifty dishes feels like a week of work.",
+    "text": "Typing feels like a week"
+   },
+   {
+    "say": "Photograph the printed menu. AI reads it and builds the digital version for you.",
+    "text": "Photograph it, AI reads it",
+    "screen": "w04-1"
+   },
+   {
+    "say": "Then fix a price or two and add photos for your stars.",
+    "text": "Fix, then add photos",
+    "screen": "o-ocr-2"
+   },
+   {
+    "say": "A first impression upgrade in an afternoon.",
+    "text": "Done in an afternoon"
+   }
+  ],
+  "title": "Convert printed menu to digital menu",
+  "keywords": [
+   "digitise menu",
+   "printed menu to qr menu",
+   "ai menu scan",
+   "menu digitisation",
+   "digital menu setup"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1354",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Why guests love to *see their points*",
+  "beats": [
+   {
+    "say": "Points that nobody sees are points that nobody uses. Visibility drives return visits.",
+    "text": "Seen points get used"
+   },
+   {
+    "say": "Let guests earn on every order and watch their tier rise.",
+    "text": "Earn on every order",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "Redemption should be easy, never a hassle at the counter.",
+    "text": "Easy redemption"
+   },
+   {
+    "say": "AviQR does it automatically.",
+    "text": "Automatic",
+    "screen": "w13-2"
+   }
+  ],
+  "title": "Show loyalty points to customers",
+  "keywords": [
+   "loyalty points visibility",
+   "customer rewards",
+   "restaurant loyalty",
+   "redeem points",
+   "repeat orders"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1355",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Did you know *peak-end* shapes memory?",
+  "beats": [
+   {
+    "say": "Psychologists describe the peak end rule. People remember the best moment and the last moment, not the average.",
+    "text": "Peak and end remembered"
+   },
+   {
+    "say": "So design a small delight in the middle, and a smooth finish at the end.",
+    "text": "Delight, then smooth finish"
+   },
+   {
+    "say": "A quick bill and a thank you matter as much as the main course.",
+    "text": "The finish matters",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Make the last minute your best minute.",
+    "text": "Best last minute"
+   }
+  ],
+  "title": "Peak end rule in restaurants",
+  "keywords": [
+   "peak end rule",
+   "restaurant customer memory",
+   "guest experience psychology",
+   "end of meal experience",
+   "dessert strategy"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1356",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Use *dessert* to end on a high",
+  "beats": [
+   {
+    "say": "Guests who skip dessert often just were not reminded or tempted.",
+    "text": "Not reminded, not tempted"
+   },
+   {
+    "say": "A tempting photo or short video of a dessert changes the mood.",
+    "text": "Photo or video of dessert",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "Keep it a small, easy choice, not a heavy decision.",
+    "text": "Small easy choice"
+   },
+   {
+    "say": "Tag it in your menu and it appears in the dessert category.",
+    "text": "Dessert category",
+    "screen": "c-categories-2"
+   }
+  ],
+  "title": "Dessert upselling strategy for restaurants",
+  "keywords": [
+   "dessert upsell",
+   "restaurant desserts",
+   "increase average bill",
+   "end of meal",
+   "menu desserts"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1357",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Handle the *Sunday rush* before it hits",
+  "beats": [
+   {
+    "say": "The weekend rush is predictable. Yet many teams treat it like a surprise.",
+    "text": "It is not a surprise"
+   },
+   {
+    "say": "Check last Sunday's busiest hours and plan staff, prep and stock around them.",
+    "text": "Plan from last Sunday",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Turn off dishes that slow the kitchen, and push quick winners.",
+    "text": "Push quick winners"
+   },
+   {
+    "say": "Weekend pricing can switch on its own too.",
+    "text": "Weekend pricing",
+    "screen": "w09-1"
+   }
+  ],
+  "title": "Prepare for weekend rush in restaurants",
+  "keywords": [
+   "weekend rush restaurant",
+   "sunday rush",
+   "peak preparation",
+   "rush hour planning",
+   "restaurant weekend tips"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1358",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *loyalty programs* are only for chains",
+  "beats": [
+   {
+    "say": "A neighbourhood cafe may think loyalty cards are for big brands. That is not true.",
+    "text": "Small cafes can too"
+   },
+   {
+    "say": "Regulars are the backbone of small places, and a small reward makes them feel seen.",
+    "text": "Regulars are your backbone"
+   },
+   {
+    "say": "Digital points beat paper cards that get lost.",
+    "text": "No lost cards",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "AviQR has loyalty built in, with no extra setup headache.",
+    "text": "Built in",
+    "screen": "w13-1"
+   }
+  ],
+  "title": "Can small restaurants run loyalty programs",
+  "keywords": [
+   "small restaurant loyalty",
+   "cafe loyalty program",
+   "loyalty points small business",
+   "repeat customers cafe",
+   "loyalty myth"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1359",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Wish them *happy birthday* before anyone else",
+  "beats": [
+   {
+    "say": "A birthday is a rare chance to be remembered. And a table of friends often follows.",
+    "text": "A birthday brings a table"
+   },
+   {
+    "say": "Send a warm wish with a small treat. Keep it short and personal.",
+    "text": "Warm wish, small treat"
+   },
+   {
+    "say": "Let the system do it so you never forget.",
+    "text": "Never forget",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "AviQR sends birthday and anniversary messages automatically.",
+    "text": "Sent automatically",
+    "screen": "w20-1"
+   }
+  ],
+  "title": "Birthday SMS for restaurant customers",
+  "keywords": [
+   "birthday sms restaurant",
+   "birthday offer customers",
+   "restaurant marketing",
+   "customer anniversary",
+   "automatic sms"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1360",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "The *fastest* way to fix a bad review",
+  "beats": [
+   {
+    "say": "A bad review feels personal. But a calm reply can win more guests than the bad review lost.",
+    "text": "A reply can win guests"
+   },
+   {
+    "say": "Thank them, say sorry, name one fix, and invite them back.",
+    "text": "Thank, sorry, fix, invite"
+   },
+   {
+    "say": "Then actually fix it. Check your order history to see what happened.",
+    "text": "Check what happened",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Every complaint is free feedback.",
+    "text": "Free feedback"
+   }
+  ],
+  "title": "Respond to bad restaurant reviews",
+  "keywords": [
+   "bad review restaurant",
+   "negative review response",
+   "restaurant reputation",
+   "handle complaints",
+   "customer feedback"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1361",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Your *order history* is a gold mine",
+  "beats": [
+   {
+    "say": "When a guest says I ordered this yesterday, you should not have to argue.",
+    "text": "Settle it in seconds"
+   },
+   {
+    "say": "Search by date, table or customer, and the truth is there.",
+    "text": "Search by date or table",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Patterns in old orders show what returns and what does not.",
+    "text": "Patterns in the past",
+    "screen": "o-history-2"
+   },
+   {
+    "say": "Nothing gets lost in AviQR.",
+    "text": "Nothing gets lost"
+   }
+  ],
+  "title": "Use order history to improve restaurant service",
+  "keywords": [
+   "order history restaurant",
+   "search past orders",
+   "customer orders",
+   "resolve disputes",
+   "restaurant records"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1362",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Make *every table* feel like the best one",
+  "beats": [
+   {
+    "say": "A rooftop, a family hall and an AC section feel different. Guests expect different experiences.",
+    "text": "Different areas, different feel"
+   },
+   {
+    "say": "Give each area its own menu and its own price where it makes sense.",
+    "text": "Own menu, own price",
+    "screen": "o-areas-1"
+   },
+   {
+    "say": "Guests scan the table QR and see the right menu for where they sit.",
+    "text": "Right menu for the seat",
+    "screen": "w18-1"
+   },
+   {
+    "say": "Control pricing area by area.",
+    "text": "Full pricing control",
+    "screen": "o-areas-2"
+   }
+  ],
+  "title": "Different dine-in areas with different pricing",
+  "keywords": [
+   "dine in areas pricing",
+   "rooftop pricing",
+   "ac non ac pricing",
+   "restaurant area menu",
+   "zone pricing"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1363",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Order from *Zomato and Swiggy* without chaos",
+  "beats": [
+   {
+    "say": "When dine-in is full and delivery orders flood in, the kitchen suffers and guests wait.",
+    "text": "Peak hour overload"
+   },
+   {
+    "say": "Turn items on or off from the POS so you never accept what you cannot make.",
+    "text": "Flip items on or off",
+    "screen": "w16-2"
+   },
+   {
+    "say": "Sync the menu to delivery apps from one place.",
+    "text": "Sync from one place",
+    "screen": "w16-1"
+   },
+   {
+    "say": "Fewer cancelled orders, happier customers.",
+    "text": "Fewer cancellations"
+   }
+  ],
+  "title": "Manage delivery app orders from one dashboard",
+  "keywords": [
+   "delivery app menu sync",
+   "food delivery management",
+   "online orders restaurant",
+   "menu sync",
+   "restaurant delivery"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1364",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Start the day with *one number*",
+  "beats": [
+   {
+    "say": "Do not drown in data. Pick one number to check first each morning, yesterday's revenue.",
+    "text": "One number first"
+   },
+   {
+    "say": "If it is off from normal, dig deeper. If it is on track, move on.",
+    "text": "Normal or not"
+   },
+   {
+    "say": "A live dashboard refreshes by itself, so you never wait for a report.",
+    "text": "Refreshes by itself",
+    "screen": "o-dashboard-2"
+   },
+   {
+    "say": "Simple habits make a calm owner.",
+    "text": "Calm owner, calm business"
+   }
+  ],
+  "title": "Daily revenue tracking for restaurant owners",
+  "keywords": [
+   "daily revenue restaurant",
+   "owner dashboard",
+   "restaurant sales today",
+   "track daily sales",
+   "restaurant live dashboard"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1365",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "A *clean menu* feels like a clean kitchen",
+  "beats": [
+   {
+    "say": "Guests read tidy menus as a sign of tidy kitchens. Clutter signals chaos.",
+    "text": "Tidy menu, tidy kitchen"
+   },
+   {
+    "say": "Use consistent names, consistent photos and consistent category names.",
+    "text": "Consistent everywhere"
+   },
+   {
+    "say": "Remove old or duplicate items.",
+    "text": "Remove the old"
+   },
+   {
+    "say": "Edit in one place in AviQR and every QR shows it.",
+    "text": "Edit once",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Menu cleanliness and trust in restaurants",
+  "keywords": [
+   "clean menu design",
+   "menu trust",
+   "digital menu tips",
+   "restaurant menu clutter",
+   "menu consistency"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1366",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Language is *hospitality*",
+  "beats": [
+   {
+    "say": "Guests relax when they can read a menu in their own language.",
+    "text": "Their language, their comfort"
+   },
+   {
+    "say": "It also helps older guests and tourists order confidently.",
+    "text": "Older guests, tourists"
+   },
+   {
+    "say": "Customers pick their language right on the QR menu.",
+    "text": "Customers pick",
+    "screen": "c-language-2"
+   },
+   {
+    "say": "Nine Indian languages, from one menu.",
+    "text": "One menu, nine languages",
+    "screen": "w02-2"
+   }
+  ],
+  "title": "Menu in local languages restaurant",
+  "keywords": [
+   "regional language menu",
+   "hindi menu",
+   "tamil menu",
+   "multilingual qr menu",
+   "local language restaurant"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1367",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Keep your *kitchen calm* in the rush",
+  "beats": [
+   {
+    "say": "A stressed chef cooks slower and makes mistakes. Noise and confusion are the real enemies.",
+    "text": "Noise and confusion"
+   },
+   {
+    "say": "Give the chef one screen with new, cooking and ready orders.",
+    "text": "One clear screen",
+    "screen": "r-kitchen-2"
+   },
+   {
+    "say": "No chits, no shouting, no wondering what is next.",
+    "text": "No chits"
+   },
+   {
+    "say": "A kitchen login in AviQR shows just the KOT.",
+    "text": "Just the KOT",
+    "screen": "r-kitchen-1"
+   }
+  ],
+  "title": "Keep a calm kitchen during rush hour",
+  "keywords": [
+   "calm kitchen",
+   "kitchen stress",
+   "chef workflow",
+   "restaurant rush management",
+   "kitchen order flow"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1368",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Why guests *book again*: the little things",
+  "beats": [
+   {
+    "say": "A guest returns because of how the stay felt, not the room alone.",
+    "text": "How it felt"
+   },
+   {
+    "say": "Remember their preferences and use them without being asked.",
+    "text": "Use preferences quietly",
+    "screen": "h-08-1"
+   },
+   {
+    "say": "Fast service, a clean room and honest billing complete the picture.",
+    "text": "Fast, clean, honest"
+   },
+   {
+    "say": "Guest profiles in AviQR hold the details.",
+    "text": "Details in one profile"
+   }
+  ],
+  "title": "Hotel repeat guest tips",
+  "keywords": [
+   "repeat guests hotel",
+   "hotel loyalty",
+   "hotel guest retention",
+   "hotel service tips",
+   "hotel personalisation"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1369",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Don't lose a guest to a *sold out* page",
+  "beats": [
+   {
+    "say": "A guest wants your hotel for a date that is full. If they leave, they may never return.",
+    "text": "Full dates lose guests"
+   },
+   {
+    "say": "Add them to a waitlist. When a room frees up, you fill it at once.",
+    "text": "Waitlist, then fill",
+    "screen": "h-07-1"
+   },
+   {
+    "say": "Never lose a guest who wants to stay with you.",
+    "text": "Never lose a guest",
+    "screen": "h-07-2"
+   },
+   {
+    "say": "Cancellations become bookings.",
+    "text": "Cancellations to bookings"
+   }
+  ],
+  "title": "Hotel waitlist for fully booked dates",
+  "keywords": [
+   "hotel waitlist",
+   "fully booked hotel",
+   "fill cancellations",
+   "hotel occupancy tips",
+   "hotel booking recovery"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1370",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "The *calendar* that calms a hotel owner",
+  "beats": [
+   {
+    "say": "Overbooking and empty gaps both come from not seeing the full picture.",
+    "text": "Gaps and clashes"
+   },
+   {
+    "say": "See every room and every night on one calendar.",
+    "text": "Every room, every night",
+    "screen": "h-03-1"
+   },
+   {
+    "say": "Spot gaps early and fill them with a special offer.",
+    "text": "Spot gaps at a glance",
+    "screen": "h-03-2"
+   },
+   {
+    "say": "Run the hotel, not the spreadsheet.",
+    "text": "No spreadsheet"
+   }
+  ],
+  "title": "Hotel booking calendar management",
+  "keywords": [
+   "hotel booking calendar",
+   "room availability calendar",
+   "hotel gaps",
+   "occupancy planning",
+   "hotel owner tips"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1371",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Stop *double bookings* before guests find out",
+  "beats": [
+   {
+    "say": "A double booking is a nightmare. An upset guest at the desk at midnight costs you a review.",
+    "text": "Midnight at the desk"
+   },
+   {
+    "say": "Keep rates and rooms in sync across channels automatically.",
+    "text": "Rates and rooms in sync",
+    "screen": "h-23-1"
+   },
+   {
+    "say": "Every booking lands in one place.",
+    "text": "One place for all",
+    "screen": "h-28-1"
+   },
+   {
+    "say": "No double bookings, no panic.",
+    "text": "No panic",
+    "screen": "h-23-2"
+   }
+  ],
+  "title": "Prevent double bookings in hotels",
+  "keywords": [
+   "double booking hotel",
+   "channel manager",
+   "avoid overbooking",
+   "ota sync hotel",
+   "hotel inventory sync"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1372",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Run *three outlets* like one brand",
+  "beats": [
+   {
+    "say": "Three outlets mean three sets of problems, unless you see them together.",
+    "text": "Three sets of problems"
+   },
+   {
+    "say": "One login shows sales and orders across every outlet.",
+    "text": "One login",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "All outlet orders in one live list for the whole brand.",
+    "text": "One live list",
+    "screen": "s-4-1"
+   },
+   {
+    "say": "Be everywhere without being everywhere.",
+    "text": "Everywhere at once"
+   }
+  ],
+  "title": "Manage multiple restaurant outlets as one brand",
+  "keywords": [
+   "multi outlet management",
+   "restaurant brand dashboard",
+   "three outlets",
+   "manage chain",
+   "restaurant chain software"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1373",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Franchise or *own outlet*? Check the numbers first",
+  "beats": [
+   {
+    "say": "Before growing, know what each outlet really earns. Feelings can mislead.",
+    "text": "Feelings can mislead"
+   },
+   {
+    "say": "Compare outlets side by side on sales and orders.",
+    "text": "Side by side",
+    "screen": "s-6-2"
+   },
+   {
+    "say": "Then decide where to invest or fix.",
+    "text": "Invest or fix"
+   },
+   {
+    "say": "AviQR gives chains one view of everything.",
+    "text": "One view",
+    "screen": "s-1-2"
+   }
+  ],
+  "title": "Compare franchise and own outlet performance",
+  "keywords": [
+   "franchise vs own outlet",
+   "restaurant franchise",
+   "outlet comparison",
+   "chain restaurant owner",
+   "expand restaurant"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1374",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Make *waiting in line* feel shorter",
+  "beats": [
+   {
+    "say": "Waiting in a queue feels longer when guests do not know their turn.",
+    "text": "Not knowing feels long"
+   },
+   {
+    "say": "Give every pay at counter order a six digit code and QR on the confirmation screen.",
+    "text": "Code and QR on screen",
+    "screen": "w24-1"
+   },
+   {
+    "say": "They can show it at the counter and move on.",
+    "text": "Show it and move on",
+    "screen": "w24-2"
+   },
+   {
+    "say": "Smaller queues, calmer counters.",
+    "text": "Calmer counters"
+   }
+  ],
+  "title": "Reduce queue frustration at restaurants",
+  "keywords": [
+   "queue frustration",
+   "waiting in line restaurant",
+   "pay at counter",
+   "order codes",
+   "takeaway queue"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1375",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "The *owner mindset* checklist",
+  "beats": [
+   {
+    "say": "One, measure before you decide. Two, delegate by role, not by trust alone.",
+    "text": "Measure, delegate by role",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Three, fix one problem at a time. Four, listen to returning guests.",
+    "text": "One problem at a time"
+   },
+   {
+    "say": "Five, use your phone to run the business, not to be stuck in it.",
+    "text": "Phone as a tool",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Systems first, stress last. Start free on AviQR.",
+    "text": "Systems first",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Restaurant owner mindset checklist",
+  "keywords": [
+   "restaurant owner mindset",
+   "run restaurant like a business",
+   "owner habits",
+   "restaurant management tips",
+   "think like an owner"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1376",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Greet *online guests* like walk-ins",
+  "beats": [
+   {
+    "say": "A guest ordering from the QR is still a guest. They need the same warmth.",
+    "text": "Same warmth, on screen"
+   },
+   {
+    "say": "Make checkout simple, UPI, card, cash or wallet.",
+    "text": "UPI, card, cash or wallet",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Thirty seconds from scan to paid keeps patience high.",
+    "text": "Thirty seconds to pay",
+    "screen": "w12-2"
+   },
+   {
+    "say": "Easy payments, happier guests.",
+    "text": "Easy pay, happy guest"
+   }
+  ],
+  "title": "Online ordering customer experience restaurant",
+  "keywords": [
+   "online ordering experience",
+   "qr ordering restaurant",
+   "customer checkout",
+   "payment options restaurant",
+   "pay by upi"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1377",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *more staff* fixes slow service",
+  "beats": [
+   {
+    "say": "When service is slow, owners hire more people. But extra hands in a messy flow just add confusion.",
+    "text": "More hands, more mess"
+   },
+   {
+    "say": "Find the bottleneck first. Is it order taking, cooking, or billing?",
+    "text": "Find the bottleneck"
+   },
+   {
+    "say": "Live orders and the kitchen screen show where tickets wait.",
+    "text": "See where tickets wait",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Fix the flow, then decide on staff.",
+    "text": "Flow before headcount"
+   }
+  ],
+  "title": "Does hiring more staff fix slow restaurant service",
+  "keywords": [
+   "more staff slow service",
+   "restaurant staffing",
+   "fix slow service",
+   "service bottleneck",
+   "kitchen bottleneck"
+  ],
+  "cta": "Follow for more"
+ },
+ {
+  "id": "y1378",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Two logins that *protect your menu*",
+  "beats": [
+   {
+    "say": "One wrong price typed by a helper can cost you all evening.",
+    "text": "One typo, one evening"
+   },
+   {
+    "say": "Give a menu editor login to one trusted person. Nobody else touches prices.",
+    "text": "One trusted editor",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "Waiters only view orders, nothing more.",
+    "text": "Waiters only view",
+    "screen": "r-order-viewer-2"
+   },
+   {
+    "say": "Control without micromanaging.",
+    "text": "Control, no micromanaging"
+   }
+  ],
+  "title": "Restrict who can edit restaurant menu prices",
+  "keywords": [
+   "menu editor role",
+   "protect menu prices",
+   "staff permissions",
+   "restaurant menu control",
+   "menu edit access"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1379",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: you open the *report* and smile",
+  "beats": [
+   {
+    "say": "Month end. Instead of a pile of papers, you open a clean report.",
+    "text": "No pile of papers"
+   },
+   {
+    "say": "Revenue, top items and customers all in one view.",
+    "text": "Revenue, items, customers",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "You see what grew, what slowed and who came back.",
+    "text": "Grew, slowed, returned",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "That calm comes from knowing your numbers.",
+    "text": "Know your numbers"
+   }
+  ],
+  "title": "Restaurant sales reports owner experience",
+  "keywords": [
+   "restaurant sales report",
+   "monthly report restaurant",
+   "owner happy reports",
+   "revenue items customers",
+   "reports dashboard"
+  ],
+  "cta": "Start free on AviQR"
+ },
+ {
+  "id": "y1380",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Your *brand colours* are part of the taste",
+  "beats": [
+   {
+    "say": "Guests remember a brand by small signals. Logo, colours, even the receipt.",
+    "text": "Small signals, strong brand"
+   },
+   {
+    "say": "Print your logo, address and GSTIN on every receipt.",
+    "text": "Logo, address, GSTIN",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Keep discounts and taxes clearly itemised.",
+    "text": "Clear itemised bill",
+    "screen": "w26-2"
+   },
+   {
+    "say": "A professional bill leaves a professional last impression.",
+    "text": "Last impression counts"
+   }
+  ],
+  "title": "Branding your restaurant receipts and menu",
+  "keywords": [
+   "restaurant branding",
+   "branded receipt",
+   "logo on bill",
+   "restaurant identity",
+   "brand experience"
+  ],
+  "cta": "Start free on AviQR"
+ }
+]

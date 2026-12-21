@@ -1,0 +1,244 @@
+o-dashboard-1 | Restaurant owner dashboard at a glance | Revenue, active orders and new customers
+o-dashboard-2 | Restaurant owner dashboard at a glance | Live charts that refresh on their own
+o-orders-1 | All restaurant orders in one live list | Dine-in, takeaway and delivery together
+o-orders-2 | All restaurant orders in one live list | Filter new, preparing and ready in a tap
+o-billing-1 | Fast POS billing for restaurants | Dine-in, takeaway or delivery bills
+o-billing-2 | Fast POS billing for restaurants | GST-ready, from the same dashboard
+o-kot-1 | Kitchen display (KOT) for restaurants | New, cooking, finishing and ready
+o-kot-2 | Kitchen display (KOT) for restaurants | Accept and start cooking in one tap
+o-menu-1 | Live menu management for restaurants | Prices, photos and availability
+o-menu-2 | Live menu management for restaurants | Changes reach every QR code instantly
+o-ocr-1 | Turn a printed menu into a digital one | AI reads it for you
+o-ocr-2 | Turn a printed menu into a digital one | Your digital menu, ready in minutes
+o-variations-1 | Menu variants and add-ons made easy | Each with its own price
+o-variations-2 | Menu variants and add-ons made easy | Set once, used at every table
+o-areas-1 | Separate dine-in areas and menus | Each area with its own menu
+o-areas-2 | Separate dine-in areas and menus | And its own pricing
+o-shortcodes-1 | Quick-bill shortcodes for cashiers | A short code for every item
+o-shortcodes-2 | Quick-bill shortcodes for cashiers | Faster checkout at the counter
+o-qr-1 | Table QR codes for your restaurant | Print once, never reprint
+o-qr-2 | Table QR codes for your restaurant | Each scan opens the live menu
+o-inventory-1 | Restaurant stock levels and alerts | Low-stock alerts before you run out
+o-inventory-2 | Restaurant stock levels and alerts | Right next to your orders
+o-raw-1 | Raw materials and recipe costing | Track every raw material
+o-raw-2 | Raw materials and recipe costing | And real cost per recipe
+o-loyalty-1 | A built-in restaurant loyalty program | Points on every order
+o-loyalty-2 | A built-in restaurant loyalty program | Bronze to Platinum tiers
+o-campaigns-1 | Automatic SMS campaigns for restaurants | SMS campaigns to customer groups
+o-campaigns-2 | Automatic SMS campaigns for restaurants | No manual follow-up
+o-staff-1 | Staff roles and logins | Each with their own login
+o-staff-2 | Staff roles and logins | Each sees only what they need
+o-reports-1 | Restaurant sales reports | Revenue, items and customers
+o-reports-2 | Restaurant sales reports | Ready whenever you are
+o-analytics-1 | Advanced analytics for restaurants | Top dishes and customer spend
+o-analytics-2 | Advanced analytics for restaurants | Trends you can act on
+o-history-1 | Searchable restaurant order history | By date, table or customer
+o-history-2 | Searchable restaurant order history | Nothing gets lost
+o-ai-1 | AI features for restaurant owners | Forecasting, pricing and an assistant
+o-ai-2 | AI features for restaurant owners | Built into the dashboard
+o-settings-1 | Restaurant settings in one place | Hours, taxes, receipts and more
+o-settings-2 | Restaurant settings in one place | All in one settings page
+r-cashier-1 | A cashier login built for the counter | Billing front and centre
+r-cashier-2 | A cashier login built for the counter | Plus order history, nothing else
+r-kitchen-1 | A kitchen login with just the KOT | Only the kitchen display
+r-kitchen-2 | A kitchen login with just the KOT | New, cooking and ready orders
+r-manager-1 | A manager login for daily operations | Runs the floor day to day
+r-manager-2 | A manager login for daily operations | Without the owner’s settings
+r-menu-editor-1 | A menu-editor login for your team | Edits the menu
+r-menu-editor-2 | A menu-editor login for your team | And nothing else
+r-order-viewer-1 | An order-viewer login for waiters | Sees orders as they come
+r-order-viewer-2 | An order-viewer login for waiters | Can’t change billing or menu
+h-01-1 | Hotel dashboard at a glance | Arrivals, occupancy and requests
+h-01-2 | Hotel dashboard at a glance | All on one screen
+h-02-1 | Hotel reservations in one list | Search, filter and open any booking
+h-02-2 | Hotel reservations in one list | Direct and OTA bookings together
+h-03-1 | Hotel booking calendar | Every room, every night
+h-03-2 | Hotel booking calendar | Gaps and stays at a glance
+h-04-1 | Hotel front desk made simple | Arrivals and departures for today
+h-04-2 | Hotel front desk made simple | Rooms ready at a glance
+h-05-1 | Group bookings for hotels | Many rooms, one booking
+h-05-2 | Group bookings for hotels | Managed together
+h-06-1 | Hotel guest folio and billing | Rooms, food, spa and more
+h-06-2 | Hotel guest folio and billing | Settled at checkout
+h-07-1 | Hotel waitlist management | Fill rooms as they free up
+h-07-2 | Hotel waitlist management | Never lose a guest
+h-08-1 | Hotel guest profiles | Stays, preferences and history
+h-08-2 | Hotel guest profiles | In one profile
+h-09-1 | Hotel guest reviews | All reviews in one place
+h-09-2 | Hotel guest reviews | Reply and improve
+h-10-1 | In-room guest requests | Room service, laundry, spa
+h-10-2 | In-room guest requests | No phone calls needed
+h-11-1 | Hotel outlets and room charges | Every hotel outlet
+h-11-2 | Hotel outlets and room charges | Charged to the room
+h-12-1 | Hotel housekeeping board | Clean, dirty or inspected
+h-12-2 | Hotel housekeeping board | Updated live
+h-13-1 | Hotel laundry management | From pickup to delivery
+h-13-2 | Hotel laundry management | Billed to the folio
+h-14-1 | Hotel spa bookings | Slots, therapists and guests
+h-14-2 | Hotel spa bookings | Charged to the room
+h-15-1 | Hotel maintenance tickets | Every maintenance ticket
+h-15-2 | Hotel maintenance tickets | Tracked to done
+h-16-1 | Hotel guest messaging | Every message in one inbox
+h-16-2 | Hotel guest messaging | Reply fast
+h-17-1 | Hotel room setup | Floor, side and view
+h-17-2 | Hotel room setup | Managed in one list
+h-18-1 | Hotel room types and rates | Set once, sold everywhere
+h-18-2 | Hotel room types and rates | Direct and on OTAs
+h-19-1 | Hotel rates and inventory calendar | Inventory for every night
+h-19-2 | Hotel rates and inventory calendar | Change in a tap
+h-20-1 | Hotel rate change log | Every rate and inventory change
+h-20-2 | Hotel rate change log | Logged
+h-21-1 | Hotel surcharges and add-ons | Surcharges, discounts and add-ons
+h-21-2 | Hotel surcharges and add-ons | Applied automatically
+h-22-1 | Import hotel reservations | Import your reservations
+h-22-2 | Import hotel reservations | In minutes
+h-23-1 | Hotel channel manager | Rates and rooms in sync
+h-23-2 | Hotel channel manager | No double bookings
+h-24-1 | Hotel channel mappings | Once
+h-24-2 | Hotel channel mappings | And stay in sync
+h-25-1 | Hotel OTA mappings | Room types and rate plans
+h-25-2 | Hotel OTA mappings | Matched to yours
+h-26-1 | Hotel channel calendar | In one calendar
+h-26-2 | Hotel channel calendar | At a glance
+h-27-1 | Hotel channel sync logs | See what went to each OTA
+h-27-2 | Hotel channel sync logs | And when
+h-28-1 | OTA bookings in one place | Land in one place
+h-28-2 | OTA bookings in one place | Automatically
+h-29-1 | Hotel agents and commission | Commission tracked per booking
+h-29-2 | Hotel agents and commission | No spreadsheets
+h-30-1 | Hotel chain rate templates | One rate template
+h-30-2 | Hotel chain rate templates | For every property
+h-31-1 | Hotel outlet bookings | Booked by guests
+h-31-2 | Hotel outlet bookings | Tracked here
+h-32-1 | Hotel room QR codes | Guests order and request
+h-32-2 | Hotel room QR codes | Without calling
+h-33-1 | Hotel staff logins | Each with their own login
+h-33-2 | Hotel staff logins | And access
+h-34-1 | Hotel night audit and reports | Close the day
+h-34-2 | Hotel night audit and reports | With every report ready
+h-35-1 | Hotel reports | Every hotel report
+h-35-2 | Hotel reports | Ready to share
+h-36-1 | Hotel settings | Check-in times, taxes and more
+h-36-2 | Hotel settings | In one place
+m-1-1 | Food court dashboard | Every vendor, every order
+m-1-2 | Food court dashboard | One dashboard
+m-2-1 | Food court vendor management | Each vendor managed
+m-2-2 | Food court vendor management | From one place
+m-3-1 | All food court orders together | In one live list
+m-3-2 | All food court orders together | For the whole food court
+m-4-1 | Food court revenue share | Per vendor
+m-4-2 | Food court revenue share | Automatically
+m-5-1 | One QR for the food court | Customers browse every stall
+m-5-2 | One QR for the food court | From a single scan
+m-6-1 | Food court reports | Sales by vendor and day
+m-6-2 | Food court reports | Ready to share
+m-7-1 | Food court settings | Commission, hours and more
+m-7-2 | Food court settings | In one place
+s-1-1 | Multi-outlet brand dashboard | Sales and orders across the brand
+s-1-2 | Multi-outlet brand dashboard | One login
+s-2-1 | Manage every outlet | Activate or pause any outlet
+s-2-2 | Manage every outlet | In a tap
+s-3-1 | Sync the menu across outlets | Change it once
+s-3-2 | Sync the menu across outlets | Synced everywhere
+s-4-1 | All outlet orders together | In one live list
+s-4-2 | All outlet orders together | For the whole brand
+s-5-1 | Outlet QR codes | Managed centrally
+s-5-2 | Outlet QR codes | Printed once
+s-6-1 | Multi-outlet reports | Compare outlets
+s-6-2 | Multi-outlet reports | Side by side
+s-7-1 | Brand settings | Applied to every outlet
+s-7-2 | Brand settings | In one place
+c-scan-1 | What customers see after scanning | No app, no login
+c-scan-2 | What customers see after scanning | Straight in the phone browser
+c-language-1 | A QR menu in your language | 9 Indian languages
+c-language-2 | A QR menu in your language | Customers pick theirs
+c-categories-1 | Easy menu categories | Browse by category
+c-categories-2 | Easy menu categories | Starters, mains, breads…
+c-veg-1 | A one-tap veg filter | Filter the whole menu
+c-veg-2 | A one-tap veg filter | Instantly
+c-media-1 | Video and 3D dish previews | A short video
+c-media-2 | Video and 3D dish previews | Or a 3D model
+c-search-1 | Search a restaurant menu fast | Search the whole menu
+c-search-2 | Search a restaurant menu fast | Photos and prices for every dish
+b-hero-1 | Book a hotel room by view | Pick the exact room and view
+b-hero-2 | Book a hotel room by view | Book direct
+b-destinations-1 | Find a stay by destination | Popular destinations
+b-destinations-2 | Find a stay by destination | And famous stays
+b-recommended-1 | Recommended hotel stays | Based on what you explore
+b-recommended-2 | Recommended hotel stays | Book in a few taps
+b-view-1 | Pick your exact hotel room | Pick the side of the building
+b-view-2 | Pick your exact hotel room | Then walk through it in 3D
+b-trips-1 | Manage your hotel booking | Find any booking
+b-trips-2 | Manage your hotel booking | No login needed
+b-currency-1 | Hotel prices in any currency | Dozens of currencies
+b-currency-2 | Hotel prices in any currency | Book from anywhere
+l-hero-1 | A direct booking website for your hotel | Your brand, your colours
+l-hero-2 | A direct booking website for your hotel | Book direct, no commission
+l-rooms-1 | Show every room type | Every room type
+l-rooms-2 | Show every room type | With live availability
+l-steps-1 | A five-step hotel booking flow | Dates, room, extras, details
+l-steps-2 | A five-step hotel booking flow | Then confirm
+l-location-1 | Hotel location map | A live map
+l-location-2 | Hotel location map | On your own site
+l-trips-1 | Guest self-service for hotels | My trips and find booking
+l-trips-2 | Guest self-service for hotels | On your hotel’s site
+w01-1 | A QR menu with no app to install | Scan with any phone camera — no app to download
+w01-2 | A QR menu with no app to install | The menu opens straight in the browser
+w02-1 | Your restaurant menu in 9 Indian languages | Every menu auto-translates
+w02-2 | Your restaurant menu in 9 Indian languages | Hindi, Tamil, Telugu, Kannada, Bengali, Marathi and more
+w03-1 | A permanent QR code for your menu — never reprint | One QR. Print once.
+w03-2 | A permanent QR code for your menu — never reprint | Prices change? Update the menu — no reprinting
+w04-1 | Turn a photo of your printed menu into a digital menu | Photograph your printed menu
+w04-2 | Turn a photo of your printed menu into a digital menu | AI builds your digital menu in under 5 minutes
+w05-1 | Kitchen display (KOT): orders reach the kitchen instantly | Orders hit the kitchen screen the instant they’re placed
+w05-2 | Kitchen display (KOT): orders reach the kitchen instantly | Kitchen display, built into the same dashboard
+w06-1 | Video and 3D dish previews on your QR menu | A short video or a rotatable 3D model of the dish
+w06-2 | Video and 3D dish previews on your QR menu | Customers see what’s coming before they order
+w07-1 | Live order tracking for restaurant customers | Confirmed → Preparing → Ready, in real time
+w07-2 | Live order tracking for restaurant customers | With a pickup code — track any order
+w08-1 | Restaurant POS and GST billing in one dashboard | Take counter orders and print GST-ready bills
+w08-2 | Restaurant POS and GST billing in one dashboard | Discounts and service charges, itemised on the bill
+w09-1 | Dynamic pricing: happy hour and festival prices on autopilot | Weekend, festival and happy-hour pricing
+w09-2 | Dynamic pricing: happy hour and festival prices on autopilot | Switches automatically by time and date
+w10-1 | In-room hotel requests from a QR code | Housekeeping, laundry, spa or room service — from the QR in the room
+w10-2 | In-room hotel requests from a QR code | A full front-desk dashboard for the hotel
+w11-1 | One QR code for a whole mall food court | Browse every vendor from a single scan
+w11-2 | One QR code for a whole mall food court | Onboard vendors and track revenue share per stall
+w12-1 | UPI, card or cash — QR menu checkout in 30 seconds | UPI, card, cash or wallet
+w12-2 | UPI, card or cash — QR menu checkout in 30 seconds | Razorpay-powered online payments plus cash
+w13-1 | Restaurant loyalty points and tiers, built in | Customers earn points on every order
+w13-2 | Restaurant loyalty points and tiers, built in | Bronze → Platinum tiers, redeemed automatically
+w14-1 | 11 AI features inside a restaurant dashboard | Admin assistant, demand forecasting, fraud detection
+w14-2 | 11 AI features inside a restaurant dashboard | Dynamic pricing and more — powered by Claude
+w15-1 | Menu item variations and add-ons with separate pricing | Variations and add-ons for every menu item
+w15-2 | Menu item variations and add-ons with separate pricing | Each with its own price
+w16-1 | Sync your menu to Zomato and Swiggy from one POS | Sync your menu to Zomato, Swiggy and other apps
+w16-2 | Sync your menu to Zomato and Swiggy from one POS | Flip any item ON/OFF from the POS
+w17-1 | Quick-bill shortcodes for faster restaurant billing | Item-wise shortcodes for lightning-fast billing
+w17-2 | Quick-bill shortcodes for faster restaurant billing | Faster checkout for staff and customers
+w18-1 | Different menus and prices for each dine-in area | Separate dine-in areas, each with its own menu
+w18-2 | Different menus and prices for each dine-in area | Full pricing control for every area
+w19-1 | Restaurant analytics: peak hours, top items, revenue | Revenue trends, peak hours and top items
+w19-2 | Restaurant analytics: peak hours, top items, revenue | Customer spend analysis, in real time
+w20-1 | Automatic birthday SMS campaigns for restaurants | Birthday and anniversary wishes, segment broadcasts
+w20-2 | Automatic birthday SMS campaigns for restaurants | Sent automatically — no manual follow-up
+w21-1 | Restaurant inventory and recipe costing with low-stock alerts | Track raw material stock and real cost per dish
+w21-2 | Restaurant inventory and recipe costing with low-stock alerts | Automatic low-stock alerts
+w22-1 | Staff roles for owner, manager, kitchen and cashier | Owner, manager, kitchen and cashier logins
+w22-2 | Staff roles for owner, manager, kitchen and cashier | Each role sees only its own screens
+w23-1 | One dashboard for multi-outlet restaurant brands | Multi-outlet brands on one platform
+w23-2 | One dashboard for multi-outlet restaurant brands | Built for every kind of food business
+w24-1 | Pay-at-counter order codes your customers can show | A 6-digit code and QR for pay-at-counter orders
+w24-2 | Pay-at-counter order codes your customers can show | Shown on the customer’s confirmation screen
+w25-1 | Live order status in order history, not just checkout | Confirmed → Preparing → Ready → Served
+w25-2 | Live order status in order history, not just checkout | In order history too, refreshing every few seconds
+w26-1 | Branded restaurant receipts with your logo and GSTIN | Your logo, address and GSTIN on every receipt
+w26-2 | Branded restaurant receipts with your logo and GSTIN | With the full discount, service-charge and tax break-up
+w27-1 | A QR menu with a one-tap veg filter | Customers filter the menu to veg in one tap
+w27-2 | A QR menu with a one-tap veg filter | Then browse by category: starters, mains, breads…
+w28-1 | Free QR code generator for your menu (no signup) | Turn any menu link into a printable QR code
+w28-2 | Free QR code generator for your menu (no signup) | Free, no signup needed
+w29-1 | What restaurant customers see after scanning an AviQR menu | Menu, dish photos, cart and order tracking
+w29-2 | What restaurant customers see after scanning an AviQR menu | All in the browser — no login, no app
+w30-1 | AviQR: one QR code for your whole restaurant | Built to be trusted with real orders and payments
+w30-2 | AviQR: one QR code for your whole restaurant | One QR code — your whole restaurant & hotel OS

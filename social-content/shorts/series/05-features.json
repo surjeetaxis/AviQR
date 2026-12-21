@@ -1,0 +1,5083 @@
+[
+ {
+  "id": "y0561",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Your kitchen *never* misses an order again",
+  "beats": [
+   {
+    "say": "Paper chits get lost, smudged or dropped. Then the customer waits and the manager shouts.",
+    "text": "Paper chits *get lost*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "With AviQR, every order lands on the kitchen screen the moment it is placed.",
+    "text": "Orders hit the screen *instantly*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "The chef sees new, cooking, finishing and ready columns, and nothing hides in a pile.",
+    "text": "New. Cooking. Finishing. *Ready*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "No chits, no confusion. Start free on aviqr.com.",
+    "text": "Kitchen *without paper*"
+   }
+  ],
+  "cta": "Start free on aviqr.com",
+  "title": "Kitchen display system for restaurants",
+  "keywords": [
+   "kitchen display system",
+   "restaurant kot",
+   "kot software",
+   "digital kitchen order ticket",
+   "restaurant kitchen display"
+  ]
+ },
+ {
+  "id": "y0562",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "3 taps from new order to *ready* on the KOT",
+  "beats": [
+   {
+    "say": "Here is how your cook handles an order on the AviQR kitchen screen.",
+    "text": "One order, *three taps*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "Tap one: accept the new order so everyone knows it is seen.",
+    "text": "Tap 1: *accept*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "Tap two: start cooking. It moves to the cooking column.",
+    "text": "Tap 2: *start cooking*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Tap three: mark it ready, and the customer's tracking updates by itself.",
+    "text": "Tap 3: *ready*",
+    "screen": "w07-1"
+   }
+  ],
+  "cta": "Try the KOT screen free",
+  "title": "How to use a kitchen display KOT screen",
+  "keywords": [
+   "how to use kot",
+   "kitchen display screen",
+   "kot workflow",
+   "restaurant order flow",
+   "kitchen order management"
+  ]
+ },
+ {
+  "id": "y0563",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Stop being asked *where is my food*",
+  "beats": [
+   {
+    "say": "Every table asks the same thing. Where is my order?",
+    "text": "Same question, *every table*",
+    "screen": "w07-1"
+   },
+   {
+    "say": "With AviQR, customers see confirmed, preparing and ready in real time on their phone.",
+    "text": "Confirmed. Preparing. *Ready*",
+    "screen": "w07-1"
+   },
+   {
+    "say": "They also get a pickup code so they can track any order.",
+    "text": "A pickup *code* for tracking",
+    "screen": "w07-2"
+   },
+   {
+    "say": "Fewer questions to your waiters, calmer guests. Start free.",
+    "text": "Fewer questions, *calmer floor*"
+   }
+  ],
+  "cta": "Show your guests the status",
+  "title": "Live order tracking for restaurant customers",
+  "keywords": [
+   "order tracking restaurant",
+   "where is my order",
+   "customer order status",
+   "qr menu order tracking",
+   "restaurant customer experience"
+  ]
+ },
+ {
+  "id": "y0564",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Change a price once, update *every* table QR",
+  "beats": [
+   {
+    "say": "Input costs went up and you need to change a price today.",
+    "text": "Price needs to *change today*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "On paper, that means reprinting menus and crossing out old prices.",
+    "text": "Reprint? *No thanks*"
+   },
+   {
+    "say": "On AviQR you edit the item in the dashboard, and the change reaches every QR code instantly.",
+    "text": "Edit once, *live at every QR*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Same QR on the table, new price on the phone. Start free.",
+    "text": "Same QR, *new price*"
+   }
+  ],
+  "cta": "Edit once, live everywhere",
+  "title": "Update restaurant menu prices instantly",
+  "keywords": [
+   "change menu price",
+   "update qr menu",
+   "restaurant menu update",
+   "dynamic menu qr",
+   "menu price change"
+  ]
+ },
+ {
+  "id": "y0565",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Print your table QR *once*. Never again",
+  "beats": [
+   {
+    "say": "How many times have you reprinted table stands this year?",
+    "text": "Reprinting *again*?",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "An AviQR table QR is permanent. The code never changes.",
+    "text": "The QR *never changes*",
+    "screen": "w03-1"
+   },
+   {
+    "say": "Prices change, dishes change, the sticker stays the same.",
+    "text": "Menu changes, *sticker stays*",
+    "screen": "w03-2"
+   },
+   {
+    "say": "Each scan opens the live menu. Print once and move on.",
+    "text": "Each scan opens the *live menu*",
+    "screen": "o-qr-2"
+   }
+  ],
+  "cta": "Print once with AviQR",
+  "title": "Permanent QR code for restaurant menu",
+  "keywords": [
+   "permanent qr code menu",
+   "table qr code",
+   "restaurant qr code",
+   "never reprint menu",
+   "qr menu for restaurant"
+  ]
+ },
+ {
+  "id": "y0566",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "Turn your printed menu into digital in *5 minutes*",
+  "beats": [
+   {
+    "say": "Typing 80 dishes into a system sounds like a weekend gone.",
+    "text": "80 dishes, *no typing*",
+    "screen": "o-ocr-1"
+   },
+   {
+    "say": "Step one: photograph your printed menu.",
+    "text": "Step 1: *photograph* the menu",
+    "screen": "w04-1"
+   },
+   {
+    "say": "Step two: AI reads it and builds your digital menu.",
+    "text": "Step 2: *AI builds* it",
+    "screen": "o-ocr-1"
+   },
+   {
+    "say": "Step three: check the prices and publish. Under five minutes.",
+    "text": "Step 3: *publish*",
+    "screen": "w04-2"
+   }
+  ],
+  "cta": "Photograph your menu today",
+  "title": "Convert printed menu to digital menu with AI",
+  "keywords": [
+   "printed menu to digital",
+   "menu digitization",
+   "ai menu scanner",
+   "create digital menu",
+   "qr menu from photo"
+  ]
+ },
+ {
+  "id": "y0567",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Show the dish *before* they order it",
+  "beats": [
+   {
+    "say": "A photo is good. A short video of your sizzler is better.",
+    "text": "Photos are *not enough*",
+    "screen": "w06-1"
+   },
+   {
+    "say": "AviQR lets you add a short video or a rotatable 3D model to a dish.",
+    "text": "Video or *3D model*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Customers see what is coming before they order, so they order with confidence.",
+    "text": "See it *before ordering*",
+    "screen": "w06-2"
+   },
+   {
+    "say": "Start with your top seller and watch what happens.",
+    "text": "Start with *one dish*",
+    "screen": "c-media-1"
+   }
+  ],
+  "cta": "Add a video to your best seller",
+  "title": "Video and 3D dish previews for a QR menu",
+  "keywords": [
+   "3d dish preview",
+   "video menu restaurant",
+   "qr menu with video",
+   "ar food menu",
+   "menu dish video"
+  ]
+ },
+ {
+  "id": "y0568",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "A menu that speaks *9 Indian languages*",
+  "beats": [
+   {
+    "say": "Not every guest reads English comfortably, and that costs you orders.",
+    "text": "Language *gap = lost orders*",
+    "screen": "c-language-1"
+   },
+   {
+    "say": "AviQR menus translate into nine Indian languages, like Hindi, Tamil, Telugu, Kannada, Bengali and Marathi.",
+    "text": "*9 Indian languages*",
+    "screen": "w02-2"
+   },
+   {
+    "say": "Customers pick their own language on the menu.",
+    "text": "Guests *pick theirs*",
+    "screen": "c-language-2"
+   },
+   {
+    "say": "You do no extra typing. The translation is automatic.",
+    "text": "Translation is *automatic*",
+    "screen": "w02-1"
+   }
+  ],
+  "cta": "Offer every guest their language",
+  "title": "Multilingual QR menu for Indian restaurants",
+  "keywords": [
+   "multilingual qr menu",
+   "hindi qr menu",
+   "regional language menu",
+   "restaurant menu in tamil",
+   "qr menu languages"
+  ]
+ },
+ {
+  "id": "y0569",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "No app. No login. Guests just *scan and order*",
+  "beats": [
+   {
+    "say": "Ask a guest to download an app and half of them walk away.",
+    "text": "Apps *lose guests*"
+   },
+   {
+    "say": "With AviQR, any phone camera opens the menu straight in the browser.",
+    "text": "Camera opens the *menu*",
+    "screen": "w01-1"
+   },
+   {
+    "say": "No app, no signup, no login.",
+    "text": "*Nothing* to install",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "Menu, photos, cart and order tracking, all inside the browser.",
+    "text": "All in the *browser*",
+    "screen": "w29-1"
+   }
+  ],
+  "cta": "Remove the friction",
+  "title": "QR menu without app download",
+  "keywords": [
+   "qr menu no app",
+   "scan and order",
+   "contactless menu",
+   "customer scan menu",
+   "qr menu browser"
+  ]
+ },
+ {
+  "id": "y0570",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Make your cashier *twice as fast* at the counter",
+  "beats": [
+   {
+    "say": "A queue at the counter. The cashier is scrolling to find butter naan.",
+    "text": "Scrolling *kills speed*",
+    "screen": "o-billing-1"
+   },
+   {
+    "say": "Give every item a short code. Type the code, and the item is on the bill.",
+    "text": "A short code for *every item*",
+    "screen": "o-shortcodes-1"
+   },
+   {
+    "say": "Your regular items become muscle memory in a week.",
+    "text": "Speed from *muscle memory*",
+    "screen": "w17-1"
+   },
+   {
+    "say": "Faster checkout means a shorter queue. Try it on AviQR.",
+    "text": "Shorter *queue*",
+    "screen": "o-shortcodes-2"
+   }
+  ],
+  "cta": "Give every item a short code",
+  "title": "Quick bill shortcodes for restaurant cashiers",
+  "keywords": [
+   "quick billing shortcode",
+   "restaurant pos shortcut",
+   "faster billing counter",
+   "cashier speed",
+   "pos item code"
+  ]
+ },
+ {
+  "id": "y0571",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Bills with your *GSTIN* and logo, automatically",
+  "beats": [
+   {
+    "say": "A plain slip with no GSTIN looks careless and can cause trouble.",
+    "text": "Plain slip, *plain risk*",
+    "screen": "o-billing-2"
+   },
+   {
+    "say": "AviQR prints receipts with your logo, address and GSTIN.",
+    "text": "Logo, address, *GSTIN*",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Discounts, service charge and tax are itemised clearly.",
+    "text": "Every line *itemised*",
+    "screen": "w26-2"
+   },
+   {
+    "say": "Billing is GST-ready from the same dashboard. Start free.",
+    "text": "GST-ready, *same dashboard*",
+    "screen": "w08-1"
+   }
+  ],
+  "cta": "Bill with confidence",
+  "title": "GST billing software for restaurants",
+  "keywords": [
+   "restaurant gst billing",
+   "gst invoice restaurant",
+   "pos billing india",
+   "branded receipt",
+   "restaurant receipt gstin"
+  ]
+ },
+ {
+  "id": "y0572",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Happy hour prices that switch on *by themselves*",
+  "beats": [
+   {
+    "say": "Your staff forget to change happy hour prices. Or forget to change them back.",
+    "text": "Staff *forget the switch*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "AviQR schedules prices by time and date. Weekend, festival, happy hour.",
+    "text": "Weekend. Festival. *Happy hour*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "It switches on and off automatically.",
+    "text": "Switches *on its own*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "Set it once and let the menu run the rules.",
+    "text": "Set once, *runs forever*",
+    "screen": "o-ai-1"
+   }
+  ],
+  "cta": "Automate your offers",
+  "title": "Happy hour dynamic pricing for restaurants",
+  "keywords": [
+   "happy hour pricing",
+   "dynamic pricing restaurant",
+   "festival menu price",
+   "weekend pricing",
+   "time based menu price"
+  ]
+ },
+ {
+  "id": "y0573",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Add-ons that *raise* your bill, without asking",
+  "beats": [
+   {
+    "say": "Extra cheese, a large size, a side of fries. Every one is money.",
+    "text": "Add-ons are *money*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "In AviQR each variation and add-on has its own price.",
+    "text": "Each with its *own price*",
+    "screen": "w15-1"
+   },
+   {
+    "say": "Customers see them when they pick the dish, so nobody has to ask.",
+    "text": "Offered at the *right moment*",
+    "screen": "w15-2"
+   },
+   {
+    "say": "Set it once and it works at every table.",
+    "text": "Once, *every table*",
+    "screen": "o-variations-2"
+   }
+  ],
+  "cta": "Set up add-ons today",
+  "title": "Menu variations and add-ons for restaurants",
+  "keywords": [
+   "menu add-ons",
+   "menu variations",
+   "upsell restaurant",
+   "extra cheese add on",
+   "item variants pos"
+  ]
+ },
+ {
+  "id": "y0574",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Rooftop and AC hall *different prices*, one menu",
+  "beats": [
+   {
+    "say": "Your rooftop and your family hall should not share one price list.",
+    "text": "One list, *two realities*",
+    "screen": "o-areas-1"
+   },
+   {
+    "say": "AviQR lets you create dine-in areas, each with its own menu.",
+    "text": "Each area, *own menu*",
+    "screen": "w18-1"
+   },
+   {
+    "say": "Each area also gets its own pricing.",
+    "text": "And *own pricing*",
+    "screen": "o-areas-2"
+   },
+   {
+    "say": "Guests scan the QR at their table and see the right prices for that area.",
+    "text": "Right prices at *right table*",
+    "screen": "w18-2"
+   }
+  ],
+  "cta": "Price by area",
+  "title": "Different menus and prices for dine-in areas",
+  "keywords": [
+   "dine in areas pricing",
+   "rooftop menu price",
+   "ac non ac pricing",
+   "restaurant area menu",
+   "separate menu per area"
+  ]
+ },
+ {
+  "id": "y0575",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Know your *real cost per dish* in one screen",
+  "beats": [
+   {
+    "say": "You think your biryani makes a profit. Do you know the actual number?",
+    "text": "Profit *or a guess*?",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Add your raw materials and build each recipe.",
+    "text": "Recipes from *raw materials*",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "AviQR works out the real cost per recipe.",
+    "text": "Real *cost per dish*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Now you can price with facts, not feelings.",
+    "text": "Price with *facts*",
+    "screen": "w21-1"
+   }
+  ],
+  "cta": "See your true margin",
+  "title": "Recipe costing software for restaurants",
+  "keywords": [
+   "recipe costing",
+   "food cost per dish",
+   "restaurant food cost",
+   "raw material tracking",
+   "menu costing"
+  ]
+ },
+ {
+  "id": "y0576",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Get warned *before* the paneer runs out",
+  "beats": [
+   {
+    "say": "Running out of a key item on a Saturday night hurts twice.",
+    "text": "Out of stock *at 9 pm*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "AviQR tracks raw material stock and sends low-stock alerts early.",
+    "text": "Alerts *before* you run out",
+    "screen": "w21-2"
+   },
+   {
+    "say": "Stock sits right next to your orders, so you see the link.",
+    "text": "Stock *next to orders*",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "Order from the supplier tomorrow, not in a panic tonight.",
+    "text": "Calm *restocking*"
+   }
+  ],
+  "cta": "Never run out mid-service",
+  "title": "Low stock alerts for restaurants",
+  "keywords": [
+   "low stock alert",
+   "restaurant inventory",
+   "stock management restaurant",
+   "raw material alert",
+   "inventory software"
+  ]
+ },
+ {
+  "id": "y0577",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Birthday wishes that *bring them back*",
+  "beats": [
+   {
+    "say": "A birthday is the easiest reason for a family to dine out.",
+    "text": "Birthday = *a reason to visit*",
+    "screen": "w20-1"
+   },
+   {
+    "say": "AviQR sends birthday and anniversary wishes automatically.",
+    "text": "Sent *automatically*",
+    "screen": "w20-2"
+   },
+   {
+    "say": "You can also send SMS campaigns to groups of customers.",
+    "text": "Campaigns to *customer groups*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "No manual follow-up, no register to maintain.",
+    "text": "No *manual follow-up*",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "cta": "Win regulars back",
+  "title": "Automatic birthday SMS for restaurants",
+  "keywords": [
+   "birthday sms restaurant",
+   "customer retention restaurant",
+   "sms campaign restaurant",
+   "anniversary offer",
+   "restaurant marketing"
+  ]
+ },
+ {
+  "id": "y0578",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Make guests *earn their way back*",
+  "beats": [
+   {
+    "say": "A discount brings them once. A reason to return brings them often.",
+    "text": "Reason to *return*",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "Customers earn points on every order automatically.",
+    "text": "Points on *every order*",
+    "screen": "w13-1"
+   },
+   {
+    "say": "They climb from Bronze to Platinum tiers.",
+    "text": "Bronze to *Platinum*",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "Points are redeemed automatically, so your cashier does no maths.",
+    "text": "Redeemed *automatically*",
+    "screen": "w13-2"
+   }
+  ],
+  "cta": "Start rewarding regulars",
+  "title": "Restaurant loyalty program with points and tiers",
+  "keywords": [
+   "restaurant loyalty program",
+   "loyalty points restaurant",
+   "customer loyalty tiers",
+   "repeat customers",
+   "rewards program cafe"
+  ]
+ },
+ {
+  "id": "y0579",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Give each staff member *only what they need*",
+  "beats": [
+   {
+    "say": "A cashier with owner access is a risk you do not need.",
+    "text": "Too much *access = risk*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "AviQR gives owner, manager, kitchen and cashier their own logins.",
+    "text": "Four roles, *four logins*",
+    "screen": "w22-1"
+   },
+   {
+    "say": "Each role sees only its own screens.",
+    "text": "Sees *only its screens*",
+    "screen": "o-staff-2"
+   },
+   {
+    "say": "Your prices and reports stay with you.",
+    "text": "Reports *stay private*",
+    "screen": "w22-2"
+   }
+  ],
+  "cta": "Protect your settings",
+  "title": "Staff roles and logins for restaurants",
+  "keywords": [
+   "restaurant staff roles",
+   "staff login pos",
+   "cashier kitchen manager login",
+   "restaurant access control",
+   "staff permissions"
+  ]
+ },
+ {
+  "id": "y0580",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "A login that shows the cashier *only billing*",
+  "beats": [
+   {
+    "say": "Your cashier needs to bill fast, not browse your reports.",
+    "text": "Billing, *not browsing*",
+    "screen": "r-cashier-1"
+   },
+   {
+    "say": "The cashier login puts billing front and centre.",
+    "text": "Billing *front and centre*",
+    "screen": "r-cashier-1"
+   },
+   {
+    "say": "Plus order history, and nothing else.",
+    "text": "Plus *history*. That is all",
+    "screen": "r-cashier-2"
+   },
+   {
+    "say": "Less to touch means fewer mistakes at the counter.",
+    "text": "Fewer *mistakes*"
+   }
+  ],
+  "cta": "Set up the cashier login",
+  "title": "Cashier login for restaurant POS",
+  "keywords": [
+   "cashier login",
+   "restaurant billing counter",
+   "pos cashier access",
+   "counter billing screen",
+   "staff billing access"
+  ]
+ },
+ {
+  "id": "y0581",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Your cook sees *only* the kitchen screen",
+  "beats": [
+   {
+    "say": "Your chef does not need to see sales or prices.",
+    "text": "Chef needs *orders*, not sales",
+    "screen": "r-kitchen-1"
+   },
+   {
+    "say": "The kitchen login opens only the KOT display.",
+    "text": "Only the *KOT*",
+    "screen": "r-kitchen-1"
+   },
+   {
+    "say": "New, cooking and ready orders, front and centre.",
+    "text": "New. Cooking. *Ready*",
+    "screen": "r-kitchen-2"
+   },
+   {
+    "say": "Put a tablet in the kitchen and you are set.",
+    "text": "Tablet on the *pass*"
+   }
+  ],
+  "cta": "Give the kitchen its own login",
+  "title": "Kitchen login for restaurant staff",
+  "keywords": [
+   "kitchen staff login",
+   "kot only login",
+   "kitchen screen access",
+   "chef order screen",
+   "restaurant roles"
+  ]
+ },
+ {
+  "id": "y0582",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Let your manager run the floor *without your settings*",
+  "beats": [
+   {
+    "say": "You want to take a day off. But you cannot hand over every key.",
+    "text": "Day off, *without risk*",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "The manager login runs daily operations.",
+    "text": "Runs the *day to day*",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "It does this without the owner's settings.",
+    "text": "No *owner settings*",
+    "screen": "r-manager-2"
+   },
+   {
+    "say": "Delegate the floor and keep the controls.",
+    "text": "Delegate, *keep control*"
+   }
+  ],
+  "cta": "Delegate safely",
+  "title": "Manager login for restaurants",
+  "keywords": [
+   "restaurant manager login",
+   "manager access pos",
+   "delegate restaurant",
+   "daily operations",
+   "owner vs manager access"
+  ]
+ },
+ {
+  "id": "y0583",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Let one person edit the menu, *and nothing else*",
+  "beats": [
+   {
+    "say": "Someone on your team updates dishes every day. Do they need your reports too?",
+    "text": "Menu help, *not full access*",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "The menu-editor login edits the menu.",
+    "text": "Edits the *menu*",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "And nothing else.",
+    "text": "Nothing *else*",
+    "screen": "r-menu-editor-2"
+   },
+   {
+    "say": "Prices and photos stay fresh, and your data stays safe.",
+    "text": "Fresh menu, *safe data*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "cta": "Trust without risk",
+  "title": "Menu editor login for restaurants",
+  "keywords": [
+   "menu editor login",
+   "restaurant menu update staff",
+   "limited access menu",
+   "menu manager role",
+   "pos roles"
+  ]
+ },
+ {
+  "id": "y0584",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Waiters see orders *without touching billing*",
+  "beats": [
+   {
+    "say": "Waiters need to know what is ready. They do not need the cash drawer.",
+    "text": "Waiters need *status*",
+    "screen": "r-order-viewer-1"
+   },
+   {
+    "say": "The order-viewer login shows orders as they come.",
+    "text": "Orders as they *arrive*",
+    "screen": "r-order-viewer-1"
+   },
+   {
+    "say": "They cannot change billing or the menu.",
+    "text": "No billing, *no menu edits*",
+    "screen": "r-order-viewer-2"
+   },
+   {
+    "say": "Everyone sees what they should, and no more.",
+    "text": "Right *view*, right person"
+   }
+  ],
+  "cta": "Keep floor staff informed",
+  "title": "Order viewer login for waiters",
+  "keywords": [
+   "waiter login",
+   "order viewer role",
+   "restaurant waiter app",
+   "floor staff access",
+   "waiter order status"
+  ]
+ },
+ {
+  "id": "y0585",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Your whole *day at a glance*, no spreadsheets",
+  "beats": [
+   {
+    "say": "Open one screen and know how the day is going.",
+    "text": "One screen, *whole day*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Revenue, active orders and new customers sit at the top.",
+    "text": "Revenue. Orders. *Customers*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Live charts refresh on their own, so no one needs to press reload.",
+    "text": "Charts that *refresh*",
+    "screen": "o-dashboard-2"
+   },
+   {
+    "say": "Check it from home at 8 pm and relax.",
+    "text": "Check from *anywhere*"
+   }
+  ],
+  "cta": "See your day live",
+  "title": "Restaurant owner dashboard",
+  "keywords": [
+   "restaurant dashboard",
+   "owner dashboard",
+   "daily sales restaurant",
+   "live restaurant analytics",
+   "restaurant management software"
+  ]
+ },
+ {
+  "id": "y0586",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Dine-in, takeaway and delivery in *one live list*",
+  "beats": [
+   {
+    "say": "Three order channels. Three places to check. That is chaos.",
+    "text": "Three places, *one mess*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "AviQR puts dine-in, takeaway and delivery in one live list.",
+    "text": "One *live list*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Filter new, preparing and ready in a tap.",
+    "text": "Filter in *one tap*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Your team always knows what is next.",
+    "text": "Always know *what is next*"
+   }
+  ],
+  "cta": "Stop juggling screens",
+  "title": "One live order list for restaurants",
+  "keywords": [
+   "restaurant orders list",
+   "dine in takeaway delivery",
+   "order management restaurant",
+   "live orders",
+   "restaurant order screen"
+  ]
+ },
+ {
+  "id": "y0587",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Find any old order in *seconds*",
+  "beats": [
+   {
+    "say": "A guest says their bill was wrong last Tuesday. Where is it?",
+    "text": "Dispute from *last Tuesday*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Search order history by date, table or customer.",
+    "text": "By date, table or *customer*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Nothing gets lost, even months later.",
+    "text": "Nothing *gets lost*",
+    "screen": "o-history-2"
+   },
+   {
+    "say": "Solve the dispute in a minute instead of an hour.",
+    "text": "Minute, not *hour*"
+   }
+  ],
+  "cta": "Keep every record",
+  "title": "Searchable restaurant order history",
+  "keywords": [
+   "order history restaurant",
+   "find old order",
+   "billing dispute",
+   "order search",
+   "restaurant records"
+  ]
+ },
+ {
+  "id": "y0588",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "See your *top dishes* without any counting",
+  "beats": [
+   {
+    "say": "Which three dishes make you the most money? Many owners guess.",
+    "text": "Guessing *your best sellers*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "AviQR analytics shows top dishes and customer spend.",
+    "text": "Top dishes, *customer spend*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Spot trends you can act on, like peak hours and revenue changes.",
+    "text": "Trends you *act on*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Promote what sells and fix what does not.",
+    "text": "Push *winners*",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "cta": "Learn what sells",
+  "title": "Restaurant analytics for top dishes",
+  "keywords": [
+   "top selling dishes",
+   "restaurant analytics",
+   "menu performance",
+   "customer spend",
+   "peak hours restaurant"
+  ]
+ },
+ {
+  "id": "y0589",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Sales reports ready *before you ask*",
+  "beats": [
+   {
+    "say": "Month end and your accountant wants numbers. Panic.",
+    "text": "Month end *panic*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "AviQR reports show revenue, items and customers.",
+    "text": "Revenue. Items. *Customers*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "They are ready whenever you are.",
+    "text": "Ready *when you are*",
+    "screen": "o-reports-2"
+   },
+   {
+    "say": "No more rebuilding numbers from bill books.",
+    "text": "No *bill books*"
+   }
+  ],
+  "cta": "Reports on demand",
+  "title": "Restaurant sales reports",
+  "keywords": [
+   "restaurant sales report",
+   "daily sales report",
+   "item wise sales",
+   "revenue report restaurant",
+   "accounting restaurant"
+  ]
+ },
+ {
+  "id": "y0590",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "One place for *hours, taxes and receipts*",
+  "beats": [
+   {
+    "say": "Where do I change the tax? Where is the receipt footer? Ever asked that?",
+    "text": "Settings *scattered?*",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "AviQR keeps hours, taxes, receipts and more in one settings page.",
+    "text": "One *settings page*",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "You set it once and the rest of the system follows.",
+    "text": "Set once, *follows everywhere*",
+    "screen": "o-settings-2"
+   },
+   {
+    "say": "Setup takes less time than you fear.",
+    "text": "Setup is *quick*"
+   }
+  ],
+  "cta": "Set it up once",
+  "title": "Restaurant settings in one dashboard",
+  "keywords": [
+   "restaurant settings",
+   "pos settings",
+   "tax settings restaurant",
+   "receipt settings",
+   "opening hours setup"
+  ]
+ },
+ {
+  "id": "y0591",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Ask your dashboard a question *in plain words*",
+  "beats": [
+   {
+    "say": "Imagine asking your dashboard, how did we do this week?",
+    "text": "Ask it *in plain words*",
+    "screen": "o-ai-1"
+   },
+   {
+    "say": "AviQR has eleven AI features, including an admin assistant.",
+    "text": "*11 AI features*",
+    "screen": "w14-1"
+   },
+   {
+    "say": "Forecasting, pricing, fraud detection and more.",
+    "text": "Forecasting. Pricing. *Fraud checks*",
+    "screen": "w14-2"
+   },
+   {
+    "say": "All built into the dashboard.",
+    "text": "Built *in*, not bolted on",
+    "screen": "o-ai-2"
+   }
+  ],
+  "cta": "Meet your dashboard assistant",
+  "title": "AI assistant for restaurant owners",
+  "keywords": [
+   "ai restaurant assistant",
+   "restaurant ai",
+   "demand forecasting restaurant",
+   "fraud detection pos",
+   "ai dashboard restaurant"
+  ]
+ },
+ {
+  "id": "y0592",
+  "fmt": "feature",
+  "topic": "chain",
+  "hook": "Fix a price *once* for every outlet",
+  "beats": [
+   {
+    "say": "Five outlets, five menus, five chances for a mistake.",
+    "text": "Five outlets, *five mistakes*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "With AviQR you change the menu once.",
+    "text": "Change it *once*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "It syncs to every outlet.",
+    "text": "Synced *everywhere*",
+    "screen": "s-3-2"
+   },
+   {
+    "say": "Your brand looks the same in every city.",
+    "text": "Same brand, *every city*"
+   }
+  ],
+  "cta": "Sync your whole brand",
+  "title": "Sync menu across restaurant outlets",
+  "keywords": [
+   "multi outlet menu sync",
+   "chain restaurant menu",
+   "franchise menu update",
+   "central menu management",
+   "restaurant chain software"
+  ]
+ },
+ {
+  "id": "y0593",
+  "fmt": "feature",
+  "topic": "chain",
+  "hook": "One login for *every outlet* you own",
+  "beats": [
+   {
+    "say": "Driving between outlets to check sales is not a business plan.",
+    "text": "Stop *driving* to check",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "The AviQR brand dashboard shows sales and orders across the brand.",
+    "text": "Sales across *the brand*",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "It is one login for all outlets.",
+    "text": "*One login*",
+    "screen": "s-1-2"
+   },
+   {
+    "say": "Check every outlet from your phone.",
+    "text": "Every outlet, *one screen*",
+    "screen": "w23-1"
+   }
+  ],
+  "cta": "See your whole brand",
+  "title": "Multi outlet restaurant dashboard",
+  "keywords": [
+   "multi outlet dashboard",
+   "restaurant chain management",
+   "brand dashboard",
+   "manage multiple restaurants",
+   "franchise software"
+  ]
+ },
+ {
+  "id": "y0594",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Pause a *closed outlet* in one tap",
+  "beats": [
+   {
+    "say": "An outlet is closed for renovation. Customers still scan and order?",
+    "text": "Closed, but *still taking orders*",
+    "screen": "s-2-1"
+   },
+   {
+    "say": "From the brand dashboard you can activate or pause any outlet.",
+    "text": "Activate or *pause*",
+    "screen": "s-2-1"
+   },
+   {
+    "say": "It takes a tap.",
+    "text": "In *a tap*",
+    "screen": "s-2-2"
+   },
+   {
+    "say": "No calls to the manager, no confusion.",
+    "text": "No *confusion*"
+   }
+  ],
+  "cta": "Control outlets centrally",
+  "title": "Pause or activate a restaurant outlet",
+  "keywords": [
+   "pause outlet",
+   "restaurant outlet management",
+   "activate outlet",
+   "temporary closure restaurant",
+   "multi outlet control"
+  ]
+ },
+ {
+  "id": "y0595",
+  "fmt": "feature",
+  "topic": "chain",
+  "hook": "All outlet orders in *one live list*",
+  "beats": [
+   {
+    "say": "Which outlet is busy right now? Most owners do not know.",
+    "text": "Which outlet is *busy*?",
+    "screen": "s-4-1"
+   },
+   {
+    "say": "AviQR shows orders from every outlet in one live list.",
+    "text": "One *live list*",
+    "screen": "s-4-1"
+   },
+   {
+    "say": "It covers the whole brand.",
+    "text": "The *whole brand*",
+    "screen": "s-4-2"
+   },
+   {
+    "say": "Spot problems at one outlet before they spread.",
+    "text": "Spot *problems early*"
+   }
+  ],
+  "cta": "Watch every outlet live",
+  "title": "Live orders across restaurant outlets",
+  "keywords": [
+   "orders across outlets",
+   "multi outlet orders",
+   "chain order management",
+   "live brand orders",
+   "restaurant chain operations"
+  ]
+ },
+ {
+  "id": "y0596",
+  "fmt": "feature",
+  "topic": "chain",
+  "hook": "Compare outlets *side by side*",
+  "beats": [
+   {
+    "say": "One outlet is carrying the others. Do you know which?",
+    "text": "Who is *carrying* the brand?",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "Multi-outlet reports let you compare outlets.",
+    "text": "Compare *outlets*",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "They sit side by side so differences stand out.",
+    "text": "Side by *side*",
+    "screen": "s-6-2"
+   },
+   {
+    "say": "Learn from the best outlet and fix the slowest.",
+    "text": "Copy the *best*"
+   }
+  ],
+  "cta": "Find your weak outlet",
+  "title": "Compare restaurant outlet performance",
+  "keywords": [
+   "compare outlets",
+   "multi outlet reports",
+   "restaurant chain reports",
+   "outlet performance",
+   "franchise sales report"
+  ]
+ },
+ {
+  "id": "y0597",
+  "fmt": "howto",
+  "topic": "chain",
+  "hook": "Print outlet QR codes *once* for the whole brand",
+  "beats": [
+   {
+    "say": "Managing QR codes outlet by outlet is slow.",
+    "text": "QR codes, *outlet by outlet*",
+    "screen": "s-5-1"
+   },
+   {
+    "say": "Step one: open outlet QR codes in the brand dashboard.",
+    "text": "Step 1: *open QR codes*",
+    "screen": "s-5-1"
+   },
+   {
+    "say": "Step two: print each outlet's code once.",
+    "text": "Step 2: *print once*",
+    "screen": "s-5-2"
+   },
+   {
+    "say": "Step three: update the menu centrally. The codes stay the same.",
+    "text": "Step 3: *update centrally*",
+    "screen": "s-3-1"
+   }
+  ],
+  "cta": "Manage QR centrally",
+  "title": "Outlet QR codes for restaurant chains",
+  "keywords": [
+   "outlet qr code",
+   "chain qr menu",
+   "central qr management",
+   "franchise qr code",
+   "multi outlet qr"
+  ]
+ },
+ {
+  "id": "y0598",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Set tax and receipts *once* for every outlet",
+  "beats": [
+   {
+    "say": "Different receipts at different outlets look unprofessional.",
+    "text": "Mismatched *receipts*",
+    "screen": "s-7-1"
+   },
+   {
+    "say": "Brand settings apply to every outlet.",
+    "text": "Applied to *every outlet*",
+    "screen": "s-7-1"
+   },
+   {
+    "say": "You manage them in one place.",
+    "text": "One *place*",
+    "screen": "s-7-2"
+   },
+   {
+    "say": "Brand consistency becomes automatic.",
+    "text": "Automatic *consistency*"
+   }
+  ],
+  "cta": "One setting, all outlets",
+  "title": "Brand settings for restaurant chains",
+  "keywords": [
+   "brand settings restaurant",
+   "chain receipt settings",
+   "tax setup multi outlet",
+   "franchise settings",
+   "restaurant chain setup"
+  ]
+ },
+ {
+  "id": "y0599",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: Saturday rush and the kitchen *is calm*",
+  "beats": [
+   {
+    "say": "Saturday 9 pm. Twenty tables, three delivery orders, one chef.",
+    "text": "Saturday *9 pm*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Every order is on the kitchen screen in order.",
+    "text": "Orders *in order*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Nobody shouts for a missing chit.",
+    "text": "No *missing chits*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "The calm comes from the system, not from luck.",
+    "text": "Calm by *system*"
+   }
+  ],
+  "cta": "Stay calm in the rush",
+  "title": "Restaurant rush hour kitchen management",
+  "keywords": [
+   "rush hour restaurant",
+   "saturday night rush",
+   "kitchen display rush",
+   "busy restaurant tips",
+   "kot rush"
+  ]
+ },
+ {
+  "id": "y0600",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Paper chits vs kitchen screen: *who wins?*",
+  "beats": [
+   {
+    "say": "Paper chits: easy to start, easy to lose.",
+    "text": "Paper: *easy to lose*"
+   },
+   {
+    "say": "A kitchen screen shows new, cooking and ready in columns.",
+    "text": "Screen: *clear columns*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Accept and start cooking in one tap.",
+    "text": "One tap, *no shouting*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "For a busy kitchen, the screen wins. Try AviQR free.",
+    "text": "Screen *wins*"
+   }
+  ],
+  "cta": "Go digital in the kitchen",
+  "title": "Paper KOT vs digital kitchen display",
+  "keywords": [
+   "paper kot vs digital",
+   "kitchen display vs paper",
+   "kot slip",
+   "digital kot benefits",
+   "restaurant kitchen upgrade"
+  ]
+ },
+ {
+  "id": "y0601",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Printed menu vs QR menu: *the price test*",
+  "beats": [
+   {
+    "say": "Printed menus cost money every time something changes.",
+    "text": "Print cost, *every change*"
+   },
+   {
+    "say": "A QR menu updates live, so nothing gets reprinted.",
+    "text": "Live updates, *no reprint*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "It also shows photos and dish videos.",
+    "text": "Photos and *videos*",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "Printing wins only if nothing ever changes. Does that sound like your menu?",
+    "text": "Does your menu *never change*?"
+   }
+  ],
+  "cta": "Compare for yourself",
+  "title": "Printed menu vs QR menu for restaurants",
+  "keywords": [
+   "printed menu vs qr menu",
+   "qr menu benefits",
+   "menu printing cost",
+   "digital menu restaurant",
+   "qr menu advantages"
+  ]
+ },
+ {
+  "id": "y0602",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Manual birthday calls vs *automatic SMS*",
+  "beats": [
+   {
+    "say": "Who has time to call every regular on their birthday?",
+    "text": "Calling *everyone*? No time"
+   },
+   {
+    "say": "AviQR sends wishes and offers automatically.",
+    "text": "Automatic *wishes*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "You choose the customer group once.",
+    "text": "Pick the *group* once",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "The system follows up. You focus on food.",
+    "text": "Focus on *food*",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "cta": "Let the system remember",
+  "title": "Automatic customer SMS vs manual follow-up",
+  "keywords": [
+   "automatic sms restaurant",
+   "manual follow up",
+   "customer follow up",
+   "restaurant crm",
+   "birthday message"
+  ]
+ },
+ {
+  "id": "y0603",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Register stock vs *live stock alerts*",
+  "beats": [
+   {
+    "say": "A stock register is only right until someone forgets to write.",
+    "text": "Registers *drift*"
+   },
+   {
+    "say": "Live stock levels sit next to your orders.",
+    "text": "Live *levels*",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "Low-stock alerts warn you before you run out.",
+    "text": "Alerts *before* empty",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "The register tells you yesterday. The alert tells you today.",
+    "text": "Today, *not yesterday*"
+   }
+  ],
+  "cta": "Stop counting by hand",
+  "title": "Restaurant inventory register vs software",
+  "keywords": [
+   "stock register restaurant",
+   "inventory software vs manual",
+   "low stock alert",
+   "restaurant inventory",
+   "stock tracking"
+  ]
+ },
+ {
+  "id": "y0604",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Why your *menu photos* are costing you sales",
+  "beats": [
+   {
+    "say": "Dishes with no photo get ignored. Dishes with bad photos get skipped.",
+    "text": "No photo, *no order*",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "Customers see photos and prices for every dish when they search.",
+    "text": "Photos for *every dish*",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "You can upload them and change them from the dashboard anytime.",
+    "text": "Edit from *dashboard*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Start with your top five dishes today.",
+    "text": "Start with *five*"
+   }
+  ],
+  "cta": "Fix your menu photos",
+  "title": "Restaurant menu photos mistakes",
+  "keywords": [
+   "menu photos",
+   "dish photos qr menu",
+   "restaurant photography",
+   "menu design mistakes",
+   "qr menu photos"
+  ]
+ },
+ {
+  "id": "y0605",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Help guests find a dish in *two seconds*",
+  "beats": [
+   {
+    "say": "A long menu is a maze on a small phone.",
+    "text": "Long menu, *small screen*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Categories like starters, mains and breads help guests browse.",
+    "text": "Starters. Mains. *Breads*",
+    "screen": "c-categories-2"
+   },
+   {
+    "say": "Search finds a dish across the whole menu.",
+    "text": "Search the *whole menu*",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "Shorter hunt, faster order.",
+    "text": "Faster *order*"
+   }
+  ],
+  "cta": "Make browsing painless",
+  "title": "QR menu search and categories",
+  "keywords": [
+   "menu search",
+   "menu categories",
+   "qr menu easy browsing",
+   "find dishes menu",
+   "customer menu experience"
+  ]
+ },
+ {
+  "id": "y0606",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Vegetarian guests will *love* this one button",
+  "beats": [
+   {
+    "say": "A vegetarian family should not scroll through 60 non-veg dishes.",
+    "text": "60 dishes, *no veg*?",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "A one-tap veg filter trims the whole menu.",
+    "text": "One-tap *filter*",
+    "screen": "w27-1"
+   },
+   {
+    "say": "It works instantly.",
+    "text": "*Instantly*",
+    "screen": "c-veg-2"
+   },
+   {
+    "say": "Then they browse by category as usual.",
+    "text": "Then *browse*",
+    "screen": "w27-2"
+   }
+  ],
+  "cta": "Serve veg guests faster",
+  "title": "Veg filter on restaurant QR menu",
+  "keywords": [
+   "veg filter menu",
+   "pure veg menu",
+   "qr menu veg only",
+   "vegetarian customers",
+   "menu filter"
+  ]
+ },
+ {
+  "id": "y0607",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Pay-at-counter guests get a *code to show*",
+  "beats": [
+   {
+    "say": "Some guests order on their phone and pay at the counter.",
+    "text": "Order on phone, *pay at counter*",
+    "screen": "w24-1"
+   },
+   {
+    "say": "They get a six-digit code and QR on the confirmation screen.",
+    "text": "*6-digit code* and QR",
+    "screen": "w24-2"
+   },
+   {
+    "say": "The cashier finds the order fast.",
+    "text": "Cashier *finds it fast*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "No more asking, what did you order?",
+    "text": "No more *what did you order*"
+   }
+  ],
+  "cta": "Reduce counter confusion",
+  "title": "Pay at counter order code for restaurants",
+  "keywords": [
+   "pay at counter",
+   "order code restaurant",
+   "qr menu pay later",
+   "counter payment",
+   "pickup order code"
+  ]
+ },
+ {
+  "id": "y0608",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Take UPI, card or cash *in 30 seconds*",
+  "beats": [
+   {
+    "say": "Slow payment ruins a good meal.",
+    "text": "Slow bill, *sour meal*"
+   },
+   {
+    "say": "AviQR checkout supports UPI, card, cash or wallet.",
+    "text": "UPI. Card. *Cash*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Online payments are Razorpay powered.",
+    "text": "Online *payments*",
+    "screen": "w12-2"
+   },
+   {
+    "say": "Guests finish in about thirty seconds.",
+    "text": "*30 seconds*",
+    "screen": "w12-1"
+   }
+  ],
+  "cta": "Make paying painless",
+  "title": "QR menu checkout with UPI card and cash",
+  "keywords": [
+   "upi payment restaurant",
+   "qr menu payment",
+   "razorpay restaurant",
+   "restaurant checkout",
+   "pay by qr"
+  ]
+ },
+ {
+  "id": "y0609",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "How to set up your *first table QR* today",
+  "beats": [
+   {
+    "say": "You can be live with a QR menu in one afternoon.",
+    "text": "Live *this afternoon*"
+   },
+   {
+    "say": "Step one: add your menu, or photograph the printed one.",
+    "text": "Step 1: *add the menu*",
+    "screen": "o-ocr-1"
+   },
+   {
+    "say": "Step two: generate table QR codes.",
+    "text": "Step 2: *table QR codes*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Step three: print and stick them. Guests scan and the live menu opens.",
+    "text": "Step 3: *print, stick, scan*",
+    "screen": "o-qr-2"
+   }
+  ],
+  "cta": "Set up in an afternoon",
+  "title": "How to set up a table QR code for a restaurant",
+  "keywords": [
+   "set up qr menu",
+   "table qr setup",
+   "restaurant qr code how to",
+   "qr menu steps",
+   "start digital menu"
+  ]
+ },
+ {
+  "id": "y0610",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Make a free QR for your menu in *one minute*",
+  "beats": [
+   {
+    "say": "Already have a menu link? You are one step from a QR.",
+    "text": "Link in, *QR out*",
+    "screen": "w28-1"
+   },
+   {
+    "say": "Paste the link into the AviQR QR generator.",
+    "text": "Paste the *link*",
+    "screen": "w28-1"
+   },
+   {
+    "say": "It is free and needs no signup.",
+    "text": "Free, *no signup*",
+    "screen": "w28-2"
+   },
+   {
+    "say": "Download, print and put it on the table.",
+    "text": "Print and *place*"
+   }
+  ],
+  "cta": "Try it free",
+  "title": "Free QR code generator for restaurant menu",
+  "keywords": [
+   "free qr code generator",
+   "menu qr code",
+   "qr code for menu link",
+   "create menu qr",
+   "qr code no signup"
+  ]
+ },
+ {
+  "id": "y0611",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: QR menus are *only for fancy places*",
+  "beats": [
+   {
+    "say": "Many owners think QR menus are for big cafes. Not true.",
+    "text": "Not just *big cafes*"
+   },
+   {
+    "say": "Guests need no app, so it works in a tea stall or a fine diner.",
+    "text": "No app, *any place*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "A printed menu goes out of date. A live one does not.",
+    "text": "Always *current*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "You can start free on aviqr.com.",
+    "text": "*Start free*"
+   }
+  ],
+  "cta": "Small places win too",
+  "title": "Are QR menus only for big restaurants",
+  "keywords": [
+   "qr menu small restaurant",
+   "qr menu cafe",
+   "qr menu for dhaba",
+   "digital menu small business",
+   "qr menu myth"
+  ]
+ },
+ {
+  "id": "y0612",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Say you reprint menus *4 times a year*",
+  "beats": [
+   {
+    "say": "Say you reprint menus four times a year at a few thousand rupees each time.",
+    "text": "Reprints *add up*"
+   },
+   {
+    "say": "Add the crossed-out prices and the wrong bills.",
+    "text": "Crossed-out *prices*"
+   },
+   {
+    "say": "A permanent QR means you edit once and nothing gets reprinted.",
+    "text": "Edit, *do not reprint*",
+    "screen": "w03-2"
+   },
+   {
+    "say": "Work out your own number. It may surprise you.",
+    "text": "Check *your* number",
+    "screen": "o-menu-2"
+   }
+  ],
+  "cta": "Do your own maths",
+  "title": "Cost of reprinting restaurant menus",
+  "keywords": [
+   "menu printing cost",
+   "reprint menu",
+   "qr menu savings",
+   "restaurant cost saving",
+   "digital menu roi"
+  ]
+ },
+ {
+  "id": "y0613",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Mistake: *one login* for every staff member",
+  "beats": [
+   {
+    "say": "One shared password means no one knows who changed the price.",
+    "text": "Who changed *that price*?",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Give each person their own login.",
+    "text": "Own login, *own trail*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Each role sees only what it needs.",
+    "text": "Only what they *need*",
+    "screen": "o-staff-2"
+   },
+   {
+    "say": "Safer, simpler and fair to your team.",
+    "text": "Safer *team*"
+   }
+  ],
+  "cta": "Stop sharing logins",
+  "title": "Restaurant staff login mistakes",
+  "keywords": [
+   "shared login mistake",
+   "pos staff accounts",
+   "restaurant security",
+   "staff access control",
+   "who changed the price"
+  ]
+ },
+ {
+  "id": "y0614",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "3 screens every *restaurant owner* should open daily",
+  "beats": [
+   {
+    "say": "Three screens, five minutes, every morning.",
+    "text": "3 screens, *5 minutes*"
+   },
+   {
+    "say": "One: the dashboard for revenue and active orders.",
+    "text": "1. *Dashboard*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Two: inventory for anything running low.",
+    "text": "2. *Low stock*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Three: reports for yesterday's sales. That is your day sorted.",
+    "text": "3. *Yesterday's report*",
+    "screen": "o-reports-1"
+   }
+  ],
+  "cta": "Build the habit",
+  "title": "Daily restaurant owner checklist",
+  "keywords": [
+   "restaurant daily checklist",
+   "owner routine",
+   "restaurant management tips",
+   "check dashboard daily",
+   "restaurant owner habits"
+  ]
+ },
+ {
+  "id": "y0615",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "A cafe owner *stopped* shouting at the kitchen",
+  "beats": [
+   {
+    "say": "Picture a small cafe where the waiter yells orders across the counter.",
+    "text": "Orders *shouted* across",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Now the same cafe puts the order on a kitchen screen.",
+    "text": "Orders on a *screen*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "The cook taps accept, cooking, ready.",
+    "text": "Tap. Tap. *Tap*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "The shouting stops. Imagine that in your place.",
+    "text": "The shouting *stops*"
+   }
+  ],
+  "cta": "Quiet the kitchen",
+  "title": "Cafe kitchen order management story",
+  "keywords": [
+   "cafe kitchen orders",
+   "kot cafe",
+   "restaurant story",
+   "kitchen communication",
+   "cafe order management"
+  ]
+ },
+ {
+  "id": "y0616",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: can a menu show a *3D dish*?",
+  "beats": [
+   {
+    "say": "Quick quiz. Can a QR menu show a 3D model of a dish?",
+    "text": "3D dish: *yes or no*?"
+   },
+   {
+    "say": "Yes. AviQR supports a short video or a 3D model.",
+    "text": "A *yes*, with video",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "Customers see it right on the menu before ordering.",
+    "text": "On the *menu itself*",
+    "screen": "c-media-2"
+   },
+   {
+    "say": "Which of your dishes deserves one first?",
+    "text": "Which dish *first*?"
+   }
+  ],
+  "cta": "Try it on your best seller",
+  "title": "Restaurant menu quiz about dish previews",
+  "keywords": [
+   "qr menu quiz",
+   "dish video menu",
+   "3d food menu",
+   "restaurant quiz",
+   "menu features"
+  ]
+ },
+ {
+  "id": "y0617",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Change your menu *mid-service* without a fuss",
+  "beats": [
+   {
+    "say": "The tandoor is down and guests keep ordering kebabs.",
+    "text": "Kebabs *unavailable*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Toggle availability in the dashboard.",
+    "text": "Toggle *availability*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "The change reaches every QR code instantly.",
+    "text": "Instantly *everywhere*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "No disappointed guests, no awkward apologies.",
+    "text": "No *awkward sorry*"
+   }
+  ],
+  "cta": "Stop selling what you cannot serve",
+  "title": "Mark menu items unavailable instantly",
+  "keywords": [
+   "item unavailable",
+   "86 an item",
+   "menu availability",
+   "out of stock menu",
+   "restaurant menu live"
+  ]
+ },
+ {
+  "id": "y0618",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Sync your menu to *delivery apps* from one POS",
+  "beats": [
+   {
+    "say": "Updating the menu in three apps one by one is exhausting.",
+    "text": "Three apps, *three edits*",
+    "screen": "w16-1"
+   },
+   {
+    "say": "AviQR syncs your menu to Zomato, Swiggy and other apps.",
+    "text": "Sync to *delivery apps*",
+    "screen": "w16-1"
+   },
+   {
+    "say": "Flip any item on or off from the POS.",
+    "text": "Item *ON or OFF*",
+    "screen": "w16-2"
+   },
+   {
+    "say": "One POS, every channel.",
+    "text": "*One* POS",
+    "screen": "o-orders-1"
+   }
+  ],
+  "cta": "Run delivery from one place",
+  "title": "Sync restaurant menu to delivery apps",
+  "keywords": [
+   "zomato swiggy menu sync",
+   "delivery app menu sync",
+   "online ordering restaurant",
+   "item on off delivery",
+   "restaurant pos integration"
+  ]
+ },
+ {
+  "id": "y0619",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "The *one number* that tells you when to hire",
+  "beats": [
+   {
+    "say": "Are you short of staff, or just short at 8 pm?",
+    "text": "Short at *8 pm*?",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Peak hours in analytics show when orders pile up.",
+    "text": "Peak *hours*",
+    "screen": "o-analytics-2"
+   },
+   {
+    "say": "Add a person for those hours, not the whole day.",
+    "text": "Staff the *peak*"
+   },
+   {
+    "say": "Data makes the decision easy.",
+    "text": "Let the *data* decide",
+    "screen": "o-analytics-1"
+   }
+  ],
+  "cta": "Staff to the demand",
+  "title": "Use restaurant analytics for staffing",
+  "keywords": [
+   "peak hours restaurant",
+   "staff scheduling",
+   "restaurant staffing",
+   "sales trends",
+   "when to hire restaurant"
+  ]
+ },
+ {
+  "id": "y0620",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Stop *guessing* how much to prep tomorrow",
+  "beats": [
+   {
+    "say": "Over-prep wastes food. Under-prep loses sales.",
+    "text": "Waste or *lost sales*"
+   },
+   {
+    "say": "AviQR includes demand forecasting among its AI features.",
+    "text": "*AI forecasting*",
+    "screen": "w14-1"
+   },
+   {
+    "say": "Use it with your analytics to plan prep.",
+    "text": "Plan *prep*",
+    "screen": "o-ai-1"
+   },
+   {
+    "say": "Smarter prep, less in the bin.",
+    "text": "Less *waste*",
+    "screen": "o-analytics-1"
+   }
+  ],
+  "cta": "Prep what sells",
+  "title": "Demand forecasting for restaurants",
+  "keywords": [
+   "demand forecasting restaurant",
+   "reduce food wastage",
+   "ai forecast restaurant",
+   "prep planning",
+   "restaurant ai tools"
+  ]
+ },
+ {
+  "id": "y0621",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Make your customers' *bill break-up* crystal clear",
+  "beats": [
+   {
+    "say": "Customers argue when they cannot read the bill.",
+    "text": "Unclear bill, *argument*",
+    "screen": "w08-2"
+   },
+   {
+    "say": "AviQR itemises discounts and service charges.",
+    "text": "Itemised *discounts*",
+    "screen": "w08-2"
+   },
+   {
+    "say": "Taxes are separated, and bills are GST-ready.",
+    "text": "GST-*ready*",
+    "screen": "o-billing-2"
+   },
+   {
+    "say": "Clear bills mean quick payments.",
+    "text": "Clear bill, *quick pay*"
+   }
+  ],
+  "cta": "Keep bills transparent",
+  "title": "Itemised restaurant bills with discounts and service charge",
+  "keywords": [
+   "itemised bill restaurant",
+   "service charge bill",
+   "discount on bill",
+   "gst bill breakup",
+   "pos billing"
+  ]
+ },
+ {
+  "id": "y0622",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "Takeaway bill in *five taps*",
+  "beats": [
+   {
+    "say": "A phone order, a walk-in, a pickup. Billing should not slow you down.",
+    "text": "Counter *queue*",
+    "screen": "o-billing-1"
+   },
+   {
+    "say": "Pick the order type: dine-in, takeaway or delivery.",
+    "text": "Pick *order type*",
+    "screen": "o-billing-1"
+   },
+   {
+    "say": "Add items by shortcode.",
+    "text": "Add by *shortcode*",
+    "screen": "o-shortcodes-1"
+   },
+   {
+    "say": "Print the GST-ready bill and hand it over.",
+    "text": "Print and *go*",
+    "screen": "o-billing-2"
+   }
+  ],
+  "cta": "Speed up the counter",
+  "title": "Takeaway billing in a restaurant POS",
+  "keywords": [
+   "takeaway billing",
+   "pos takeaway order",
+   "quick takeaway",
+   "counter billing",
+   "restaurant pos"
+  ]
+ },
+ {
+  "id": "y0623",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Welcome guests with *the right language*",
+  "beats": [
+   {
+    "say": "Tourists from Chennai in a Delhi cafe, can they read your menu?",
+    "text": "Can they *read it*?",
+    "screen": "c-language-1"
+   },
+   {
+    "say": "They pick their language right on the menu.",
+    "text": "Pick *their language*",
+    "screen": "c-language-2"
+   },
+   {
+    "say": "Hindi, Tamil, Telugu, Kannada, Bengali, Marathi and more.",
+    "text": "Six and *more*",
+    "screen": "w02-2"
+   },
+   {
+    "say": "Welcome feels better in your own language.",
+    "text": "Warm *welcome*"
+   }
+  ],
+  "cta": "Serve everyone",
+  "title": "QR menu language tips for tourist spots",
+  "keywords": [
+   "tourist restaurant menu",
+   "regional menu language",
+   "qr menu translation",
+   "customer language menu",
+   "multilingual cafe"
+  ]
+ },
+ {
+  "id": "y0624",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "3 steps to *loyalty points* in your cafe",
+  "beats": [
+   {
+    "say": "You do not need a card or a punch sheet.",
+    "text": "No *punch cards*"
+   },
+   {
+    "say": "Step one: switch on loyalty in the dashboard.",
+    "text": "Step 1: *switch on*",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "Step two: customers earn points on every order.",
+    "text": "Step 2: *earn points*",
+    "screen": "w13-1"
+   },
+   {
+    "say": "Step three: they move from Bronze to Platinum and redeem automatically.",
+    "text": "Step 3: *tiers*",
+    "screen": "o-loyalty-2"
+   }
+  ],
+  "cta": "Start rewarding today",
+  "title": "How to start a loyalty program in a cafe",
+  "keywords": [
+   "start loyalty program",
+   "cafe loyalty",
+   "loyalty tiers setup",
+   "restaurant rewards",
+   "repeat customers cafe"
+  ]
+ },
+ {
+  "id": "y0625",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Win back guests who *stopped coming*",
+  "beats": [
+   {
+    "say": "A regular who vanishes is a silent loss.",
+    "text": "Quiet *loss*"
+   },
+   {
+    "say": "Send an SMS campaign to the right customer group.",
+    "text": "SMS to a *group*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "A small offer can bring them back.",
+    "text": "One *offer*",
+    "screen": "w20-1"
+   },
+   {
+    "say": "It runs automatically, with no manual follow-up.",
+    "text": "No *manual follow-up*",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "cta": "Reach them again",
+  "title": "Win back lapsed restaurant customers",
+  "keywords": [
+   "win back customers",
+   "restaurant retention",
+   "sms campaign",
+   "lapsed customers",
+   "customer groups sms"
+  ]
+ },
+ {
+  "id": "y0626",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Order status that *refreshes itself* for guests",
+  "beats": [
+   {
+    "say": "A guest closes the tab and forgets their order. Now what?",
+    "text": "Guest *lost the page*",
+    "screen": "w25-1"
+   },
+   {
+    "say": "Order history shows confirmed, preparing, ready and served.",
+    "text": "Confirmed to *Served*",
+    "screen": "w25-1"
+   },
+   {
+    "say": "It refreshes every few seconds, so no reload is needed.",
+    "text": "Refreshes *by itself*",
+    "screen": "w25-2"
+   },
+   {
+    "say": "Fewer questions for your staff.",
+    "text": "Fewer *questions*"
+   }
+  ],
+  "cta": "Keep guests in the loop",
+  "title": "Live order status in order history",
+  "keywords": [
+   "order status history",
+   "customer order tracking",
+   "restaurant order status",
+   "served status",
+   "qr menu orders"
+  ]
+ },
+ {
+  "id": "y0627",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "What your guests see *after they scan*",
+  "beats": [
+   {
+    "say": "Ever scanned your own QR to see what guests see?",
+    "text": "Scan *your own* QR",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "They land on the menu with dish photos.",
+    "text": "Menu and *photos*",
+    "screen": "w29-1"
+   },
+   {
+    "say": "They add to cart and track the order.",
+    "text": "Cart and *tracking*",
+    "screen": "w29-1"
+   },
+   {
+    "say": "All in the browser, with no login and no app.",
+    "text": "No login, *no app*",
+    "screen": "w29-2"
+   }
+  ],
+  "cta": "See it as a guest",
+  "title": "What customers see after scanning a QR menu",
+  "keywords": [
+   "qr menu customer view",
+   "scan qr menu",
+   "customer menu experience",
+   "qr menu order flow",
+   "restaurant qr guest journey"
+  ]
+ },
+ {
+  "id": "y0628",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Test your menu like a *customer* every Monday",
+  "beats": [
+   {
+    "say": "Wrong price or missing dish? Guests notice before you do.",
+    "text": "Guests *notice first*",
+    "screen": "c-scan-2"
+   },
+   {
+    "say": "Scan your own QR every Monday.",
+    "text": "Scan on *Monday*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "Check prices, photos and availability.",
+    "text": "Prices. Photos. *Availability*",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "Fix them in the dashboard and it is live at once.",
+    "text": "Fix, *live at once*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "cta": "Make it a habit",
+  "title": "Weekly QR menu check for restaurants",
+  "keywords": [
+   "test qr menu",
+   "restaurant menu check",
+   "weekly checklist restaurant",
+   "menu accuracy",
+   "customer view menu"
+  ]
+ },
+ {
+  "id": "y0629",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Under *5 minutes* to a digital menu",
+  "beats": [
+   {
+    "say": "Digitizing a menu used to mean a week of typing.",
+    "text": "A week of *typing*"
+   },
+   {
+    "say": "With AviQR you photograph the menu and AI reads it.",
+    "text": "AI *reads it*",
+    "screen": "o-ocr-1"
+   },
+   {
+    "say": "Your digital menu is ready in under five minutes.",
+    "text": "Under *5 minutes*",
+    "screen": "w04-2"
+   },
+   {
+    "say": "Time it with your own menu.",
+    "text": "Try *your own*",
+    "screen": "o-ocr-2"
+   }
+  ],
+  "cta": "Time it yourself",
+  "title": "How fast is AI menu digitization",
+  "keywords": [
+   "menu digitization time",
+   "ai menu reader",
+   "printed menu scan",
+   "digital menu quickly",
+   "qr menu setup time"
+  ]
+ },
+ {
+  "id": "y0630",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "4 things to check *after* AI reads your menu",
+  "beats": [
+   {
+    "say": "AI is fast, but a quick review keeps your menu perfect.",
+    "text": "Review *then publish*",
+    "screen": "o-ocr-2"
+   },
+   {
+    "say": "One: check every price.",
+    "text": "1. *Prices*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Two: confirm veg and non-veg and categories.",
+    "text": "2. *Veg and categories*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Three and four: add photos and variants for your best sellers.",
+    "text": "3. *Photos*. 4. *Variants*",
+    "screen": "o-variations-1"
+   }
+  ],
+  "cta": "Review, then publish",
+  "title": "Check your menu after AI scanning",
+  "keywords": [
+   "ai menu scan check",
+   "digital menu review",
+   "menu setup checklist",
+   "verify menu prices",
+   "qr menu setup tips"
+  ]
+ },
+ {
+  "id": "y0631",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Your owner login is *for you*, not everyone",
+  "beats": [
+   {
+    "say": "Some screens are for your eyes only: reports, settings, pricing.",
+    "text": "Reports are *yours*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "AviQR roles keep owner, manager, kitchen and cashier apart.",
+    "text": "Four roles",
+    "screen": "w22-1"
+   },
+   {
+    "say": "Each login opens only its own screens.",
+    "text": "Only *its* screens",
+    "screen": "w22-2"
+   },
+   {
+    "say": "Hand out the logins without handing out the keys.",
+    "text": "Logins, *not keys*",
+    "screen": "o-staff-2"
+   }
+  ],
+  "cta": "Keep control",
+  "title": "Owner login and role access in restaurants",
+  "keywords": [
+   "owner login restaurant",
+   "restaurant access",
+   "staff roles",
+   "pos permissions",
+   "owner vs staff"
+  ]
+ },
+ {
+  "id": "y0632",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "How to add a *cashier* in 3 steps",
+  "beats": [
+   {
+    "say": "New cashier starts tomorrow. Do you share your password?",
+    "text": "Do not *share yours*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Step one: open staff roles.",
+    "text": "Step 1: *staff roles*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Step two: create a cashier login.",
+    "text": "Step 2: *create login*",
+    "screen": "o-staff-2"
+   },
+   {
+    "say": "Step three: they sign in and see only billing and order history.",
+    "text": "Step 3: *billing only*",
+    "screen": "r-cashier-2"
+   }
+  ],
+  "cta": "Add your team today",
+  "title": "How to add a cashier login in a restaurant",
+  "keywords": [
+   "add cashier login",
+   "create staff account restaurant",
+   "pos user setup",
+   "cashier setup",
+   "restaurant staff setup"
+  ]
+ },
+ {
+  "id": "y0633",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "How to add a *kitchen tablet* in 3 steps",
+  "beats": [
+   {
+    "say": "A cheap tablet can become your kitchen screen.",
+    "text": "Tablet = *kitchen screen*",
+    "screen": "w05-2"
+   },
+   {
+    "say": "Step one: create a kitchen login.",
+    "text": "Step 1: *kitchen login*",
+    "screen": "r-kitchen-1"
+   },
+   {
+    "say": "Step two: sign in on the tablet. It opens only the KOT.",
+    "text": "Step 2: *sign in*",
+    "screen": "r-kitchen-2"
+   },
+   {
+    "say": "Step three: mount it where the chef can see it.",
+    "text": "Step 3: *mount it*",
+    "screen": "o-kot-1"
+   }
+  ],
+  "cta": "Set up the pass",
+  "title": "How to set up a kitchen display tablet",
+  "keywords": [
+   "kitchen tablet setup",
+   "kot screen setup",
+   "kitchen login",
+   "kitchen display restaurant",
+   "restaurant tech setup"
+  ]
+ },
+ {
+  "id": "y0634",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Your *manager* can fix a bill, not your settings",
+  "beats": [
+   {
+    "say": "A bill goes wrong on a busy night. Who fixes it?",
+    "text": "Bill went *wrong*",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "Your manager runs daily operations from their login.",
+    "text": "Manager *runs the day*",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "But they never see the owner's settings.",
+    "text": "Settings *stay safe*",
+    "screen": "r-manager-2"
+   },
+   {
+    "say": "You stay in control even when you are away.",
+    "text": "Control *from afar*"
+   }
+  ],
+  "cta": "Delegate smartly",
+  "title": "Manager login access in restaurants",
+  "keywords": [
+   "manager access restaurant",
+   "manager role pos",
+   "bill correction manager",
+   "restaurant operations access",
+   "delegate management"
+  ]
+ },
+ {
+  "id": "y0635",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Mistake: giving your helper *the whole dashboard*",
+  "beats": [
+   {
+    "say": "Your helper only needs to update the menu.",
+    "text": "Needs *menu only*",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "Give them a menu-editor login.",
+    "text": "Menu-*editor* login",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "It edits the menu and nothing else.",
+    "text": "Nothing *else*",
+    "screen": "r-menu-editor-2"
+   },
+   {
+    "say": "Fewer risks, same speed.",
+    "text": "Same speed, *less risk*"
+   }
+  ],
+  "cta": "Limit access smartly",
+  "title": "Restaurant dashboard access mistakes",
+  "keywords": [
+   "dashboard access mistake",
+   "staff permissions",
+   "limited access",
+   "restaurant security",
+   "menu editor role"
+  ]
+ },
+ {
+  "id": "y0636",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: A waiter checks if table 5's order is *ready*",
+  "beats": [
+   {
+    "say": "The waiter does not walk to the kitchen to ask. He checks his phone.",
+    "text": "Phone, *not kitchen walk*",
+    "screen": "r-order-viewer-1"
+   },
+   {
+    "say": "Order viewer login shows orders as they come.",
+    "text": "Orders as they *come*",
+    "screen": "r-order-viewer-1"
+   },
+   {
+    "say": "He cannot change billing or the menu, only see.",
+    "text": "*View only*",
+    "screen": "r-order-viewer-2"
+   },
+   {
+    "say": "Food reaches the table faster.",
+    "text": "Food *faster*"
+   }
+  ],
+  "cta": "Speed up service",
+  "title": "Waiter order status screen",
+  "keywords": [
+   "waiter order status",
+   "table order ready",
+   "floor staff screen",
+   "restaurant service speed",
+   "order viewer"
+  ]
+ },
+ {
+  "id": "y0637",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: You check sales from *a wedding hall*",
+  "beats": [
+   {
+    "say": "You are at a family function but it is a Saturday.",
+    "text": "Away on *Saturday*"
+   },
+   {
+    "say": "Open the dashboard on your phone.",
+    "text": "Open the *dashboard*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Revenue and active orders are right there, live.",
+    "text": "Revenue, *live*",
+    "screen": "o-dashboard-2"
+   },
+   {
+    "say": "Enjoy the function. The restaurant is in view.",
+    "text": "Enjoy, *stay informed*"
+   }
+  ],
+  "cta": "Run it from anywhere",
+  "title": "Check restaurant sales remotely",
+  "keywords": [
+   "check sales remotely",
+   "restaurant dashboard mobile",
+   "remote restaurant management",
+   "owner away",
+   "live revenue"
+  ]
+ },
+ {
+  "id": "y0638",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Say a dish costs *₹80* to make and sells at ₹120",
+  "beats": [
+   {
+    "say": "Say a dish sells at 120 rupees and you think it costs 80. Margin is 40.",
+    "text": "Sells *120*, costs *80*?",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "If the real cost is 95 because you forgot oil and packaging, margin is 25.",
+    "text": "Real cost *95*",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Recipe costing shows the real cost per dish.",
+    "text": "Real *cost per recipe*",
+    "screen": "w21-1"
+   },
+   {
+    "say": "Price from facts, not from guesses.",
+    "text": "Facts, *not guesses*"
+   }
+  ],
+  "cta": "Know your margin",
+  "title": "Restaurant dish margin and recipe costing",
+  "keywords": [
+   "dish margin",
+   "food cost percentage",
+   "recipe cost",
+   "restaurant profit per dish",
+   "menu pricing"
+  ]
+ },
+ {
+  "id": "y0639",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: inventory software *is for big chains*",
+  "beats": [
+   {
+    "say": "Many owners think stock tracking is for big chains.",
+    "text": "Only for *big chains*?",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "A small kitchen runs out of the same key items.",
+    "text": "Same *shortages*",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "Track raw materials and get low-stock alerts.",
+    "text": "Low-stock *alerts*",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Small places feel the loss more, so they gain more.",
+    "text": "Small gains *big*"
+   }
+  ],
+  "cta": "Small kitchens need it too",
+  "title": "Inventory software for small restaurants",
+  "keywords": [
+   "small restaurant inventory",
+   "inventory myth",
+   "raw material tracking",
+   "low stock small cafe",
+   "restaurant stock control"
+  ]
+ },
+ {
+  "id": "y0640",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: which *three* roles sit in AviQR?",
+  "beats": [
+   {
+    "say": "Quick quiz. Owner, manager, kitchen, cashier. Which of these get their own login?",
+    "text": "Which get *logins*?",
+    "screen": "w22-1"
+   },
+   {
+    "say": "All four do. Plus menu-editor and order-viewer logins.",
+    "text": "All *four*, plus two",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "Each sees only what its role needs.",
+    "text": "Role = *view*",
+    "screen": "o-staff-2"
+   },
+   {
+    "say": "Which role do you still share a password for?",
+    "text": "Who *shares* a password?"
+   }
+  ],
+  "cta": "Name them in comments",
+  "title": "Restaurant staff roles quiz",
+  "keywords": [
+   "staff roles quiz",
+   "pos roles",
+   "restaurant logins",
+   "kitchen cashier manager",
+   "aviqr roles"
+  ]
+ },
+ {
+  "id": "y0641",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Let guests order *without waiting* for a waiter",
+  "beats": [
+   {
+    "say": "Guests wait, wave and sigh. Meanwhile your waiter is busy elsewhere.",
+    "text": "Waiting *waving*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "They scan the table QR and order on their own phone.",
+    "text": "Scan, *order*",
+    "screen": "o-qr-2"
+   },
+   {
+    "say": "The order lands in the kitchen straight away.",
+    "text": "Kitchen *instantly*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "Waiters now serve, not take orders.",
+    "text": "Serve, not *take*"
+   }
+  ],
+  "cta": "Speed up the table",
+  "title": "QR ordering reduces waiter wait",
+  "keywords": [
+   "qr ordering restaurant",
+   "table ordering",
+   "waiter shortage",
+   "order from table",
+   "restaurant service speed"
+  ]
+ },
+ {
+  "id": "y0642",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Your *whole restaurant* behind one QR",
+  "beats": [
+   {
+    "say": "Menu, ordering, kitchen, billing and loyalty used to be five tools.",
+    "text": "Five tools, *one problem*",
+    "screen": "w30-1"
+   },
+   {
+    "say": "AviQR puts the QR menu, kitchen screen and POS in one dashboard.",
+    "text": "One *dashboard*",
+    "screen": "w05-2"
+   },
+   {
+    "say": "Plus payments and loyalty.",
+    "text": "Plus *payments*, *loyalty*",
+    "screen": "w13-1"
+   },
+   {
+    "say": "Start free and see how it fits.",
+    "text": "Start *free*",
+    "screen": "w30-2"
+   }
+  ],
+  "cta": "See the full platform",
+  "title": "One QR for your whole restaurant",
+  "keywords": [
+   "one qr restaurant",
+   "restaurant os",
+   "aviqr platform",
+   "qr menu pos kot",
+   "restaurant management qr"
+  ]
+ },
+ {
+  "id": "y0643",
+  "fmt": "feature",
+  "topic": "chain",
+  "hook": "Built for *every kind* of food business",
+  "beats": [
+   {
+    "say": "Cafe, QSR, fine dining, cloud kitchen. Different shops, same headaches.",
+    "text": "Same *headaches*",
+    "screen": "w23-1"
+   },
+   {
+    "say": "AviQR brings multi-outlet brands onto one platform.",
+    "text": "One *platform*",
+    "screen": "w23-1"
+   },
+   {
+    "say": "It is built for every kind of food business.",
+    "text": "Every *kind*",
+    "screen": "w23-2"
+   },
+   {
+    "say": "See sales across the brand from one login.",
+    "text": "One *login*",
+    "screen": "s-1-1"
+   }
+  ],
+  "cta": "Scale without chaos",
+  "title": "One platform for multi outlet restaurant brands",
+  "keywords": [
+   "multi outlet restaurant platform",
+   "restaurant chain software",
+   "food business software",
+   "qr menu pos platform",
+   "franchise restaurant"
+  ]
+ },
+ {
+  "id": "y0644",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Set a *different menu* for your terrace",
+  "beats": [
+   {
+    "say": "Your terrace serves a shorter menu with different prices.",
+    "text": "Terrace, *own menu*",
+    "screen": "o-areas-1"
+   },
+   {
+    "say": "Create it as a dine-in area.",
+    "text": "Create *an area*",
+    "screen": "w18-1"
+   },
+   {
+    "say": "Give it its own pricing.",
+    "text": "Own *pricing*",
+    "screen": "o-areas-2"
+   },
+   {
+    "say": "Guests at the terrace scan and see only what applies.",
+    "text": "Right *menu*, right table",
+    "screen": "w18-2"
+   }
+  ],
+  "cta": "Match the menu to the area",
+  "title": "Terrace seating menu and pricing",
+  "keywords": [
+   "terrace menu",
+   "outdoor seating menu",
+   "separate menu seating area",
+   "area pricing restaurant",
+   "dine in area"
+  ]
+ },
+ {
+  "id": "y0645",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "The *size and add-on* trick for higher bills",
+  "beats": [
+   {
+    "say": "A large size and an add-on can add 30 rupees to many orders.",
+    "text": "Small adds, *big totals*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Set variants with their own prices, like regular and large.",
+    "text": "Regular, *large*",
+    "screen": "w15-1"
+   },
+   {
+    "say": "Add-ons show up when the customer picks the dish.",
+    "text": "Shown *at the pick*",
+    "screen": "o-variations-2"
+   },
+   {
+    "say": "No pushy waiter needed.",
+    "text": "No *pushy* waiter",
+    "screen": "w15-2"
+   }
+  ],
+  "cta": "Lift your average bill",
+  "title": "Upsell with size variants and add-ons",
+  "keywords": [
+   "upsell restaurant",
+   "menu size variants",
+   "add-ons upsell",
+   "increase average bill",
+   "restaurant pricing"
+  ]
+ },
+ {
+  "id": "y0646",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Get your *festival menu* live at midnight",
+  "beats": [
+   {
+    "say": "Festival day means a special price list and zero time to change it.",
+    "text": "Festival, *no time*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Schedule festival pricing by date.",
+    "text": "Priced by *date*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "It switches automatically, and switches back after.",
+    "text": "Back to normal, *automatically*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "You enjoy the festival with your family.",
+    "text": "Enjoy the *festival*"
+   }
+  ],
+  "cta": "Schedule your festival",
+  "title": "Festival pricing for restaurants",
+  "keywords": [
+   "festival menu pricing",
+   "diwali menu",
+   "festival offers restaurant",
+   "scheduled prices",
+   "holiday menu"
+  ]
+ },
+ {
+  "id": "y0647",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Know your *rush hour* before it hits",
+  "beats": [
+   {
+    "say": "The rush always surprises you. It should not.",
+    "text": "Rush *surprises*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Analytics show peak hours and top items.",
+    "text": "Peak hours, *top items*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "See revenue trends in real time.",
+    "text": "Real-time *trends*",
+    "screen": "w19-2"
+   },
+   {
+    "say": "Plan staff and prep for those hours.",
+    "text": "Plan *for it*",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "cta": "Plan the rush",
+  "title": "Find peak hours in your restaurant",
+  "keywords": [
+   "peak hours restaurant",
+   "busy hours analytics",
+   "restaurant traffic",
+   "staff rush planning",
+   "sales by hour"
+  ]
+ },
+ {
+  "id": "y0648",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Spot *fraud* before it hurts",
+  "beats": [
+   {
+    "say": "Billing leaks are real in restaurants, and hard to see.",
+    "text": "Hidden *leaks*",
+    "screen": "o-ai-1"
+   },
+   {
+    "say": "Fraud detection is one of AviQR's AI features.",
+    "text": "*Fraud* detection",
+    "screen": "w14-1"
+   },
+   {
+    "say": "Use it along with staff roles and order history.",
+    "text": "Plus *history*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "You see the problem sooner.",
+    "text": "Spot it *sooner*"
+   }
+  ],
+  "cta": "Watch your till",
+  "title": "Fraud detection for restaurant billing",
+  "keywords": [
+   "pos fraud detection",
+   "restaurant theft",
+   "billing fraud",
+   "ai fraud restaurant",
+   "staff misuse"
+  ]
+ },
+ {
+  "id": "y0649",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "5 things your *kitchen display* should show",
+  "beats": [
+   {
+    "say": "Does your kitchen screen pass this test?",
+    "text": "The *5* test",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "One: new orders stand out.",
+    "text": "1. *New orders*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Two: cooking and finishing stages.",
+    "text": "2. *Cooking, finishing*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Three to five: ready, one-tap accept, and live updates from every channel.",
+    "text": "3-5. *Ready, accept, live*",
+    "screen": "o-kot-2"
+   }
+  ],
+  "cta": "Check your setup",
+  "title": "Kitchen display checklist",
+  "keywords": [
+   "kitchen display checklist",
+   "kot features",
+   "kitchen screen must have",
+   "restaurant kitchen tech",
+   "kot screen"
+  ]
+ },
+ {
+  "id": "y0650",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Is your *QR menu* ready? Check these 4",
+  "beats": [
+   {
+    "say": "Four checks before you print the QR stands.",
+    "text": "*4 checks*"
+   },
+   {
+    "say": "Prices and photos are right.",
+    "text": "1. *Prices, photos*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Language and veg filter work.",
+    "text": "2. *Language, veg*",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "Table QR scans and opens the live menu. Then print.",
+    "text": "3. *QR scans*. 4. *Print*",
+    "screen": "o-qr-2"
+   }
+  ],
+  "cta": "Tick all four",
+  "title": "QR menu readiness checklist",
+  "keywords": [
+   "qr menu checklist",
+   "qr menu setup",
+   "table qr check",
+   "menu photos prices",
+   "restaurant qr readiness"
+  ]
+ },
+ {
+  "id": "y0651",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "He changed *31 prices* in one afternoon",
+  "beats": [
+   {
+    "say": "Imagine an owner whose supplier raised prices on everything.",
+    "text": "Prices *went up*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "He opens the menu and edits the items.",
+    "text": "Edit the *menu*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "The change shows on every QR at once.",
+    "text": "Every QR, *at once*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "No reprint, no crossed-out lines.",
+    "text": "No *crossed-out lines*"
+   }
+  ],
+  "cta": "Update in minutes",
+  "title": "Update many menu prices quickly",
+  "keywords": [
+   "bulk price change",
+   "menu price update",
+   "restaurant price hike",
+   "qr menu edit",
+   "price change workflow"
+  ]
+ },
+ {
+  "id": "y0652",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "A cloud kitchen owner *finally saw* the orders",
+  "beats": [
+   {
+    "say": "A cloud kitchen gets orders from apps, phone and walk-ins.",
+    "text": "Orders from *everywhere*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Putting them in one live list changes the day.",
+    "text": "One *live list*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Filtering new, preparing and ready is one tap.",
+    "text": "One *tap* filters",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "The kitchen runs on one screen.",
+    "text": "One *screen*",
+    "screen": "o-kot-1"
+   }
+  ],
+  "cta": "See every order in one place",
+  "title": "Cloud kitchen order management",
+  "keywords": [
+   "cloud kitchen orders",
+   "cloud kitchen kot",
+   "delivery orders one screen",
+   "cloud kitchen software",
+   "order list cloud kitchen"
+  ]
+ },
+ {
+  "id": "y0653",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Mistake: *typing* prices at the billing counter",
+  "beats": [
+   {
+    "say": "Typing item names invites typos and wrong prices.",
+    "text": "Typo, *wrong price*",
+    "screen": "o-billing-1"
+   },
+   {
+    "say": "Use item shortcodes instead.",
+    "text": "Use *shortcodes*",
+    "screen": "o-shortcodes-1"
+   },
+   {
+    "say": "Faster checkout at the counter, with fewer errors.",
+    "text": "Fewer *errors*",
+    "screen": "o-shortcodes-2"
+   },
+   {
+    "say": "Set them once and your cashier learns in a day.",
+    "text": "Learn in *a day*"
+   }
+  ],
+  "cta": "Cut billing errors",
+  "title": "Billing mistakes at the restaurant counter",
+  "keywords": [
+   "billing mistakes restaurant",
+   "pos typing errors",
+   "counter billing speed",
+   "restaurant pos tips",
+   "shortcode billing"
+  ]
+ },
+ {
+  "id": "y0654",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Mistake: letting *low stock* surprise you",
+  "beats": [
+   {
+    "say": "The tomato is finished, the gravy is not possible, the table waits.",
+    "text": "Gravy *impossible*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Set low-stock alerts on key raw materials.",
+    "text": "Alerts on *key items*",
+    "screen": "w21-2"
+   },
+   {
+    "say": "Link stock with recipes so you know what each dish uses.",
+    "text": "Stock and *recipes*",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "No more emergency market runs.",
+    "text": "No *emergency runs*"
+   }
+  ],
+  "cta": "Get alerts early",
+  "title": "Restaurant stock mistakes",
+  "keywords": [
+   "stock mistakes restaurant",
+   "out of stock",
+   "inventory alerts",
+   "restaurant stock planning",
+   "raw material shortage"
+  ]
+ },
+ {
+  "id": "y0655",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Mistake: *forgetting* your regulars",
+  "beats": [
+   {
+    "say": "You work hard to win a guest once and never speak again.",
+    "text": "Won once, *lost forever*"
+   },
+   {
+    "say": "Loyalty points give them a reason to return.",
+    "text": "A reason to *return*",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "SMS campaigns remind them you exist.",
+    "text": "SMS *reminders*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Repeat guests are your steadiest income.",
+    "text": "Steady *income*"
+   }
+  ],
+  "cta": "Reward your regulars",
+  "title": "Restaurant customer retention mistakes",
+  "keywords": [
+   "restaurant retention",
+   "regular customers",
+   "customer loyalty mistakes",
+   "sms to customers",
+   "repeat business"
+  ]
+ },
+ {
+  "id": "y0656",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "The *chat with your data* feature",
+  "beats": [
+   {
+    "say": "Digging through reports takes time you do not have.",
+    "text": "Digging *takes time*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "The admin assistant is one of AviQR's eleven AI features.",
+    "text": "*11 AI features*",
+    "screen": "w14-1"
+   },
+   {
+    "say": "It lives inside your dashboard, powered by Claude.",
+    "text": "Powered by *Claude*",
+    "screen": "w14-2"
+   },
+   {
+    "say": "Ask a question, get an answer.",
+    "text": "Ask. *Answer*",
+    "screen": "o-ai-2"
+   }
+  ],
+  "cta": "Ask, do not dig",
+  "title": "Admin assistant AI for restaurants",
+  "keywords": [
+   "admin assistant ai",
+   "restaurant ai assistant",
+   "ai dashboard",
+   "ask your dashboard",
+   "restaurant analytics ai"
+  ]
+ },
+ {
+  "id": "y0657",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Settle a *billing dispute* in one minute",
+  "beats": [
+   {
+    "say": "A customer swears they were overcharged last week.",
+    "text": "Overcharged, *they say*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Search by date, table or customer.",
+    "text": "Date, table, *customer*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Open the order and show the items.",
+    "text": "Open and *show*",
+    "screen": "o-history-2"
+   },
+   {
+    "say": "Calm resolution, happy guest.",
+    "text": "Happy *guest*"
+   }
+  ],
+  "cta": "Keep every record",
+  "title": "Find old restaurant bills fast",
+  "keywords": [
+   "billing dispute restaurant",
+   "find old bill",
+   "order history search",
+   "customer complaint bill",
+   "restaurant records"
+  ]
+ },
+ {
+  "id": "y0658",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "How to find *yesterday's* best sellers",
+  "beats": [
+   {
+    "say": "Which dish sold the most yesterday?",
+    "text": "Best seller *yesterday*?",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Step one: open reports.",
+    "text": "Step 1: *open reports*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Step two: look at the items view.",
+    "text": "Step 2: *items*",
+    "screen": "o-reports-2"
+   },
+   {
+    "say": "Step three: check analytics for top dishes and customer spend.",
+    "text": "Step 3: *analytics*",
+    "screen": "o-analytics-1"
+   }
+  ],
+  "cta": "Look at your data",
+  "title": "Find best selling dishes in your restaurant",
+  "keywords": [
+   "best selling dishes",
+   "top items report",
+   "restaurant sales report",
+   "item wise sales",
+   "menu analysis"
+  ]
+ },
+ {
+  "id": "y0659",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Know who your *big spenders* are",
+  "beats": [
+   {
+    "say": "Ten percent of guests often drive most of your revenue.",
+    "text": "Few guests, *big revenue*",
+    "screen": "w19-2"
+   },
+   {
+    "say": "Customer spend analysis shows who spends the most.",
+    "text": "Who *spends most*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Reward them with loyalty tiers.",
+    "text": "Reward with *tiers*",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "Treat your best guests like the best.",
+    "text": "Treat the *best*"
+   }
+  ],
+  "cta": "Find your best guests",
+  "title": "Customer spend analysis for restaurants",
+  "keywords": [
+   "customer spend analysis",
+   "big spenders restaurant",
+   "vip customers",
+   "restaurant analytics",
+   "loyalty tiers"
+  ]
+ },
+ {
+  "id": "y0660",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Your counter staff *only need two screens*",
+  "beats": [
+   {
+    "say": "Training a new cashier on a crowded system takes a week.",
+    "text": "A week to *train*",
+    "screen": "r-cashier-1"
+   },
+   {
+    "say": "The cashier login has billing and order history.",
+    "text": "Billing and *history*",
+    "screen": "r-cashier-2"
+   },
+   {
+    "say": "Nothing else to confuse them.",
+    "text": "Nothing to *confuse*",
+    "screen": "r-cashier-1"
+   },
+   {
+    "say": "A new hire is useful on day one.",
+    "text": "Useful on *day one*"
+   }
+  ],
+  "cta": "Train in a day",
+  "title": "Simple counter screens for restaurants",
+  "keywords": [
+   "counter staff screens",
+   "cashier simplified",
+   "billing and history",
+   "restaurant counter pos",
+   "easy training staff"
+  ]
+ },
+ {
+  "id": "y0661",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Use one tablet as your *kitchen's brain*",
+  "beats": [
+   {
+    "say": "You do not need an expensive screen to get started.",
+    "text": "Start *small*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Any tablet signed in to the kitchen login works.",
+    "text": "Kitchen *login*",
+    "screen": "r-kitchen-1"
+   },
+   {
+    "say": "Tap accept, start cooking, ready.",
+    "text": "Accept, cook, *ready*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "Upgrade later if you grow.",
+    "text": "Grow *later*"
+   }
+  ],
+  "cta": "Start small",
+  "title": "Kitchen tablet tips for small restaurants",
+  "keywords": [
+   "kitchen tablet",
+   "small kitchen kot",
+   "cheap kitchen display",
+   "restaurant kitchen setup",
+   "kot tablet"
+  ]
+ },
+ {
+  "id": "y0662",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Waiter takes order vs *guest orders*: speed test",
+  "beats": [
+   {
+    "say": "Waiter order: wait, speak, write, walk, hand over.",
+    "text": "Five steps, *five delays*"
+   },
+   {
+    "say": "QR order: scan, tap, done, and it is in the kitchen.",
+    "text": "Scan. Tap. *Done*",
+    "screen": "o-qr-2"
+   },
+   {
+    "say": "No misheard orders, no illegible chits.",
+    "text": "No *misheard*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "Waiters still welcome guests, but with more time.",
+    "text": "More *time*"
+   }
+  ],
+  "cta": "See the difference",
+  "title": "Waiter order vs QR order",
+  "keywords": [
+   "waiter vs qr ordering",
+   "qr ordering speed",
+   "order accuracy restaurant",
+   "table ordering",
+   "restaurant staffing"
+  ]
+ },
+ {
+  "id": "y0663",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Cash only vs *UPI and cards*: guests choose",
+  "beats": [
+   {
+    "say": "Cash only means missed sales when someone has no change.",
+    "text": "No cash, *no sale*"
+   },
+   {
+    "say": "With UPI, cards, cash and wallet, any guest can pay.",
+    "text": "Any way to *pay*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Online payments run through Razorpay.",
+    "text": "*Razorpay* powered",
+    "screen": "w12-2"
+   },
+   {
+    "say": "Fewer walkouts, faster tables.",
+    "text": "Faster *tables*"
+   }
+  ],
+  "cta": "Take every payment",
+  "title": "Accepting UPI and cards in a restaurant",
+  "keywords": [
+   "accept upi restaurant",
+   "cash only restaurant",
+   "card payment restaurant",
+   "digital payments",
+   "qr payment"
+  ]
+ },
+ {
+  "id": "y0664",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: Your menu photo makes *them order twice*",
+  "beats": [
+   {
+    "say": "A guest sees a photo of your loaded fries and says, let's get that.",
+    "text": "Photo = *craving*",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "A short video of the cheese pull works even harder.",
+    "text": "Video *wins*",
+    "screen": "w06-1"
+   },
+   {
+    "say": "Add both from the menu dashboard.",
+    "text": "Add *both*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Let the food sell itself.",
+    "text": "Food *sells itself*"
+   }
+  ],
+  "cta": "Show your best dish",
+  "title": "Dish photos increase orders",
+  "keywords": [
+   "dish photo menu",
+   "photo menu orders",
+   "food photo restaurant",
+   "menu video",
+   "upsell food photos"
+  ]
+ },
+ {
+  "id": "y0665",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: New staff, *first day*, no training",
+  "beats": [
+   {
+    "say": "New hire starts at the counter. You have no time to train.",
+    "text": "No time to *train*",
+    "screen": "r-cashier-1"
+   },
+   {
+    "say": "They see only billing and order history.",
+    "text": "Only *billing*",
+    "screen": "r-cashier-2"
+   },
+   {
+    "say": "Nothing else to learn or break.",
+    "text": "Nothing to *break*"
+   },
+   {
+    "say": "That is a smooth day one.",
+    "text": "Smooth *day one*"
+   }
+  ],
+  "cta": "Make onboarding easy",
+  "title": "Easy staff training with role logins",
+  "keywords": [
+   "staff training restaurant",
+   "first day staff",
+   "easy pos",
+   "role based login",
+   "new hire restaurant"
+  ]
+ },
+ {
+  "id": "y0666",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "What a *good QR menu* needs: 5 checks",
+  "beats": [
+   {
+    "say": "Not all QR menus are equal. Here are five checks.",
+    "text": "5 checks *for QR menus*"
+   },
+   {
+    "say": "No app to install.",
+    "text": "1. *No app*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "Multiple languages and a veg filter.",
+    "text": "2. *Language*. 3. *Veg*",
+    "screen": "c-language-1"
+   },
+   {
+    "say": "Photos or video, live updates and tracking.",
+    "text": "4. *Media*. 5. *Live*",
+    "screen": "c-media-1"
+   }
+  ],
+  "cta": "Check yours",
+  "title": "Good QR menu checklist",
+  "keywords": [
+   "good qr menu",
+   "qr menu features",
+   "qr menu checklist",
+   "restaurant qr menu",
+   "menu features"
+  ]
+ },
+ {
+  "id": "y0667",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Before opening, check *3 live screens*",
+  "beats": [
+   {
+    "say": "Ten minutes before opening, check three screens.",
+    "text": "*3 screens*, 10 minutes"
+   },
+   {
+    "say": "Menu: is everything available?",
+    "text": "1. *Menu*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Kitchen: is the screen on and clear?",
+    "text": "2. *Kitchen*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Orders: any pre-orders waiting?",
+    "text": "3. *Orders*",
+    "screen": "o-orders-1"
+   }
+  ],
+  "cta": "Open without surprises",
+  "title": "Pre-opening restaurant checks",
+  "keywords": [
+   "restaurant opening checklist",
+   "before opening",
+   "daily restaurant routine",
+   "kitchen and menu check",
+   "restaurant manager checklist"
+  ]
+ },
+ {
+  "id": "y0668",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Say a rush hour adds *60* orders",
+  "beats": [
+   {
+    "say": "Say your rush hour adds sixty orders in two hours.",
+    "text": "*60 orders*, 2 hours",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "If each slip takes a minute to relay, that is an hour of shouting.",
+    "text": "Relay time *adds up*"
+   },
+   {
+    "say": "A kitchen screen gets each order there instantly.",
+    "text": "*Instantly*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "Time saved goes to cooking.",
+    "text": "Time to *cook*",
+    "screen": "o-kot-1"
+   }
+  ],
+  "cta": "Fix the bottleneck",
+  "title": "Rush hour order handling math",
+  "keywords": [
+   "rush hour orders",
+   "orders per hour",
+   "restaurant efficiency",
+   "kitchen speed",
+   "order handling"
+  ]
+ },
+ {
+  "id": "y0669",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Say a loyalty tier brings *1 extra visit* a month",
+  "beats": [
+   {
+    "say": "Say a hundred members each visit one extra time a month.",
+    "text": "*100* guests, +*1* visit",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "At an average bill of 400 rupees, that is 40,000 rupees extra.",
+    "text": "*40,000* extra",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "That is a hypothetical, but it shows why repeat visits matter.",
+    "text": "Hypothetical, *but real logic*"
+   },
+   {
+    "say": "Points are tracked for you.",
+    "text": "Points *tracked*",
+    "screen": "w13-1"
+   }
+  ],
+  "cta": "Test the idea",
+  "title": "Loyalty program return math",
+  "keywords": [
+   "loyalty roi",
+   "repeat visits restaurant",
+   "loyalty program benefit",
+   "retention math",
+   "customer lifetime"
+  ]
+ },
+ {
+  "id": "y0670",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "*9* languages, zero extra typing",
+  "beats": [
+   {
+    "say": "Nine Indian languages on a single menu.",
+    "text": "*9* languages",
+    "screen": "c-language-1"
+   },
+   {
+    "say": "Hindi, Tamil, Telugu, Kannada, Bengali, Marathi and more.",
+    "text": "Six names, *and more*",
+    "screen": "w02-2"
+   },
+   {
+    "say": "You type nothing extra.",
+    "text": "Zero *typing*",
+    "screen": "w02-1"
+   },
+   {
+    "say": "Guests pick, and the menu follows.",
+    "text": "Guest picks, *menu follows*",
+    "screen": "c-language-2"
+   }
+  ],
+  "cta": "Reach every guest",
+  "title": "Menu language count for restaurants",
+  "keywords": [
+   "9 indian languages menu",
+   "regional language qr menu",
+   "menu translation",
+   "qr menu languages",
+   "multilingual restaurant menu"
+  ]
+ },
+ {
+  "id": "y0671",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "*11* AI features inside one restaurant dashboard",
+  "beats": [
+   {
+    "say": "Eleven AI features, built into the dashboard.",
+    "text": "*11* AI features",
+    "screen": "w14-1"
+   },
+   {
+    "say": "That includes the admin assistant and demand forecasting.",
+    "text": "Assistant and *forecast*",
+    "screen": "o-ai-1"
+   },
+   {
+    "say": "Fraud detection and dynamic pricing too.",
+    "text": "Fraud and *pricing*",
+    "screen": "w14-2"
+   },
+   {
+    "say": "You do not have to leave your dashboard.",
+    "text": "Inside the *dashboard*",
+    "screen": "o-ai-2"
+   }
+  ],
+  "cta": "Explore the AI tab",
+  "title": "AI features in a restaurant POS",
+  "keywords": [
+   "restaurant ai features",
+   "ai pos",
+   "dynamic pricing ai",
+   "forecasting restaurant",
+   "ai restaurant software"
+  ]
+ },
+ {
+  "id": "y0672",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "*30 seconds* from scan to paid",
+  "beats": [
+   {
+    "say": "A guest at table 4 wants to pay and leave.",
+    "text": "Wants to *leave*"
+   },
+   {
+    "say": "They pick UPI, card, cash or wallet.",
+    "text": "Pick *how to pay*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Checkout takes about thirty seconds.",
+    "text": "*30 seconds*",
+    "screen": "w12-2"
+   },
+   {
+    "say": "Your table turns faster.",
+    "text": "Faster *turns*"
+   }
+  ],
+  "cta": "Speed up payment",
+  "title": "QR menu checkout speed",
+  "keywords": [
+   "qr checkout speed",
+   "fast payment restaurant",
+   "upi checkout",
+   "table payment",
+   "restaurant payment flow"
+  ]
+ },
+ {
+  "id": "y0673",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Diwali week: *prices that change themselves*",
+  "beats": [
+   {
+    "say": "Diwali week means special menus and a packed dining room.",
+    "text": "Diwali, *special menu*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Schedule the festival prices by date.",
+    "text": "Prices by *date*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "They switch on and off by themselves.",
+    "text": "On, then *off*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "You can focus on the guests.",
+    "text": "Focus on *guests*"
+   }
+  ],
+  "cta": "Plan before the rush",
+  "title": "Diwali restaurant menu pricing",
+  "keywords": [
+   "diwali restaurant offer",
+   "festival pricing",
+   "diwali menu",
+   "scheduled menu prices",
+   "festival season restaurant"
+  ],
+  "date": "2027-10-29"
+ },
+ {
+  "id": "y0674",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "IPL night: *the kitchen* will be busy",
+  "beats": [
+   {
+    "say": "Match night means a full house and a hundred orders in an hour.",
+    "text": "Match night *chaos*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Keep all orders in one live list.",
+    "text": "One *list*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Put the kitchen screen on to avoid missed orders.",
+    "text": "Kitchen *screen on*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Win the night with a calm kitchen.",
+    "text": "Calm *kitchen*"
+   }
+  ],
+  "cta": "Be ready for match night",
+  "title": "IPL night restaurant rush tips",
+  "keywords": [
+   "ipl night restaurant",
+   "match day rush",
+   "restaurant busy night",
+   "kitchen display match",
+   "bar orders ipl"
+  ],
+  "date": "2027-04-10"
+ },
+ {
+  "id": "y0675",
+  "fmt": "season",
+  "topic": "restaurant",
+  "hook": "Wedding season: *bulk* orders without chaos",
+  "beats": [
+   {
+    "say": "Wedding season brings large group orders and big days.",
+    "text": "Big *orders*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Check stock early so you do not run out.",
+    "text": "Check *stock*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Keep the menu current and the kitchen on a screen.",
+    "text": "Menu *live*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Plan ahead and enjoy the season.",
+    "text": "Plan *ahead*",
+    "screen": "o-kot-1"
+   }
+  ],
+  "cta": "Prepare for the season",
+  "title": "Restaurant tips for wedding season",
+  "keywords": [
+   "wedding season restaurant",
+   "bulk orders restaurant",
+   "catering orders",
+   "restaurant festival season",
+   "busy season"
+  ],
+  "date": "2027-11-20"
+ },
+ {
+  "id": "y0676",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Never run out of *specials* mid-service",
+  "beats": [
+   {
+    "say": "The special is limited today and sells out fast.",
+    "text": "Limited *special*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Add it to the menu with a photo.",
+    "text": "Add with *photo*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "When it sells out, switch it off.",
+    "text": "Switch *off*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Guests never order what is gone.",
+    "text": "No *sold-out* orders"
+   }
+  ],
+  "cta": "Update in seconds",
+  "title": "Handle daily specials on your QR menu",
+  "keywords": [
+   "daily special menu",
+   "specials board",
+   "menu item availability",
+   "live menu update",
+   "restaurant specials"
+  ]
+ },
+ {
+  "id": "y0677",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Bills with *your brand* on every table",
+  "beats": [
+   {
+    "say": "Your bill is the last thing guests see.",
+    "text": "Last *impression*",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Add your logo, address and GSTIN.",
+    "text": "Logo. Address. *GSTIN*",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Show discounts, service charge and taxes clearly.",
+    "text": "Clear *break-up*",
+    "screen": "w26-2"
+   },
+   {
+    "say": "Set it once in settings.",
+    "text": "Settings, *once*",
+    "screen": "o-settings-1"
+   }
+  ],
+  "cta": "Look professional",
+  "title": "Branded restaurant receipts",
+  "keywords": [
+   "branded receipt restaurant",
+   "logo on receipt",
+   "gst invoice",
+   "restaurant bill design",
+   "custom receipt"
+  ]
+ },
+ {
+  "id": "y0678",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Keep your *opening hours* right online",
+  "beats": [
+   {
+    "say": "A guest scans your QR at midnight and your kitchen is closed.",
+    "text": "Closed, *but scanned*",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "Set your hours in settings.",
+    "text": "Set *hours*",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "Taxes and receipts live there too.",
+    "text": "Taxes and *receipts*",
+    "screen": "o-settings-2"
+   },
+   {
+    "say": "One page, everything in order.",
+    "text": "One *page*"
+   }
+  ],
+  "cta": "Set it once",
+  "title": "Restaurant opening hours setup",
+  "keywords": [
+   "opening hours restaurant",
+   "restaurant settings",
+   "business hours qr menu",
+   "restaurant hours online",
+   "setup restaurant timings"
+  ]
+ },
+ {
+  "id": "y0679",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "How to add *add-ons* to a dish in 3 steps",
+  "beats": [
+   {
+    "say": "Take your best-selling pizza.",
+    "text": "Start with *one dish*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Step one: add sizes as variations.",
+    "text": "Step 1: *sizes*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Step two: add extras like cheese and dips, each with a price.",
+    "text": "Step 2: *extras*",
+    "screen": "w15-2"
+   },
+   {
+    "say": "Step three: save. Every table sees it.",
+    "text": "Step 3: *save*",
+    "screen": "o-variations-2"
+   }
+  ],
+  "cta": "Try it on one dish",
+  "title": "How to add menu add-ons",
+  "keywords": [
+   "add menu add-ons",
+   "menu variations how to",
+   "dish variants",
+   "extra toppings menu",
+   "pos add ons"
+  ]
+ },
+ {
+  "id": "y0680",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "How to set *happy hour prices* in 3 steps",
+  "beats": [
+   {
+    "say": "Quiet 4 pm slot? Run a happy hour.",
+    "text": "Quiet *4 pm*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Step one: pick the items and the new price.",
+    "text": "Step 1: *pick items*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Step two: set the time and days.",
+    "text": "Step 2: *set time*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "Step three: save. It switches on and off by itself.",
+    "text": "Step 3: *done*",
+    "screen": "w09-2"
+   }
+  ],
+  "cta": "Set it and forget it",
+  "title": "How to set happy hour pricing",
+  "keywords": [
+   "happy hour setup",
+   "time based pricing",
+   "dynamic pricing howto",
+   "restaurant offers",
+   "pricing rules"
+  ]
+ },
+ {
+  "id": "y0681",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "How to start *SMS campaigns* in 3 steps",
+  "beats": [
+   {
+    "say": "Your customer list is gold if you use it.",
+    "text": "List is *gold*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Step one: choose a customer group.",
+    "text": "Step 1: *choose a group*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Step two: write the message and offer.",
+    "text": "Step 2: *write offer*",
+    "screen": "o-campaigns-2"
+   },
+   {
+    "say": "Step three: send. Follow-up is automatic.",
+    "text": "Step 3: *send*",
+    "screen": "w20-2"
+   }
+  ],
+  "cta": "Reach your regulars",
+  "title": "How to send SMS campaigns for a restaurant",
+  "keywords": [
+   "restaurant sms campaign",
+   "send sms customers",
+   "customer groups sms",
+   "restaurant marketing sms",
+   "how to sms campaign"
+  ]
+ },
+ {
+  "id": "y0682",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "How to make a *new table QR* in 2 minutes",
+  "beats": [
+   {
+    "say": "You added two new tables for the weekend.",
+    "text": "Two *new tables*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Generate the QR for each.",
+    "text": "Generate *the QR*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Print and stick it. Each scan opens the live menu.",
+    "text": "Print and *stick*",
+    "screen": "o-qr-2"
+   },
+   {
+    "say": "Nothing else to configure.",
+    "text": "Nothing *else*"
+   }
+  ],
+  "cta": "Add a table fast",
+  "title": "How to add a new table QR code",
+  "keywords": [
+   "add table qr",
+   "new table restaurant",
+   "qr code per table",
+   "table setup",
+   "restaurant qr generate"
+  ]
+ },
+ {
+  "id": "y0683",
+  "fmt": "howto",
+  "topic": "restaurant",
+  "hook": "How to *pause one item* instantly",
+  "beats": [
+   {
+    "say": "Out of paneer. Orders still coming.",
+    "text": "Out of *paneer*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Step one: open the menu.",
+    "text": "Step 1: *open menu*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Step two: switch availability off.",
+    "text": "Step 2: *switch off*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Delivery apps too: flip the item off from the POS.",
+    "text": "*Apps too*",
+    "screen": "w16-2"
+   }
+  ],
+  "cta": "Stop wrong orders",
+  "title": "Turn off an out of stock menu item",
+  "keywords": [
+   "pause menu item",
+   "out of stock item",
+   "menu availability toggle",
+   "delivery app item off",
+   "restaurant live menu"
+  ]
+ },
+ {
+  "id": "y0684",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Stop *double-checking* the delivery menu",
+  "beats": [
+   {
+    "say": "Price differs on your app and your dine-in menu. A guest notices.",
+    "text": "Mismatch *noticed*",
+    "screen": "w16-1"
+   },
+   {
+    "say": "Sync from one POS to all apps.",
+    "text": "Sync from *one POS*",
+    "screen": "w16-1"
+   },
+   {
+    "say": "Flip an item off everywhere.",
+    "text": "Item *off* everywhere",
+    "screen": "w16-2"
+   },
+   {
+    "say": "Same menu, every channel.",
+    "text": "Same *menu*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "cta": "Update once",
+  "title": "Keep delivery menus in sync",
+  "keywords": [
+   "delivery menu sync",
+   "zomato swiggy sync",
+   "restaurant online menu",
+   "menu consistency",
+   "item on off apps"
+  ]
+ },
+ {
+  "id": "y0685",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *kitchen displays* are only for big kitchens",
+  "beats": [
+   {
+    "say": "Small kitchens say they can shout orders.",
+    "text": "*Shouting* works?",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Until the day it does not, and the order gets missed.",
+    "text": "Until it *fails*"
+   },
+   {
+    "say": "A single screen with accept, cook and ready is enough.",
+    "text": "One *screen*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "Start free and see.",
+    "text": "*Start free*"
+   }
+  ],
+  "cta": "Small kitchens benefit most",
+  "title": "Kitchen display for small kitchens",
+  "keywords": [
+   "kitchen display small kitchen",
+   "kot small cafe",
+   "digital kot myth",
+   "restaurant tech small",
+   "kitchen display cost"
+  ]
+ },
+ {
+  "id": "y0686",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: customers *do not like* scanning menus",
+  "beats": [
+   {
+    "say": "Guests hate apps, logins and slow pages.",
+    "text": "Hate *apps*"
+   },
+   {
+    "say": "A good QR menu has none of that.",
+    "text": "*None* of that",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "It opens in the browser with dishes, photos and search.",
+    "text": "Photos, *search*",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "Make scanning easy and they will.",
+    "text": "Easy *scan*",
+    "screen": "c-scan-2"
+   }
+  ],
+  "cta": "Make it easy for them",
+  "title": "Do customers like QR menus",
+  "keywords": [
+   "qr menu customer acceptance",
+   "customers scan menu",
+   "qr menu myth",
+   "contactless menu guests",
+   "no app menu"
+  ]
+ },
+ {
+  "id": "y0687",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: what *shows up* on your dashboard first?",
+  "beats": [
+   {
+    "say": "Revenue, active orders or new customers. What does your dashboard lead with?",
+    "text": "Revenue? Orders? *Customers*?",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "On AviQR all three sit at the top.",
+    "text": "All *three*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Charts refresh by themselves.",
+    "text": "Self-*refreshing*",
+    "screen": "o-dashboard-2"
+   },
+   {
+    "say": "What number do you check first?",
+    "text": "Your *first* number"
+   }
+  ],
+  "cta": "Guess before you scroll",
+  "title": "Restaurant dashboard quiz",
+  "keywords": [
+   "dashboard quiz",
+   "restaurant dashboard",
+   "revenue orders customers",
+   "restaurant owner screen",
+   "quiz restaurant"
+  ]
+ },
+ {
+  "id": "y0688",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: which login can *edit prices*?",
+  "beats": [
+   {
+    "say": "Cashier, kitchen, order viewer or menu editor. Who can edit your menu?",
+    "text": "Who can *edit*?",
+    "screen": "o-staff-2"
+   },
+   {
+    "say": "The menu editor. And the owner of course.",
+    "text": "*Menu editor*",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "The cashier sees only billing and history.",
+    "text": "Cashier: *no*",
+    "screen": "r-cashier-2"
+   },
+   {
+    "say": "The order viewer cannot change billing or menu either.",
+    "text": "Viewer: *no*",
+    "screen": "r-order-viewer-2"
+   }
+  ],
+  "cta": "Test your setup",
+  "title": "Restaurant login permissions quiz",
+  "keywords": [
+   "login quiz",
+   "restaurant permissions",
+   "staff roles quiz",
+   "who can edit menu",
+   "pos access"
+  ]
+ },
+ {
+  "id": "y0689",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Cut the *waiter walk* to the kitchen",
+  "beats": [
+   {
+    "say": "Every walk to the kitchen to check an order is time lost.",
+    "text": "Walks *waste time*",
+    "screen": "r-order-viewer-1"
+   },
+   {
+    "say": "Give waiters an order-viewer login.",
+    "text": "Order-*viewer* login",
+    "screen": "r-order-viewer-1"
+   },
+   {
+    "say": "They see orders as they come.",
+    "text": "See *as they come*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Food reaches the table faster.",
+    "text": "Table *faster*"
+   }
+  ],
+  "cta": "Save steps",
+  "title": "Reduce waiter trips to the kitchen",
+  "keywords": [
+   "waiter efficiency",
+   "restaurant service speed",
+   "order viewer",
+   "kitchen communication",
+   "faster service"
+  ]
+ },
+ {
+  "id": "y0690",
+  "fmt": "feature",
+  "topic": "chain",
+  "hook": "One outlet *busy*, another quiet? See both",
+  "beats": [
+   {
+    "say": "You own several outlets and see them one at a time.",
+    "text": "One at *a time*",
+    "screen": "s-4-1"
+   },
+   {
+    "say": "See all outlet orders in one live list.",
+    "text": "One *live list*",
+    "screen": "s-4-2"
+   },
+   {
+    "say": "Compare outlets in reports.",
+    "text": "Compare *in reports*",
+    "screen": "s-6-2"
+   },
+   {
+    "say": "Shift staff and stock where it counts.",
+    "text": "Shift *where needed*",
+    "screen": "s-1-1"
+   }
+  ],
+  "cta": "Balance your outlets",
+  "title": "Monitor outlet performance live",
+  "keywords": [
+   "outlet performance live",
+   "multi outlet live view",
+   "chain restaurant monitoring",
+   "brand level orders",
+   "restaurant chain owner"
+  ]
+ },
+ {
+  "id": "y0691",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Add a *new outlet* without starting over",
+  "beats": [
+   {
+    "say": "Opening outlet number six? You do not want to rebuild everything.",
+    "text": "Outlet *number six*",
+    "screen": "s-2-1"
+   },
+   {
+    "say": "Your brand settings apply to it.",
+    "text": "Settings *apply*",
+    "screen": "s-7-1"
+   },
+   {
+    "say": "Your menu syncs from one place.",
+    "text": "Menu *syncs*",
+    "screen": "s-3-2"
+   },
+   {
+    "say": "QR codes are managed centrally.",
+    "text": "QR *centrally*",
+    "screen": "s-5-1"
+   }
+  ],
+  "cta": "Grow without friction",
+  "title": "Add a restaurant outlet to your brand",
+  "keywords": [
+   "add new outlet",
+   "restaurant franchise setup",
+   "sync menu new outlet",
+   "multi outlet expansion",
+   "chain restaurant"
+  ]
+ },
+ {
+  "id": "y0692",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Guests *see the dish move* before they order",
+  "beats": [
+   {
+    "say": "A flat photo cannot show how big the thali is.",
+    "text": "Flat photo, *flat sale*",
+    "screen": "w06-1"
+   },
+   {
+    "say": "A rotatable 3D model can.",
+    "text": "Turn it *around*",
+    "screen": "c-media-2"
+   },
+   {
+    "say": "Or add a short video of the dish being served.",
+    "text": "Or a *short video*",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "Customers know what is coming before they order.",
+    "text": "Know *before ordering*",
+    "screen": "w06-2"
+   }
+  ],
+  "cta": "Add one today",
+  "title": "3D dish models on QR menus",
+  "keywords": [
+   "3d dish model",
+   "rotatable food model",
+   "qr menu 3d",
+   "menu video preview",
+   "restaurant menu media"
+  ]
+ },
+ {
+  "id": "y0693",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Your *kitchen and counter* should see the same orders",
+  "beats": [
+   {
+    "say": "Counter says one thing, kitchen says another. Sound familiar?",
+    "text": "Two versions *of one order*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Kitchen display is built into the same dashboard as billing.",
+    "text": "Same *dashboard*",
+    "screen": "w05-2"
+   },
+   {
+    "say": "Everyone works from one live list.",
+    "text": "One *live list*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Mix-ups go away.",
+    "text": "Fewer *mix-ups*"
+   }
+  ],
+  "cta": "Keep everyone aligned",
+  "title": "Keep kitchen and counter in sync",
+  "keywords": [
+   "kitchen counter sync",
+   "restaurant order sync",
+   "kot and billing",
+   "same order everywhere",
+   "restaurant workflow"
+  ]
+ },
+ {
+  "id": "y0694",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Every *table* gets its own QR, same menu",
+  "beats": [
+   {
+    "say": "Each table needs a code so the order reaches the right table.",
+    "text": "Right *table*, right order",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Print once and place them on stands.",
+    "text": "Print *once*",
+    "screen": "w03-1"
+   },
+   {
+    "say": "Every scan opens the same live menu.",
+    "text": "Same *live menu*",
+    "screen": "o-qr-2"
+   },
+   {
+    "say": "Update the menu, not the stand.",
+    "text": "Menu changes, *stand stays*",
+    "screen": "w03-2"
+   }
+  ],
+  "cta": "Make tables self-serve",
+  "title": "Table QR codes restaurant owners",
+  "keywords": [
+   "table qr codes",
+   "restaurant table qr",
+   "tent card qr",
+   "dine in qr",
+   "qr stands restaurant"
+  ]
+ },
+ {
+  "id": "y0695",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Order your *top 3 dishes* first on the menu",
+  "beats": [
+   {
+    "say": "Guests rarely scroll to the bottom.",
+    "text": "Few *scroll* far",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Check analytics for your top dishes.",
+    "text": "Check *top dishes*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Put them in the first category or on top.",
+    "text": "Put them *up top*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Edit once and it is live everywhere.",
+    "text": "Live *everywhere*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "cta": "Put winners up front",
+  "title": "Menu categories to boost sales",
+  "keywords": [
+   "menu categories order",
+   "menu engineering",
+   "top dishes first",
+   "restaurant menu layout",
+   "increase menu sales"
+  ]
+ },
+ {
+  "id": "y0696",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Cafe owners: bill a *queue* in minutes",
+  "beats": [
+   {
+    "say": "A cafe counter has a queue and no patience.",
+    "text": "Queue *no patience*",
+    "screen": "o-billing-1"
+   },
+   {
+    "say": "Item shortcodes and one-screen billing keep it moving.",
+    "text": "Shortcodes, *one screen*",
+    "screen": "o-shortcodes-1"
+   },
+   {
+    "say": "The GST-ready bill prints in seconds.",
+    "text": "GST bill, *seconds*",
+    "screen": "w08-1"
+   },
+   {
+    "say": "Try it free on aviqr.com.",
+    "text": "*Try it free*"
+   }
+  ],
+  "cta": "Run a faster cafe counter",
+  "title": "Counter billing for cafes",
+  "keywords": [
+   "cafe billing",
+   "cafe pos",
+   "cafe counter",
+   "quick cafe bills",
+   "small business pos"
+  ]
+ },
+ {
+  "id": "y0697",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Make *every table's* order status visible to you",
+  "beats": [
+   {
+    "say": "A good manager always knows what is stuck.",
+    "text": "What is *stuck*?",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Filter new, preparing and ready.",
+    "text": "New. Preparing. *Ready*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Spot the orders that sit too long.",
+    "text": "Spot the *slow ones*",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "Fix delays before the guest complains.",
+    "text": "Fix *before complaints*"
+   }
+  ],
+  "cta": "See the floor",
+  "title": "All orders at a glance for managers",
+  "keywords": [
+   "orders at a glance",
+   "restaurant manager orders",
+   "order monitor",
+   "live order list",
+   "restaurant floor control"
+  ]
+ },
+ {
+  "id": "y0698",
+  "fmt": "story",
+  "topic": "restaurant",
+  "hook": "He stopped *reprinting* menus at Navratri",
+  "beats": [
+   {
+    "say": "A restaurateur has a special Navratri menu for nine days.",
+    "text": "Special *nine days*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "He builds the menu in the dashboard.",
+    "text": "Menu *in dashboard*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "The same QR shows the new menu right away.",
+    "text": "Same QR, *new menu*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "No printer, no waiting.",
+    "text": "No *printer*"
+   }
+  ],
+  "cta": "Switch menus without printers",
+  "title": "Navratri menu update without reprinting",
+  "keywords": [
+   "navratri menu",
+   "festival menu update",
+   "satvik menu",
+   "qr menu festival",
+   "restaurant festival menu"
+  ]
+ },
+ {
+  "id": "y0699",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Control *every price* from one screen",
+  "beats": [
+   {
+    "say": "Prices, photos and availability should live in one place.",
+    "text": "One place, *everything*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "That is the AviQR menu dashboard.",
+    "text": "The *menu dashboard*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Edit an item and the change reaches every QR code instantly.",
+    "text": "Reaches *every QR*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "It is simple enough to do from your phone.",
+    "text": "Do it from *your phone*"
+   }
+  ],
+  "cta": "Take control of your menu",
+  "title": "Menu management for restaurants",
+  "keywords": [
+   "menu management",
+   "restaurant menu dashboard",
+   "live menu editor",
+   "price and photo update",
+   "qr menu admin"
+  ]
+ },
+ {
+  "id": "y0700",
+  "fmt": "feature",
+  "topic": "restaurant",
+  "hook": "Your regulars *climb from Bronze to Platinum*",
+  "beats": [
+   {
+    "say": "People love climbing a ladder, even a small one.",
+    "text": "A *ladder* to climb",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "Points on every order push guests up tiers, Bronze to Platinum.",
+    "text": "Bronze to *Platinum*",
+    "screen": "w13-2"
+   },
+   {
+    "say": "Customers earn points automatically.",
+    "text": "Earn *automatically*",
+    "screen": "w13-1"
+   },
+   {
+    "say": "Platinum guests are your best advertisers.",
+    "text": "Best *advertisers*"
+   }
+  ],
+  "cta": "Give them a ladder",
+  "title": "Loyalty tiers for restaurants",
+  "keywords": [
+   "loyalty tiers",
+   "bronze platinum",
+   "restaurant rewards",
+   "loyalty points tiers",
+   "repeat customer program"
+  ]
+ }
+]

@@ -1,0 +1,4732 @@
+[
+ {
+  "id": "y0001",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "You are not tracking *food cost*",
+  "beats": [
+   {
+    "say": "Most owners guess their food cost. They look at the bank balance and hope.",
+    "text": "Guessing your *food cost*"
+   },
+   {
+    "say": "Without recipe costing you do not know if your butter chicken makes money or loses it.",
+    "text": "No cost per dish, no *profit* clue"
+   },
+   {
+    "say": "Say a plate sells for 280 rupees and the raw material is 120. That is 43 percent food cost. Too high for most menus.",
+    "text": "₹120 on a ₹280 plate = *43%*"
+   },
+   {
+    "say": "Add your raw materials and recipes in AviQR and see the real cost of every dish.",
+    "text": "Real *cost per recipe*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "How to track food cost in a restaurant",
+  "keywords": [
+   "restaurant food cost",
+   "how to calculate food cost",
+   "food cost percentage",
+   "recipe costing",
+   "reduce food cost"
+  ]
+ },
+ {
+  "id": "y0002",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "₹150 wasted daily = *₹54,750* a year",
+  "beats": [
+   {
+    "say": "Say your kitchen throws away just 150 rupees of food every day. Cut veg, spoiled gravy, extra rice.",
+    "text": "Just ₹150 a day thrown away"
+   },
+   {
+    "say": "150 times 365 days. That is 54,750 rupees a year, gone in the dustbin.",
+    "text": "₹150 x 365 = *₹54,750*"
+   },
+   {
+    "say": "And that is raw cost. At selling price the lost sales are much bigger.",
+    "text": "Selling price loss is *bigger*"
+   },
+   {
+    "say": "Track raw material stock with low-stock alerts in AviQR so you buy and prep only what you need.",
+    "text": "Track stock, buy *only what sells*",
+    "screen": "o-inventory-1"
+   }
+  ],
+  "title": "Food wastage cost in a restaurant",
+  "keywords": [
+   "food wastage in restaurant",
+   "reduce food wastage",
+   "restaurant wastage cost",
+   "kitchen waste",
+   "restaurant losses"
+  ]
+ },
+ {
+  "id": "y0003",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Your cashier is giving *free discounts*",
+  "beats": [
+   {
+    "say": "If every staff member can give any discount, someone will. Friends, relatives, regulars. It adds up.",
+    "text": "Open discounts leak *money*"
+   },
+   {
+    "say": "Say 10 unplanned discounts a day, 50 rupees each. That is 500 a day and 15,000 a month.",
+    "text": "₹50 x 10 x 30 = *₹15,000*"
+   },
+   {
+    "say": "Give the cashier a billing-only login. Let only the owner or manager change menu and prices.",
+    "text": "Cashier login, *limited access*",
+    "screen": "r-cashier-1"
+   },
+   {
+    "say": "Discounts are itemised on every bill, so you can always see who gave what.",
+    "text": "Every discount *itemised*",
+    "screen": "w08-2"
+   }
+  ],
+  "title": "Restaurant discount abuse and how to stop it",
+  "keywords": [
+   "restaurant discount abuse",
+   "cashier discount control",
+   "billing fraud restaurant",
+   "staff discount misuse",
+   "restaurant pilferage"
+  ]
+ },
+ {
+  "id": "y0004",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Fix your menu prices in *one place*",
+  "beats": [
+   {
+    "say": "Raw material prices rise. Your printed menu stays the same. That gap is your lost profit.",
+    "text": "Costs go up, menu *stays*"
+   },
+   {
+    "say": "Reprinting menus every time costs money and takes days. So owners just delay the price change.",
+    "text": "Reprint cost = *delayed* change"
+   },
+   {
+    "say": "Use one permanent QR. Change a price once and it updates for every guest instantly.",
+    "text": "Edit once, live *instantly*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Print the QR one time. Never reprint a menu for a price change again.",
+    "text": "Print *once*, update forever",
+    "screen": "w03-2"
+   }
+  ],
+  "title": "How to update menu prices without reprinting",
+  "keywords": [
+   "update menu prices",
+   "restaurant menu pricing",
+   "never reprint menu",
+   "qr menu price change",
+   "menu price increase"
+  ]
+ },
+ {
+  "id": "y0005",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Menu reprint: *₹6,000* every season",
+  "beats": [
+   {
+    "say": "Say you print 30 laminated menus at 200 rupees each. That is 6,000 rupees a reprint.",
+    "text": "30 menus x ₹200 = *₹6,000*"
+   },
+   {
+    "say": "Reprint for Diwali, summer, price hikes and new dishes. Four times a year is 24,000 rupees.",
+    "text": "4 reprints = *₹24,000*"
+   },
+   {
+    "say": "Plus old menus with wrong prices create fights at the billing counter.",
+    "text": "Wrong price = *angry guest*"
+   },
+   {
+    "say": "A permanent table QR means one print, live updates. Photograph your menu and AI builds it.",
+    "text": "QR menu from a *photo*",
+    "screen": "w04-2"
+   }
+  ],
+  "title": "What a menu reprint really costs a restaurant",
+  "keywords": [
+   "menu printing cost",
+   "qr code menu savings",
+   "restaurant menu reprint",
+   "digital menu cost saving",
+   "cafe menu printing"
+  ]
+ },
+ {
+  "id": "y0006",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "You have no idea your *top dishes*",
+  "beats": [
+   {
+    "say": "Ask an owner their top five dishes. Most answer from memory, and memory is often wrong.",
+    "text": "Top dishes by *memory*"
+   },
+   {
+    "say": "The dish you push may earn little. The dish nobody talks about may carry your profit.",
+    "text": "The hidden *profit dish*"
+   },
+   {
+    "say": "Check which items sell the most and which sit idle, then remove dead weight from the menu.",
+    "text": "Cut dishes that *never sell*"
+   },
+   {
+    "say": "AviQR analytics shows top items, peak hours and customer spend in real time.",
+    "text": "Top items, *live*",
+    "screen": "w19-1"
+   }
+  ],
+  "title": "Find top selling dishes in your restaurant",
+  "keywords": [
+   "top selling dishes",
+   "restaurant sales analytics",
+   "best selling menu items",
+   "menu engineering",
+   "restaurant data"
+  ]
+ },
+ {
+  "id": "y0007",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Slow tables cost you *₹12,000* a week",
+  "beats": [
+   {
+    "say": "Say a table takes 70 minutes instead of 50 because ordering and billing are slow.",
+    "text": "70 minutes vs *50 minutes*"
+   },
+   {
+    "say": "In a 4 hour dinner rush that is one extra turn per table. 10 tables, 600 rupees a turn is 6,000 rupees a night.",
+    "text": "10 tables x ₹600 = *₹6,000*"
+   },
+   {
+    "say": "Over two busy nights a week that is about 12,000 rupees. Hypothetical, but the idea is real.",
+    "text": "~*₹12,000* a week"
+   },
+   {
+    "say": "QR ordering lets guests order and pay without waiting for a waiter. Orders hit the kitchen instantly.",
+    "text": "Order from the *table*",
+    "screen": "w05-1"
+   }
+  ],
+  "title": "Table turnover time and restaurant revenue",
+  "keywords": [
+   "table turnover restaurant",
+   "increase table turns",
+   "restaurant revenue per table",
+   "slow service",
+   "speed up dine in"
+  ]
+ },
+ {
+  "id": "y0008",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Stop writing KOT on *paper slips*",
+  "beats": [
+   {
+    "say": "Paper slips get lost, smudged, or misread. The chef makes paneer instead of chicken.",
+    "text": "Wrong dish, *wasted food*"
+   },
+   {
+    "say": "Every wrong order is a full dish thrown away and a guest who waits again.",
+    "text": "Remake = *double cost*"
+   },
+   {
+    "say": "A kitchen display shows exactly what to cook, with new, cooking and ready stages.",
+    "text": "Clear *kitchen screen*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Give the chef a kitchen-only login. No billing, no menu, just the orders.",
+    "text": "Kitchen login, *orders only*",
+    "screen": "r-kitchen-1"
+   }
+  ],
+  "title": "Paper KOT problems in restaurants",
+  "keywords": [
+   "kitchen order ticket",
+   "paper kot mistakes",
+   "kitchen display system",
+   "restaurant order errors",
+   "kot software"
+  ]
+ },
+ {
+  "id": "y0009",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "5 places your restaurant *leaks cash*",
+  "beats": [
+   {
+    "say": "One, wastage. Food bought but never sold.",
+    "text": "1. *Wastage*"
+   },
+   {
+    "say": "Two, discounts. Unrecorded freebies at the counter.",
+    "text": "2. Loose *discounts*"
+   },
+   {
+    "say": "Three, wrong billing. Items missed on the bill. Four, stale menu prices. Five, unpaid orders.",
+    "text": "3. *Missed items* 4. *Old prices*"
+   },
+   {
+    "say": "AviQR puts billing, stock and reports in one dashboard so leaks show up fast.",
+    "text": "See leaks in *reports*",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Where restaurants lose money checklist",
+  "keywords": [
+   "restaurant money leaks",
+   "how restaurants lose money",
+   "restaurant profit tips",
+   "reduce restaurant losses",
+   "restaurant cost control"
+  ]
+ },
+ {
+  "id": "y0010",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "One missed item a day costs *₹36,500*",
+  "beats": [
+   {
+    "say": "Say your staff forgets to add one 100 rupee item to a bill every day. A lassi, a roti, a papad.",
+    "text": "One ₹100 item forgotten"
+   },
+   {
+    "say": "100 times 365 days is 36,500 rupees a year for just one item.",
+    "text": "₹100 x 365 = *₹36,500*"
+   },
+   {
+    "say": "Real counters forget more than one. Manual billing is where small amounts disappear.",
+    "text": "Small misses, *big loss*"
+   },
+   {
+    "say": "Quick-bill shortcodes make counter entry fast and accurate.",
+    "text": "Faster, *accurate* billing",
+    "screen": "w17-1"
+   }
+  ],
+  "title": "Billing mistakes in restaurants cost",
+  "keywords": [
+   "restaurant billing mistakes",
+   "missed items on bill",
+   "restaurant revenue leakage",
+   "pos billing accuracy",
+   "billing errors"
+  ]
+ },
+ {
+  "id": "y0011",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Notebook vs *real data*: which earns more",
+  "beats": [
+   {
+    "say": "The notebook tells you what happened if someone writes it right and nothing is missing.",
+    "text": "Notebook: *maybe* correct"
+   },
+   {
+    "say": "Software tells you the same thing automatically, by date, item and customer.",
+    "text": "Software: *always* there"
+   },
+   {
+    "say": "Notebook: end-of-day totals only. Software: top items, peak hours and revenue trends.",
+    "text": "Totals vs *insights*"
+   },
+   {
+    "say": "Search any old order by date, table or customer in your order history. Nothing gets lost.",
+    "text": "Search *every* order",
+    "screen": "o-history-1"
+   }
+  ],
+  "title": "Restaurant records notebook vs software",
+  "keywords": [
+   "restaurant software vs notebook",
+   "restaurant record keeping",
+   "digital billing benefits",
+   "restaurant reports",
+   "manage restaurant sales"
+  ]
+ },
+ {
+  "id": "y0012",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "Each outlet has a *different price*",
+  "beats": [
+   {
+    "say": "You have five outlets and each manager edits prices their own way. Guests notice.",
+    "text": "Five outlets, *five prices*"
+   },
+   {
+    "say": "Brand trust drops and you cannot compare outlets fairly when menus are different.",
+    "text": "Unfair outlet *comparison*"
+   },
+   {
+    "say": "Change the menu once at brand level and sync it across every outlet.",
+    "text": "Change once, *synced*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Then compare outlets side by side in multi-outlet reports.",
+    "text": "Outlets *side by side*",
+    "screen": "s-6-1"
+   }
+  ],
+  "title": "Multi-outlet menu price control",
+  "keywords": [
+   "multi outlet menu management",
+   "restaurant chain pricing",
+   "sync menu across outlets",
+   "chain restaurant operations",
+   "franchise menu control"
+  ]
+ },
+ {
+  "id": "y0013",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Festival pricing without *reprinting*",
+  "beats": [
+   {
+    "say": "Festivals bring crowds. Weekends bring crowds. Yet most owners use the same price all week.",
+    "text": "Same price on *Diwali*?"
+   },
+   {
+    "say": "Even a small 5 percent rise on a busy night adds up without scaring guests.",
+    "text": "Small rise, *big impact*"
+   },
+   {
+    "say": "Set weekend, festival, and happy hour prices once. They switch on automatically by date and time.",
+    "text": "Prices switch *on their own*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "No reprinting, no staff reminders, no forgetting to switch back.",
+    "text": "Switches back *too*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "How to set festival and weekend menu prices",
+  "keywords": [
+   "festival pricing restaurant",
+   "diwali menu pricing",
+   "happy hour pricing",
+   "dynamic pricing restaurant",
+   "weekend pricing"
+  ]
+ },
+ {
+  "id": "y0014",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Pay later orders that *never get paid*",
+  "beats": [
+   {
+    "say": "Guests order, eat, and leave in a rush. The bill gets lost. It happens more than owners admit.",
+    "text": "Ordered, ate, *disappeared*"
+   },
+   {
+    "say": "Say one unpaid 400 rupee table a week is 20,800 rupees a year.",
+    "text": "₹400 x 52 = *₹20,800*"
+   },
+   {
+    "say": "Make every order traceable from the moment it is placed.",
+    "text": "Every order *tracked*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Pay-at-counter orders get a 6-digit code the cashier can match before the guest leaves.",
+    "text": "6-digit *pay code*",
+    "screen": "w24-1"
+   }
+  ],
+  "title": "Unpaid orders and walkouts in restaurants",
+  "keywords": [
+   "unpaid orders restaurant",
+   "restaurant walkouts",
+   "pay at counter orders",
+   "restaurant payment tracking",
+   "order payment code"
+  ]
+ },
+ {
+  "id": "y0015",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: Saturday rush and the *bill is wrong*",
+  "beats": [
+   {
+    "say": "Saturday 9 pm. Line at the counter. The cashier is rushing, typing item by item.",
+    "text": "POV: counter line at *9 pm*"
+   },
+   {
+    "say": "One item missed, one price typed wrong, and the guest argues. You lose time and money.",
+    "text": "Wrong bill, *long line*"
+   },
+   {
+    "say": "Shortcodes give every item a short code so the cashier types less and makes fewer mistakes.",
+    "text": "Shortcode every *item*",
+    "screen": "o-shortcodes-1"
+   },
+   {
+    "say": "Faster checkout for staff and customers. Less pressure at the counter.",
+    "text": "Faster *checkout*",
+    "screen": "o-shortcodes-2"
+   }
+  ],
+  "title": "Saturday rush billing errors restaurant",
+  "keywords": [
+   "restaurant rush hour billing",
+   "billing counter mistakes",
+   "weekend rush restaurant",
+   "fast billing restaurant",
+   "restaurant counter"
+  ]
+ },
+ {
+  "id": "y0016",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Food cost 40% or 30%? It is *₹1 lakh*",
+  "beats": [
+   {
+    "say": "Say your restaurant sells 10 lakh rupees a month. Food cost at 40 percent is 4 lakh.",
+    "text": "₹10 lakh sales, *40%* cost"
+   },
+   {
+    "say": "Bring it to 30 percent and food cost is 3 lakh. You keep one lakh more every month.",
+    "text": "30% = *₹1 lakh* saved"
+   },
+   {
+    "say": "Hypothetical, yes, but even a few points of food cost move your profit a lot.",
+    "text": "Few points, *big profit*"
+   },
+   {
+    "say": "See the real cost per recipe in AviQR, then fix the dishes that cost too much.",
+    "text": "Know *recipe cost*",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "Food cost percentage and monthly profit",
+  "keywords": [
+   "food cost percentage",
+   "restaurant profit margin",
+   "calculate food cost",
+   "reduce food cost restaurant",
+   "restaurant margins"
+  ]
+ },
+ {
+  "id": "y0017",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Staff using *one login* for all",
+  "beats": [
+   {
+    "say": "One shared password for everybody. Then nobody is responsible when something goes wrong.",
+    "text": "One password, *zero blame*"
+   },
+   {
+    "say": "The waiter can open billing. The cashier can change menu prices. This is how errors start.",
+    "text": "Everyone *sees everything*"
+   },
+   {
+    "say": "Give owner, manager, kitchen and cashier their own logins.",
+    "text": "Role-based *logins*",
+    "screen": "w22-1"
+   },
+   {
+    "say": "Each role sees only its own screens. Waiters see orders but cannot change billing.",
+    "text": "Each role, *own screens*",
+    "screen": "r-order-viewer-1"
+   }
+  ],
+  "title": "Staff login mistakes in restaurants",
+  "keywords": [
+   "restaurant staff roles",
+   "staff login restaurant",
+   "prevent staff fraud",
+   "cashier permissions",
+   "restaurant access control"
+  ]
+ },
+ {
+  "id": "y0018",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Use *low stock alerts*, not memory",
+  "beats": [
+   {
+    "say": "Running out of an ingredient during a rush costs sales, and panic buying costs more.",
+    "text": "Out of stock *mid-rush*"
+   },
+   {
+    "say": "Last minute purchases are expensive and often low quality. That hits your food cost.",
+    "text": "Panic buying *costs more*"
+   },
+   {
+    "say": "Track raw materials and get automatic low-stock alerts before they run out.",
+    "text": "Alert *before* it runs out",
+    "screen": "w21-2"
+   },
+   {
+    "say": "Stock sits right next to your orders, so you see usage as sales happen.",
+    "text": "Stock next to *orders*",
+    "screen": "o-inventory-2"
+   }
+  ],
+  "title": "Low stock alerts for restaurants",
+  "keywords": [
+   "restaurant inventory management",
+   "low stock alert",
+   "raw material tracking",
+   "stock out restaurant",
+   "inventory software restaurant"
+  ]
+ },
+ {
+  "id": "y0019",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "\"Discounts bring customers\" is *half true*",
+  "beats": [
+   {
+    "say": "Discounts bring a rush once. Then guests wait for the next discount.",
+    "text": "Discount guests *wait* for offers"
+   },
+   {
+    "say": "Say you give 20 percent off on a 500 rupee bill. You lose 100 rupees on every plate.",
+    "text": "20% off = *₹100* gone"
+   },
+   {
+    "say": "A better way is reward points. Guests earn points and come back to redeem.",
+    "text": "Reward *loyalty*, not discounts"
+   },
+   {
+    "say": "AviQR has a built-in loyalty program with Bronze to Platinum tiers.",
+    "text": "Bronze to *Platinum*",
+    "screen": "w13-2"
+   }
+  ],
+  "title": "Do restaurant discounts really increase profit",
+  "keywords": [
+   "restaurant discount strategy",
+   "do discounts increase sales",
+   "discount vs loyalty",
+   "restaurant promotion",
+   "repeat customers"
+  ]
+ },
+ {
+  "id": "y0020",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Peak hours decide your *staff cost*",
+  "beats": [
+   {
+    "say": "Staff cost is the second biggest cost after food. Over-staffing at 4 pm burns money.",
+    "text": "Staff cost *after food*"
+   },
+   {
+    "say": "If you do not know your busy hours, you roster by guess. Too many in the afternoon, too few at 9 pm.",
+    "text": "Rostering by *guess*"
+   },
+   {
+    "say": "Peak hours chart shows when orders really come in.",
+    "text": "Peak hours, *proven*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Plan your shifts to match the data and stop paying for idle hours.",
+    "text": "Match shifts to *data*",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "title": "Use peak hour data to plan restaurant staff",
+  "keywords": [
+   "restaurant peak hours",
+   "staff scheduling restaurant",
+   "restaurant labour cost",
+   "sales by hour",
+   "restaurant analytics"
+  ]
+ },
+ {
+  "id": "y0021",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Your menu photos are *costing sales*",
+  "beats": [
+   {
+    "say": "A menu without photos makes guests order the safe, cheap items.",
+    "text": "No photos, *cheap orders*"
+   },
+   {
+    "say": "Good photos help expensive dishes sell. Even a short video helps a signature dish stand out.",
+    "text": "Photos lift *high-value* dishes"
+   },
+   {
+    "say": "Add photos, prices and availability right in the menu manager.",
+    "text": "Photos in *menu manager*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Show video or a 3D model of your best dish on the QR menu.",
+    "text": "Video and *3D* preview",
+    "screen": "w06-1"
+   }
+  ],
+  "title": "Menu photos and food presentation sales",
+  "keywords": [
+   "restaurant menu photos",
+   "menu with images",
+   "qr menu photos",
+   "increase order value",
+   "menu design tips"
+  ]
+ },
+ {
+  "id": "y0022",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Upselling add-ons adds *₹30 a bill*",
+  "beats": [
+   {
+    "say": "Say every bill gets one add-on worth 30 rupees. Extra cheese, a dip, an extra roti.",
+    "text": "One ₹30 add-on a bill"
+   },
+   {
+    "say": "200 bills a day makes 6,000 rupees a day, and about 1.8 lakh a month.",
+    "text": "200 bills = *₹6,000* a day"
+   },
+   {
+    "say": "Most guests will not ask. They add when the option is shown.",
+    "text": "Guests add *when shown*"
+   },
+   {
+    "say": "Set variations and add-ons, each with its own price, on every item.",
+    "text": "Add-ons with *own price*",
+    "screen": "o-variations-1"
+   }
+  ],
+  "title": "Add-ons and upselling in a restaurant",
+  "keywords": [
+   "restaurant upselling",
+   "menu add-ons",
+   "increase average bill",
+   "add on menu items",
+   "restaurant average order value"
+  ]
+ },
+ {
+  "id": "y0023",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Same price in AC and *non-AC* area",
+  "beats": [
+   {
+    "say": "AC hall, garden and rooftop cost you different amounts to run. Yet the menu price is the same.",
+    "text": "One price, *every area*"
+   },
+   {
+    "say": "You are under-charging the best seats and sometimes over-charging the plain ones.",
+    "text": "Best seats, *same price*"
+   },
+   {
+    "say": "Set separate dine-in areas, each with its own menu and pricing.",
+    "text": "Area-wise *pricing*",
+    "screen": "o-areas-2"
+   },
+   {
+    "say": "Guests scan the table QR and see the right menu for where they sit.",
+    "text": "Right menu per *table*",
+    "screen": "w18-1"
+   }
+  ],
+  "title": "Different menu prices for dine-in areas",
+  "keywords": [
+   "restaurant area pricing",
+   "ac non ac pricing",
+   "rooftop pricing",
+   "dine in area menu",
+   "restaurant pricing strategy"
+  ]
+ },
+ {
+  "id": "y0024",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Closing checklist that *saves ₹1000s*",
+  "beats": [
+   {
+    "say": "One, match the day total with your cash and digital payments.",
+    "text": "1. Match *sales* to cash"
+   },
+   {
+    "say": "Two, check unpaid and cancelled orders. Three, look at low-stock items for tomorrow.",
+    "text": "2. *Unpaid* 3. *Low stock*"
+   },
+   {
+    "say": "Four, note the top dish and the dead dish of the day.",
+    "text": "4. *Top* and dead dish"
+   },
+   {
+    "say": "Your dashboard shows revenue, orders and new customers at a glance, so this takes minutes.",
+    "text": "Daily check in *minutes*",
+    "screen": "o-dashboard-1"
+   }
+  ],
+  "title": "Restaurant closing checklist for owners",
+  "keywords": [
+   "restaurant closing checklist",
+   "end of day restaurant",
+   "daily sales report restaurant",
+   "restaurant cash reconciliation",
+   "owner daily routine"
+  ]
+ },
+ {
+  "id": "y0025",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Cash only vs *UPI plus cash*",
+  "beats": [
+   {
+    "say": "Cash only means counting, change problems, and shortage arguments at closing.",
+    "text": "Cash: *counting* and shortages"
+   },
+   {
+    "say": "UPI is recorded the moment it is paid. No change to return, no mismatch.",
+    "text": "UPI: *recorded* instantly"
+   },
+   {
+    "say": "Guests prefer paying the way they like. Fewer options, fewer orders.",
+    "text": "More options, *more orders*"
+   },
+   {
+    "say": "UPI, card, cash or wallet at checkout, with online payments through Razorpay.",
+    "text": "UPI, card, cash, *wallet*",
+    "screen": "w12-1"
+   }
+  ],
+  "title": "Accepting UPI and cash at restaurants",
+  "keywords": [
+   "restaurant upi payments",
+   "accept digital payments restaurant",
+   "cash handling restaurant",
+   "restaurant payment options",
+   "qr menu payment"
+  ]
+ },
+ {
+  "id": "y0026",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Training new staff on the *wrong prices*",
+  "beats": [
+   {
+    "say": "New waiter, old menu in his head. He quotes the old price and the guest remembers.",
+    "text": "Old prices in *staff heads*"
+   },
+   {
+    "say": "Fixing it at the bill costs you either goodwill or the difference.",
+    "text": "Wrong quote, *lost margin*"
+   },
+   {
+    "say": "When the menu lives in one place, every phone and QR shows the same current price.",
+    "text": "One *live* menu",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Staff and guests see the same prices. No confusion, no argument.",
+    "text": "Everyone sees *same price*"
+   }
+  ],
+  "title": "Staff training and menu price errors",
+  "keywords": [
+   "restaurant staff training",
+   "new waiter mistakes",
+   "menu price confusion",
+   "restaurant order errors",
+   "staff errors billing"
+  ]
+ },
+ {
+  "id": "y0027",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "5% price rise on 200 plates = *₹3,000* a day",
+  "beats": [
+   {
+    "say": "Say you sell 200 plates a day at an average of 300 rupees. Sales are 60,000.",
+    "text": "200 x ₹300 = ₹60,000"
+   },
+   {
+    "say": "A 5 percent rise adds 15 rupees a plate. That is 3,000 rupees more per day.",
+    "text": "+5% = *₹3,000* a day"
+   },
+   {
+    "say": "About 90,000 rupees extra in a month, mostly pure profit.",
+    "text": "~*₹90,000* a month"
+   },
+   {
+    "say": "Update prices in the menu manager and every QR shows them straight away.",
+    "text": "Live price *update*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Small menu price increase profit math",
+  "keywords": [
+   "increase menu prices",
+   "menu price hike",
+   "restaurant pricing math",
+   "raise prices restaurant",
+   "profit per plate"
+  ]
+ },
+ {
+  "id": "y0028",
+  "fmt": "pov",
+  "topic": "chain",
+  "hook": "POV: Outlet 4 sold at the *old price*",
+  "beats": [
+   {
+    "say": "You updated the price at the main outlet. Outlet four never got the message.",
+    "text": "POV: Outlet 4 forgot"
+   },
+   {
+    "say": "Weeks of lost margin before anyone notices.",
+    "text": "Weeks of *lost margin*"
+   },
+   {
+    "say": "With a brand dashboard you see sales and orders across all outlets in one login.",
+    "text": "Whole brand, *one login*",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "Menu changes sync across outlets so nothing is missed.",
+    "text": "Menu *synced* everywhere",
+    "screen": "s-3-2"
+   }
+  ],
+  "title": "Chain restaurant price consistency",
+  "keywords": [
+   "restaurant chain management",
+   "multi outlet restaurant software",
+   "brand level menu",
+   "outlet price mismatch",
+   "restaurant franchise"
+  ]
+ },
+ {
+  "id": "y0029",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "Food court: track each *vendor share*",
+  "beats": [
+   {
+    "say": "Running a food court means many vendors and many commission calculations. Errors are easy.",
+    "text": "Many vendors, *many errors*"
+   },
+   {
+    "say": "If shares are worked out in Excel at month end, disputes are very likely.",
+    "text": "Month-end *disputes*"
+   },
+   {
+    "say": "Track revenue share per vendor automatically.",
+    "text": "Revenue share, *per vendor*",
+    "screen": "m-4-1"
+   },
+   {
+    "say": "See every vendor and every order on one dashboard.",
+    "text": "One *food court* dashboard",
+    "screen": "m-1-1"
+   }
+  ],
+  "title": "Food court vendor revenue share tracking",
+  "keywords": [
+   "food court revenue share",
+   "food court management",
+   "mall food court software",
+   "vendor commission tracking",
+   "food court billing"
+  ]
+ },
+ {
+  "id": "y0030",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "Comparing outlets with *different data*",
+  "beats": [
+   {
+    "say": "One outlet sends a WhatsApp photo of the register. Another sends an Excel. You cannot compare them.",
+    "text": "Mixed reports from *outlets*"
+   },
+   {
+    "say": "The weak outlet hides behind messy data for months.",
+    "text": "Weak outlet *hides*"
+   },
+   {
+    "say": "One platform gives one format for every outlet.",
+    "text": "One *format* for all"
+   },
+   {
+    "say": "Multi-outlet reports put outlets side by side so you spot the weak one fast.",
+    "text": "Side by side *reports*",
+    "screen": "s-6-2"
+   }
+  ],
+  "title": "Compare restaurant outlet performance",
+  "keywords": [
+   "compare restaurant outlets",
+   "multi outlet reports",
+   "outlet performance",
+   "restaurant chain analytics",
+   "branch sales comparison"
+  ]
+ },
+ {
+  "id": "y0031",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Cafe: one free refill = *₹18,000* a month",
+  "beats": [
+   {
+    "say": "Say your cafe gives a free refill or an extra shot to regulars. It costs you 15 rupees each time.",
+    "text": "Free extra: ₹15 each"
+   },
+   {
+    "say": "Forty times a day is 600 rupees a day. In a month that is 18,000 rupees.",
+    "text": "40 x ₹15 x 30 = *₹18,000*"
+   },
+   {
+    "say": "Nobody tracked it, so nobody noticed it. That is how small leaks live for years.",
+    "text": "Untracked = *invisible*"
+   },
+   {
+    "say": "Set it as a priced add-on or a loyalty reward so every extra is recorded.",
+    "text": "Add-ons, *priced*",
+    "screen": "o-variations-2"
+   }
+  ],
+  "title": "Cafe free refill cost math",
+  "keywords": [
+   "cafe profit tips",
+   "cafe free refill cost",
+   "cafe food cost",
+   "cafe pricing",
+   "how to price cafe menu"
+  ]
+ },
+ {
+  "id": "y0032",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cafe owners, your *combo* may lose money",
+  "beats": [
+   {
+    "say": "A coffee and sandwich combo at 199 looks great. But did you add the cost of both items together?",
+    "text": "Combo priced by *feel*"
+   },
+   {
+    "say": "Say coffee costs 30 and the sandwich costs 90 to make. Packing adds 10. You earn 69 rupees, not 199.",
+    "text": "₹199 minus ₹130 = *₹69*"
+   },
+   {
+    "say": "If the sandwich has a bad day with wastage, the combo earns almost nothing.",
+    "text": "Wastage kills *combos*"
+   },
+   {
+    "say": "Work out real recipe costs first, then price your combos.",
+    "text": "Price from *recipe cost*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Cafe combo pricing mistakes",
+  "keywords": [
+   "cafe combo pricing",
+   "combo offer cost",
+   "cafe menu pricing",
+   "menu engineering cafe",
+   "how to price combos"
+  ]
+ },
+ {
+  "id": "y0033",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Check your *dead dishes* this week",
+  "beats": [
+   {
+    "say": "Every dish on your menu needs raw material in the fridge. Slow dishes mean ingredients that go bad.",
+    "text": "Slow dish, *stale stock*"
+   },
+   {
+    "say": "Say a dish sells twice a week but needs a 400 rupee ingredient stock. Most of it is wasted.",
+    "text": "₹400 stock, *2 sales*"
+   },
+   {
+    "say": "Look at items sold over the last 30 days. Remove the bottom five.",
+    "text": "Cut the *bottom five*"
+   },
+   {
+    "say": "Top items and sales by item are right in your analytics.",
+    "text": "Sales by *item*",
+    "screen": "o-analytics-1"
+   }
+  ],
+  "title": "How to remove slow dishes from a menu",
+  "keywords": [
+   "remove slow menu items",
+   "menu cleanup",
+   "restaurant menu optimization",
+   "low selling dishes",
+   "reduce menu size"
+  ]
+ },
+ {
+  "id": "y0034",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Your waiter *forgets* to punch the order",
+  "beats": [
+   {
+    "say": "Table 6 orders four dishes. The waiter remembers three. The kitchen cooks three. The guest is angry.",
+    "text": "Waiter forgot *one dish*"
+   },
+   {
+    "say": "Or worse, the dish is served and never billed. You paid for it, the guest did not.",
+    "text": "Served, *never billed*"
+   },
+   {
+    "say": "When guests order from their own phone, the order goes in exactly as typed.",
+    "text": "Guest orders *themselves*",
+    "screen": "w01-1"
+   },
+   {
+    "say": "And it hits the kitchen screen the moment it is placed.",
+    "text": "Straight to *kitchen*",
+    "screen": "w05-1"
+   }
+  ],
+  "title": "Waiter order errors and lost revenue",
+  "keywords": [
+   "waiter forgets order",
+   "restaurant order entry",
+   "qr ordering restaurant",
+   "restaurant staff mistakes",
+   "missing orders"
+  ]
+ },
+ {
+  "id": "y0035",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Lost customers from *slow billing*: ₹8,000",
+  "beats": [
+   {
+    "say": "Say 5 guests a day walk out of a long queue. Each would have spent 160 rupees.",
+    "text": "5 walk-outs x ₹160"
+   },
+   {
+    "say": "That is 800 rupees a day, so 24,000 rupees in 30 days.",
+    "text": "~*₹24,000* a month"
+   },
+   {
+    "say": "Most never tell you. They just go to the shop next door.",
+    "text": "They *never tell* you"
+   },
+   {
+    "say": "A cashier login opens straight on billing, so the counter stays fast.",
+    "text": "Billing *front and centre*",
+    "screen": "r-cashier-1"
+   }
+  ],
+  "title": "Slow billing cost at the counter",
+  "keywords": [
+   "slow billing restaurant",
+   "billing counter queue",
+   "restaurant checkout speed",
+   "lost customers queue",
+   "cafe counter speed"
+  ]
+ },
+ {
+  "id": "y0036",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Printed menu vs *QR menu*: the real cost",
+  "beats": [
+   {
+    "say": "Printed: design, printing, lamination, replacement when torn. Every price change is a reprint.",
+    "text": "Printed: *repeat* costs"
+   },
+   {
+    "say": "QR menu: one QR per table, printed once. The menu behind it updates any time.",
+    "text": "QR: print *once*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Printed menus tear, get sticky and go out of date. QR menus stay current.",
+    "text": "Always *up to date*"
+   },
+   {
+    "say": "Every scan opens the live menu, no app and no login.",
+    "text": "Scan, no app",
+    "screen": "w01-2"
+   }
+  ],
+  "title": "Printed menu vs QR menu cost comparison",
+  "keywords": [
+   "printed menu vs qr menu",
+   "qr menu cost",
+   "digital menu benefits",
+   "restaurant menu printing",
+   "menu qr code"
+  ]
+ },
+ {
+  "id": "y0037",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Bad menu *names* kill your best dish",
+  "beats": [
+   {
+    "say": "Your best-margin dish is listed as Special Item 7. Nobody orders it.",
+    "text": "\"Special Item 7\" *flops*"
+   },
+   {
+    "say": "Names and a short description sell the dish. A photo sells it even more.",
+    "text": "Name, photo, *price*"
+   },
+   {
+    "say": "Use search and categories so guests find dishes without asking staff.",
+    "text": "Easy to *find*",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "Keep your menu in the editor and tune names any time.",
+    "text": "Edit *anytime*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Menu item naming and sales",
+  "keywords": [
+   "menu item names",
+   "restaurant menu writing",
+   "menu description tips",
+   "increase dish sales",
+   "menu psychology"
+  ]
+ },
+ {
+  "id": "y0038",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "10 tables x 3 wasted minutes = *a lost table*",
+  "beats": [
+   {
+    "say": "Say a waiter spends 3 minutes at each table just taking the order and repeating it.",
+    "text": "3 minutes per table"
+   },
+   {
+    "say": "On 10 tables that is 30 minutes of waiter time for every round of ordering.",
+    "text": "10 tables = *30 minutes*"
+   },
+   {
+    "say": "In a busy dinner that is time for one more table. 600 rupees you did not earn.",
+    "text": "One more table = *₹600*"
+   },
+   {
+    "say": "With QR ordering the guest types the order and the waiter serves, not writes.",
+    "text": "Waiter serves, *not writes*",
+    "screen": "w29-1"
+   }
+  ],
+  "title": "Order taking time and table capacity",
+  "keywords": [
+   "order taking time restaurant",
+   "table service speed",
+   "increase table turnover",
+   "waiter efficiency",
+   "qr ordering benefits"
+  ]
+ },
+ {
+  "id": "y0039",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: Month end and the *stock is short*",
+  "beats": [
+   {
+    "say": "Month end. You count the stock. Oil, paneer and chicken are less than expected.",
+    "text": "POV: Stock count *short*"
+   },
+   {
+    "say": "Was it wastage, theft, or portion errors? Without records you cannot tell.",
+    "text": "No record, *no answer*"
+   },
+   {
+    "say": "Track raw material stock and cost per recipe so usage matches sales.",
+    "text": "Usage vs *sales*",
+    "screen": "w21-1"
+   },
+   {
+    "say": "Low-stock alerts tell you early, not at month end.",
+    "text": "Alert *early*",
+    "screen": "o-inventory-1"
+   }
+  ],
+  "title": "Stock mismatch at month end restaurant",
+  "keywords": [
+   "restaurant stock mismatch",
+   "month end stock count",
+   "inventory control restaurant",
+   "pilferage in kitchen",
+   "raw material tracking"
+  ]
+ },
+ {
+  "id": "y0040",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Never *rounding off* the bill wrongly",
+  "beats": [
+   {
+    "say": "Cashier does the GST in his head and rounds down to be friendly. Do it 100 times a day.",
+    "text": "Mental GST *math*"
+   },
+   {
+    "say": "Say 3 rupees short on every bill, 150 bills a day. 450 rupees a day is 13,500 a month.",
+    "text": "₹3 x 150 x 30 = *₹13,500*"
+   },
+   {
+    "say": "And wrong taxes can create trouble at filing time.",
+    "text": "Wrong tax, *real trouble*"
+   },
+   {
+    "say": "GST-ready bills with itemised tax, discount and service charge on your receipt.",
+    "text": "GST-ready *bills*",
+    "screen": "o-billing-2"
+   }
+  ],
+  "title": "Bill rounding and tax errors restaurant",
+  "keywords": [
+   "restaurant gst billing",
+   "bill rounding",
+   "tax errors restaurant",
+   "gst bill restaurant",
+   "restaurant receipt"
+  ]
+ },
+ {
+  "id": "y0041",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Run a *happy hour* for dead afternoons",
+  "beats": [
+   {
+    "say": "Between 3 and 6 your restaurant is empty. The rent and staff cost the same as at 9 pm.",
+    "text": "Empty at *4 pm*"
+   },
+   {
+    "say": "A happy hour offer fills seats, and a filled seat sells drinks and snacks at full price.",
+    "text": "Fill seats, sell *more*"
+   },
+   {
+    "say": "Set the happy hour price once. It starts and stops by itself.",
+    "text": "Starts and stops *by itself*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Check your peak hours chart first to pick the real dead window.",
+    "text": "Find the *dead window*",
+    "screen": "w19-1"
+   }
+  ],
+  "title": "Happy hour pricing for slow hours",
+  "keywords": [
+   "happy hour restaurant",
+   "slow hours restaurant",
+   "afternoon sales restaurant",
+   "time based pricing",
+   "cafe happy hour"
+  ]
+ },
+ {
+  "id": "y0042",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Home delivery commission eats *₹3,000* a day",
+  "beats": [
+   {
+    "say": "Say you do 10,000 rupees a day through delivery apps at a 30 percent cut. That is 3,000 rupees.",
+    "text": "₹10,000 at 30% = *₹3,000*"
+   },
+   {
+    "say": "Over a month that is 90,000 rupees paid out, just to be listed.",
+    "text": "~*₹90,000* a month"
+   },
+   {
+    "say": "Move even a few regular guests to direct ordering on your own QR and keep that cut.",
+    "text": "Direct orders, *your* margin"
+   },
+   {
+    "say": "Sync your menu to delivery apps from one place and flip items off when sold out.",
+    "text": "Items ON or *OFF*",
+    "screen": "w16-2"
+   }
+  ],
+  "title": "Delivery app commission math restaurant",
+  "keywords": [
+   "delivery commission restaurant",
+   "swiggy zomato commission",
+   "direct ordering restaurant",
+   "reduce delivery fees",
+   "restaurant online orders"
+  ]
+ },
+ {
+  "id": "y0043",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Items showing on menu but *sold out*",
+  "beats": [
+   {
+    "say": "Guest orders the special. The kitchen says it is finished. Now you refund, apologise and lose the guest.",
+    "text": "Ordered, then *sold out*"
+   },
+   {
+    "say": "It is a small moment that costs a repeat visit.",
+    "text": "Cost: one *regular*"
+   },
+   {
+    "say": "Switch availability off in the menu manager when the item runs out.",
+    "text": "Mark *unavailable* fast",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Changes reach every QR code instantly.",
+    "text": "Updated *everywhere*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Sold out items on restaurant menu",
+  "keywords": [
+   "sold out items menu",
+   "menu availability",
+   "restaurant order cancellation",
+   "stock out menu update",
+   "qr menu availability"
+  ]
+ },
+ {
+  "id": "y0044",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "3 checks before you *hike prices*",
+  "beats": [
+   {
+    "say": "One, know your real cost per dish. Not a guess.",
+    "text": "1. Know *dish cost*"
+   },
+   {
+    "say": "Two, look at your top-selling items. They can take the biggest rise with the least risk.",
+    "text": "2. Start with *top sellers*"
+   },
+   {
+    "say": "Three, change prices on weekends or festivals first, when guests care less.",
+    "text": "3. Test on *peak days*"
+   },
+   {
+    "say": "Set all three up in the menu manager and time-based pricing.",
+    "text": "Set it in *minutes*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Before you raise restaurant menu prices",
+  "keywords": [
+   "raise menu prices",
+   "price increase restaurant",
+   "restaurant pricing checklist",
+   "menu price strategy",
+   "how to increase prices"
+  ]
+ },
+ {
+  "id": "y0045",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "What is your *average bill*? Know it.",
+  "beats": [
+   {
+    "say": "If you cannot say your average bill in 5 seconds, you cannot grow it.",
+    "text": "Your *average bill*?"
+   },
+   {
+    "say": "Say 200 guests spend 400 each. Raise that to 440 and sales go up by 8,000 a day.",
+    "text": "+₹40 x 200 = *₹8,000*"
+   },
+   {
+    "say": "Small nudges like add-ons and combos move it, not big discounts.",
+    "text": "Nudge it *up*"
+   },
+   {
+    "say": "Customer spend analysis is part of your analytics.",
+    "text": "Spend *analysis*",
+    "screen": "w19-2"
+   }
+  ],
+  "title": "Average bill value in restaurants",
+  "keywords": [
+   "average order value restaurant",
+   "average bill restaurant",
+   "increase bill size",
+   "restaurant revenue metrics",
+   "customer spend analysis"
+  ]
+ },
+ {
+  "id": "y0046",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Mixing *owner* and *staff* money",
+  "beats": [
+   {
+    "say": "Taking cash from the counter for personal use without noting it. It feels small.",
+    "text": "Cash taken, *no note*"
+   },
+   {
+    "say": "But at month end the sales number and the cash never match, and you cannot trust your own reports.",
+    "text": "Reports you *cannot trust*"
+   },
+   {
+    "say": "Record everything as an order or payment so the day total always has a story.",
+    "text": "Every rupee *recorded*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Search by date, table or customer when numbers do not add up.",
+    "text": "Find the *gap*",
+    "screen": "o-history-2"
+   }
+  ],
+  "title": "Cash handling mistakes restaurant owners",
+  "keywords": [
+   "restaurant cash handling",
+   "owner cash mixing",
+   "restaurant accounting basics",
+   "cash register restaurant",
+   "separate business cash"
+  ]
+ },
+ {
+  "id": "y0047",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "1% staff pilferage = *₹10,000* on ₹10 lakh",
+  "beats": [
+   {
+    "say": "Say your restaurant sells 10 lakh rupees a month. Just 1 percent goes missing, in stock or cash.",
+    "text": "1% of ₹10 lakh"
+   },
+   {
+    "say": "That is 10,000 rupees every month, 1.2 lakh a year.",
+    "text": "₹10,000 a month = *₹1.2 lakh*"
+   },
+   {
+    "say": "Most owners never find out because there is no trail.",
+    "text": "No trail, *no proof*"
+   },
+   {
+    "say": "Separate staff logins plus order history gives you that trail.",
+    "text": "Login per *person*",
+    "screen": "w22-1"
+   }
+  ],
+  "title": "Pilferage in restaurants cost",
+  "keywords": [
+   "restaurant pilferage",
+   "staff theft restaurant",
+   "prevent theft in restaurant",
+   "food stock theft",
+   "restaurant loss prevention"
+  ]
+ },
+ {
+  "id": "y0048",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Photograph your menu, *skip the typing*",
+  "beats": [
+   {
+    "say": "Retyping 80 dishes takes days. Owners delay the digital menu because of this.",
+    "text": "80 dishes to type?"
+   },
+   {
+    "say": "Take a photo of your printed menu. AI reads it for you.",
+    "text": "Photo in, *menu out*",
+    "screen": "w04-1"
+   },
+   {
+    "say": "Your digital menu is ready in minutes. Then fix any price or name.",
+    "text": "Ready in *minutes*",
+    "screen": "o-ocr-2"
+   },
+   {
+    "say": "Print the QR once and put it on every table.",
+    "text": "Print *one* QR",
+    "screen": "w03-1"
+   }
+  ],
+  "title": "Digitise your menu from a photo",
+  "keywords": [
+   "digitise restaurant menu",
+   "menu to qr",
+   "photo to digital menu",
+   "ai menu builder",
+   "create qr menu fast"
+  ]
+ },
+ {
+  "id": "y0049",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Hidden *service charge* arguments",
+  "beats": [
+   {
+    "say": "Guest sees an extra amount on the bill and argues. You waive it. That is money lost and a staff member embarrassed.",
+    "text": "Bill argument, *waived*"
+   },
+   {
+    "say": "The cause is usually that the bill is not clear.",
+    "text": "Unclear *bill*"
+   },
+   {
+    "say": "An itemised receipt shows discounts, service charge and tax separately.",
+    "text": "Every line *itemised*",
+    "screen": "w26-2"
+   },
+   {
+    "say": "Add your logo, address and GSTIN to every receipt so it looks trusted.",
+    "text": "Logo and *GSTIN*",
+    "screen": "w26-1"
+   }
+  ],
+  "title": "Service charge disputes at restaurants",
+  "keywords": [
+   "restaurant service charge",
+   "service charge dispute",
+   "itemised bill restaurant",
+   "bill transparency",
+   "gst bill service charge"
+  ]
+ },
+ {
+  "id": "y0050",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Cafe: 20 unsold cakes = *₹2,400* gone",
+  "beats": [
+   {
+    "say": "Say a cafe bakes 20 pastries, each costs 60 to make. Closing time, they are unsold.",
+    "text": "20 x ₹60 unsold"
+   },
+   {
+    "say": "That is 1,200 rupees tossed. Do this twice a week and it is 2,400 a week, about 10,000 a month.",
+    "text": "~*₹10,000* a month"
+   },
+   {
+    "say": "Use demand forecasting to plan how much to prepare.",
+    "text": "Forecast, then *prepare*",
+    "screen": "w14-1"
+   },
+   {
+    "say": "Track stock so you can bake to the numbers, not the mood.",
+    "text": "Bake by *numbers*",
+    "screen": "o-inventory-2"
+   }
+  ],
+  "title": "Cafe bakery wastage cost",
+  "keywords": [
+   "cafe bakery wastage",
+   "unsold cakes cafe",
+   "cafe food waste",
+   "cafe profit",
+   "bakery stock planning"
+  ]
+ },
+ {
+  "id": "y0051",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Owner on site vs *owner with data*",
+  "beats": [
+   {
+    "say": "Owner on site watches everything, but cannot be there 14 hours a day.",
+    "text": "On site: *limited* hours"
+   },
+   {
+    "say": "Owner with data sees live sales and orders from anywhere.",
+    "text": "With data: *anywhere*",
+    "screen": "o-dashboard-2"
+   },
+   {
+    "say": "Surprises drop because you see problems the same day.",
+    "text": "Same day *alerts*"
+   },
+   {
+    "say": "Revenue, active orders and new customers on one screen.",
+    "text": "All on *one screen*",
+    "screen": "o-dashboard-1"
+   }
+  ],
+  "title": "Remote restaurant monitoring dashboard",
+  "keywords": [
+   "monitor restaurant remotely",
+   "restaurant owner dashboard",
+   "restaurant live sales",
+   "absentee owner restaurant",
+   "run restaurant from phone"
+  ]
+ },
+ {
+  "id": "y0052",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "Franchise outlet *skips* your menu",
+  "beats": [
+   {
+    "say": "Franchise outlets add their own dishes and prices. The brand slowly loses its shape.",
+    "text": "Outlet goes *off menu*"
+   },
+   {
+    "say": "Guests who visit two outlets get two experiences, and the brand pays for it.",
+    "text": "Two outlets, *two brands*"
+   },
+   {
+    "say": "Brand settings apply to every outlet from one place.",
+    "text": "Brand rules, *everywhere*",
+    "screen": "s-7-1"
+   },
+   {
+    "say": "Activate or pause any outlet in a tap.",
+    "text": "Pause an outlet *in a tap*",
+    "screen": "s-2-1"
+   }
+  ],
+  "title": "Franchise menu compliance",
+  "keywords": [
+   "franchise menu compliance",
+   "brand consistency restaurant",
+   "multi outlet control",
+   "franchise restaurant management",
+   "restaurant chain software"
+  ]
+ },
+ {
+  "id": "y0053",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Reward points cost less than *20% discounts*",
+  "beats": [
+   {
+    "say": "A flat 20 percent discount on a 500 rupee bill costs you 100 rupees, and the guest may never return.",
+    "text": "20% off = *₹100* gone"
+   },
+   {
+    "say": "Say points are worth 5 percent of the bill. That is 25 rupees, paid only when the guest returns.",
+    "text": "5% points = *₹25*"
+   },
+   {
+    "say": "Same guest, a quarter of the cost, and a reason to come back.",
+    "text": "Quarter the *cost*"
+   },
+   {
+    "say": "Customers earn points on every order, and tiers redeem automatically.",
+    "text": "Points, *automatic*",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "Loyalty points vs discounts cost",
+  "keywords": [
+   "restaurant loyalty program cost",
+   "loyalty vs discount",
+   "customer retention restaurant",
+   "repeat customers",
+   "loyalty points restaurant"
+  ]
+ },
+ {
+  "id": "y0054",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: Owner finds *unbilled* items at close",
+  "beats": [
+   {
+    "say": "You close the day. The kitchen made 180 dishes. The bills show 172.",
+    "text": "POV: 180 made, *172* billed"
+   },
+   {
+    "say": "Eight dishes, free of charge. Maybe a mistake, maybe not.",
+    "text": "Eight *free* dishes?"
+   },
+   {
+    "say": "Every order carries through kitchen and bill in one system, so counts can be matched.",
+    "text": "Orders match *bills*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Search order history by date and table to find the gap.",
+    "text": "Find the *gap*",
+    "screen": "o-history-1"
+   }
+  ],
+  "title": "Unbilled items at restaurant closing",
+  "keywords": [
+   "unbilled items restaurant",
+   "missing bills restaurant",
+   "restaurant daily closing",
+   "order vs bill mismatch",
+   "billing audit restaurant"
+  ]
+ },
+ {
+  "id": "y0055",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Show the *veg filter*, sell more to veg guests",
+  "beats": [
+   {
+    "say": "Half your guests may be veg. They scroll a long list hunting for options and give up early.",
+    "text": "Veg guests *scroll away*"
+   },
+   {
+    "say": "Make it one tap. Show only veg dishes and they order faster.",
+    "text": "One tap *veg only*",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "Faster decisions mean more orders per table.",
+    "text": "Faster *decisions*"
+   },
+   {
+    "say": "Browse by category too: starters, mains, breads.",
+    "text": "Clear *categories*",
+    "screen": "c-categories-1"
+   }
+  ],
+  "title": "Veg filter on restaurant menu",
+  "keywords": [
+   "veg filter qr menu",
+   "vegetarian menu filter",
+   "restaurant menu categories",
+   "increase veg sales",
+   "qr menu features"
+  ]
+ },
+ {
+  "id": "y0056",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "₹500 a day in *roti waste* = ₹1.8 lakh",
+  "beats": [
+   {
+    "say": "Say your tandoor makes extra rotis and naans all night and 500 rupees worth goes in the bin.",
+    "text": "₹500 a day in the bin"
+   },
+   {
+    "say": "500 times 365 days is 1.8 lakh rupees a year.",
+    "text": "₹500 x 365 = *₹1.8 lakh*"
+   },
+   {
+    "say": "Use peak hours to time the tandoor, and make fresh when orders come.",
+    "text": "Cook to *demand*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Orders flow to the kitchen display so you know what is coming.",
+    "text": "Kitchen *sees orders*",
+    "screen": "o-kot-2"
+   }
+  ],
+  "title": "Chapati and bread wastage in restaurants",
+  "keywords": [
+   "roti wastage",
+   "bread wastage restaurant",
+   "portion control restaurant",
+   "reduce kitchen waste",
+   "dhaba profit tips"
+  ]
+ },
+ {
+  "id": "y0057",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "You print a *new menu* for every price",
+  "beats": [
+   {
+    "say": "A rupee price change should not cost you a print job.",
+    "text": "Price changed, *reprint*?"
+   },
+   {
+    "say": "Printing, designing and replacing menus can run to thousands each time.",
+    "text": "Thousands per *reprint*"
+   },
+   {
+    "say": "A permanent QR stays on your table. You edit the menu behind it.",
+    "text": "QR stays, *menu changes*",
+    "screen": "w03-1"
+   },
+   {
+    "say": "Update a price and it is live for every guest right away.",
+    "text": "Live in *seconds*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Stop reprinting your restaurant menu",
+  "keywords": [
+   "menu reprint cost",
+   "reprint menu price change",
+   "never reprint menu",
+   "permanent qr menu",
+   "restaurant menu qr"
+  ]
+ },
+ {
+  "id": "y0058",
+  "fmt": "math",
+  "topic": "foodcourt",
+  "hook": "Food court: ₹2,000 *disputed* share a vendor",
+  "beats": [
+   {
+    "say": "Say a food court has 20 vendors. Each month, small disagreements on shares add up to 2,000 rupees per vendor.",
+    "text": "20 vendors x ₹2,000"
+   },
+   {
+    "say": "That is 40,000 rupees of arguments and time every month.",
+    "text": "~*₹40,000* in disputes"
+   },
+   {
+    "say": "When every order is recorded per vendor, the share is simply a report.",
+    "text": "Share is *just a report*",
+    "screen": "m-4-2"
+   },
+   {
+    "say": "See sales by vendor and day, ready to share.",
+    "text": "Reports *ready*",
+    "screen": "m-6-1"
+   }
+  ],
+  "title": "Food court commission disputes cost",
+  "keywords": [
+   "food court commission",
+   "vendor revenue share",
+   "food court disputes",
+   "mall food court billing",
+   "food court operator"
+  ]
+ },
+ {
+  "id": "y0059",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Weekend crowd, *weekday prices*",
+  "beats": [
+   {
+    "say": "Saturday night is full whatever you charge. Yet the menu price is the same as Tuesday.",
+    "text": "Same price *Sat and Tue*"
+   },
+   {
+    "say": "Even a small weekend premium goes straight to profit when the tables are already full.",
+    "text": "Weekend *premium*"
+   },
+   {
+    "say": "Schedule weekend prices once and let them switch by themselves.",
+    "text": "Weekend pricing *on autopilot*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Back to normal on Monday with no staff reminders.",
+    "text": "Back on *Monday*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Weekend pricing for restaurants",
+  "keywords": [
+   "weekend pricing restaurant",
+   "weekend menu prices",
+   "peak day pricing",
+   "time based menu",
+   "restaurant revenue weekend"
+  ]
+ },
+ {
+  "id": "y0060",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Open a new outlet in *one afternoon*",
+  "beats": [
+   {
+    "say": "New outlet means new menu, QR codes and prices. That is a week of work if done by hand.",
+    "text": "New outlet, *new work*"
+   },
+   {
+    "say": "Menu sync across outlets means you set it up once.",
+    "text": "Menu *synced*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Outlet QR codes are managed centrally.",
+    "text": "QR *managed centrally*",
+    "screen": "s-5-1"
+   },
+   {
+    "say": "Then watch the new outlet next to the old ones in one login.",
+    "text": "Compare from *day one*",
+    "screen": "s-1-2"
+   }
+  ],
+  "title": "Set up a new restaurant outlet fast",
+  "keywords": [
+   "open new outlet menu",
+   "restaurant chain expansion",
+   "multi outlet restaurant setup",
+   "menu sync new outlet",
+   "restaurant expansion"
+  ]
+ },
+ {
+  "id": "y0061",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Never *checking* your reports",
+  "beats": [
+   {
+    "say": "Many owners never open the reports. They feel busy so they assume it is profitable.",
+    "text": "Busy is not *profitable*"
+   },
+   {
+    "say": "A full restaurant with high food cost and heavy discounts can still lose money.",
+    "text": "Full, yet *losing*"
+   },
+   {
+    "say": "Spend five minutes a day on revenue, items and customers.",
+    "text": "5 minutes, *daily*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Reports are ready whenever you are.",
+    "text": "Ready *anytime*",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Restaurant sales report mistakes",
+  "keywords": [
+   "restaurant sales reports",
+   "daily sales report",
+   "restaurant data reports",
+   "check restaurant reports",
+   "revenue report restaurant"
+  ]
+ },
+ {
+  "id": "y0062",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "₹1 lakh *unused stock* sitting in your store",
+  "beats": [
+   {
+    "say": "Say your store has 1 lakh rupees of stock that moves slowly. That is cash you cannot use.",
+    "text": "₹1 lakh sitting idle"
+   },
+   {
+    "say": "If a third of it spoils or expires, you lose over 33,000 rupees.",
+    "text": "1/3 spoils = *₹33,000*"
+   },
+   {
+    "say": "Buy to demand. Check stock levels and reorder only what runs low.",
+    "text": "Buy *to demand*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Raw material tracking shows what you really use.",
+    "text": "Track raw *materials*",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "Dead stock cost in restaurant kitchens",
+  "keywords": [
+   "dead stock restaurant",
+   "inventory cost restaurant",
+   "overstock kitchen",
+   "restaurant cash flow",
+   "raw material waste"
+  ]
+ },
+ {
+  "id": "y0063",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: Guest says *\"I already paid\"*",
+  "beats": [
+   {
+    "say": "The guest swears they paid. Your cashier is not sure. Both are frustrated.",
+    "text": "\"I already paid\" *argument*"
+   },
+   {
+    "say": "Without a record, you often let it go. That is your money.",
+    "text": "You *let it go*"
+   },
+   {
+    "say": "Digital payments are recorded against the order, and pay-at-counter orders carry a 6-digit code.",
+    "text": "Payment *recorded*",
+    "screen": "w24-2"
+   },
+   {
+    "say": "Look up the order in history and settle in seconds.",
+    "text": "Settle in *seconds*",
+    "screen": "o-history-2"
+   }
+  ],
+  "title": "Payment disputes at the restaurant counter",
+  "keywords": [
+   "payment dispute restaurant",
+   "guest says already paid",
+   "upi payment confirmation restaurant",
+   "pay at counter code",
+   "restaurant payments"
+  ]
+ },
+ {
+  "id": "y0064",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cafe owners: *free Wi-Fi* guests, no orders",
+  "beats": [
+   {
+    "say": "One laptop guest holds a four-seater for three hours on a single coffee.",
+    "text": "1 coffee, *3 hours*"
+   },
+   {
+    "say": "Say that table could have turned twice at 350 rupees. You lost 700 for 150.",
+    "text": "Lost *₹550* on one table"
+   },
+   {
+    "say": "Look at spend per table and peak hours before you decide on any rule.",
+    "text": "Check *spend per table*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Offer small add-ons and combos that fit a long stay instead of chasing guests away.",
+    "text": "Sell *add-ons*, not rules",
+    "screen": "o-variations-1"
+   }
+  ],
+  "title": "Cafe table occupancy and minimum spend",
+  "keywords": [
+   "cafe table occupancy",
+   "cafe laptop crowd",
+   "cafe revenue per seat",
+   "cafe profit tips",
+   "cafe seat turnover"
+  ]
+ },
+ {
+  "id": "y0065",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Cafe: 50 cups a day, *₹2 sugar waste* each",
+  "beats": [
+   {
+    "say": "A cafe uses an extra rupee of sugar, a rupee of milk or foam per cup. Not much, you think.",
+    "text": "₹2 extra per cup"
+   },
+   {
+    "say": "Fifty cups a day at 2 rupees is 100 rupees a day, 36,500 a year.",
+    "text": "₹100 x 365 = *₹36,500*"
+   },
+   {
+    "say": "Fix it with a standard recipe and cost per cup.",
+    "text": "Recipe *cost per cup*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Track stock of milk and beans with alerts when they run low.",
+    "text": "Stock *alerts*",
+    "screen": "o-inventory-1"
+   }
+  ],
+  "title": "Cafe small waste adds up",
+  "keywords": [
+   "cafe cost control",
+   "cafe waste",
+   "cafe margins",
+   "cafe sugar milk waste",
+   "small leaks add up cafe"
+  ]
+ },
+ {
+  "id": "y0066",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Cafe: price *every size* separately",
+  "beats": [
+   {
+    "say": "Small, medium and large coffee often differ by cost, but owners price them in guesses.",
+    "text": "Size pricing *guesswork*"
+   },
+   {
+    "say": "The bigger cup costs less per ml. Price the jump so the large is your best margin.",
+    "text": "Make *large* the winner"
+   },
+   {
+    "say": "Set each variation with its own price in the menu.",
+    "text": "Variants, *own price*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Set once, used at every table.",
+    "text": "Set *once*",
+    "screen": "o-variations-2"
+   }
+  ],
+  "title": "Cafe size and variation pricing",
+  "keywords": [
+   "cafe menu variations",
+   "cafe size pricing",
+   "small medium large pricing",
+   "menu add ons",
+   "cafe menu setup"
+  ]
+ },
+ {
+  "id": "y0067",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cafe owners, *no data* on top coffee",
+  "beats": [
+   {
+    "say": "You think the cold coffee is your hero. The data may say the filter coffee carries the day.",
+    "text": "Hero by *feeling*"
+   },
+   {
+    "say": "You then stock and promote the wrong items.",
+    "text": "Wrong *items* pushed"
+   },
+   {
+    "say": "Check top items and spend patterns in analytics.",
+    "text": "Top items, *proven*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Trends you can act on, so plan offers around what really sells.",
+    "text": "Trends to *act on*",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "title": "Best selling items in a cafe",
+  "keywords": [
+   "cafe best sellers",
+   "cafe menu analysis",
+   "cafe analytics",
+   "cafe menu optimisation",
+   "cafe sales data"
+  ]
+ },
+ {
+  "id": "y0068",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Cafe loyalty: *10th coffee free* costs how much?",
+  "beats": [
+   {
+    "say": "A paper stamp card gives the tenth coffee free. Say the coffee costs you 40 and sells at 160.",
+    "text": "Free 10th coffee"
+   },
+   {
+    "say": "Ten coffees earn 1,600, and the free one costs you 40 to make. That is 2.5 percent cost.",
+    "text": "₹40 on ₹1,600 = *2.5%*"
+   },
+   {
+    "say": "But paper cards get lost, lied about, and never tracked.",
+    "text": "Cards *get lost*"
+   },
+   {
+    "say": "Points on every order and tiers, built in, automatic.",
+    "text": "Points *automatic*",
+    "screen": "w13-1"
+   }
+  ],
+  "title": "Cafe loyalty programme cost math",
+  "keywords": [
+   "cafe loyalty program",
+   "coffee loyalty card",
+   "restaurant loyalty cost",
+   "repeat customers cafe",
+   "loyalty points math"
+  ]
+ },
+ {
+  "id": "y0069",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cafe: *same menu* morning and evening",
+  "beats": [
+   {
+    "say": "Your cafe sells breakfast till noon and snacks after. Yet one menu runs all day.",
+    "text": "One menu, *all day*"
+   },
+   {
+    "say": "Guests ask for what is finished, and your staff say no all evening.",
+    "text": "Staff keep *saying no*"
+   },
+   {
+    "say": "Make items available or unavailable from the menu manager.",
+    "text": "Toggle *availability*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Time-based pricing handles happy hour on its own.",
+    "text": "Prices by *time*",
+    "screen": "w09-1"
+   }
+  ],
+  "title": "Time based menu cafe",
+  "keywords": [
+   "cafe morning menu",
+   "cafe evening menu",
+   "time based pricing cafe",
+   "cafe breakfast menu",
+   "cafe menu timing"
+  ]
+ },
+ {
+  "id": "y0070",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Your busiest hour is *not* when you think",
+  "beats": [
+   {
+    "say": "Owners say lunch is the peak. The numbers often say 4 pm for snacks.",
+    "text": "Peak is *not* lunch"
+   },
+   {
+    "say": "If your peak is 5 pm, you want your best staff and full stock then.",
+    "text": "Best staff at *peak*"
+   },
+   {
+    "say": "Peak hours and revenue trends come straight from your order data.",
+    "text": "Peak hours *chart*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Plan prep, staff and offers around it.",
+    "text": "Plan *around* it",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "title": "Find peak hours in a cafe or restaurant",
+  "keywords": [
+   "peak hours cafe",
+   "busiest hour restaurant",
+   "restaurant footfall",
+   "sales by hour",
+   "restaurant staffing"
+  ]
+ },
+ {
+  "id": "y0071",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Using *WhatsApp* for kitchen orders",
+  "beats": [
+   {
+    "say": "Orders typed on WhatsApp get buried. One scroll too far and a dish is missed.",
+    "text": "Order buried in *chat*"
+   },
+   {
+    "say": "A missed order means a free meal and an upset guest.",
+    "text": "Missed = *free meal*"
+   },
+   {
+    "say": "All dine-in, takeaway and delivery orders in one live list.",
+    "text": "One *live* list",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Filter new, preparing and ready in a tap.",
+    "text": "New, preparing, *ready*",
+    "screen": "o-orders-2"
+   }
+  ],
+  "title": "WhatsApp kitchen orders problems",
+  "keywords": [
+   "kitchen order system",
+   "restaurant order management",
+   "kot app",
+   "restaurant order errors",
+   "manage orders restaurant"
+  ]
+ },
+ {
+  "id": "y0072",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Takeaway packaging: *₹12* a bill you forget",
+  "beats": [
+   {
+    "say": "Boxes, spoons, foil, bag. Say 12 rupees per takeaway order. Often not charged at all.",
+    "text": "₹12 per order"
+   },
+   {
+    "say": "Sixty takeaways a day at 12 rupees is 720 rupees. That is 21,600 a month.",
+    "text": "60 x ₹12 x 30 = *₹21,600*"
+   },
+   {
+    "say": "Add a packaging add-on or build it into the price.",
+    "text": "Add *packaging* line",
+    "screen": "o-variations-2"
+   },
+   {
+    "say": "Itemise it on the bill so guests see it clearly.",
+    "text": "Itemised *bill*",
+    "screen": "w08-2"
+   }
+  ],
+  "title": "Packaging cost in takeaway pricing",
+  "keywords": [
+   "takeaway packaging cost",
+   "restaurant packaging charges",
+   "delivery packaging",
+   "takeaway pricing",
+   "hidden costs restaurant"
+  ]
+ },
+ {
+  "id": "y0073",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Count your *cancelled orders* daily",
+  "beats": [
+   {
+    "say": "Cancelled orders are where mistakes and bad habits hide.",
+    "text": "Cancels *hide* leaks"
+   },
+   {
+    "say": "One cancel at the end of a night, cash taken, order voided. It happens.",
+    "text": "Void after *cash*"
+   },
+   {
+    "say": "Search order history by date, table or customer.",
+    "text": "Search *history*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "AI fraud detection in the dashboard can help you spot odd patterns.",
+    "text": "AI *fraud* checks",
+    "screen": "w14-1"
+   }
+  ],
+  "title": "Cancelled orders tracking restaurant",
+  "keywords": [
+   "cancelled orders restaurant",
+   "order cancellation tracking",
+   "restaurant order history",
+   "fraud detection restaurant",
+   "restaurant audit"
+  ]
+ },
+ {
+  "id": "y0074",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Daily purchase vs *weekly planning*",
+  "beats": [
+   {
+    "say": "Buying daily on gut feel means rates change and quality varies.",
+    "text": "Daily, *gut feel*"
+   },
+   {
+    "say": "Weekly planning with demand data lets you negotiate and plan.",
+    "text": "Weekly, *planned*"
+   },
+   {
+    "say": "Over-buying leads to waste. Under-buying leads to rush costs.",
+    "text": "Both *cost money*"
+   },
+   {
+    "say": "Demand forecasting and stock levels help you decide how much.",
+    "text": "Forecast *demand*",
+    "screen": "w14-1"
+   }
+  ],
+  "title": "Restaurant purchase planning",
+  "keywords": [
+   "restaurant purchasing",
+   "raw material purchase",
+   "bulk buying restaurant",
+   "inventory planning",
+   "reduce food cost"
+  ]
+ },
+ {
+  "id": "y0075",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Wrong portion sizes *eat* your margin",
+  "beats": [
+   {
+    "say": "One cook puts a ladle and a half. Another puts one. Same dish, different cost.",
+    "text": "Same dish, *different cost*"
+   },
+   {
+    "say": "Say 20 extra grams of paneer on 100 plates is 2 kilos a day.",
+    "text": "20g x 100 = *2 kg* a day"
+   },
+   {
+    "say": "Define a recipe with exact raw materials and quantity.",
+    "text": "Recipe *quantities*",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Know the true cost per recipe, then price it right.",
+    "text": "True *cost per dish*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Portion control in restaurants",
+  "keywords": [
+   "portion control restaurant",
+   "standard recipe",
+   "recipe costing",
+   "food cost control",
+   "reduce food cost"
+  ]
+ },
+ {
+  "id": "y0076",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "25 guests a week *never come back*",
+  "beats": [
+   {
+    "say": "Say you serve 100 new guests a week, and 1 in 4 never returns without a reminder.",
+    "text": "25 *never return*"
+   },
+   {
+    "say": "At 400 rupees a visit, that is 10,000 rupees of lost repeat sales every week.",
+    "text": "25 x ₹400 = *₹10,000*"
+   },
+   {
+    "say": "SMS campaigns to customer groups remind them without manual follow-up.",
+    "text": "Automatic *SMS*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Birthday and anniversary wishes go out on their own.",
+    "text": "Birthday *SMS*",
+    "screen": "w20-1"
+   }
+  ],
+  "title": "Reputation and revenue restaurant",
+  "keywords": [
+   "restaurant online reputation",
+   "google reviews restaurant",
+   "repeat customers sms",
+   "customer retention",
+   "restaurant campaigns"
+  ]
+ },
+ {
+  "id": "y0077",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Birthday guests with *no wish* never return",
+  "beats": [
+   {
+    "say": "A birthday table is a big table. Cake, friends, a 3,000 rupee bill.",
+    "text": "Birthday = *big bill*"
+   },
+   {
+    "say": "You have the guest data, but nobody sends a wish. A competitor will.",
+    "text": "No wish, *no return*"
+   },
+   {
+    "say": "Birthday and anniversary SMS can be sent automatically.",
+    "text": "Auto *birthday SMS*",
+    "screen": "w20-1"
+   },
+   {
+    "say": "No manual follow-up, ever.",
+    "text": "No *manual* work",
+    "screen": "w20-2"
+   }
+  ],
+  "title": "Birthday campaign for restaurants",
+  "keywords": [
+   "birthday offer restaurant",
+   "restaurant sms campaign",
+   "customer birthday wishes",
+   "repeat customers",
+   "restaurant marketing"
+  ]
+ },
+ {
+  "id": "y0078",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Stop *leaving* your counter unattended",
+  "beats": [
+   {
+    "say": "Counter open, cashier away, three people with access. If cash goes missing, who is it?",
+    "text": "Whose cash is *missing*?"
+   },
+   {
+    "say": "Give each cashier a login so each bill carries a name.",
+    "text": "Each bill has a *name*",
+    "screen": "r-cashier-2"
+   },
+   {
+    "say": "Cashiers see billing and order history, nothing else.",
+    "text": "Only *billing*",
+    "screen": "r-cashier-1"
+   },
+   {
+    "say": "Owner and manager keep the settings.",
+    "text": "Settings *stay* yours",
+    "screen": "r-manager-2"
+   }
+  ],
+  "title": "Counter security restaurant",
+  "keywords": [
+   "restaurant counter theft",
+   "cashier login",
+   "restaurant counter security",
+   "restaurant staff accountability",
+   "cash drawer restaurant"
+  ]
+ },
+ {
+  "id": "y0079",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "₹250 average, 30% *repeat*: do the math",
+  "beats": [
+   {
+    "say": "A new guest costs more to win than a repeat guest costs to keep.",
+    "text": "Win vs *keep*"
+   },
+   {
+    "say": "Say 100 guests a week spend 250 each. If 30 come back weekly for a year, that is 30 x 250 x 52 = 3.9 lakh.",
+    "text": "30 x ₹250 x 52 = *₹3.9 lakh*"
+   },
+   {
+    "say": "Hypothetical, but retention is where the profit hides.",
+    "text": "Retention is *profit*"
+   },
+   {
+    "say": "Points on every order and tier rewards keep them returning.",
+    "text": "Bronze to *Platinum*",
+    "screen": "o-loyalty-2"
+   }
+  ],
+  "title": "Repeat customer value for restaurants",
+  "keywords": [
+   "repeat customers restaurant",
+   "customer lifetime value",
+   "restaurant retention",
+   "loyalty program restaurant",
+   "restaurant growth"
+  ]
+ },
+ {
+  "id": "y0080",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Mixing *dine-in and delivery* prices",
+  "beats": [
+   {
+    "say": "Delivery carries commission and packaging. Dine-in carries service. Same price for both is a hidden loss.",
+    "text": "One price, *two costs*"
+   },
+   {
+    "say": "Set the price that covers the channel you serve.",
+    "text": "Price per *channel*"
+   },
+   {
+    "say": "Separate areas can have their own menus and pricing.",
+    "text": "Own *pricing*",
+    "screen": "o-areas-1"
+   },
+   {
+    "say": "Flip items ON or OFF for delivery apps from the POS.",
+    "text": "Items *ON/OFF*",
+    "screen": "w16-2"
+   }
+  ],
+  "title": "Different prices dine in and delivery",
+  "keywords": [
+   "dine in vs delivery pricing",
+   "restaurant pricing strategy",
+   "delivery menu pricing",
+   "price per channel",
+   "restaurant pricing"
+  ]
+ },
+ {
+  "id": "y0081",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "4 numbers to check *every morning*",
+  "beats": [
+   {
+    "say": "One, yesterday revenue. Two, active and cancelled orders.",
+    "text": "1. *Revenue* 2. *Cancels*"
+   },
+   {
+    "say": "Three, low-stock items for today. Four, new customers.",
+    "text": "3. *Low stock* 4. *New guests*"
+   },
+   {
+    "say": "Four numbers and two minutes. That is your whole morning check.",
+    "text": "2 minutes, *4 numbers*"
+   },
+   {
+    "say": "Your dashboard shows revenue, active orders and new customers with live charts.",
+    "text": "Live *dashboard*",
+    "screen": "o-dashboard-2"
+   }
+  ],
+  "title": "Restaurant owner daily metrics",
+  "keywords": [
+   "restaurant daily metrics",
+   "owner daily checklist",
+   "restaurant kpis",
+   "restaurant revenue tracking",
+   "restaurant dashboard"
+  ]
+ },
+ {
+  "id": "y0082",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "Chain owners wait *a month* for outlet data",
+  "beats": [
+   {
+    "say": "Month end Excel from every outlet. By the time you see a problem, it has cost you for 30 days.",
+    "text": "Data comes *30 days late*"
+   },
+   {
+    "say": "You want to see sales and orders the same day.",
+    "text": "Same day *data*"
+   },
+   {
+    "say": "Sales and orders across the brand on one dashboard.",
+    "text": "Brand *dashboard*",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "All outlet orders in one live list.",
+    "text": "All outlets, *live*",
+    "screen": "s-4-1"
+   }
+  ],
+  "title": "Chain restaurant live reporting",
+  "keywords": [
+   "restaurant chain reports",
+   "multi outlet dashboard",
+   "live sales all outlets",
+   "outlet performance",
+   "chain restaurant owner"
+  ]
+ },
+ {
+  "id": "y0083",
+  "fmt": "math",
+  "topic": "chain",
+  "hook": "10 outlets x *₹500* leak = ₹1.5 lakh a month",
+  "beats": [
+   {
+    "say": "Say each of your 10 outlets leaks just 500 rupees a day through wastage and billing misses.",
+    "text": "10 x ₹500 a day"
+   },
+   {
+    "say": "That is 5,000 a day and 1.5 lakh rupees a month for the brand.",
+    "text": "~*₹1.5 lakh* a month"
+   },
+   {
+    "say": "One outlet leaks quietly. Ten leak loudly.",
+    "text": "Ten outlets, *ten leaks*"
+   },
+   {
+    "say": "Compare outlets side by side in reports to find who leaks most.",
+    "text": "Compare *outlets*",
+    "screen": "s-6-1"
+   }
+  ],
+  "title": "Multi outlet small leaks add up",
+  "keywords": [
+   "multi outlet leaks",
+   "restaurant chain losses",
+   "outlet cost control",
+   "chain restaurant profit",
+   "restaurant franchise losses"
+  ]
+ },
+ {
+  "id": "y0084",
+  "fmt": "tip",
+  "topic": "chain",
+  "hook": "Brand settings: *set tax once*",
+  "beats": [
+   {
+    "say": "A wrong tax setting at one outlet means wrong bills all day.",
+    "text": "Wrong tax, *wrong bills*"
+   },
+   {
+    "say": "Set brand settings once and they apply to every outlet.",
+    "text": "Set once, *applied*",
+    "screen": "s-7-1"
+   },
+   {
+    "say": "Check hours, taxes and receipts in settings.",
+    "text": "Hours, taxes, *receipts*",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "New outlets follow the same rules from the first day.",
+    "text": "Same rules *day one*",
+    "screen": "s-7-2"
+   }
+  ],
+  "title": "Brand wide tax and settings for chains",
+  "keywords": [
+   "brand settings restaurant chain",
+   "restaurant tax settings",
+   "multi outlet settings",
+   "chain restaurant setup",
+   "gst settings restaurant"
+  ]
+ },
+ {
+  "id": "y0085",
+  "fmt": "pov",
+  "topic": "chain",
+  "hook": "POV: *Manager* changes your signature price",
+  "beats": [
+   {
+    "say": "A manager at outlet three \"adjusted\" the price of your signature dish. You find out in a month.",
+    "text": "POV: price quietly *changed*"
+   },
+   {
+    "say": "Not everyone should edit the menu or settings.",
+    "text": "Not all can *edit*"
+   },
+   {
+    "say": "Manager login runs the floor without the owner settings.",
+    "text": "Manager, *no settings*",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "A menu-editor login edits the menu and nothing else.",
+    "text": "Menu editor, *only menu*",
+    "screen": "r-menu-editor-1"
+   }
+  ],
+  "title": "Staff role control for managers",
+  "keywords": [
+   "manager permissions restaurant",
+   "restaurant roles",
+   "manager login",
+   "owner control restaurant",
+   "menu editor access"
+  ]
+ },
+ {
+  "id": "y0086",
+  "fmt": "math",
+  "topic": "foodcourt",
+  "hook": "One closed food court stall loses *₹3,000*",
+  "beats": [
+   {
+    "say": "Say a busy stall is out of an item or shut for one hour in the evening, and misses 20 orders at 150 each.",
+    "text": "20 x ₹150 = *₹3,000*"
+   },
+   {
+    "say": "The mall and the vendor share that loss. Over a month it is large.",
+    "text": "Monthly it *adds up*"
+   },
+   {
+    "say": "See every order and vendor in one live list.",
+    "text": "All orders *together*",
+    "screen": "m-3-1"
+   },
+   {
+    "say": "One QR lets customers browse every stall from a single scan.",
+    "text": "One QR, *every stall*",
+    "screen": "w11-1"
+   }
+  ],
+  "title": "Food court stall downtime and lost orders",
+  "keywords": [
+   "food court operator",
+   "food court vendors",
+   "stall downtime",
+   "mall food court revenue",
+   "food court order management"
+  ]
+ },
+ {
+  "id": "y0087",
+  "fmt": "mistake",
+  "topic": "foodcourt",
+  "hook": "Food court: *one* cashier for 8 stalls",
+  "beats": [
+   {
+    "say": "Guests queue at each stall, choose, pay, and move to the next stall. It is slow.",
+    "text": "Queue at *each stall*"
+   },
+   {
+    "say": "Many walk out when the line is long.",
+    "text": "Long line, *walkout*"
+   },
+   {
+    "say": "One QR for the whole food court. Customers browse every vendor from a single scan.",
+    "text": "One scan, *all vendors*",
+    "screen": "m-5-1"
+   },
+   {
+    "say": "Onboard vendors and track revenue share per stall.",
+    "text": "Track *per stall*",
+    "screen": "w11-2"
+   }
+  ],
+  "title": "Food court billing and QR ordering",
+  "keywords": [
+   "food court billing",
+   "food court qr ordering",
+   "mall food court queue",
+   "food court software",
+   "food court customers"
+  ]
+ },
+ {
+  "id": "y0088",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Use *shortcodes* for your top 20 items",
+  "beats": [
+   {
+    "say": "Your cashier types full names for the same 20 dishes all day.",
+    "text": "Typing the *same names*"
+   },
+   {
+    "say": "Give every item a short code. Type the code, the item appears.",
+    "text": "Short *code*, quick bill",
+    "screen": "o-shortcodes-1"
+   },
+   {
+    "say": "New staff learn the codes in a day, and bills have fewer errors.",
+    "text": "Fewer *errors*",
+    "screen": "o-shortcodes-2"
+   },
+   {
+    "say": "Faster checkout means shorter lines and happier guests.",
+    "text": "Shorter *lines*",
+    "screen": "w17-2"
+   }
+  ],
+  "title": "Billing shortcodes for restaurants",
+  "keywords": [
+   "quick bill shortcodes",
+   "restaurant billing speed",
+   "fast pos billing",
+   "cashier training",
+   "restaurant counter software"
+  ]
+ },
+ {
+  "id": "y0089",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Rush hour: 3 abandoned orders = *₹1,200*",
+  "beats": [
+   {
+    "say": "Guests ordering at the counter say \"forget it\" when they hear 30 minutes.",
+    "text": "\"Forget it\" walkouts"
+   },
+   {
+    "say": "Three a night at 400 rupees is 1,200 rupees. Over a month 36,000.",
+    "text": "3 x ₹400 = *₹1,200*"
+   },
+   {
+    "say": "Live order tracking shows guests Confirmed, Preparing, Ready in real time.",
+    "text": "Live *tracking*",
+    "screen": "w07-1"
+   },
+   {
+    "say": "Guests who can see progress wait calmly.",
+    "text": "Visible = *patient*",
+    "screen": "w25-1"
+   }
+  ],
+  "title": "Abandoned orders in rush hours",
+  "keywords": [
+   "abandoned orders restaurant",
+   "restaurant wait time",
+   "order tracking restaurant",
+   "customer waiting restaurant",
+   "live order status"
+  ]
+ },
+ {
+  "id": "y0090",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Never *recounting* tips and cash shares",
+  "beats": [
+   {
+    "say": "Cash, UPI and cards mixed in one drawer. At night the numbers never match.",
+    "text": "Mixed *payments*"
+   },
+   {
+    "say": "Staff blame each other, you lose an hour and some trust.",
+    "text": "Hour lost, *trust lost*"
+   },
+   {
+    "say": "Orders carry their payment type: UPI, card, cash or wallet.",
+    "text": "Payment type *recorded*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Reports show revenue and items, so closing is simple.",
+    "text": "Easy *closing*",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Staff tip and cash settlement restaurant",
+  "keywords": [
+   "restaurant tips settlement",
+   "staff cash handling",
+   "restaurant cash drawer",
+   "cash settlement restaurant",
+   "restaurant payment records"
+  ]
+ },
+ {
+  "id": "y0091",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "20 free *\"chef specials\"* a month = ₹8,000",
+  "beats": [
+   {
+    "say": "The chef sends a free dessert to a regular. The owner sends a free starter to a VIP.",
+    "text": "Free *\"specials\"*"
+   },
+   {
+    "say": "Twenty a month at 400 rupees of value is 8,000 rupees.",
+    "text": "20 x ₹400 = *₹8,000*"
+   },
+   {
+    "say": "Nobody records it, so nobody questions it.",
+    "text": "Unrecorded = *unseen*"
+   },
+   {
+    "say": "Billing with itemised discounts shows exactly what was given.",
+    "text": "Itemised *discounts*",
+    "screen": "w08-2"
+   }
+  ],
+  "title": "Complimentary dishes tracking",
+  "keywords": [
+   "complimentary dishes restaurant",
+   "free dishes restaurant",
+   "comp items tracking",
+   "restaurant freebies",
+   "cost of freebies"
+  ]
+ },
+ {
+  "id": "y0092",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Menu in *5 languages* but 1 price list?",
+  "beats": [
+   {
+    "say": "Tourist and local guests struggle with a menu in only one language. They order less.",
+    "text": "One language, *less sales*"
+   },
+   {
+    "say": "Guests order what they understand. Fewer questions to the waiter, faster tables.",
+    "text": "Understood = *ordered*"
+   },
+   {
+    "say": "Every menu auto-translates into 9 Indian languages.",
+    "text": "9 Indian *languages*",
+    "screen": "c-language-1"
+   },
+   {
+    "say": "Customers pick theirs.",
+    "text": "Guests pick *theirs*",
+    "screen": "c-language-2"
+   }
+  ],
+  "title": "Multilingual QR menu restaurant",
+  "keywords": [
+   "multilingual menu restaurant",
+   "hindi menu qr",
+   "regional language menu",
+   "tourist friendly menu",
+   "qr menu languages"
+  ]
+ },
+ {
+  "id": "y0093",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Make *dish videos* for top sellers only",
+  "beats": [
+   {
+    "say": "You do not need a video for every dish. Pick your five highest-margin ones.",
+    "text": "Top *five* margin dishes"
+   },
+   {
+    "say": "A short video or a 3D model makes people want the dish.",
+    "text": "Video sells *dishes*",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "Guests see what is coming before they order, so fewer returns and disputes.",
+    "text": "Fewer *disputes*",
+    "screen": "w06-2"
+   },
+   {
+    "say": "Add it from the menu manager.",
+    "text": "From *menu manager*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "3D and video dish previews restaurant",
+  "keywords": [
+   "dish video menu",
+   "3d food menu",
+   "restaurant menu video",
+   "increase dish sales",
+   "qr menu video"
+  ]
+ },
+ {
+  "id": "y0094",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Table QR codes: *₹0* reprint, forever",
+  "beats": [
+   {
+    "say": "Print the QR stickers once. Menus and prices change behind them, forever.",
+    "text": "Print *once*"
+   },
+   {
+    "say": "If you reprinted menus four times a year at 6,000, that is 24,000 you save every year.",
+    "text": "Save *₹24,000* a year"
+   },
+   {
+    "say": "Each scan opens the live menu.",
+    "text": "Scan, *live menu*",
+    "screen": "o-qr-2"
+   },
+   {
+    "say": "Need a quick QR? There is a free QR code generator, no signup.",
+    "text": "Free QR, *no signup*",
+    "screen": "w28-1"
+   }
+  ],
+  "title": "Permanent table QR code savings",
+  "keywords": [
+   "table qr code restaurant",
+   "qr code stand cost",
+   "restaurant qr menu setup",
+   "permanent qr menu",
+   "free qr code generator"
+  ]
+ },
+ {
+  "id": "y0095",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Leaving old *takeaway* orders unclosed",
+  "beats": [
+   {
+    "say": "Orders left in preparing for hours. Nobody knows what is real and what is stale.",
+    "text": "Stale *open* orders"
+   },
+   {
+    "say": "Your count of active orders is wrong and so is your day.",
+    "text": "Wrong *active count*"
+   },
+   {
+    "say": "Filter new, preparing and ready, and clear stale ones.",
+    "text": "Clear the *list*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Kitchen staff accept and start cooking in one tap.",
+    "text": "One tap *accept*",
+    "screen": "o-kot-2"
+   }
+  ],
+  "title": "Open orders left unclosed restaurant",
+  "keywords": [
+   "open orders restaurant",
+   "order status management",
+   "takeaway orders",
+   "restaurant order flow",
+   "unclosed orders"
+  ]
+ },
+ {
+  "id": "y0096",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Before Diwali: 5 *money moves*",
+  "beats": [
+   {
+    "say": "One, set festival prices ahead of time. Two, stock only for the days you expect.",
+    "text": "1. *Prices* 2. *Stock*"
+   },
+   {
+    "say": "Three, add festival combos with their own prices.",
+    "text": "3. *Combos*"
+   },
+   {
+    "say": "Four, plan staff by past peak hours. Five, send an SMS to your regulars.",
+    "text": "4. *Staff* 5. *SMS*"
+   },
+   {
+    "say": "Festival prices switch automatically by date and time.",
+    "text": "Festival pricing *auto*",
+    "screen": "w09-1"
+   }
+  ],
+  "title": "Diwali preparation checklist for restaurants",
+  "keywords": [
+   "diwali restaurant prep",
+   "festival menu restaurant",
+   "festival season restaurant",
+   "diwali pricing",
+   "restaurant festival offers"
+  ],
+  "cta": "Plan festival pricing early."
+ },
+ {
+  "id": "y0097",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Setting *prices by copying* the next shop",
+  "beats": [
+   {
+    "say": "You copy the price from the restaurant down the road. Their rent, recipe and portions are not yours.",
+    "text": "Copied price, *not your cost*"
+   },
+   {
+    "say": "If your cost is higher, you earn less on every plate and never know why.",
+    "text": "Less profit, *no reason*"
+   },
+   {
+    "say": "Start from cost per recipe, then add your margin.",
+    "text": "Cost first, *then price*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "AI pricing support in your dashboard can help you think it through.",
+    "text": "AI *pricing help*",
+    "screen": "o-ai-1"
+   }
+  ],
+  "title": "How to price menu items correctly",
+  "keywords": [
+   "how to price menu items",
+   "restaurant pricing",
+   "menu pricing strategy",
+   "food cost pricing",
+   "set menu prices"
+  ]
+ },
+ {
+  "id": "y0098",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "No second round = *₹4,500* a night",
+  "beats": [
+   {
+    "say": "When a waiter is busy, guests do not reorder. A second round of drinks never happens.",
+    "text": "No second round"
+   },
+   {
+    "say": "Say 30 tables a night lose one 150 rupee reorder. That is 4,500 rupees a night.",
+    "text": "30 x ₹150 = *₹4,500*"
+   },
+   {
+    "say": "QR ordering lets guests reorder any time with a tap.",
+    "text": "Reorder in a *tap*",
+    "screen": "w29-1"
+   },
+   {
+    "say": "Photos and search help them add more.",
+    "text": "Search and *add*",
+    "screen": "c-search-2"
+   }
+  ],
+  "title": "Lost add-on orders at tables",
+  "keywords": [
+   "restaurant upsell",
+   "extra dish order",
+   "table order size",
+   "increase order value",
+   "qr menu order value"
+  ]
+ },
+ {
+  "id": "y0099",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Throwing *expired* packs: no stock dates",
+  "beats": [
+   {
+    "say": "You open the store room and find expired sauce, cream and frozen items. All paid for.",
+    "text": "Paid for, *thrown out*"
+   },
+   {
+    "say": "It is the loudest form of waste. It means you bought too much, too early.",
+    "text": "Bought *too early*"
+   },
+   {
+    "say": "Track raw material stock by quantity and see low and high levels.",
+    "text": "Stock *levels*",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "Buy based on what really sells, not what feels safe.",
+    "text": "Buy by *sales*",
+    "screen": "o-analytics-1"
+   }
+  ],
+  "title": "Expired stock in restaurants",
+  "keywords": [
+   "expired stock restaurant",
+   "inventory expiry",
+   "restaurant stock rotation",
+   "kitchen inventory",
+   "reduce waste restaurant"
+  ]
+ },
+ {
+  "id": "y0100",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Old POS vs *one dashboard*",
+  "beats": [
+   {
+    "say": "Old setup: billing on one machine, kitchen on paper, stock in a notebook, reports on Excel.",
+    "text": "4 tools, *4 gaps*"
+   },
+   {
+    "say": "Every gap is where an item is forgotten or a rupee goes missing.",
+    "text": "Gaps leak *money*"
+   },
+   {
+    "say": "One dashboard: orders, kitchen, billing, stock and reports together.",
+    "text": "All in *one place*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "GST-ready billing from the same dashboard.",
+    "text": "GST *billing*",
+    "screen": "o-billing-2"
+   }
+  ],
+  "title": "Restaurant POS and orders in one place",
+  "keywords": [
+   "restaurant pos software",
+   "restaurant billing software india",
+   "all in one restaurant software",
+   "pos and kot",
+   "restaurant management software"
+  ]
+ },
+ {
+  "id": "y0101",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Know your *cost per dish* in 10 minutes",
+  "beats": [
+   {
+    "say": "Step one, list every raw material in the dish with quantity.",
+    "text": "1. *List* raw materials"
+   },
+   {
+    "say": "Step two, add the buying price of each. Step three, add them up.",
+    "text": "2. *Price* 3. *Add up*"
+   },
+   {
+    "say": "Compare it to the selling price. If cost is above 35 percent, look again.",
+    "text": "Cost above *35%*? Look"
+   },
+   {
+    "say": "Do it once and your system keeps the real cost per recipe.",
+    "text": "Real *recipe cost*",
+    "screen": "w21-1"
+   }
+  ],
+  "title": "How to calculate cost per dish",
+  "keywords": [
+   "cost per dish",
+   "how to calculate recipe cost",
+   "recipe costing india",
+   "restaurant food costing",
+   "plate cost calculation"
+  ]
+ },
+ {
+  "id": "y0102",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Never *backing up* what sells in season",
+  "beats": [
+   {
+    "say": "Summer cold drinks, winter soups. Many menus ignore the season.",
+    "text": "Same menu *every season*"
+   },
+   {
+    "say": "Dishes that sell in monsoon sit idle in summer, ruining stock.",
+    "text": "Idle *seasonal* stock"
+   },
+   {
+    "say": "Look at sales by item across months and plan before the season.",
+    "text": "Plan *by month*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Update the menu in minutes. Guests see the change instantly.",
+    "text": "Instant *update*",
+    "screen": "o-menu-2"
+   }
+  ],
+  "title": "Seasonal menu planning",
+  "keywords": [
+   "seasonal menu restaurant",
+   "summer menu",
+   "monsoon menu",
+   "restaurant seasonal pricing",
+   "menu planning"
+  ],
+  "cta": "Plan the season, not just the week."
+ },
+ {
+  "id": "y0103",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Wrong order remake costs *2x*",
+  "beats": [
+   {
+    "say": "A wrong dish means you cook twice. You pay for raw material, gas and time twice.",
+    "text": "Cook it *twice*"
+   },
+   {
+    "say": "Say 5 wrong orders a day at 120 rupees cost. That is 600 rupees a day, 18,000 a month.",
+    "text": "5 x ₹120 x 30 = *₹18,000*"
+   },
+   {
+    "say": "A kitchen display shows the right order, in the right state.",
+    "text": "Right *dish*, right time",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Orders reach the kitchen the moment they are placed.",
+    "text": "Instant to *kitchen*",
+    "screen": "w05-1"
+   }
+  ],
+  "title": "Cost of remaking wrong orders",
+  "keywords": [
+   "wrong order restaurant",
+   "order mistakes cost",
+   "kitchen remake cost",
+   "reduce kitchen errors",
+   "kot accuracy"
+  ]
+ },
+ {
+  "id": "y0104",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: Morning report looks *too low*",
+  "beats": [
+   {
+    "say": "You check the book in the morning. The numbers look low. Was it a slow night or missing entries?",
+    "text": "POV: low number, *why?*"
+   },
+   {
+    "say": "With paper you will never know.",
+    "text": "Paper cannot *tell*"
+   },
+   {
+    "say": "Order history searchable by date, table or customer.",
+    "text": "Search *any* order",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Nothing gets lost.",
+    "text": "Nothing *lost*",
+    "screen": "o-history-2"
+   }
+  ],
+  "title": "Missing payment records restaurant",
+  "keywords": [
+   "restaurant daily report",
+   "restaurant sales missing",
+   "owner morning report",
+   "digital records restaurant",
+   "order history search"
+  ]
+ },
+ {
+  "id": "y0105",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "\"More customers\" is *not* the fix",
+  "beats": [
+   {
+    "say": "Owners chase more customers. But if each plate earns less than it should, more guests means more loss.",
+    "text": "More guests, *same leak*"
+   },
+   {
+    "say": "Fix the plate first. Cost, price, wastage, discounts.",
+    "text": "Fix the *plate*"
+   },
+   {
+    "say": "Then a rush becomes profit, not just a crowd.",
+    "text": "Crowd to *profit*"
+   },
+   {
+    "say": "Reports show revenue and items so you see what each guest earns you.",
+    "text": "Revenue *per item*",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Increase restaurant profit without more customers",
+  "keywords": [
+   "increase restaurant profit",
+   "restaurant profitability",
+   "improve margins restaurant",
+   "average order value",
+   "food cost and pricing"
+  ]
+ },
+ {
+  "id": "y0106",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Menu has *70 items*. You need 25.",
+  "beats": [
+   {
+    "say": "A long menu means a long list of raw materials. More stock, more waste, slower kitchen.",
+    "text": "Long menu, *long waste*"
+   },
+   {
+    "say": "Most of your sales come from a small set of dishes.",
+    "text": "A few dishes *carry* you"
+   },
+   {
+    "say": "Use top items from analytics to prune the rest.",
+    "text": "Prune with *data*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Hide items from the menu in one tap, no reprinting.",
+    "text": "Hide in *one tap*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Large menu problems restaurant",
+  "keywords": [
+   "restaurant menu too big",
+   "menu size restaurant",
+   "reduce menu items",
+   "menu simplification",
+   "kitchen efficiency"
+  ]
+ },
+ {
+  "id": "y0107",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Saving 10 minutes a day is *60 hours* a year",
+  "beats": [
+   {
+    "say": "Say you spend 10 extra minutes a day on manual billing and counting.",
+    "text": "10 minutes a day"
+   },
+   {
+    "say": "That is 60 hours a year, a full work week and a half.",
+    "text": "~*60 hours* a year"
+   },
+   {
+    "say": "Your time is worth more at the floor than in a notebook.",
+    "text": "Time on the *floor*"
+   },
+   {
+    "say": "Reports and billing in one place, ready whenever you are.",
+    "text": "Ready *anytime*",
+    "screen": "o-reports-2"
+   }
+  ],
+  "title": "Time saved with restaurant software",
+  "keywords": [
+   "restaurant time saving",
+   "restaurant software benefits",
+   "manual billing time",
+   "restaurant efficiency",
+   "automate restaurant"
+  ]
+ },
+ {
+  "id": "y0108",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Wrong *GST* on takeaway bills",
+  "beats": [
+   {
+    "say": "Takeaway, dine-in and delivery bills handled the same, by hand. Mistakes follow.",
+    "text": "Same bill, *all types*"
+   },
+   {
+    "say": "Wrong tax on even a few bills becomes a problem when you file.",
+    "text": "Filing *headaches*"
+   },
+   {
+    "say": "Dine-in, takeaway or delivery bills, GST-ready.",
+    "text": "GST-ready *bills*",
+    "screen": "o-billing-1"
+   },
+   {
+    "say": "Receipts carry your logo, address and GSTIN.",
+    "text": "Branded *receipt*",
+    "screen": "w26-1"
+   }
+  ],
+  "title": "GST billing mistakes for restaurants",
+  "keywords": [
+   "gst billing restaurant",
+   "restaurant tax mistakes",
+   "gst receipt restaurant",
+   "restaurant billing india",
+   "billing software gst"
+  ]
+ },
+ {
+  "id": "y0109",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Let guests *track* their order, fewer calls",
+  "beats": [
+   {
+    "say": "\"Bhaiya, my order?\" Staff answer this twenty times a night. That is lost minutes.",
+    "text": "\"My order?\" *x20*"
+   },
+   {
+    "say": "Let guests see the status themselves: Confirmed, Preparing, Ready.",
+    "text": "See *status* live",
+    "screen": "w07-1"
+   },
+   {
+    "say": "Order status refreshes in order history too.",
+    "text": "Refreshes *automatically*",
+    "screen": "w25-2"
+   },
+   {
+    "say": "Staff serve instead of answering.",
+    "text": "Staff *serve*"
+   }
+  ],
+  "title": "Live order tracking for restaurant customers",
+  "keywords": [
+   "order tracking restaurant",
+   "customer order status",
+   "reduce staff calls",
+   "qr ordering benefits",
+   "restaurant customer experience"
+  ]
+ },
+ {
+  "id": "y0110",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "₹60 lakh a year: *1%* is ₹60,000",
+  "beats": [
+   {
+    "say": "Say your restaurant earns 60 lakh rupees a year in sales.",
+    "text": "₹60 lakh a year"
+   },
+   {
+    "say": "One percent is 60,000 rupees. One percent from wastage, one from discounts, one from billing misses.",
+    "text": "1% = *₹60,000*"
+   },
+   {
+    "say": "Three small leaks fixed is 1.8 lakh a year.",
+    "text": "3 leaks = *₹1.8 lakh*"
+   },
+   {
+    "say": "Reports, stock and billing in one place make each leak visible.",
+    "text": "Make leaks *visible*",
+    "screen": "o-dashboard-1"
+   }
+  ],
+  "title": "Why small percentages matter in restaurants",
+  "keywords": [
+   "restaurant margins",
+   "small improvements restaurant",
+   "restaurant profit",
+   "restaurant revenue",
+   "reduce costs restaurant"
+  ]
+ },
+ {
+  "id": "y0111",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Do not *ignore* slow-moving customers lists",
+  "beats": [
+   {
+    "say": "You had 300 regulars. 100 stopped coming and you never noticed.",
+    "text": "100 regulars *vanished*"
+   },
+   {
+    "say": "At 300 rupees a visit twice a month, that is 60,000 rupees a month gone.",
+    "text": "100 x ₹600 = *₹60,000*"
+   },
+   {
+    "say": "Send SMS campaigns to customer groups.",
+    "text": "SMS to *groups*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "No manual follow-up. It runs on its own.",
+    "text": "Runs *itself*",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "title": "Win back lapsed customers restaurant",
+  "keywords": [
+   "win back customers",
+   "lapsed customers restaurant",
+   "restaurant sms marketing",
+   "customer segments",
+   "restaurant crm"
+  ]
+ },
+ {
+  "id": "y0112",
+  "fmt": "stat",
+  "topic": "restaurant",
+  "hook": "Know your *top 3 spenders* by name",
+  "beats": [
+   {
+    "say": "A few guests give you a big share of your sales. Do you know who they are?",
+    "text": "Who are your *top 3*?"
+   },
+   {
+    "say": "Customer spend analysis tells you who they are and how often they visit.",
+    "text": "Spend *analysis*",
+    "screen": "w19-2"
+   },
+   {
+    "say": "Give them extra points and a tier, not a random discount.",
+    "text": "Tier, not *discount*",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "Regulars feel seen, and you spend less to keep them.",
+    "text": "Keep *regulars*"
+   }
+  ],
+  "title": "Identify best customers restaurant",
+  "keywords": [
+   "best customers restaurant",
+   "customer spend",
+   "restaurant crm",
+   "vip customers",
+   "loyalty restaurant india"
+  ]
+ },
+ {
+  "id": "y0113",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Paying *every* delivery order commission",
+  "beats": [
+   {
+    "say": "Every guest you meet at your table could be a direct customer. Many are not captured.",
+    "text": "Guests *lost* to apps"
+   },
+   {
+    "say": "A QR on the table and the counter lets them order from you.",
+    "text": "Table QR, *direct*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Pay by UPI, card, cash or wallet in about 30 seconds.",
+    "text": "Pay in *30 seconds*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Repeat orders are saved and tracked.",
+    "text": "Orders *tracked*",
+    "screen": "o-orders-1"
+   }
+  ],
+  "title": "Own QR vs delivery apps margin",
+  "keywords": [
+   "direct orders restaurant",
+   "reduce aggregator fees",
+   "restaurant own ordering",
+   "qr menu ordering",
+   "restaurant digital ordering"
+  ]
+ },
+ {
+  "id": "y0114",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Idle kitchen at 3 pm costs *₹4,000* a day",
+  "beats": [
+   {
+    "say": "Rent, salary and power do not stop at 3 pm. Say fixed cost is 4,000 a day for the afternoon.",
+    "text": "Fixed cost keeps *running*"
+   },
+   {
+    "say": "If you sell nothing, you lose it. If you sell a snack combo, you recover part.",
+    "text": "Sell *something*"
+   },
+   {
+    "say": "Find your dead hours in the peak hours chart.",
+    "text": "Find *dead hours*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Run a happy hour price in that window and it turns itself on.",
+    "text": "Auto *happy hour*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Fixed costs in restaurants",
+  "keywords": [
+   "restaurant fixed costs",
+   "rent and salary restaurant",
+   "restaurant break even",
+   "restaurant overheads",
+   "restaurant revenue per hour"
+  ]
+ },
+ {
+  "id": "y0115",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "You let *new staff* see all settings",
+  "beats": [
+   {
+    "say": "A new joiner with full access can change tax, hours or prices by mistake in one tap.",
+    "text": "Full access, *one slip*"
+   },
+   {
+    "say": "It is easy to fix once, harder to catch for weeks.",
+    "text": "Hard to *catch*"
+   },
+   {
+    "say": "Every role sees only its own screens.",
+    "text": "Only *own screens*",
+    "screen": "w22-2"
+   },
+   {
+    "say": "Staff roles for owner, manager, kitchen and cashier.",
+    "text": "Four *roles*",
+    "screen": "o-staff-2"
+   }
+  ],
+  "title": "Restaurant staff permissions",
+  "keywords": [
+   "restaurant staff permissions",
+   "owner only settings",
+   "menu editor role",
+   "restaurant roles",
+   "prevent unauthorized changes"
+  ]
+ },
+ {
+  "id": "y0116",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Weekly: 5 reports an owner *must open*",
+  "beats": [
+   {
+    "say": "One, revenue by day. Two, top and bottom items.",
+    "text": "1. *Revenue* 2. *Items*"
+   },
+   {
+    "say": "Three, peak hours. Four, customer spend. Five, order history for cancels.",
+    "text": "3. *Peak hours* 4. *Spend* 5. *Cancels*"
+   },
+   {
+    "say": "Thirty minutes a week saves a month of surprises.",
+    "text": "30 minutes *a week*"
+   },
+   {
+    "say": "Revenue, items and customers are ready in reports.",
+    "text": "Reports *ready*",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Weekly restaurant reports checklist",
+  "keywords": [
+   "weekly restaurant report",
+   "restaurant report checklist",
+   "what reports restaurants need",
+   "restaurant analytics",
+   "restaurant owner routine"
+  ]
+ },
+ {
+  "id": "y0117",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Waiter writes vs *guest orders*",
+  "beats": [
+   {
+    "say": "Waiter writes: mishearing, forgetting, slow. Guest orders: types it, sees it, confirms it.",
+    "text": "Written vs *typed*"
+   },
+   {
+    "say": "Fewer arguments, fewer remakes.",
+    "text": "Fewer *remakes*"
+   },
+   {
+    "say": "Scan with any camera. The menu opens in the browser, no app.",
+    "text": "No *app*",
+    "screen": "w01-1"
+   },
+   {
+    "say": "The order reaches the kitchen display instantly.",
+    "text": "Instant *KOT*",
+    "screen": "o-kot-1"
+   }
+  ],
+  "title": "QR ordering vs waiter order taking",
+  "keywords": [
+   "qr ordering vs waiter",
+   "self ordering restaurant",
+   "restaurant order accuracy",
+   "qr menu ordering",
+   "contactless ordering restaurant"
+  ]
+ },
+ {
+  "id": "y0118",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "₹300 plate: *₹60* of that is pure waste?",
+  "beats": [
+   {
+    "say": "Say a 300 rupee plate has 100 rupees of ingredients. If 20 percent of those is trimmed and thrown, that is 20 rupees.",
+    "text": "20% of ₹100 = ₹20"
+   },
+   {
+    "say": "Two hundred plates a day makes 4,000 rupees a day lost to trim waste.",
+    "text": "200 x ₹20 = *₹4,000*"
+   },
+   {
+    "say": "Ask your supplier for cleaner cuts, and cost your recipes with the yield.",
+    "text": "Cost with *yield*",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Real cost per recipe in your dashboard.",
+    "text": "Real *recipe cost*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Hidden waste in food cost per plate",
+  "keywords": [
+   "food waste per plate",
+   "restaurant yield",
+   "trim waste cost",
+   "food cost leakage",
+   "restaurant ingredient wastage"
+  ]
+ },
+ {
+  "id": "y0119",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Closing the *wrong* area at night",
+  "beats": [
+   {
+    "say": "The rooftop is closed but the QR still shows its menu. Guests order and wait.",
+    "text": "Closed area, *open QR*"
+   },
+   {
+    "say": "Separate dine-in areas, each with its own menu.",
+    "text": "Area, *own menu*",
+    "screen": "o-areas-1"
+   },
+   {
+    "say": "Each area has its own pricing.",
+    "text": "Own *pricing*",
+    "screen": "o-areas-2"
+   },
+   {
+    "say": "Table QR codes open the right menu for the right table.",
+    "text": "Right menu, *right table*",
+    "screen": "w18-2"
+   }
+  ],
+  "title": "Dine-in area menus and pricing control",
+  "keywords": [
+   "restaurant areas",
+   "rooftop menu",
+   "dine in area pricing",
+   "restaurant zones",
+   "area wise menu"
+  ]
+ },
+ {
+  "id": "y0120",
+  "fmt": "math",
+  "topic": "chain",
+  "hook": "5 outlets x *₹3,000* menu mistake",
+  "beats": [
+   {
+    "say": "A new price is sent by WhatsApp to five outlets. Two forget. Each sells 100 plates at 30 rupees less.",
+    "text": "2 outlets x 100 x ₹30"
+   },
+   {
+    "say": "That is 6,000 rupees a day lost until someone notices.",
+    "text": "~*₹6,000* a day"
+   },
+   {
+    "say": "Change the menu once and it syncs everywhere.",
+    "text": "Change *once*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Synced to every outlet, nothing to remember.",
+    "text": "Synced *everywhere*",
+    "screen": "s-3-2"
+   }
+  ],
+  "title": "Menu update across outlets cost",
+  "keywords": [
+   "sync menu outlets",
+   "multi outlet menu update",
+   "chain menu consistency",
+   "outlet menu errors",
+   "restaurant chain software india"
+  ]
+ },
+ {
+  "id": "y0121",
+  "fmt": "mistake",
+  "topic": "chain",
+  "hook": "Opening an outlet with *no cost control*",
+  "beats": [
+   {
+    "say": "The first month at a new outlet is the most expensive. Wastage is high, staff are new.",
+    "text": "First month *costs most*"
+   },
+   {
+    "say": "If you watch it only at month end, it is too late.",
+    "text": "Month end, *too late*"
+   },
+   {
+    "say": "See sales and orders across the brand in one login.",
+    "text": "One *brand* login",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "Compare the new outlet with your best one side by side.",
+    "text": "Compare *side by side*",
+    "screen": "s-6-2"
+   }
+  ],
+  "title": "New outlet cost control chain",
+  "keywords": [
+   "new outlet restaurant",
+   "restaurant chain growth",
+   "outlet performance",
+   "multi outlet cost control",
+   "restaurant expansion mistakes"
+  ]
+ },
+ {
+  "id": "y0122",
+  "fmt": "stat",
+  "topic": "chain",
+  "hook": "Which outlet earns *least per order*?",
+  "beats": [
+   {
+    "say": "Total revenue hides the truth. One outlet may earn less on every order.",
+    "text": "Total hides *truth*"
+   },
+   {
+    "say": "Say Outlet A averages 350 per bill and Outlet B averages 260. Same menu.",
+    "text": "₹350 vs *₹260*"
+   },
+   {
+    "say": "That gap is staff, upselling or pricing. Find it first.",
+    "text": "Find the *gap*"
+   },
+   {
+    "say": "Multi-outlet reports compare outlets side by side.",
+    "text": "Outlets *compared*",
+    "screen": "s-6-1"
+   }
+  ],
+  "title": "Compare outlet revenue per order",
+  "keywords": [
+   "compare outlets restaurant",
+   "revenue per order",
+   "outlet analytics",
+   "multi outlet reports",
+   "chain restaurant data"
+  ]
+ },
+ {
+  "id": "y0123",
+  "fmt": "tip",
+  "topic": "foodcourt",
+  "hook": "Food court: *pause* a stall in one tap",
+  "beats": [
+   {
+    "say": "A stall is closed for the day but customers still order from it. Refunds follow.",
+    "text": "Closed stall, *open orders*"
+   },
+   {
+    "say": "Manage each vendor from one place.",
+    "text": "Each vendor, *one place*",
+    "screen": "m-2-1"
+   },
+   {
+    "say": "See every vendor and every order on one dashboard.",
+    "text": "One *dashboard*",
+    "screen": "m-1-2"
+   },
+   {
+    "say": "Customers browse every stall from a single QR.",
+    "text": "Single *QR*",
+    "screen": "m-5-2"
+   }
+  ],
+  "title": "Manage food court vendors",
+  "keywords": [
+   "food court vendor management",
+   "pause vendor food court",
+   "food court operations",
+   "food court admin",
+   "mall food court"
+  ]
+ },
+ {
+  "id": "y0124",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Your *receipt* looks like a rough note",
+  "beats": [
+   {
+    "say": "A plain slip with no name, address or GSTIN. Corporate guests cannot claim it.",
+    "text": "No GSTIN, *no claim*"
+   },
+   {
+    "say": "Lost corporate orders are lost big bills.",
+    "text": "Lost *corporate* bills"
+   },
+   {
+    "say": "Put your logo, address and GSTIN on every receipt.",
+    "text": "Logo, address, *GSTIN*",
+    "screen": "w26-1"
+   },
+   {
+    "say": "With the full discount, service charge and tax break-up.",
+    "text": "Full *tax break-up*",
+    "screen": "w26-2"
+   }
+  ],
+  "title": "Branded restaurant receipts",
+  "keywords": [
+   "restaurant receipt",
+   "branded receipt",
+   "gstin receipt",
+   "restaurant bill format",
+   "professional bill"
+  ]
+ },
+ {
+  "id": "y0125",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Cafe cold coffee: *₹20* profit or ₹60?",
+  "beats": [
+   {
+    "say": "Cold coffee sells at 160. Milk, coffee, ice cream, syrup and cup cost you 100.",
+    "text": "₹160 sells, *₹100* cost"
+   },
+   {
+    "say": "Profit is 60. If you add a topping at 30 rupees, with 8 cost, profit becomes 82.",
+    "text": "Add-on lifts to *₹82*"
+   },
+   {
+    "say": "Add-ons and variations, each with its own price.",
+    "text": "Add-ons *priced*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "And your recipe cost stays visible.",
+    "text": "Know the *cost*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Cafe pricing by cost per cup",
+  "keywords": [
+   "cafe pricing",
+   "cold coffee cost",
+   "cafe profit per cup",
+   "cafe menu pricing",
+   "how to price coffee"
+  ]
+ },
+ {
+  "id": "y0126",
+  "fmt": "pov",
+  "topic": "restaurant",
+  "hook": "POV: *Festival rush* and the old prices",
+  "beats": [
+   {
+    "say": "Navratri night. Queue at the door. Your prices are the same as a dull Tuesday.",
+    "text": "POV: Navratri night"
+   },
+   {
+    "say": "Full tables mean demand is high. A small festival price lifts margin when guests are happiest.",
+    "text": "Demand is *high*"
+   },
+   {
+    "say": "Festival pricing switches automatically by date and time.",
+    "text": "Festival price *auto*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "And switches back when the day ends.",
+    "text": "Back *after*",
+    "screen": "w09-2"
+   }
+  ],
+  "title": "Festival rush pricing restaurant",
+  "keywords": [
+   "festival rush restaurant",
+   "navratri menu",
+   "eid menu restaurant",
+   "festival offers",
+   "festival pricing"
+  ],
+  "cta": "Set festival prices before the rush."
+ },
+ {
+  "id": "y0127",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Paying for *SMS* you send to nobody",
+  "beats": [
+   {
+    "say": "Blasting the same offer to every number wastes money and annoys guests.",
+    "text": "Same SMS to *all*"
+   },
+   {
+    "say": "Say 1,000 SMS, only 20 guests are relevant. You paid for 980 you did not need.",
+    "text": "980 *wasted*"
+   },
+   {
+    "say": "Send SMS campaigns to customer groups, not everyone.",
+    "text": "Target *groups*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Birthday wishes go out automatically.",
+    "text": "Auto *wishes*",
+    "screen": "w20-2"
+   }
+  ],
+  "title": "SMS campaigns targeting restaurants",
+  "keywords": [
+   "restaurant sms marketing",
+   "sms campaign restaurant",
+   "segmented sms",
+   "restaurant customer groups",
+   "targeted campaigns"
+  ]
+ },
+ {
+  "id": "y0128",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Free refills for *table of 6* cost",
+  "beats": [
+   {
+    "say": "Free papad, free salad, unlimited chutney. A table of six may eat 60 rupees of freebies.",
+    "text": "₹60 freebies per table"
+   },
+   {
+    "say": "Thirty tables a day is 1,800 rupees, or 54,000 rupees a month.",
+    "text": "30 x ₹60 x 30 = *₹54,000*"
+   },
+   {
+    "say": "Cost it, price it, or limit it. Know the number first.",
+    "text": "Know the *number*"
+   },
+   {
+    "say": "Track cost with raw material and recipe costing.",
+    "text": "Track *cost*",
+    "screen": "w21-1"
+   }
+  ],
+  "title": "Cost of complimentary add-ons",
+  "keywords": [
+   "free add ons restaurant",
+   "complimentary water restaurant",
+   "free chutney",
+   "restaurant giveaways",
+   "hidden food cost"
+  ]
+ },
+ {
+  "id": "y0129",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Ignoring *low-selling* hours entirely",
+  "beats": [
+   {
+    "say": "You open at 11 and your first real order comes at 1. Two hours of cost with no sales.",
+    "text": "Two *idle* hours"
+   },
+   {
+    "say": "Is opening later better, or a morning offer?",
+    "text": "Open *later*?"
+   },
+   {
+    "say": "Revenue trends and peak hours answer this with data.",
+    "text": "Trends *answer it*",
+    "screen": "w19-2"
+   },
+   {
+    "say": "Decide using numbers, not guessing.",
+    "text": "Numbers, *not guesses*",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "title": "Slow hours analysis restaurant",
+  "keywords": [
+   "slow hours restaurant",
+   "low sales hours",
+   "restaurant sales trends",
+   "idle hours",
+   "restaurant footfall analysis"
+  ]
+ },
+ {
+  "id": "y0130",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Give the *kitchen* its own login",
+  "beats": [
+   {
+    "say": "Chefs do not need billing or menu access. They need orders, clear and fast.",
+    "text": "Chef needs *orders*"
+   },
+   {
+    "say": "A kitchen login shows only the kitchen display.",
+    "text": "Only *KOT*",
+    "screen": "r-kitchen-1"
+   },
+   {
+    "say": "New, cooking and ready orders.",
+    "text": "New, *cooking*, ready",
+    "screen": "r-kitchen-2"
+   },
+   {
+    "say": "Fewer taps, fewer mistakes, faster plates.",
+    "text": "Faster *plates*"
+   }
+  ],
+  "title": "Kitchen login restaurant",
+  "keywords": [
+   "kitchen display login",
+   "kds restaurant",
+   "kitchen staff access",
+   "restaurant roles",
+   "chef order screen"
+  ]
+ },
+ {
+  "id": "y0131",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Discount for *everyone*, margin for no one",
+  "beats": [
+   {
+    "say": "Giving 20 percent off to guests who would have paid full is a pure loss.",
+    "text": "Full-paying guests, *discounted*"
+   },
+   {
+    "say": "Reward only the guests who earn it. Repeat guests, big spenders.",
+    "text": "Reward the *right* guests"
+   },
+   {
+    "say": "Tiers from Bronze to Platinum redeem automatically.",
+    "text": "Tiers *automatic*",
+    "screen": "w13-2"
+   },
+   {
+    "say": "Points on every order, no hand-written discounts.",
+    "text": "Points, *not freebies*",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "Targeted discounts restaurant",
+  "keywords": [
+   "targeted discounts",
+   "restaurant offers",
+   "discount strategy",
+   "customer segments",
+   "loyalty tiers"
+  ]
+ },
+ {
+  "id": "y0132",
+  "fmt": "math",
+  "topic": "chain",
+  "hook": "Chain: late stock news costs *two hours*",
+  "beats": [
+   {
+    "say": "Say an outlet has a stock-out at 8 pm and you only learn at 10 pm. Two hours at 200 rupees an hour of orders lost.",
+    "text": "2 hours of *missed* orders"
+   },
+   {
+    "say": "Over 10 outlets that is a real number every month.",
+    "text": "Ten outlets, *real loss*"
+   },
+   {
+    "say": "All outlet orders in one live list.",
+    "text": "Live *orders*",
+    "screen": "s-4-2"
+   },
+   {
+    "say": "Pause an outlet or fix the menu in a tap.",
+    "text": "Fix in *a tap*",
+    "screen": "s-2-2"
+   }
+  ],
+  "title": "Real-time data for restaurant chains",
+  "keywords": [
+   "real time restaurant data",
+   "chain restaurant live dashboard",
+   "multi outlet orders",
+   "restaurant live orders",
+   "brand dashboard"
+  ]
+ },
+ {
+  "id": "y0133",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Your *UPI QR* is a photo on the wall",
+  "beats": [
+   {
+    "say": "A static UPI photo on the counter. Guests pay, show a screenshot, staff cannot verify quickly.",
+    "text": "Screenshot *payments*"
+   },
+   {
+    "say": "Fake screenshots happen. Each one is lost revenue.",
+    "text": "Fake *screenshots*"
+   },
+   {
+    "say": "Payments tied to the order, UPI, card, cash or wallet.",
+    "text": "Tied to *order*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Online payments through Razorpay, recorded against the bill.",
+    "text": "Recorded *payment*",
+    "screen": "w12-2"
+   }
+  ],
+  "title": "Dynamic digital payments restaurant",
+  "keywords": [
+   "restaurant upi qr",
+   "payment mismatch restaurant",
+   "digital payment records",
+   "restaurant payment tracking",
+   "upi billing"
+  ]
+ },
+ {
+  "id": "y0134",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cafe: *no combo* for the 5 pm snack rush",
+  "beats": [
+   {
+    "say": "A guest buys one tea at 5 pm and leaves. That is a 40 rupee bill.",
+    "text": "One tea, *₹40* bill"
+   },
+   {
+    "say": "Add a samosa combo at 70 and the same guest spends nearly double.",
+    "text": "Combo = *₹70* bill"
+   },
+   {
+    "say": "Show it on the menu as a variation or add-on with its own price.",
+    "text": "Add-on, *own price*",
+    "screen": "w15-1"
+   },
+   {
+    "say": "Photos make the combo easy to say yes to.",
+    "text": "Photo sells *combo*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Cafe snack combo pricing",
+  "keywords": [
+   "cafe snack combo",
+   "cafe evening sales",
+   "cafe upselling",
+   "cafe menu ideas",
+   "cafe average bill"
+  ]
+ },
+ {
+  "id": "y0135",
+  "fmt": "math",
+  "topic": "restaurant",
+  "hook": "Cafe: 3 staff for 12 guests = *₹900* an hour",
+  "beats": [
+   {
+    "say": "Say each staff member costs 100 rupees an hour. Three staff at a quiet hour is 300.",
+    "text": "3 x ₹100 an hour"
+   },
+   {
+    "say": "Over a long slow afternoon of three hours that is 900 rupees for twelve guests.",
+    "text": "~*₹900* for 12 guests"
+   },
+   {
+    "say": "Check when guests really come and roster to that.",
+    "text": "Roster to *traffic*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Revenue trends show your slow stretches clearly.",
+    "text": "Slow stretches, *clear*",
+    "screen": "o-analytics-2"
+   }
+  ],
+  "title": "Cafe staffing cost versus footfall",
+  "keywords": [
+   "cafe staff cost",
+   "cafe labour cost",
+   "cafe scheduling",
+   "cafe peak hours",
+   "cafe profit"
+  ]
+ },
+ {
+  "id": "y0136",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Cafe: *name the top 5* on your counter",
+  "beats": [
+   {
+    "say": "Guests ask \"what is good here?\" Your staff say \"everything.\" That helps nobody.",
+    "text": "\"Everything\" is *no answer*"
+   },
+   {
+    "say": "Find your top five by sales and put them first in the menu.",
+    "text": "Top five *first*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Guests browse by category and search, so keep them neat.",
+    "text": "Neat *categories*",
+    "screen": "c-categories-2"
+   },
+   {
+    "say": "Cut the long tail of dishes nobody orders.",
+    "text": "Cut the *tail*"
+   }
+  ],
+  "title": "Cafe menu bestsellers display",
+  "keywords": [
+   "cafe menu tips",
+   "cafe bestsellers",
+   "cafe sales tips",
+   "cafe counter display",
+   "cafe menu layout"
+  ]
+ },
+ {
+  "id": "y0137",
+  "fmt": "mistake",
+  "topic": "restaurant",
+  "hook": "Cafe: free *table water bottles* add up",
+  "beats": [
+   {
+    "say": "Free bottled water, free tissues, free sachets. Each looks tiny.",
+    "text": "Tiny freebies"
+   },
+   {
+    "say": "Fifty tables a day at 12 rupees is 600 rupees a day, 18,000 a month.",
+    "text": "50 x ₹12 x 30 = *₹18,000*"
+   },
+   {
+    "say": "List them as raw materials and track stock use.",
+    "text": "Track *every* item",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Low-stock alerts show what you actually burn through.",
+    "text": "Real *usage*",
+    "screen": "o-inventory-1"
+   }
+  ],
+  "title": "Hidden costs in cafes",
+  "keywords": [
+   "cafe hidden costs",
+   "cafe water cost",
+   "cafe cost control",
+   "cafe expenses",
+   "cafe profit leaks"
+  ]
+ },
+ {
+  "id": "y0138",
+  "fmt": "pov",
+  "topic": "chain",
+  "hook": "POV: Outlet 6 runs *out of gravy* again",
+  "beats": [
+   {
+    "say": "Friday night. Outlet six is out of your top gravy and your other outlets have extra.",
+    "text": "POV: Outlet 6 is *out*"
+   },
+   {
+    "say": "A lost dish on a Friday is a lost bill at your best hour.",
+    "text": "Friday, *lost bill*"
+   },
+   {
+    "say": "Stock levels with low-stock alerts, next to orders.",
+    "text": "Alert *before* Friday",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "And one login to watch every outlet.",
+    "text": "One *login*",
+    "screen": "s-1-2"
+   }
+  ],
+  "title": "Stock out multi outlet restaurant",
+  "keywords": [
+   "multi outlet stock",
+   "restaurant chain inventory",
+   "stock out outlet",
+   "central kitchen restaurant",
+   "chain operations"
+  ]
+ },
+ {
+  "id": "y0139",
+  "fmt": "math",
+  "topic": "foodcourt",
+  "hook": "Food court: 10% commission on ₹5 lakh = *₹50,000*",
+  "beats": [
+   {
+    "say": "Say a food court earns 10 percent commission on 5 lakh rupees of vendor sales in a month.",
+    "text": "10% of ₹5 lakh"
+   },
+   {
+    "say": "That is 50,000 rupees. One calculation error of 5 percent is 2,500.",
+    "text": "5% error = *₹2,500*"
+   },
+   {
+    "say": "Revenue share per vendor is tracked automatically.",
+    "text": "Share *automatic*",
+    "screen": "m-4-1"
+   },
+   {
+    "say": "Set commission and hours in food court settings.",
+    "text": "Commission *settings*",
+    "screen": "m-7-1"
+   }
+  ],
+  "title": "Food court commission calculation",
+  "keywords": [
+   "food court commission",
+   "food court operator income",
+   "food court rent vs commission",
+   "mall food court revenue",
+   "vendor commission"
+  ]
+ },
+ {
+  "id": "y0140",
+  "fmt": "checklist",
+  "topic": "restaurant",
+  "hook": "Is your billing *leaking*? 4 quick checks",
+  "beats": [
+   {
+    "say": "One, do kitchen order counts match bills?",
+    "text": "1. Orders = *bills*?"
+   },
+   {
+    "say": "Two, who gave discounts, and how much? Three, any unpaid or cancelled orders?",
+    "text": "2. *Discounts* 3. *Cancels*"
+   },
+   {
+    "say": "Four, is tax correct on every bill type?",
+    "text": "4. *Tax* correct?"
+   },
+   {
+    "say": "Order history and itemised receipts let you check all four.",
+    "text": "Check in *history*",
+    "screen": "o-history-1"
+   }
+  ],
+  "title": "Restaurant billing audit checklist",
+  "keywords": [
+   "restaurant billing audit",
+   "billing errors restaurant",
+   "check restaurant bills",
+   "restaurant revenue leakage",
+   "billing checklist"
+  ]
+ }
+]

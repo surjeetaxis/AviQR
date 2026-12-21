@@ -1,0 +1,4853 @@
+[
+ {
+  "id": "y0701",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "OTA commission is *eating* your room revenue",
+  "beats": [
+   {
+    "say": "Say your room sells for 4000 rupees and the OTA takes 18 percent. That is 720 rupees gone on one night.",
+    "text": "4000 room, 18% gone = *₹720*"
+   },
+   {
+    "say": "Now say 30 rooms a month come through OTAs. That is over 21,000 rupees every single month, hypothetically.",
+    "text": "30 rooms = *₹21,600* a month"
+   },
+   {
+    "say": "Move even ten of those guests to your own site and you keep that money.",
+    "text": "Move 10 guests *direct*",
+    "screen": "l-hero-2"
+   },
+   {
+    "say": "AviQR gives your hotel a direct booking website, so guests can book without a commission.",
+    "text": "Your own *booking site*",
+    "screen": "l-hero-1"
+   }
+  ],
+  "title": "OTA commission vs direct booking for hotels",
+  "keywords": [
+   "ota commission hotel",
+   "direct booking vs ota",
+   "reduce ota commission",
+   "hotel direct bookings",
+   "hotel revenue india"
+  ]
+ },
+ {
+  "id": "y0702",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Hotel owners, stop *overbooking* by hand",
+  "beats": [
+   {
+    "say": "Overbooking usually happens when one room is sold on two apps and nobody updates the other.",
+    "text": "Same room, *two* sales"
+   },
+   {
+    "say": "The guest arrives at night, tired, and you have no room. That one review can sit on your page for years.",
+    "text": "One night, *one* bad review"
+   },
+   {
+    "say": "The fix is simple. Keep one inventory and sync it everywhere.",
+    "text": "One inventory, *synced*",
+    "screen": "h-23-1"
+   },
+   {
+    "say": "AviQR's channel manager keeps rooms in sync so double bookings do not happen.",
+    "text": "No *double bookings*",
+    "screen": "h-23-2"
+   }
+  ],
+  "title": "How to avoid overbooking in a hotel",
+  "keywords": [
+   "avoid overbooking hotel",
+   "hotel double booking",
+   "hotel overbooking solution",
+   "channel manager hotel",
+   "hotel inventory sync"
+  ]
+ },
+ {
+  "id": "y0703",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: rate parity means *same price* always",
+  "beats": [
+   {
+    "say": "Many owners think rate parity means every channel must show the exact same price. It is more nuanced.",
+    "text": "Parity is *not* a trap"
+   },
+   {
+    "say": "It mostly means you should not undercut your OTA listing publicly. Value like free breakfast on direct is a different story.",
+    "text": "Add *value*, not discounts"
+   },
+   {
+    "say": "Set your base rates once and let them flow to every channel.",
+    "text": "Set once, *sold everywhere*",
+    "screen": "h-18-2"
+   },
+   {
+    "say": "AviQR room types and rates stay consistent between your direct site and OTAs.",
+    "text": "Rates that *match*",
+    "screen": "h-18-1"
+   }
+  ],
+  "title": "What is rate parity for hotels explained",
+  "keywords": [
+   "rate parity hotel",
+   "hotel rate parity explained",
+   "ota rate parity",
+   "hotel pricing strategy",
+   "hotel direct booking rate"
+  ]
+ },
+ {
+  "id": "y0704",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Weekend rates: stop *guessing* every Friday",
+  "beats": [
+   {
+    "say": "If your Saturday rate equals your Tuesday rate, you are leaving money on the table.",
+    "text": "Sat = Tue? *Wrong*"
+   },
+   {
+    "say": "Raise weekend and long weekend rates a little. Keep weekday rates tempting for business guests.",
+    "text": "Weekend up, weekday *smart*"
+   },
+   {
+    "say": "Use a rates calendar so you change a date in one tap.",
+    "text": "Change in *one tap*",
+    "screen": "h-19-2"
+   },
+   {
+    "say": "The AviQR rates and inventory calendar shows every night so you price with clarity.",
+    "text": "Every night, *one view*",
+    "screen": "h-19-1"
+   }
+  ],
+  "title": "How to set weekend rates for a hotel",
+  "keywords": [
+   "weekend hotel pricing",
+   "hotel weekend rates",
+   "dynamic pricing hotel india",
+   "hotel rate calendar",
+   "how to price hotel rooms"
+  ]
+ },
+ {
+  "id": "y0705",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: guest asks for *towels* for the third time",
+  "beats": [
+   {
+    "say": "POV: it is 10 pm, the front desk phone is ringing, and the same guest wants extra towels again.",
+    "text": "Phone *ringing* again"
+   },
+   {
+    "say": "Every call interrupts check-in, billing and a real conversation with another guest.",
+    "text": "Calls pile up"
+   },
+   {
+    "say": "Put a QR in the room. Guests request towels, laundry or room service without calling.",
+    "text": "Request by *QR*",
+    "screen": "h-10-2"
+   },
+   {
+    "say": "The request lands on a front desk dashboard. AviQR room QR codes keep the desk calm.",
+    "text": "Desk stays *calm*",
+    "screen": "w10-2"
+   }
+  ],
+  "title": "Hotel guest requests without phone calls",
+  "keywords": [
+   "hotel guest requests",
+   "hotel housekeeping request",
+   "in room requests hotel",
+   "hotel front desk calls",
+   "qr code hotel room"
+  ]
+ },
+ {
+  "id": "y0706",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Your check-in queue is *costing* you reviews",
+  "beats": [
+   {
+    "say": "Five guests, one front desk, and everyone arrives at 2 pm. The queue starts before you open the register.",
+    "text": "Everyone at *2 pm*"
+   },
+   {
+    "say": "Guests judge the whole stay by the first ten minutes. A long wait colours every review.",
+    "text": "First 10 minutes *matter*"
+   },
+   {
+    "say": "Know today's arrivals and which rooms are ready before they walk in.",
+    "text": "Arrivals and ready rooms",
+    "screen": "h-04-1"
+   },
+   {
+    "say": "The AviQR front desk screen shows arrivals, departures and rooms ready at a glance.",
+    "text": "Ready *at a glance*",
+    "screen": "h-04-2"
+   }
+  ],
+  "title": "How to reduce hotel check-in queue time",
+  "keywords": [
+   "hotel check in queue",
+   "speed up hotel check in",
+   "hotel front desk management",
+   "hotel arrivals today",
+   "hotel check in process"
+  ]
+ },
+ {
+  "id": "y0707",
+  "fmt": "checklist",
+  "topic": "hotel",
+  "hook": "Night audit checklist for *small* hotels",
+  "beats": [
+   {
+    "say": "One, check every folio posted today: rooms, food, laundry, spa.",
+    "text": "1. Check *folios*"
+   },
+   {
+    "say": "Two, confirm no-shows and late arrivals. Three, review tomorrow's arrivals.",
+    "text": "2. No-shows. 3. *Tomorrow*"
+   },
+   {
+    "say": "Four, close the day and save the reports. Never leave this for the morning.",
+    "text": "4. *Close* the day",
+    "screen": "h-34-1"
+   },
+   {
+    "say": "AviQR night audit closes the day with every report ready.",
+    "text": "Reports *ready*",
+    "screen": "h-34-2"
+   }
+  ],
+  "title": "Hotel night audit checklist",
+  "keywords": [
+   "night audit hotel",
+   "night audit checklist",
+   "hotel daily closing",
+   "hotel end of day report",
+   "hotel audit process"
+  ]
+ },
+ {
+  "id": "y0708",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Reply to *every* guest review in 24 hours",
+  "beats": [
+   {
+    "say": "Reviews are your free shop window. A calm reply to a bad one tells future guests how you handle problems.",
+    "text": "Reply = *shop window*"
+   },
+   {
+    "say": "Thank the guest, name the issue, say what you changed. Keep it short.",
+    "text": "Thank, own it, *fix it*"
+   },
+   {
+    "say": "Do it within a day while the stay is fresh.",
+    "text": "Within *24 hours*",
+    "screen": "h-09-2"
+   },
+   {
+    "say": "AviQR keeps all guest reviews in one place so you can reply and improve.",
+    "text": "One place to *reply*",
+    "screen": "h-09-1"
+   }
+  ],
+  "title": "How to reply to hotel guest reviews",
+  "keywords": [
+   "reply to hotel reviews",
+   "hotel guest reviews",
+   "hotel reputation management",
+   "respond to bad reviews hotel",
+   "hotel review management"
+  ]
+ },
+ {
+  "id": "y0709",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "20 rooms, *15 minutes* lost per turnaround",
+  "beats": [
+   {
+    "say": "Say a room waits 15 extra minutes between checkout and cleaning because nobody knows it is vacant.",
+    "text": "15 extra minutes *per room*"
+   },
+   {
+    "say": "Across 20 checkouts that is five hours of room time wasted, hypothetically.",
+    "text": "20 rooms = *5 hours*"
+   },
+   {
+    "say": "A live board showing dirty, clean and inspected tells staff what to do next.",
+    "text": "Dirty, clean, *inspected*",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "AviQR housekeeping updates live so the front desk knows when a room is ready.",
+    "text": "Updated *live*",
+    "screen": "h-12-2"
+   }
+  ],
+  "title": "Hotel housekeeping turnaround time",
+  "keywords": [
+   "housekeeping turnaround hotel",
+   "hotel room cleaning time",
+   "hotel housekeeping board",
+   "improve housekeeping efficiency",
+   "hotel room ready"
+  ]
+ },
+ {
+  "id": "y0710",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Front desk chaos? Try this *one screen*",
+  "beats": [
+   {
+    "say": "Phones, walk-ins, keys, complaints. A front desk can feel like four jobs at once.",
+    "text": "Four jobs, *one* desk"
+   },
+   {
+    "say": "Most of the stress comes from not seeing today clearly. You keep checking registers and WhatsApp.",
+    "text": "Too many *tabs*"
+   },
+   {
+    "say": "One dashboard with arrivals, occupancy and requests changes the shift.",
+    "text": "Arrivals, occupancy, *requests*",
+    "screen": "h-01-1"
+   },
+   {
+    "say": "That is the AviQR hotel dashboard, all on one screen.",
+    "text": "All on *one screen*",
+    "screen": "h-01-2"
+   }
+  ],
+  "title": "Hotel front desk management software",
+  "keywords": [
+   "hotel front desk software",
+   "front desk chaos",
+   "hotel dashboard",
+   "hotel pms india",
+   "hotel operations management"
+  ]
+ },
+ {
+  "id": "y0711",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Offer *add-ons* at booking, not at checkout",
+  "beats": [
+   {
+    "say": "Guests say yes to breakfast, late checkout or airport pickup when it is offered while booking.",
+    "text": "Offer it *early*"
+   },
+   {
+    "say": "At checkout they are already counting the bill, so an add-on feels like a surprise.",
+    "text": "Late offers *feel pricey*"
+   },
+   {
+    "say": "Show extras as a step in the booking flow with the price clear.",
+    "text": "Extras in the *flow*",
+    "screen": "l-steps-1"
+   },
+   {
+    "say": "AviQR surcharges and add-ons are applied automatically to the booking.",
+    "text": "Applied *automatically*",
+    "screen": "h-21-1"
+   }
+  ],
+  "title": "Hotel upselling add-ons ideas",
+  "keywords": [
+   "hotel upselling",
+   "hotel add ons",
+   "increase hotel revenue",
+   "airport pickup hotel",
+   "hotel extras booking"
+  ]
+ },
+ {
+  "id": "y0712",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Group bookings by *WhatsApp* will break you",
+  "beats": [
+   {
+    "say": "A wedding party wants 12 rooms. The details live in six different chats and one notebook.",
+    "text": "12 rooms, 6 *chats*"
+   },
+   {
+    "say": "Someone changes dates, someone adds a cousin, and now nobody knows which rooms are held.",
+    "text": "Who holds *which* room?"
+   },
+   {
+    "say": "Keep all rooms under one group booking and manage them together.",
+    "text": "Many rooms, *one booking*",
+    "screen": "h-05-1"
+   },
+   {
+    "say": "AviQR group bookings let you handle the whole party in one place.",
+    "text": "Managed *together*",
+    "screen": "h-05-2"
+   }
+  ],
+  "title": "How to manage hotel group bookings",
+  "keywords": [
+   "hotel group booking",
+   "wedding group hotel rooms",
+   "manage group reservations",
+   "group booking hotel india",
+   "hotel block booking"
+  ]
+ },
+ {
+  "id": "y0713",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "A *waitlist* fills the rooms cancellations free",
+  "beats": [
+   {
+    "say": "When you are sold out, most hotels just say sorry. That guest books somewhere else.",
+    "text": "Sold out? *Sorry* lost it"
+   },
+   {
+    "say": "Take their details instead. When a room frees up, you call them first.",
+    "text": "Take *their* details"
+   },
+   {
+    "say": "A cancelled room becomes a booked room within minutes.",
+    "text": "Cancel to *booked*",
+    "screen": "h-07-1"
+   },
+   {
+    "say": "AviQR waitlist helps you fill rooms as they free up and never lose a guest.",
+    "text": "Never lose a *guest*",
+    "screen": "h-07-2"
+   }
+  ],
+  "title": "Hotel waitlist management ideas",
+  "keywords": [
+   "hotel waitlist",
+   "fill cancelled rooms",
+   "hotel cancellation recovery",
+   "hotel last minute bookings",
+   "hotel occupancy tips"
+  ]
+ },
+ {
+  "id": "y0714",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Broken AC tickets *lost* in WhatsApp groups",
+  "beats": [
+   {
+    "say": "A guest reports a leaking tap. Housekeeping tells the supervisor, who tells maintenance, who forgets.",
+    "text": "Message *lost* in chain"
+   },
+   {
+    "say": "The next guest gets the same room and the same leak.",
+    "text": "Same room, *same leak*"
+   },
+   {
+    "say": "Log a ticket and track it until it is closed.",
+    "text": "Ticket to *done*",
+    "screen": "h-15-1"
+   },
+   {
+    "say": "AviQR maintenance tickets are tracked to done so no room sells broken.",
+    "text": "Tracked to *done*",
+    "screen": "h-15-2"
+   }
+  ],
+  "title": "Hotel maintenance ticket system",
+  "keywords": [
+   "hotel maintenance tracking",
+   "maintenance tickets hotel",
+   "broken ac hotel room",
+   "hotel room maintenance",
+   "hotel engineering software"
+  ]
+ },
+ {
+  "id": "y0715",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: monsoon, *three rooms* booked this week",
+  "beats": [
+   {
+    "say": "POV: it is July, the hills are green, and your phone is quiet.",
+    "text": "Quiet *July*"
+   },
+   {
+    "say": "Off season is when you test offers: stay three nights, get breakfast free, midweek rates.",
+    "text": "Test *offers*"
+   },
+   {
+    "say": "Change rates for those dates only, not for the whole year.",
+    "text": "Change *only* those dates",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Then promote it on your own booking site with AviQR.",
+    "text": "Promote *direct*",
+    "screen": "l-rooms-2"
+   }
+  ],
+  "title": "How to increase hotel occupancy in monsoon",
+  "keywords": [
+   "monsoon hotel occupancy",
+   "off season hotel strategy",
+   "hotel low season offers",
+   "increase occupancy hotel",
+   "monsoon packages hotel"
+  ]
+ },
+ {
+  "id": "y0716",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Guest messages in *one inbox*, not four apps",
+  "beats": [
+   {
+    "say": "Guests message on call, SMS and email. Half of them get answered late.",
+    "text": "Four apps, *late* replies"
+   },
+   {
+    "say": "Speed wins bookings. A reply in five minutes beats a perfect reply tomorrow.",
+    "text": "Fast reply *wins*"
+   },
+   {
+    "say": "Collect every message in one inbox and reply from there.",
+    "text": "Every message, *one inbox*",
+    "screen": "h-16-1"
+   },
+   {
+    "say": "AviQR guest messaging helps you reply fast.",
+    "text": "Reply *fast*",
+    "screen": "h-16-2"
+   }
+  ],
+  "title": "Hotel guest messaging inbox",
+  "keywords": [
+   "hotel guest messaging",
+   "hotel guest communication",
+   "reply to guests faster",
+   "hotel inbox",
+   "hotel customer service"
+  ]
+ },
+ {
+  "id": "y0717",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: only big hotels need a *channel manager*",
+  "beats": [
+   {
+    "say": "Small hotel owners say they only sell on two apps, so they update manually.",
+    "text": "Only two apps? *Still risky*"
+   },
+   {
+    "say": "Two apps is exactly where double bookings start, because one update gets forgotten.",
+    "text": "Forget one, *double book*"
+   },
+   {
+    "say": "Connect once, and rates and rooms stay in sync.",
+    "text": "Rates and rooms *synced*",
+    "screen": "h-23-1"
+   },
+   {
+    "say": "AviQR channel manager works for a 10 room property as well as a 100 room one.",
+    "text": "Small or big, *synced*",
+    "screen": "h-24-1"
+   }
+  ],
+  "title": "Do small hotels need a channel manager",
+  "keywords": [
+   "channel manager small hotel",
+   "do homestays need channel manager",
+   "ota sync hotel",
+   "hotel channel manager india",
+   "small hotel technology"
+  ]
+ },
+ {
+  "id": "y0718",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Homestay owners: *one calendar* saves you",
+  "beats": [
+   {
+    "say": "Running a homestay means you are host, cook and manager. Missing a booking hurts more.",
+    "text": "Host, cook, *manager*"
+   },
+   {
+    "say": "A paper register and phone calls fail the moment bookings come from two places.",
+    "text": "Paper fails *quickly*"
+   },
+   {
+    "say": "See every room, every night in one calendar with gaps visible.",
+    "text": "Every room, *every night*",
+    "screen": "h-03-1"
+   },
+   {
+    "say": "AviQR booking calendar shows gaps and stays at a glance.",
+    "text": "Gaps *at a glance*",
+    "screen": "h-03-2"
+   }
+  ],
+  "title": "Homestay booking calendar management",
+  "keywords": [
+   "homestay booking management",
+   "homestay calendar",
+   "homestay owner tips",
+   "manage homestay bookings",
+   "homestay software india"
+  ]
+ },
+ {
+  "id": "y0719",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "10% direct bookings could *change* your month",
+  "beats": [
+   {
+    "say": "Say you earn 10 lakh rupees a month from bookings and 80 percent comes from OTAs at 17 percent commission.",
+    "text": "10 lakh, 80% via OTA"
+   },
+   {
+    "say": "That commission is about 1.36 lakh. Shift just ten percent of revenue to direct and you save around 17,000 rupees, hypothetically.",
+    "text": "Shift 10% = *₹17,000* saved"
+   },
+   {
+    "say": "The move needs a site that is easy to book on.",
+    "text": "Easy *booking site*",
+    "screen": "l-steps-1"
+   },
+   {
+    "say": "AviQR gives you a five step booking flow on your own hotel site.",
+    "text": "5 steps, *no commission*",
+    "screen": "l-hero-2"
+   }
+  ],
+  "title": "How to increase direct bookings hotel",
+  "keywords": [
+   "increase direct bookings",
+   "hotel direct booking strategy",
+   "reduce ota dependence",
+   "hotel commission savings",
+   "hotel booking website"
+  ]
+ },
+ {
+  "id": "y0720",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Not logging rate changes is *asking* for trouble",
+  "beats": [
+   {
+    "say": "A rate gets dropped on a Friday. Nobody knows who did it or when.",
+    "text": "Who dropped *the rate*?"
+   },
+   {
+    "say": "Then you lose revenue all weekend and cannot find the cause.",
+    "text": "Revenue *leaks*"
+   },
+   {
+    "say": "Keep a log of every rate and inventory change.",
+    "text": "Every change *logged*",
+    "screen": "h-20-1"
+   },
+   {
+    "say": "AviQR rate change log records it, so you can trace and fix quickly.",
+    "text": "Trace it *fast*",
+    "screen": "h-20-2"
+   }
+  ],
+  "title": "Hotel rate change log tracking",
+  "keywords": [
+   "hotel rate changes",
+   "hotel rate audit",
+   "who changed room rate",
+   "hotel pricing accountability",
+   "hotel revenue management"
+  ]
+ },
+ {
+  "id": "y0721",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Your hotel *photos* are your best salesperson",
+  "beats": [
+   {
+    "say": "Guests do not book a room type. They book a view, a floor and a feeling.",
+    "text": "Guests book *a view*"
+   },
+   {
+    "say": "Show which side of the building the room is on, and what they will see.",
+    "text": "Show the *side* and view",
+    "screen": "b-view-1"
+   },
+   {
+    "say": "Let them walk through it before they pay.",
+    "text": "Walk through in *3D*",
+    "screen": "b-view-2"
+   },
+   {
+    "say": "AviQR lets guests pick the exact room and book direct.",
+    "text": "Pick the *exact room*",
+    "screen": "b-hero-1"
+   }
+  ],
+  "title": "Hotel room photos that get bookings",
+  "keywords": [
+   "hotel photos tips",
+   "hotel room view booking",
+   "hotel 3d room",
+   "show room view",
+   "hotel listing tips"
+  ]
+ },
+ {
+  "id": "y0722",
+  "fmt": "checklist",
+  "topic": "hotel",
+  "hook": "5 things to check before *every* peak weekend",
+  "beats": [
+   {
+    "say": "One, rates raised for the weekend dates. Two, inventory synced to every channel.",
+    "text": "1. *Rates*. 2. *Sync*"
+   },
+   {
+    "say": "Three, housekeeping board clear. Four, maintenance tickets closed.",
+    "text": "3. Rooms. 4. *Tickets*"
+   },
+   {
+    "say": "Five, staff roles and logins ready for extra hands.",
+    "text": "5. *Staff* ready",
+    "screen": "h-33-1"
+   },
+   {
+    "say": "AviQR gives you each of those screens in one hotel system.",
+    "text": "One *hotel* system",
+    "screen": "h-01-2"
+   }
+  ],
+  "title": "Hotel peak weekend preparation checklist",
+  "keywords": [
+   "peak weekend hotel",
+   "hotel long weekend prep",
+   "hotel checklist",
+   "festival season hotel",
+   "hotel readiness"
+  ]
+ },
+ {
+  "id": "y0723",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Settle laundry *at checkout*, not by arguing",
+  "beats": [
+   {
+    "say": "Guests give clothes at night and forget about it. At checkout they dispute the charge.",
+    "text": "Checkout *dispute*"
+   },
+   {
+    "say": "Record pickup and delivery, and post it to the guest bill straight away.",
+    "text": "Pickup to *delivery*",
+    "screen": "h-13-1"
+   },
+   {
+    "say": "Then the folio is complete and nobody argues.",
+    "text": "Billed to the *folio*",
+    "screen": "h-13-2"
+   },
+   {
+    "say": "AviQR laundry management does that from pickup to delivery.",
+    "text": "Tracked *end to end*",
+    "screen": "h-06-1"
+   }
+  ],
+  "title": "Hotel laundry billing system",
+  "keywords": [
+   "hotel laundry management",
+   "laundry billing hotel",
+   "guest laundry charges",
+   "hotel folio",
+   "hotel guest laundry"
+  ]
+ },
+ {
+  "id": "y0724",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: guest says *we never ordered this*",
+  "beats": [
+   {
+    "say": "POV: guest at checkout says, we never ate dinner at your restaurant.",
+    "text": "Dinner *dispute*"
+   },
+   {
+    "say": "Without records of each outlet charge, you either argue or write it off.",
+    "text": "Argue or *write off*"
+   },
+   {
+    "say": "Every restaurant, spa and room service charge goes on the room.",
+    "text": "Charged *to the room*",
+    "screen": "h-11-2"
+   },
+   {
+    "say": "AviQR guest folio shows rooms, food, spa and more, settled at checkout.",
+    "text": "Settled at *checkout*",
+    "screen": "h-06-2"
+   }
+  ],
+  "title": "Hotel guest folio and room charges",
+  "keywords": [
+   "hotel guest folio",
+   "room charges hotel",
+   "hotel billing disputes",
+   "hotel restaurant charge to room",
+   "hotel guest bill"
+  ]
+ },
+ {
+  "id": "y0725",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "One *late checkout* a day, hypothetically",
+  "beats": [
+   {
+    "say": "Say a late checkout costs 500 rupees and two guests take it every day.",
+    "text": "2 guests × *₹500*"
+   },
+   {
+    "say": "That is 1000 rupees a day, about 30,000 a month, from a room that was empty anyway.",
+    "text": "About *₹30,000* monthly"
+   },
+   {
+    "say": "Add it as a priced option, not a favour at the desk.",
+    "text": "Priced, not a *favour*",
+    "screen": "h-21-2"
+   },
+   {
+    "say": "AviQR surcharges and add-ons are applied automatically.",
+    "text": "Applied *automatically*",
+    "screen": "h-21-1"
+   }
+  ],
+  "title": "Hotel late checkout charges revenue",
+  "keywords": [
+   "late checkout fee",
+   "hotel late checkout policy",
+   "hotel extra revenue",
+   "hotel ancillary revenue",
+   "hotel upsell ideas"
+  ]
+ },
+ {
+  "id": "y0726",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Import your *old bookings* in minutes",
+  "beats": [
+   {
+    "say": "Many hotels delay better software because they fear retyping every booking.",
+    "text": "Fear of *retyping*"
+   },
+   {
+    "say": "You do not have to start from zero. Bring your existing reservations in.",
+    "text": "Bring them *in*",
+    "screen": "h-22-1"
+   },
+   {
+    "say": "It takes minutes, not a weekend.",
+    "text": "In *minutes*",
+    "screen": "h-22-2"
+   },
+   {
+    "say": "AviQR lets you import your reservations and keep running.",
+    "text": "Keep *running*",
+    "screen": "h-02-1"
+   }
+  ],
+  "title": "How to import hotel reservations",
+  "keywords": [
+   "import hotel reservations",
+   "switch hotel software",
+   "hotel data migration",
+   "hotel booking import",
+   "move from excel hotel"
+  ]
+ },
+ {
+  "id": "y0727",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: guests *prefer* calling the hotel",
+  "beats": [
+   {
+    "say": "Many owners think guests like phoning the desk. Plenty prefer to tap and be done.",
+    "text": "Many prefer *tapping*"
+   },
+   {
+    "say": "No waiting on hold, no repeating the room number, no language trouble.",
+    "text": "No *hold music*"
+   },
+   {
+    "say": "A QR in the room lets them request housekeeping, laundry, spa or room service.",
+    "text": "Request from *the QR*",
+    "screen": "w10-1"
+   },
+   {
+    "say": "AviQR sends those to a full front desk dashboard.",
+    "text": "Front desk *dashboard*",
+    "screen": "w10-2"
+   }
+  ],
+  "title": "Do hotel guests prefer calling the front desk",
+  "keywords": [
+   "guest preferences hotel",
+   "hotel contactless requests",
+   "hotel digital check in",
+   "hotel guest experience",
+   "hotel room service qr"
+  ]
+ },
+ {
+  "id": "y0728",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Know *which OTA* sends your best guests",
+  "beats": [
+   {
+    "say": "Not every channel is equal. One may send long stays, another sends cancellations.",
+    "text": "Not all *channels* equal"
+   },
+   {
+    "say": "Look at direct and OTA bookings side by side.",
+    "text": "Direct vs *OTA*",
+    "screen": "h-02-2"
+   },
+   {
+    "say": "Then decide where to push rooms and where to hold back.",
+    "text": "Push or *hold*",
+    "screen": "h-28-1"
+   },
+   {
+    "say": "AviQR collects OTA bookings automatically in one place.",
+    "text": "One *place*",
+    "screen": "h-28-2"
+   }
+  ],
+  "title": "Track hotel OTA bookings and sources",
+  "keywords": [
+   "ota booking source",
+   "hotel booking sources",
+   "hotel channel performance",
+   "hotel reservations list",
+   "direct vs ota bookings"
+  ]
+ },
+ {
+  "id": "y0729",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Sending *wrong rates* to OTAs for a whole day",
+  "beats": [
+   {
+    "say": "A rate update fails silently and your OTA listing shows last month's price.",
+    "text": "Silent *failure*"
+   },
+   {
+    "say": "You only find out when a guest quotes it at check-in.",
+    "text": "Guest *finds* it first"
+   },
+   {
+    "say": "Check what went to each channel, and when.",
+    "text": "What went, *and when*",
+    "screen": "h-27-1"
+   },
+   {
+    "say": "AviQR channel sync logs show every push so you can catch it early.",
+    "text": "Catch it *early*",
+    "screen": "h-27-2"
+   }
+  ],
+  "title": "Hotel channel sync logs and errors",
+  "keywords": [
+   "ota sync errors",
+   "hotel channel manager logs",
+   "rate sync problem",
+   "hotel inventory not updating",
+   "hotel ota troubleshooting"
+  ]
+ },
+ {
+  "id": "y0730",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Map your rooms to OTAs *once*",
+  "beats": [
+   {
+    "say": "OTA room names rarely match yours. A deluxe on one app is a premium on another.",
+    "text": "Names *don't match*"
+   },
+   {
+    "say": "Match each OTA room type and rate plan to yours once, carefully.",
+    "text": "Match *once*",
+    "screen": "h-25-1"
+   },
+   {
+    "say": "After that, updates flow without retyping.",
+    "text": "Then it *flows*",
+    "screen": "h-25-2"
+   },
+   {
+    "say": "AviQR channel mappings keep you in sync.",
+    "text": "Stay in *sync*",
+    "screen": "h-24-2"
+   }
+  ],
+  "title": "Hotel OTA room mapping explained",
+  "keywords": [
+   "ota mapping hotel",
+   "room type mapping",
+   "rate plan mapping",
+   "channel manager setup",
+   "hotel ota connection"
+  ]
+ },
+ {
+  "id": "y0731",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Agents asking for *commission details* again?",
+  "beats": [
+   {
+    "say": "Travel agents send bookings and call monthly asking what they earned.",
+    "text": "Monthly *calls*"
+   },
+   {
+    "say": "You open a spreadsheet, scroll, and hope the numbers match.",
+    "text": "Spreadsheet *hope*"
+   },
+   {
+    "say": "Track commission per booking from the start.",
+    "text": "Per booking, *tracked*",
+    "screen": "h-29-1"
+   },
+   {
+    "say": "AviQR hotel agents and commission means no spreadsheets.",
+    "text": "No *spreadsheets*",
+    "screen": "h-29-2"
+   }
+  ],
+  "title": "Hotel travel agent commission tracking",
+  "keywords": [
+   "travel agent commission hotel",
+   "hotel agent booking",
+   "commission tracking hotel",
+   "hotel agents india",
+   "tracking agent payouts"
+  ]
+ },
+ {
+  "id": "y0732",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Guest profiles *remember* the little things",
+  "beats": [
+   {
+    "say": "A guest who loves a quiet room and extra pillows returns, and you ask the same questions again.",
+    "text": "Same questions *again*"
+   },
+   {
+    "say": "Save stays, preferences and history in one profile.",
+    "text": "One *profile*",
+    "screen": "h-08-1"
+   },
+   {
+    "say": "Next time, the room is ready the way they like it. That is how repeat guests are made.",
+    "text": "Ready *their* way",
+    "screen": "h-08-2"
+   },
+   {
+    "say": "AviQR guest profiles keep it for your whole team.",
+    "text": "For *whole* team",
+    "screen": "h-02-1"
+   }
+  ],
+  "title": "Hotel guest profile preferences",
+  "keywords": [
+   "hotel guest profile",
+   "guest preferences hotel",
+   "repeat guests hotel",
+   "personalised hotel service",
+   "hotel guest history"
+  ]
+ },
+ {
+  "id": "y0733",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Selling rooms *without* an inventory calendar",
+  "beats": [
+   {
+    "say": "Many small hotels know availability only from memory. Memory fails on a busy Friday.",
+    "text": "Memory *fails*"
+   },
+   {
+    "say": "You need a calendar with inventory for every night so you can stop sales when full.",
+    "text": "Stop sell *when full*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "And change it in a tap when a room goes under maintenance.",
+    "text": "Change in *a tap*",
+    "screen": "h-19-2"
+   },
+   {
+    "say": "AviQR rates and inventory calendar does this across channels.",
+    "text": "All *channels*",
+    "screen": "h-23-1"
+   }
+  ],
+  "title": "Hotel inventory calendar mistakes",
+  "keywords": [
+   "hotel inventory calendar",
+   "room inventory management",
+   "hotel availability",
+   "close out dates hotel",
+   "hotel stop sell"
+  ]
+ },
+ {
+  "id": "y0734",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: Diwali weekend and *only apps* list you",
+  "beats": [
+   {
+    "say": "POV: festival season, guests are searching, and your hotel only appears through an app.",
+    "text": "Only on *apps*"
+   },
+   {
+    "say": "Every booking costs commission, and you cannot control the price shown.",
+    "text": "Commission on *everything*"
+   },
+   {
+    "say": "A direct site with live room availability lets guests book without waiting.",
+    "text": "Live *availability*",
+    "screen": "l-rooms-2"
+   },
+   {
+    "say": "AviQR gives your hotel its own booking website in your colours.",
+    "text": "Your *colours*",
+    "screen": "l-hero-1"
+   }
+  ],
+  "title": "Hotel direct booking website for festivals",
+  "keywords": [
+   "hotel festival season booking",
+   "diwali hotel booking",
+   "hotel website india",
+   "direct booking festival",
+   "hotel peak season"
+  ]
+ },
+ {
+  "id": "y0735",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Empty room tonight? That is *₹3500 gone*",
+  "beats": [
+   {
+    "say": "Say your average room is 3500 rupees. An empty room tonight earns nothing, and you cannot sell it tomorrow.",
+    "text": "Room nights *expire*"
+   },
+   {
+    "say": "Five empty rooms a night is 17,500 rupees, hypothetically.",
+    "text": "5 rooms = *₹17,500*"
+   },
+   {
+    "say": "Drop the rate for tonight only and sell it direct.",
+    "text": "Tonight only *rate*",
+    "screen": "h-19-2"
+   },
+   {
+    "say": "With AviQR you change one date in the calendar without touching the rest.",
+    "text": "Only *that* date",
+    "screen": "h-19-1"
+   }
+  ],
+  "title": "Hotel empty room revenue loss calculation",
+  "keywords": [
+   "hotel empty rooms",
+   "hotel occupancy loss",
+   "last minute hotel rooms",
+   "hotel revenue per room",
+   "fill empty hotel rooms"
+  ]
+ },
+ {
+  "id": "y0736",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: OTAs *bring* all my guests",
+  "beats": [
+   {
+    "say": "OTAs bring new guests, yes. But repeat guests who know you do not need to pay 18 percent again.",
+    "text": "Repeat guests *shouldn't* cost 18%"
+   },
+   {
+    "say": "Save your guests, message them, and give them an easy way to rebook.",
+    "text": "Easy to *rebook*",
+    "screen": "h-08-2"
+   },
+   {
+    "say": "A simple booking page on your own site makes it happen.",
+    "text": "Your own *page*",
+    "screen": "l-hero-2"
+   },
+   {
+    "say": "AviQR helps you grow direct without leaving OTAs behind.",
+    "text": "Direct *and* OTA",
+    "screen": "h-02-2"
+   }
+  ],
+  "title": "Do hotels really need OTAs",
+  "keywords": [
+   "ota dependence hotel",
+   "hotel marketing india",
+   "get guests without ota",
+   "direct bookings repeat guests",
+   "hotel bookings strategy"
+  ]
+ },
+ {
+  "id": "y0737",
+  "fmt": "checklist",
+  "topic": "hotel",
+  "hook": "Morning handover checklist for the *front desk*",
+  "beats": [
+   {
+    "say": "One, today's arrivals and departures. Two, rooms ready and rooms pending.",
+    "text": "1. Arrivals. 2. *Rooms*"
+   },
+   {
+    "say": "Three, open requests from guests. Four, maintenance tickets pending.",
+    "text": "3. Requests. 4. *Tickets*",
+    "screen": "h-10-1"
+   },
+   {
+    "say": "Five, special guests and anyone who needs a late checkout.",
+    "text": "5. *Special* guests"
+   },
+   {
+    "say": "AviQR shows most of this on one dashboard.",
+    "text": "One *dashboard*",
+    "screen": "h-01-1"
+   }
+  ],
+  "title": "Hotel front desk shift handover checklist",
+  "keywords": [
+   "front desk handover",
+   "hotel shift handover",
+   "hotel front office checklist",
+   "hotel daily operations",
+   "hotel morning routine"
+  ]
+ },
+ {
+  "id": "y0738",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Charge the spa to the room *automatically*",
+  "beats": [
+   {
+    "say": "Spa bookings by phone and paper slots lead to double bookings and forgotten bills.",
+    "text": "Paper slots *clash*"
+   },
+   {
+    "say": "Show slots, therapists and guests together.",
+    "text": "Slots, therapists, *guests*",
+    "screen": "h-14-1"
+   },
+   {
+    "say": "And when the guest is done, the charge goes to the room.",
+    "text": "Charged *to room*",
+    "screen": "h-14-2"
+   },
+   {
+    "say": "No cash at the spa desk and no missed revenue.",
+    "text": "No *missed* bills",
+    "screen": "h-06-1"
+   }
+  ],
+  "title": "Hotel spa booking and charges to room",
+  "keywords": [
+   "hotel spa booking",
+   "spa slots hotel",
+   "hotel spa revenue",
+   "room charges spa",
+   "hotel wellness"
+  ]
+ },
+ {
+  "id": "y0739",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Using *one rate* for every room view",
+  "beats": [
+   {
+    "say": "A mountain view room and a parking view room are sold at the same price. That is a gift.",
+    "text": "Same price, *different* view"
+   },
+   {
+    "say": "Create room types with floor, side and view and price each one.",
+    "text": "Floor, side, *view*",
+    "screen": "h-17-1"
+   },
+   {
+    "say": "Guests will happily pay more for what they can see.",
+    "text": "Pay for *the view*",
+    "screen": "b-view-1"
+   },
+   {
+    "say": "AviQR room setup and room types let you do exactly that.",
+    "text": "Set *once*",
+    "screen": "h-18-1"
+   }
+  ],
+  "title": "Hotel room view pricing sea view mountain view",
+  "keywords": [
+   "hotel view pricing",
+   "sea view room price",
+   "hotel room premium",
+   "room types hotel",
+   "hotel rate plan tips"
+  ]
+ },
+ {
+  "id": "y0740",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: a new receptionist *joins* on Monday",
+  "beats": [
+   {
+    "say": "POV: a new receptionist needs to check guests in, but you do not want them to change room rates.",
+    "text": "New hire, *old worry*"
+   },
+   {
+    "say": "Give each person their own login and only the access they need.",
+    "text": "Own login, *own access*",
+    "screen": "h-33-1"
+   },
+   {
+    "say": "If something changes, you know who did it.",
+    "text": "Know *who*",
+    "screen": "h-33-2"
+   },
+   {
+    "say": "AviQR hotel staff logins keep control with the owner.",
+    "text": "Control stays with *you*",
+    "screen": "h-20-1"
+   }
+  ],
+  "title": "Hotel staff logins and permissions",
+  "keywords": [
+   "hotel staff access",
+   "hotel staff roles",
+   "hotel manager login",
+   "control access hotel",
+   "hotel pms permissions"
+  ]
+ },
+ {
+  "id": "y0741",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Share *tomorrow's* departures at 8 am",
+  "beats": [
+   {
+    "say": "Housekeeping always asks which rooms are leaving. The desk answers from memory.",
+    "text": "Asking *every* morning"
+   },
+   {
+    "say": "Share a departure list and let housekeeping plan the order.",
+    "text": "Departures, *shared*",
+    "screen": "h-04-1"
+   },
+   {
+    "say": "Rooms with early arrivals get cleaned first.",
+    "text": "Early arrivals *first*",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "AviQR front desk and housekeeping board work together.",
+    "text": "Desk and board *linked*",
+    "screen": "h-12-2"
+   }
+  ],
+  "title": "Hotel departures list for housekeeping",
+  "keywords": [
+   "hotel departures today",
+   "hotel checkout list",
+   "housekeeping planning hotel",
+   "hotel front desk tips",
+   "room turnover"
+  ]
+ },
+ {
+  "id": "y0742",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Is your *check-in time* hurting your sales?",
+  "beats": [
+   {
+    "say": "Check-in at 2 pm, checkout at 11 am, and a guest arrives at 8 am. Everyone gets confused.",
+    "text": "8 am arrival *chaos*"
+   },
+   {
+    "say": "Decide your timing and taxes once, and let the system apply them.",
+    "text": "Decide *once*",
+    "screen": "h-36-1"
+   },
+   {
+    "say": "Your front desk stops guessing the rules.",
+    "text": "Stop *guessing*",
+    "screen": "h-36-2"
+   },
+   {
+    "say": "That is AviQR hotel settings, all in one place.",
+    "text": "All in *one place*",
+    "screen": "h-04-2"
+   }
+  ],
+  "title": "Hotel check-in and check-out time settings",
+  "keywords": [
+   "hotel checkin time",
+   "hotel checkout time policy",
+   "hotel settings",
+   "hotel taxes settings",
+   "hotel policy configuration"
+  ]
+ },
+ {
+  "id": "y0743",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Use *rate templates* if you own two hotels",
+  "beats": [
+   {
+    "say": "Two properties means two sets of rates, and one will always be out of date.",
+    "text": "Two sets, *one* stale"
+   },
+   {
+    "say": "Build one rate template and apply it to each property.",
+    "text": "One *template*",
+    "screen": "h-30-1"
+   },
+   {
+    "say": "Then tweak only what is different.",
+    "text": "Tweak what *differs*",
+    "screen": "h-30-2"
+   },
+   {
+    "say": "AviQR chain rate templates make that possible.",
+    "text": "For *every* property",
+    "screen": "h-18-2"
+   }
+  ],
+  "title": "Hotel chain rate templates",
+  "keywords": [
+   "hotel chain rates",
+   "multi property hotel software",
+   "rate template hotel",
+   "hotel group pricing",
+   "two hotels management"
+  ]
+ },
+ {
+  "id": "y0744",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Housekeeping *10 minutes saved* times 40 rooms",
+  "beats": [
+   {
+    "say": "Say live room status saves ten minutes per room. Over 40 rooms a day that is nearly seven hours.",
+    "text": "10 min × 40 = *~7 hours*"
+   },
+   {
+    "say": "That is almost one extra housekeeper, hypothetically, without hiring.",
+    "text": "Like *one extra* staff"
+   },
+   {
+    "say": "Staff see clean, dirty and inspected updates live.",
+    "text": "Live *status*",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "That is AviQR hotel housekeeping board.",
+    "text": "Updated *live*",
+    "screen": "h-12-2"
+   }
+  ],
+  "title": "Hotel housekeeping efficiency math",
+  "keywords": [
+   "housekeeping efficiency",
+   "hotel cleaning schedule",
+   "room turnover time",
+   "hotel staff productivity",
+   "hotel operations savings"
+  ]
+ },
+ {
+  "id": "y0745",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Waiting for guests to *complain* first",
+  "beats": [
+   {
+    "say": "Most unhappy guests never tell you. They write a review three days later.",
+    "text": "They *write* later"
+   },
+   {
+    "say": "Read reviews daily and spot the same issue repeating.",
+    "text": "Same issue, *repeating*",
+    "screen": "h-09-1"
+   },
+   {
+    "say": "Fix it, then reply publicly to show you listened.",
+    "text": "Fix. Then *reply*",
+    "screen": "h-09-2"
+   },
+   {
+    "say": "AviQR keeps all reviews in one place for that daily check.",
+    "text": "Daily *check*",
+    "screen": "h-16-1"
+   }
+  ],
+  "title": "Hotel guest feedback management",
+  "keywords": [
+   "hotel feedback",
+   "hotel guest complaints",
+   "improve hotel reviews",
+   "handle hotel complaints",
+   "hotel service recovery"
+  ]
+ },
+ {
+  "id": "y0746",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: guest wants *breakfast in bed* at 7 am",
+  "beats": [
+   {
+    "say": "POV: a guest scans the room QR and orders breakfast without lifting the phone.",
+    "text": "Scan, order, *relax*",
+    "screen": "w10-1"
+   },
+   {
+    "say": "The kitchen gets it, the room gets the charge, and the front desk is untouched.",
+    "text": "Charged to *the room*",
+    "screen": "h-11-2"
+   },
+   {
+    "say": "Fewer calls, fewer mistakes, more orders.",
+    "text": "More *orders*",
+    "screen": "h-10-1"
+   },
+   {
+    "say": "AviQR room QR codes help guests order and request without calling.",
+    "text": "No *calling*",
+    "screen": "h-32-1"
+   }
+  ],
+  "title": "Hotel room service ordering by QR",
+  "keywords": [
+   "room service hotel qr",
+   "hotel in room dining",
+   "hotel food ordering",
+   "hotel room qr code",
+   "hotel restaurant room charge"
+  ]
+ },
+ {
+  "id": "y0747",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Print the room QR *once*",
+  "beats": [
+   {
+    "say": "Reprinting room cards every time a menu changes wastes money and time.",
+    "text": "Reprint *forever*"
+   },
+   {
+    "say": "A room QR opens a live page where guests order and request.",
+    "text": "Live *page*",
+    "screen": "h-32-1"
+   },
+   {
+    "say": "Change the menu or services and every QR updates automatically.",
+    "text": "Updates *itself*",
+    "screen": "h-32-2"
+   },
+   {
+    "say": "That is AviQR for hotels.",
+    "text": "One *print*",
+    "screen": "w10-2"
+   }
+  ],
+  "title": "Hotel room QR code setup",
+  "keywords": [
+   "hotel room qr code",
+   "hotel qr menu",
+   "print qr hotel",
+   "qr code in room",
+   "hotel digital services"
+  ]
+ },
+ {
+  "id": "y0748",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: *cheaper* rooms fix low occupancy",
+  "beats": [
+   {
+    "say": "Dropping prices everywhere trains guests to wait for discounts.",
+    "text": "Discount *habit*"
+   },
+   {
+    "say": "Targeted offers work better: weekday deals, long stay deals, direct only extras.",
+    "text": "Targeted *offers*"
+   },
+   {
+    "say": "Adjust specific dates and room types, not the whole year.",
+    "text": "Specific *dates*",
+    "screen": "h-19-2"
+   },
+   {
+    "say": "AviQR rates and inventory calendar helps you target.",
+    "text": "Target *smart*",
+    "screen": "h-19-1"
+   }
+  ],
+  "title": "Hotel low occupancy fix pricing",
+  "keywords": [
+   "low occupancy hotel",
+   "hotel discount mistakes",
+   "hotel pricing psychology",
+   "fill hotel rooms",
+   "hotel offer ideas"
+  ]
+ },
+ {
+  "id": "y0749",
+  "fmt": "checklist",
+  "topic": "hotel",
+  "hook": "Hotel website must have *these 5 things*",
+  "beats": [
+   {
+    "say": "One, every room type with live availability. Two, a clear price.",
+    "text": "1. Rooms. 2. *Price*",
+    "screen": "l-rooms-1"
+   },
+   {
+    "say": "Three, a simple booking flow. Four, a map so guests find you.",
+    "text": "3. Flow. 4. *Map*",
+    "screen": "l-location-1"
+   },
+   {
+    "say": "Five, guests can find and manage their booking later.",
+    "text": "5. *My trips*",
+    "screen": "l-trips-1"
+   },
+   {
+    "say": "AviQR's hotel website includes all five.",
+    "text": "All *five*",
+    "screen": "l-hero-1"
+   }
+  ],
+  "title": "Hotel direct booking website checklist",
+  "keywords": [
+   "hotel website checklist",
+   "direct booking website hotel",
+   "hotel booking page",
+   "hotel website must haves",
+   "improve hotel website"
+  ]
+ },
+ {
+  "id": "y0750",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Guests should *find their own booking*",
+  "beats": [
+   {
+    "say": "Guests call just to ask: what time is my check-in, which room did I book?",
+    "text": "Calls for *basics*"
+   },
+   {
+    "say": "Let them find their booking themselves, no login needed.",
+    "text": "No *login*",
+    "screen": "b-trips-2"
+   },
+   {
+    "say": "That is fewer calls and happier guests.",
+    "text": "Fewer *calls*",
+    "screen": "b-trips-1"
+   },
+   {
+    "say": "AviQR guest self-service lives on your hotel's own site.",
+    "text": "On *your site*",
+    "screen": "l-trips-2"
+   }
+  ],
+  "title": "Hotel guest self service booking lookup",
+  "keywords": [
+   "guest self service hotel",
+   "find my booking hotel",
+   "manage booking hotel",
+   "my trips hotel",
+   "hotel booking management"
+  ]
+ },
+ {
+  "id": "y0751",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Foreign guests *leave* when prices confuse them",
+  "beats": [
+   {
+    "say": "Say 3 foreign guests a week leave your site because they cannot understand the price. That is 12 a month.",
+    "text": "3 a week, *12* a month"
+   },
+   {
+    "say": "At 4000 rupees a night, 2 nights each, that is 96,000 rupees lost, hypothetically.",
+    "text": "~*₹96,000* lost"
+   },
+   {
+    "say": "Show prices in their currency.",
+    "text": "Their *currency*",
+    "screen": "b-currency-1"
+   },
+   {
+    "say": "AviQR shows hotel prices in dozens of currencies.",
+    "text": "Dozens of *currencies*",
+    "screen": "b-currency-2"
+   }
+  ],
+  "title": "Hotel prices in multiple currencies",
+  "keywords": [
+   "hotel currency display",
+   "foreign tourists hotel booking",
+   "international hotel guests india",
+   "show prices in dollars",
+   "hotel booking currency"
+  ]
+ },
+ {
+  "id": "y0752",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Guests love *discovering* your hotel by place",
+  "beats": [
+   {
+    "say": "Many travellers search a place first and a hotel second.",
+    "text": "Place *first*"
+   },
+   {
+    "say": "Show your property under popular destinations and famous stays.",
+    "text": "Popular *destinations*",
+    "screen": "b-destinations-1"
+   },
+   {
+    "say": "Add recommendations based on what they explore.",
+    "text": "Recommended *stays*",
+    "screen": "b-recommended-1"
+   },
+   {
+    "say": "AviQR booking pages help guests discover and book in a few taps.",
+    "text": "A few *taps*",
+    "screen": "b-recommended-2"
+   }
+  ],
+  "title": "Hotel destination page for direct bookings",
+  "keywords": [
+   "hotel destination search",
+   "find stay by destination",
+   "travel booking hotel",
+   "famous stays",
+   "hotel marketing destinations"
+  ]
+ },
+ {
+  "id": "y0753",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "*No-show* guests with no follow-up plan",
+  "beats": [
+   {
+    "say": "A booking does not arrive. By 9 pm you decide to hold the room, just in case.",
+    "text": "Hold it *just in case*"
+   },
+   {
+    "say": "That room could have gone to a waiting guest.",
+    "text": "Waiting *guest* lost"
+   },
+   {
+    "say": "Keep a waitlist of people who asked earlier.",
+    "text": "Keep a *waitlist*",
+    "screen": "h-07-1"
+   },
+   {
+    "say": "AviQR waitlist helps you fill rooms as they free up.",
+    "text": "Fill as they *free*",
+    "screen": "h-07-2"
+   }
+  ],
+  "title": "Hotel no show policy and waitlist",
+  "keywords": [
+   "hotel no show",
+   "hotel cancellation policy",
+   "no show rooms hotel",
+   "hotel waitlist",
+   "hotel last minute fill"
+  ]
+ },
+ {
+  "id": "y0754",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: wedding group *shifts rooms* three times",
+  "beats": [
+   {
+    "say": "POV: the bride's family changes room counts again on the eve of the wedding.",
+    "text": "Eve-of-wedding *changes*"
+   },
+   {
+    "say": "You cannot afford to lose track of who is in which room.",
+    "text": "Who is *where*?"
+   },
+   {
+    "say": "Keep the whole group together and update it in one place.",
+    "text": "One *group*",
+    "screen": "h-05-2"
+   },
+   {
+    "say": "AviQR group bookings keep many rooms in one booking.",
+    "text": "One *booking*",
+    "screen": "h-05-1"
+   }
+  ],
+  "title": "Hotel group booking changes wedding",
+  "keywords": [
+   "wedding hotel group",
+   "hotel group changes",
+   "group room allocation",
+   "hotel event bookings",
+   "hotel block management"
+  ]
+ },
+ {
+  "id": "y0755",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Don't *double-charge* guests for room extras",
+  "beats": [
+   {
+    "say": "Charges from the restaurant, minibar and laundry reach the bill late, and sometimes twice.",
+    "text": "Late or *twice*"
+   },
+   {
+    "say": "Post every outlet charge to the room as it happens.",
+    "text": "Posted *as it happens*",
+    "screen": "h-11-1"
+   },
+   {
+    "say": "At checkout, the folio is already complete.",
+    "text": "Folio *complete*",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "That is AviQR hotel guest folio and billing.",
+    "text": "Settled at *checkout*",
+    "screen": "h-06-2"
+   }
+  ],
+  "title": "Hotel folio room charges",
+  "keywords": [
+   "hotel billing accuracy",
+   "hotel folio tips",
+   "room charges mistakes",
+   "hotel food charges",
+   "hotel bill disputes"
+  ]
+ },
+ {
+  "id": "y0756",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Resort owners, four outlets *need* one bill",
+  "beats": [
+   {
+    "say": "A resort has a restaurant, a pool bar, a spa and a gift shop. Guests do not want four bills.",
+    "text": "Four outlets, *one* bill"
+   },
+   {
+    "say": "Every outlet charges to the guest's room and settles once.",
+    "text": "Charged *to the room*",
+    "screen": "h-11-2"
+   },
+   {
+    "say": "You see every outlet's sales too.",
+    "text": "Every *outlet*",
+    "screen": "h-11-1"
+   },
+   {
+    "say": "AviQR hotel outlets and room charges make that simple.",
+    "text": "Simple *settling*",
+    "screen": "h-06-2"
+   }
+  ],
+  "title": "Resort multiple outlets billing",
+  "keywords": [
+   "resort billing",
+   "resort restaurant charges",
+   "hotel outlet management",
+   "resort pms",
+   "resort guest bill"
+  ]
+ },
+ {
+  "id": "y0757",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Track outlet table bookings *in the hotel system*",
+  "beats": [
+   {
+    "say": "Guests ask the front desk to book a table at the hotel restaurant, and it gets written on a notepad.",
+    "text": "Notepad *bookings*"
+   },
+   {
+    "say": "Let guests book outlets themselves, and track it where you track the rest.",
+    "text": "Booked by *guests*",
+    "screen": "h-31-1"
+   },
+   {
+    "say": "No lost tables and no confused staff.",
+    "text": "Tracked *here*",
+    "screen": "h-31-2"
+   },
+   {
+    "say": "AviQR hotel outlet bookings keep it organised.",
+    "text": "Organised *outlets*",
+    "screen": "h-11-1"
+   }
+  ],
+  "title": "Hotel restaurant table booking by guests",
+  "keywords": [
+   "hotel restaurant booking",
+   "outlet reservation hotel",
+   "guest table booking",
+   "hotel dining reservations",
+   "resort restaurant bookings"
+  ]
+ },
+ {
+  "id": "y0758",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Closing the day *without* reports",
+  "beats": [
+   {
+    "say": "Many owners ask the manager at night, how was the day, and get a vague answer.",
+    "text": "Vague *answers*"
+   },
+   {
+    "say": "Get occupancy, revenue and arrivals as real reports.",
+    "text": "Real *reports*",
+    "screen": "h-35-1"
+   },
+   {
+    "say": "Share them with partners or accountants in a tap.",
+    "text": "Ready to *share*",
+    "screen": "h-35-2"
+   },
+   {
+    "say": "AviQR night audit closes the day with reports ready.",
+    "text": "Reports *ready*",
+    "screen": "h-34-2"
+   }
+  ],
+  "title": "Hotel daily reports for owners",
+  "keywords": [
+   "hotel reports",
+   "hotel owner reports",
+   "hotel occupancy report",
+   "hotel revenue report",
+   "hotel daily summary"
+  ]
+ },
+ {
+  "id": "y0759",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: homestays are *too small* for software",
+  "beats": [
+   {
+    "say": "You have four rooms, so you use a diary. Then a guest books on a call and an app on the same day.",
+    "text": "4 rooms, *2* bookings"
+   },
+   {
+    "say": "Small properties get hurt more by one mistake, because every room counts.",
+    "text": "Every room *counts*"
+   },
+   {
+    "say": "A simple calendar shows who stays where.",
+    "text": "Simple *calendar*",
+    "screen": "h-03-1"
+   },
+   {
+    "say": "AviQR works for a homestay and a larger hotel.",
+    "text": "Small *or* big",
+    "screen": "h-03-2"
+   }
+  ],
+  "title": "Homestay management software myths",
+  "keywords": [
+   "homestay software",
+   "small property management",
+   "homestay booking system",
+   "bnb management india",
+   "homestay owner tools"
+  ]
+ },
+ {
+  "id": "y0760",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Set *surcharges* for extra guests once",
+  "beats": [
+   {
+    "say": "A family adds an extra bed at check-in, and the front desk negotiates the price on the spot.",
+    "text": "Price on *the spot*"
+   },
+   {
+    "say": "Set surcharges, discounts and add-ons in advance.",
+    "text": "Set *in advance*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "They apply on their own, so everyone pays the same rule.",
+    "text": "Same *rule*",
+    "screen": "h-21-2"
+   },
+   {
+    "say": "No awkward desk bargaining.",
+    "text": "No *awkwardness*",
+    "screen": "h-06-1"
+   }
+  ],
+  "title": "Hotel extra guest surcharge setup",
+  "keywords": [
+   "extra bed charge hotel",
+   "hotel surcharge",
+   "extra guest fee",
+   "hotel peak surcharge",
+   "hotel add on pricing"
+  ]
+ },
+ {
+  "id": "y0761",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Fewer calls = *one hour* back for each shift",
+  "beats": [
+   {
+    "say": "Say 12 requests per shift come by phone, each taking five minutes. That is one full hour.",
+    "text": "12 calls = *1 hour*"
+   },
+   {
+    "say": "Over 30 days that is 30 hours of front desk time, hypothetically.",
+    "text": "30 hours *a month*"
+   },
+   {
+    "say": "Requests from a QR go straight to the dashboard.",
+    "text": "Straight to *dashboard*",
+    "screen": "w10-2"
+   },
+   {
+    "say": "AviQR in-room requests need no phone calls.",
+    "text": "No *calls*",
+    "screen": "h-10-2"
+   }
+  ],
+  "title": "Hotel front desk time saving calls",
+  "keywords": [
+   "front desk workload",
+   "reduce phone calls hotel",
+   "hotel staff time",
+   "hotel guest calls",
+   "front office efficiency"
+  ]
+ },
+ {
+  "id": "y0762",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Selling the *last room* on every app",
+  "beats": [
+   {
+    "say": "One room left, and three apps still show it as available. Two guests book within minutes.",
+    "text": "One room, *three* apps"
+   },
+   {
+    "say": "Only one gets the room. The other gets an apology and a bad mood.",
+    "text": "One gets *sorry*"
+   },
+   {
+    "say": "Keep inventory synced so a booking on one channel closes the others.",
+    "text": "Booked here, *closed* there",
+    "screen": "h-23-1"
+   },
+   {
+    "say": "AviQR channel manager keeps rooms and rates in sync.",
+    "text": "In *sync*",
+    "screen": "h-23-2"
+   }
+  ],
+  "title": "How to protect last room availability hotel",
+  "keywords": [
+   "last room hotel",
+   "hotel inventory sync",
+   "sold out hotel",
+   "ota inventory hotel",
+   "hotel last room strategy"
+  ]
+ },
+ {
+  "id": "y0763",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "See your OTA and direct bookings on *one calendar*",
+  "beats": [
+   {
+    "say": "Opening three extranets every morning to understand availability is a waste of your first hour.",
+    "text": "Three logins, *one hour*"
+   },
+   {
+    "say": "Look at every channel in a single calendar.",
+    "text": "One *calendar*",
+    "screen": "h-26-1"
+   },
+   {
+    "say": "Gaps and conflicts stand out right away.",
+    "text": "At a *glance*",
+    "screen": "h-26-2"
+   },
+   {
+    "say": "That is the AviQR channel calendar.",
+    "text": "Every channel, *one view*",
+    "screen": "h-23-1"
+   }
+  ],
+  "title": "Hotel channel calendar view",
+  "keywords": [
+   "hotel channel calendar",
+   "ota calendar view",
+   "hotel availability by channel",
+   "channel manager calendar",
+   "hotel booking overview"
+  ]
+ },
+ {
+  "id": "y0764",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Parity or not: *₹300* extra on direct, hypothetically",
+  "beats": [
+   {
+    "say": "Say you give free breakfast worth 300 rupees to direct guests. It costs you less than 150 in food.",
+    "text": "Free breakfast *costs ~₹150*"
+   },
+   {
+    "say": "An OTA booking at 18 percent on 4000 rupees costs you 720. You keep the difference.",
+    "text": "OTA = *₹720* fee"
+   },
+   {
+    "say": "Offer perks, not a lower price.",
+    "text": "Perks, *not* cuts",
+    "screen": "l-hero-2"
+   },
+   {
+    "say": "AviQR's own booking site gives guests a reason to book direct.",
+    "text": "Reason to *book direct*",
+    "screen": "l-steps-2"
+   }
+  ],
+  "title": "Hotel direct booking incentives not discounts",
+  "keywords": [
+   "direct booking perks hotel",
+   "hotel direct offers",
+   "rate parity compliant offer",
+   "hotel direct perks",
+   "free breakfast direct booking"
+  ]
+ },
+ {
+  "id": "y0765",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: guest checks in, *room isn't ready*",
+  "beats": [
+   {
+    "say": "POV: guest arrives at 2 pm, smiling. Your front desk says, give us twenty minutes.",
+    "text": "Twenty *minutes*"
+   },
+   {
+    "say": "The room was actually ready at 1:30, but nobody told the desk.",
+    "text": "Ready at *1:30*"
+   },
+   {
+    "say": "When housekeeping updates a room, the front desk sees it instantly.",
+    "text": "Seen *instantly*",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "AviQR housekeeping board and front desk stay in step.",
+    "text": "Rooms ready *at a glance*",
+    "screen": "h-04-2"
+   }
+  ],
+  "title": "Hotel room not ready at check-in",
+  "keywords": [
+   "room not ready hotel",
+   "hotel housekeeping delay",
+   "hotel check in problems",
+   "hotel dirty room",
+   "hotel front desk apology"
+  ]
+ },
+ {
+  "id": "y0766",
+  "fmt": "checklist",
+  "topic": "hotel",
+  "hook": "Checklist: *before* you open a new OTA listing",
+  "beats": [
+   {
+    "say": "One, set your room types and base rates. Two, map each OTA room to yours.",
+    "text": "1. Rates. 2. *Mapping*",
+    "screen": "h-25-1"
+   },
+   {
+    "say": "Three, test one booking. Four, check the sync log.",
+    "text": "3. Test. 4. *Log*",
+    "screen": "h-27-1"
+   },
+   {
+    "say": "Five, watch the calendar for a week.",
+    "text": "5. *Watch* a week",
+    "screen": "h-26-2"
+   },
+   {
+    "say": "AviQR channel manager covers each step.",
+    "text": "Each *step*",
+    "screen": "h-24-1"
+   }
+  ],
+  "title": "Hotel OTA onboarding checklist",
+  "keywords": [
+   "new ota listing hotel",
+   "hotel ota setup",
+   "channel manager onboarding",
+   "hotel ota connection checklist",
+   "list hotel online"
+  ]
+ },
+ {
+  "id": "y0767",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: reviews are *only* for marketing",
+  "beats": [
+   {
+    "say": "Owners read reviews to feel good or bad. But reviews are free consulting.",
+    "text": "Free *consulting*"
+   },
+   {
+    "say": "If three guests mention slow wifi or noisy AC, that is a work order, not an opinion.",
+    "text": "Three mentions = *ticket*",
+    "screen": "h-15-1"
+   },
+   {
+    "say": "Turn the complaint into a maintenance ticket and fix it.",
+    "text": "Ticket to *done*",
+    "screen": "h-15-2"
+   },
+   {
+    "say": "AviQR keeps reviews and maintenance in one system.",
+    "text": "Reviews, then *fixes*",
+    "screen": "h-09-1"
+   }
+  ],
+  "title": "Why hotel reviews matter operations",
+  "keywords": [
+   "hotel reviews operations",
+   "use guest reviews to improve hotel",
+   "review insights hotel",
+   "hotel quality improvement",
+   "hotel review analysis"
+  ]
+ },
+ {
+  "id": "y0768",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Message guests *before* they arrive",
+  "beats": [
+   {
+    "say": "Guests wonder about parking, check-in time and directions. They call at the worst time.",
+    "text": "Questions at *peak time*"
+   },
+   {
+    "say": "Send details early and answer replies from one inbox.",
+    "text": "One *inbox*",
+    "screen": "h-16-1"
+   },
+   {
+    "say": "Fast replies make guests trust you before they arrive.",
+    "text": "Reply *fast*",
+    "screen": "h-16-2"
+   },
+   {
+    "say": "AviQR guest messaging does that.",
+    "text": "Messages, *sorted*",
+    "screen": "h-02-1"
+   }
+  ],
+  "title": "Hotel pre-arrival guest communication",
+  "keywords": [
+   "pre arrival message hotel",
+   "hotel guest communication",
+   "reduce check in questions",
+   "hotel confirmation message",
+   "hotel guest inbox"
+  ]
+ },
+ {
+  "id": "y0769",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Treating *monsoon* like a dead season",
+  "beats": [
+   {
+    "say": "Monsoon guests exist: couples, writers, remote workers, people who want quiet.",
+    "text": "Monsoon guests *exist*"
+   },
+   {
+    "say": "Create stay offers with a longer minimum nights and an extra, like a cosy dinner.",
+    "text": "Longer stay, *extra*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "Change rates only for those weeks.",
+    "text": "Only those *weeks*",
+    "screen": "h-19-2"
+   },
+   {
+    "say": "AviQR rates calendar and your own booking site help you sell it.",
+    "text": "Sell *direct*",
+    "screen": "l-rooms-2"
+   }
+  ],
+  "title": "Hotel monsoon season strategy",
+  "keywords": [
+   "monsoon hotel strategy",
+   "low season hotel india",
+   "rainy season hotel offers",
+   "hotel offseason marketing",
+   "hill station hotel monsoon"
+  ]
+ },
+ {
+  "id": "y0770",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Cancellations: *4 a week* adds up",
+  "beats": [
+   {
+    "say": "Say four bookings cancel every week at 4000 rupees each. That is 16,000 rupees of room nights if they stay empty.",
+    "text": "4 × ₹4000 = *₹16,000*"
+   },
+   {
+    "say": "If a waitlist refills even half, you save 8,000 a week, hypothetically.",
+    "text": "Half back = *₹8,000*"
+   },
+   {
+    "say": "Keep guests waiting for a room in a list.",
+    "text": "Guests *waiting*",
+    "screen": "h-07-1"
+   },
+   {
+    "say": "AviQR waitlist fills rooms as they free up.",
+    "text": "Never lose a *guest*",
+    "screen": "h-07-2"
+   }
+  ],
+  "title": "Hotel cancellation recovery math",
+  "keywords": [
+   "hotel cancellations",
+   "hotel cancel recovery",
+   "refill cancelled room",
+   "hotel revenue loss cancellations",
+   "hotel waitlist math"
+  ]
+ },
+ {
+  "id": "y0771",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: *third* guest asks how to reach the pool",
+  "beats": [
+   {
+    "say": "POV: the same questions reach the front desk all day. Wifi password, pool timing, breakfast hours.",
+    "text": "Same questions *daily*"
+   },
+   {
+    "say": "Put it behind the room QR, so guests find it in seconds.",
+    "text": "Behind the *QR*",
+    "screen": "h-32-1"
+   },
+   {
+    "say": "They can also request services from the same page.",
+    "text": "Requests *too*",
+    "screen": "h-10-1"
+   },
+   {
+    "say": "That is AviQR room QR codes.",
+    "text": "Without *calling*",
+    "screen": "h-32-2"
+   }
+  ],
+  "title": "Hotel guest FAQ digital services",
+  "keywords": [
+   "hotel guest questions",
+   "hotel info for guests",
+   "hotel guest app",
+   "hotel room qr info",
+   "reduce front desk questions"
+  ]
+ },
+ {
+  "id": "y0772",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Know your *top 3 busiest* check-in hours",
+  "beats": [
+   {
+    "say": "Most hotels have three arrival peaks. Staff them well and the queue vanishes.",
+    "text": "Three *peaks*"
+   },
+   {
+    "say": "Check today's arrivals and their rooms before the rush.",
+    "text": "Arrivals *first*",
+    "screen": "h-04-1"
+   },
+   {
+    "say": "Pre-assign rooms so the desk only hands over keys.",
+    "text": "Pre-assign, *then hand over*",
+    "screen": "h-03-1"
+   },
+   {
+    "say": "AviQR front desk screen makes it easy.",
+    "text": "Calm *front desk*",
+    "screen": "h-04-2"
+   }
+  ],
+  "title": "Hotel arrival time planning",
+  "keywords": [
+   "hotel arrivals planning",
+   "peak check in time",
+   "hotel front desk staffing",
+   "hotel staff scheduling",
+   "hotel arrivals list"
+  ]
+ },
+ {
+  "id": "y0773",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Boutique hotel? Sell *your best room* first",
+  "beats": [
+   {
+    "say": "Guests see ten room types and choose the cheapest. Make your best room easy to pick.",
+    "text": "Cheapest wins *by default*"
+   },
+   {
+    "say": "Let them pick the exact room and view.",
+    "text": "Pick *exact room*",
+    "screen": "b-hero-1"
+   },
+   {
+    "say": "Show the side of the building and a 3D walkthrough.",
+    "text": "Walk through *in 3D*",
+    "screen": "b-view-2"
+   },
+   {
+    "say": "AviQR booking lets guests book direct with confidence.",
+    "text": "Book *direct*",
+    "screen": "b-hero-2"
+   }
+  ],
+  "title": "Boutique hotel room selling tips",
+  "keywords": [
+   "boutique hotel tips",
+   "sell best room hotel",
+   "hotel room view booking",
+   "premium room hotel",
+   "hotel pricing strategy"
+  ]
+ },
+ {
+  "id": "y0774",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Using *Excel* for hotel arrivals",
+  "beats": [
+   {
+    "say": "An Excel sheet cannot stop two bookings on the same room. It does not even warn you.",
+    "text": "No warning, *no alert*"
+   },
+   {
+    "say": "It also cannot show OTA and direct bookings together.",
+    "text": "No *combined* list"
+   },
+   {
+    "say": "Search, filter and open any booking from a single list.",
+    "text": "Every booking, *one list*",
+    "screen": "h-02-1"
+   },
+   {
+    "say": "Import what you have and move on with AviQR.",
+    "text": "Import *in minutes*",
+    "screen": "h-22-1"
+   }
+  ],
+  "title": "Replace Excel hotel booking sheet",
+  "keywords": [
+   "excel hotel booking",
+   "hotel register software",
+   "stop using excel hotel",
+   "hotel reservations system",
+   "hotel booking list"
+  ]
+ },
+ {
+  "id": "y0775",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Sell *airport pickup* as an add-on",
+  "beats": [
+   {
+    "say": "A guest landing at midnight loves a pickup, but only if they know it exists.",
+    "text": "Hidden *services*"
+   },
+   {
+    "say": "Add it as an option in the booking flow.",
+    "text": "Add to *flow*",
+    "screen": "l-steps-1"
+   },
+   {
+    "say": "It lands on the folio automatically with the price.",
+    "text": "On the *folio*",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "AviQR surcharges and add-ons are applied automatically.",
+    "text": "Applied *automatically*",
+    "screen": "h-21-1"
+   }
+  ],
+  "title": "Hotel airport pickup upsell",
+  "keywords": [
+   "airport pickup hotel",
+   "hotel add on ideas",
+   "hotel upsell",
+   "hotel transfers",
+   "increase hotel ancillary revenue"
+  ]
+ },
+ {
+  "id": "y0776",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "12 rooms, *one* late-night audit mistake",
+  "beats": [
+   {
+    "say": "Say a 500 rupee spa charge is forgotten each day across 12 rooms occupied. That is 6,000 rupees a day.",
+    "text": "12 rooms × ₹500"
+   },
+   {
+    "say": "Over a month that is 1.8 lakh in missed charges, hypothetically.",
+    "text": "≈ *₹1.8 lakh* a month"
+   },
+   {
+    "say": "Close each day with everything posted to folios.",
+    "text": "Everything *posted*",
+    "screen": "h-34-1"
+   },
+   {
+    "say": "AviQR night audit makes reports ready.",
+    "text": "Reports *ready*",
+    "screen": "h-34-2"
+   }
+  ],
+  "title": "Hotel night audit mistakes cost",
+  "keywords": [
+   "night audit errors",
+   "hotel audit",
+   "hotel accounting mistakes",
+   "hotel revenue leakage",
+   "hotel daily close"
+  ]
+ },
+ {
+  "id": "y0777",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: you are *both* owner and night manager",
+  "beats": [
+   {
+    "say": "POV: it is 11 pm, you are answering calls, doing the audit and checking in a late guest.",
+    "text": "All *at once*"
+   },
+   {
+    "say": "You need one place to see what needs your attention tonight.",
+    "text": "One *screen*",
+    "screen": "h-01-1"
+   },
+   {
+    "say": "Requests, arrivals and open tickets are all visible.",
+    "text": "Requests, *tickets*",
+    "screen": "h-10-1"
+   },
+   {
+    "say": "AviQR hotel dashboard helps owners who do everything.",
+    "text": "All on *one screen*",
+    "screen": "h-01-2"
+   }
+  ],
+  "title": "Small hotel owner night shift",
+  "keywords": [
+   "small hotel owner",
+   "night manager hotel",
+   "hotel owner workload",
+   "run hotel alone",
+   "hotel night operations"
+  ]
+ },
+ {
+  "id": "y0778",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Keep a *rate log* for your sanity",
+  "beats": [
+   {
+    "say": "Weeks later, you wonder why Saturday occupancy dipped. The answer is often a rate someone changed.",
+    "text": "What *changed*?"
+   },
+   {
+    "say": "A rate log tells you what, when and who.",
+    "text": "What, when, *who*",
+    "screen": "h-20-1"
+   },
+   {
+    "say": "You learn and you do not repeat it.",
+    "text": "Learn, *don't repeat*",
+    "screen": "h-20-2"
+   },
+   {
+    "say": "AviQR rate change log records every rate and inventory change.",
+    "text": "Every *change*",
+    "screen": "h-19-1"
+   }
+  ],
+  "title": "Hotel rate change history",
+  "keywords": [
+   "rate history hotel",
+   "hotel rate logs",
+   "revenue manager hotel",
+   "who changed hotel rate",
+   "hotel inventory change log"
+  ]
+ },
+ {
+  "id": "y0779",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Skipping *inspections* after cleaning",
+  "beats": [
+   {
+    "say": "A room is marked clean, but the bulb is dead and the kettle is missing. The guest finds it first.",
+    "text": "Guest finds *it first*"
+   },
+   {
+    "say": "Add an inspected step before a room is ready to sell.",
+    "text": "Add *inspected*",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "Clean, dirty and inspected should be three different states.",
+    "text": "Three *states*",
+    "screen": "h-12-2"
+   },
+   {
+    "say": "AviQR housekeeping board has exactly that.",
+    "text": "Clean, dirty, *inspected*",
+    "screen": "h-04-2"
+   }
+  ],
+  "title": "Hotel room inspection after housekeeping",
+  "keywords": [
+   "hotel room inspection",
+   "housekeeping inspection",
+   "hotel cleanliness",
+   "hotel room quality check",
+   "hotel housekeeping process"
+  ]
+ },
+ {
+  "id": "y0780",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: *WhatsApp* is enough for guest requests",
+  "beats": [
+   {
+    "say": "WhatsApp works until three people see a request and nobody acts on it.",
+    "text": "Seen by three, *done by none*"
+   },
+   {
+    "say": "Requests need an owner and a status.",
+    "text": "Owner and *status*",
+    "screen": "h-10-1"
+   },
+   {
+    "say": "Guests request from a QR in the room with no calls.",
+    "text": "From the *QR*",
+    "screen": "w10-1"
+   },
+   {
+    "say": "AviQR gives your front desk a full dashboard.",
+    "text": "Full *dashboard*",
+    "screen": "w10-2"
+   }
+  ],
+  "title": "Hotel guest requests tracking",
+  "keywords": [
+   "hotel whatsapp requests",
+   "guest request tracking",
+   "hotel service request system",
+   "hotel front desk requests",
+   "in room requests"
+  ]
+ },
+ {
+  "id": "y0781",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Print *fewer* confirmation slips",
+  "beats": [
+   {
+    "say": "Printing, filing and searching for booking slips costs time.",
+    "text": "Paper *piles*"
+   },
+   {
+    "say": "Guests can find and manage their booking without a login.",
+    "text": "No *login*",
+    "screen": "b-trips-2"
+   },
+   {
+    "say": "Your team searches by name and opens it instantly.",
+    "text": "Search and *open*",
+    "screen": "h-02-1"
+   },
+   {
+    "say": "AviQR keeps reservations in one list.",
+    "text": "One *list*",
+    "screen": "h-02-2"
+   }
+  ],
+  "title": "Reduce hotel paperwork digital booking",
+  "keywords": [
+   "hotel paperless",
+   "hotel booking confirmation",
+   "hotel manage booking online",
+   "guest self service booking",
+   "go paperless hotel"
+  ]
+ },
+ {
+  "id": "y0782",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "One *bad review* can cost bookings, hypothetically",
+  "beats": [
+   {
+    "say": "Say a bad review makes two guests a month pick someone else. At 8000 rupees per stay that is 16,000 monthly.",
+    "text": "2 guests × ₹8000"
+   },
+   {
+    "say": "Over a year, that is nearly 2 lakh, hypothetically, from one unanswered complaint.",
+    "text": "≈ *₹2 lakh* a year"
+   },
+   {
+    "say": "Reply politely and fix the cause.",
+    "text": "Reply *and* fix",
+    "screen": "h-09-2"
+   },
+   {
+    "say": "AviQR keeps all reviews in one place.",
+    "text": "One *place*",
+    "screen": "h-09-1"
+   }
+  ],
+  "title": "Cost of a bad hotel review",
+  "keywords": [
+   "bad review hotel",
+   "hotel reputation",
+   "hotel review impact",
+   "reply negative review hotel",
+   "hotel review reply"
+  ]
+ },
+ {
+  "id": "y0783",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: guest *complains* at 2 am about AC",
+  "beats": [
+   {
+    "say": "POV: 2 am, the AC is dead in 204. The night desk writes it on a slip.",
+    "text": "A *slip* of paper"
+   },
+   {
+    "say": "By morning, the slip is lost and the next guest gets the room.",
+    "text": "Slip *vanishes*"
+   },
+   {
+    "say": "Log a maintenance ticket right away.",
+    "text": "Log it *now*",
+    "screen": "h-15-1"
+   },
+   {
+    "say": "AviQR tracks tickets to done, so rooms do not sell broken.",
+    "text": "Tracked *to done*",
+    "screen": "h-15-2"
+   }
+  ],
+  "title": "Hotel night maintenance request",
+  "keywords": [
+   "hotel ac complaint",
+   "hotel maintenance night",
+   "hotel engineering ticket",
+   "hotel maintenance tracking",
+   "hotel night duty"
+  ]
+ },
+ {
+  "id": "y0784",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Use *guest profiles* for birthday offers",
+  "beats": [
+   {
+    "say": "You already know who stayed twice and what they liked. Most hotels never use it.",
+    "text": "Known but *unused*"
+   },
+   {
+    "say": "Keep stays, preferences and history in one profile.",
+    "text": "One *profile*",
+    "screen": "h-08-1"
+   },
+   {
+    "say": "Then reach out with a direct booking link.",
+    "text": "Direct *link*",
+    "screen": "l-hero-1"
+   },
+   {
+    "say": "AviQR guest profiles make that possible.",
+    "text": "Repeat, *direct*",
+    "screen": "h-08-2"
+   }
+  ],
+  "title": "Hotel guest profile repeat offers",
+  "keywords": [
+   "hotel repeat guest offers",
+   "hotel guest history",
+   "hotel loyalty offers",
+   "guest birthday hotel",
+   "hotel personalisation"
+  ]
+ },
+ {
+  "id": "y0785",
+  "fmt": "checklist",
+  "topic": "hotel",
+  "hook": "Homestay *arrival* checklist, 5 steps",
+  "beats": [
+   {
+    "say": "One, check the booking and the room. Two, make sure the room is clean.",
+    "text": "1. Booking. 2. *Room*",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "Three, confirm food preferences. Four, share the wifi and house rules.",
+    "text": "3. Food. 4. *Rules*"
+   },
+   {
+    "say": "Five, note anything the guest asks for during the stay.",
+    "text": "5. *Requests*",
+    "screen": "h-10-1"
+   },
+   {
+    "say": "AviQR keeps bookings and requests in one place.",
+    "text": "One *place*",
+    "screen": "h-02-1"
+   }
+  ],
+  "title": "Homestay guest arrival checklist",
+  "keywords": [
+   "homestay checklist",
+   "homestay check in",
+   "homestay guest arrival",
+   "bnb check in",
+   "homestay host tips"
+  ]
+ },
+ {
+  "id": "y0786",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Pricing every *room type* separately by hand",
+  "beats": [
+   {
+    "say": "Changing rates room by room, channel by channel, takes an hour and breeds mistakes.",
+    "text": "Hour of *edits*"
+   },
+   {
+    "say": "Set room types and rates once.",
+    "text": "Set *once*",
+    "screen": "h-18-1"
+   },
+   {
+    "say": "They go to your site and to OTAs.",
+    "text": "Direct *and* OTA",
+    "screen": "h-18-2"
+   },
+   {
+    "say": "AviQR sells them everywhere.",
+    "text": "Sold *everywhere*",
+    "screen": "h-23-2"
+   }
+  ],
+  "title": "Hotel room types and rate plans setup",
+  "keywords": [
+   "room types hotel",
+   "rate plans hotel",
+   "hotel pricing setup",
+   "bulk rate update hotel",
+   "hotel rate management"
+  ]
+ },
+ {
+  "id": "y0787",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Show *live availability* on your site",
+  "beats": [
+   {
+    "say": "Guests leave when they have to call to ask whether a room is free.",
+    "text": "Calls kill *bookings*"
+   },
+   {
+    "say": "Show every room type with live availability.",
+    "text": "Live *availability*",
+    "screen": "l-rooms-2"
+   },
+   {
+    "say": "Guests pick dates, room, extras and confirm in five steps.",
+    "text": "Five *steps*",
+    "screen": "l-steps-1"
+   },
+   {
+    "say": "AviQR is a direct booking website for your hotel.",
+    "text": "No *commission*",
+    "screen": "l-hero-2"
+   }
+  ],
+  "title": "Show live room availability hotel website",
+  "keywords": [
+   "live availability hotel",
+   "hotel booking widget",
+   "hotel website booking",
+   "room availability online",
+   "hotel booking engine india"
+  ]
+ },
+ {
+  "id": "y0788",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Resort tip: *activities* belong on the bill",
+  "beats": [
+   {
+    "say": "Safari, kayaking, bonfire dinner: resorts sell many extras and forget half of them.",
+    "text": "Extras *forgotten*"
+   },
+   {
+    "say": "Charge each outlet or service to the room as it happens.",
+    "text": "Charged to *room*",
+    "screen": "h-11-2"
+   },
+   {
+    "say": "Guests see one folio, and you see every rupee.",
+    "text": "One *folio*",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "AviQR guest folio covers rooms, food, spa and more.",
+    "text": "Every *rupee*",
+    "screen": "h-06-2"
+   }
+  ],
+  "title": "Resort activities add ons folio",
+  "keywords": [
+   "resort activities billing",
+   "resort add ons",
+   "resort guest services",
+   "resort pms india",
+   "charge activities to room"
+  ]
+ },
+ {
+  "id": "y0789",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "20% occupancy lift needs *no discounts* sometimes",
+  "beats": [
+   {
+    "say": "Say a 20 room hotel has 6 empty midweek rooms. Fill 3 and that is 15 percent more occupancy.",
+    "text": "3 rooms = *15%*"
+   },
+   {
+    "say": "Spot the gaps on a calendar, then offer a long stay that fills them.",
+    "text": "Spot the *gaps*",
+    "screen": "h-03-2"
+   },
+   {
+    "say": "A 3 night midweek stay beats three scattered empty nights.",
+    "text": "Fill with *stays*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "AviQR booking calendar and rates make it easy.",
+    "text": "Easy *planning*",
+    "screen": "h-03-1"
+   }
+  ],
+  "title": "Improve hotel occupancy without discounts",
+  "keywords": [
+   "improve occupancy hotel",
+   "hotel occupancy tips",
+   "fill rooms hotel",
+   "hotel gaps midweek",
+   "hotel stay gaps"
+  ]
+ },
+ {
+  "id": "y0790",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Agents can sell for you, *track* what you owe",
+  "beats": [
+   {
+    "say": "Agents are a good sales channel only if payouts are clear.",
+    "text": "Clear *payouts*"
+   },
+   {
+    "say": "Track commission on each booking.",
+    "text": "Per *booking*",
+    "screen": "h-29-1"
+   },
+   {
+    "say": "No spreadsheets, no month-end arguing.",
+    "text": "No *spreadsheets*",
+    "screen": "h-29-2"
+   },
+   {
+    "say": "AviQR hotel agents and commission handles it.",
+    "text": "Commission *tracked*",
+    "screen": "h-02-2"
+   }
+  ],
+  "title": "Hotel agent commission payout tracking",
+  "keywords": [
+   "agent commission payout",
+   "hotel commission tracking",
+   "travel agent hotel booking",
+   "hotel payout agents",
+   "agent bookings hotel"
+  ]
+ },
+ {
+  "id": "y0791",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Training staff *one by one* on logins",
+  "beats": [
+   {
+    "say": "Everyone uses the owner's login because it is easy. Then nobody is accountable.",
+    "text": "One shared *login*"
+   },
+   {
+    "say": "Give each staff member their own login and their own access.",
+    "text": "Own *access*",
+    "screen": "h-33-1"
+   },
+   {
+    "say": "Now you know who posted what.",
+    "text": "Know *who*",
+    "screen": "h-33-2"
+   },
+   {
+    "say": "AviQR hotel staff logins keep it clean.",
+    "text": "Clean *accountability*",
+    "screen": "h-20-1"
+   }
+  ],
+  "title": "Hotel staff roles for front desk and housekeeping",
+  "keywords": [
+   "hotel staff training",
+   "hotel pms roles",
+   "hotel permissions",
+   "hotel front desk access",
+   "hotel staff accountability"
+  ]
+ },
+ {
+  "id": "y0792",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: guest asks *where* their laundry is",
+  "beats": [
+   {
+    "say": "POV: it is checkout day and the guest's shirts are nowhere to be found.",
+    "text": "Shirts *missing*"
+   },
+   {
+    "say": "Track laundry from pickup to delivery.",
+    "text": "Pickup to *delivery*",
+    "screen": "h-13-1"
+   },
+   {
+    "say": "And bill it to the folio so it is never forgotten.",
+    "text": "To the *folio*",
+    "screen": "h-13-2"
+   },
+   {
+    "say": "AviQR laundry management does this.",
+    "text": "Never *lost*",
+    "screen": "h-06-2"
+   }
+  ],
+  "title": "Hotel laundry tracking for guests",
+  "keywords": [
+   "hotel laundry tracking",
+   "guest laundry hotel",
+   "laundry service hotel",
+   "hotel laundry delivery",
+   "laundry pickup hotel"
+  ]
+ },
+ {
+  "id": "y0793",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Use the *dashboard* before every shift",
+  "beats": [
+   {
+    "say": "Start each shift with a two minute look: arrivals, occupancy and requests.",
+    "text": "Two minute *look*"
+   },
+   {
+    "say": "Everything you need is already summarised.",
+    "text": "Already *summarised*",
+    "screen": "h-01-1"
+   },
+   {
+    "say": "Then you walk the floor knowing what matters.",
+    "text": "Know *first*",
+    "screen": "h-01-2"
+   },
+   {
+    "say": "That is AviQR hotel dashboard.",
+    "text": "At a *glance*",
+    "screen": "h-04-1"
+   }
+  ],
+  "title": "Hotel dashboard daily routine",
+  "keywords": [
+   "hotel dashboard",
+   "hotel daily routine",
+   "hotel occupancy today",
+   "hotel arrivals dashboard",
+   "hotel manager routine"
+  ]
+ },
+ {
+  "id": "y0794",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: *booking engines* are only for big chains",
+  "beats": [
+   {
+    "say": "Independent hotels often think direct booking sites are complicated.",
+    "text": "Sounds *complicated*"
+   },
+   {
+    "say": "A good site is rooms, dates, extras, details, confirm. Five steps.",
+    "text": "Five *steps*",
+    "screen": "l-steps-2"
+   },
+   {
+    "say": "It carries your brand and colours.",
+    "text": "Your *brand*",
+    "screen": "l-hero-1"
+   },
+   {
+    "say": "AviQR gives independent hotels a direct booking website.",
+    "text": "Direct, *no commission*",
+    "screen": "l-hero-2"
+   }
+  ],
+  "title": "Do independent hotels need booking engine",
+  "keywords": [
+   "hotel booking engine independent",
+   "small hotel direct booking",
+   "hotel booking engine india",
+   "direct booking small hotel",
+   "commission free booking hotel"
+  ]
+ },
+ {
+  "id": "y0795",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Add a *map* to your hotel site",
+  "beats": [
+   {
+    "say": "Guests call from the road, asking how to reach you. A map prevents that.",
+    "text": "Calls from *the road*"
+   },
+   {
+    "say": "Show your hotel on a live map right on your site.",
+    "text": "Live *map*",
+    "screen": "l-location-1"
+   },
+   {
+    "say": "Guests arrive calm instead of lost.",
+    "text": "Arrive *calm*",
+    "screen": "l-location-2"
+   },
+   {
+    "say": "AviQR booking sites include it.",
+    "text": "On your *site*",
+    "screen": "l-hero-1"
+   }
+  ],
+  "title": "Hotel location map on website",
+  "keywords": [
+   "hotel location map",
+   "hotel website map",
+   "help guests find hotel",
+   "hotel directions online",
+   "hotel website features"
+  ]
+ },
+ {
+  "id": "y0796",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Handle *double-booked* guests like this",
+  "beats": [
+   {
+    "say": "If it happens, call the guest before they arrive, apologise and offer a better room nearby.",
+    "text": "Call *first*"
+   },
+   {
+    "say": "Pay for a comparable stay and add a gift.",
+    "text": "Offer *better*"
+   },
+   {
+    "say": "Then trace why it happened in your sync logs.",
+    "text": "Trace *why*",
+    "screen": "h-27-1"
+   },
+   {
+    "say": "AviQR channel sync helps prevent it next time.",
+    "text": "Prevent *repeat*",
+    "screen": "h-23-2"
+   }
+  ],
+  "title": "What to do when a hotel is overbooked",
+  "keywords": [
+   "overbooked hotel what to do",
+   "walk a guest hotel",
+   "hotel overbooking policy",
+   "hotel apology guest",
+   "hotel overbooking recovery"
+  ]
+ },
+ {
+  "id": "y0797",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Say each guest spends *₹800* more at your outlets",
+  "beats": [
+   {
+    "say": "Say 25 rooms are occupied and each room spends 800 rupees at your restaurant and bar. That is 20,000 rupees a day.",
+    "text": "25 × ₹800 = *₹20,000*"
+   },
+   {
+    "say": "Over a month, 6 lakh rupees, hypothetically.",
+    "text": "*₹6 lakh* monthly"
+   },
+   {
+    "say": "Make it easy: charge to the room.",
+    "text": "Charged *to room*",
+    "screen": "h-11-2"
+   },
+   {
+    "say": "AviQR hotel outlets keep every charge visible.",
+    "text": "Every *outlet*",
+    "screen": "h-11-1"
+   }
+  ],
+  "title": "Hotel outlet revenue per guest math",
+  "keywords": [
+   "hotel outlet revenue",
+   "hotel restaurant revenue",
+   "in house guest spend",
+   "hotel f&b revenue",
+   "resort guest spend"
+  ]
+ },
+ {
+  "id": "y0798",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: *OTA* shows a price you never set",
+  "beats": [
+   {
+    "say": "POV: a guest shows you a screenshot of last season's price on an OTA.",
+    "text": "Last season's *price*"
+   },
+   {
+    "say": "Somebody forgot to update one channel.",
+    "text": "One *forgotten* channel"
+   },
+   {
+    "say": "Change rates once and push everywhere.",
+    "text": "Push *everywhere*",
+    "screen": "h-23-1"
+   },
+   {
+    "say": "AviQR channel sync logs show what went and when.",
+    "text": "What *and* when",
+    "screen": "h-27-2"
+   }
+  ],
+  "title": "Hotel OTA rates out of sync",
+  "keywords": [
+   "ota wrong price hotel",
+   "rate mismatch ota",
+   "hotel channel manager rates",
+   "hotel sync rates",
+   "hotel price error"
+  ]
+ },
+ {
+  "id": "y0799",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Don't *hide* extra charges until checkout",
+  "beats": [
+   {
+    "say": "Surprise charges cause arguments and one-star reviews.",
+    "text": "Surprise = *one star*"
+   },
+   {
+    "say": "Show extras during booking and set taxes in your settings.",
+    "text": "Show *early*",
+    "screen": "h-36-1"
+   },
+   {
+    "say": "Guests accept a clear price. They hate a surprise.",
+    "text": "Clear *wins*",
+    "screen": "l-steps-1"
+   },
+   {
+    "say": "AviQR applies surcharges and add-ons automatically.",
+    "text": "Applied *automatically*",
+    "screen": "h-21-2"
+   }
+  ],
+  "title": "Hotel transparent pricing booking",
+  "keywords": [
+   "hotel hidden charges",
+   "transparent hotel pricing",
+   "hotel taxes display",
+   "hotel extra charges",
+   "hotel guest trust"
+  ]
+ },
+ {
+  "id": "y0800",
+  "fmt": "checklist",
+  "topic": "hotel",
+  "hook": "Close-of-day checklist for *resorts*",
+  "beats": [
+   {
+    "say": "One, every outlet's charges posted to rooms.",
+    "text": "1. *Outlets* posted",
+    "screen": "h-11-1"
+   },
+   {
+    "say": "Two, spa, laundry and activity charges added.",
+    "text": "2. *Extras* added",
+    "screen": "h-14-2"
+   },
+   {
+    "say": "Three, tomorrow's arrivals reviewed. Four, close the day.",
+    "text": "3. Arrivals. 4. *Close*",
+    "screen": "h-34-1"
+   },
+   {
+    "say": "AviQR night audit gives you reports ready.",
+    "text": "Reports *ready*",
+    "screen": "h-34-2"
+   }
+  ],
+  "title": "Resort end of day checklist",
+  "keywords": [
+   "resort daily closing",
+   "resort night audit",
+   "resort operations checklist",
+   "resort manager routine",
+   "hotel end of day tasks"
+  ]
+ },
+ {
+  "id": "y0801",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Selling *peak* dates at *normal* rates",
+  "beats": [
+   {
+    "say": "A cricket match, a wedding, or a long weekend arrives, and your rate stays the same.",
+    "text": "Event, *same* rate"
+   },
+   {
+    "say": "Open the rate calendar and raise those nights.",
+    "text": "Raise *those* nights",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Keep other dates as they were.",
+    "text": "Others *unchanged*",
+    "screen": "h-19-2"
+   },
+   {
+    "say": "AviQR shows every night so you spot peaks early.",
+    "text": "Spot *peaks*",
+    "screen": "h-03-1"
+   }
+  ],
+  "title": "Hotel peak date pricing mistakes",
+  "keywords": [
+   "peak season pricing hotel",
+   "festival pricing hotel",
+   "long weekend rates",
+   "hotel yield",
+   "hotel rate calendar"
+  ]
+ },
+ {
+  "id": "y0802",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Use *group bookings* for team offsites",
+  "beats": [
+   {
+    "say": "Companies book 10 or more rooms at once, and they hate chasing for confirmations.",
+    "text": "Companies *chase*"
+   },
+   {
+    "say": "Keep all rooms in one booking with one contact.",
+    "text": "One *contact*",
+    "screen": "h-05-1"
+   },
+   {
+    "say": "Add meals and add-ons to the same group.",
+    "text": "Add *extras*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "AviQR group bookings keep it manageable.",
+    "text": "Managed *together*",
+    "screen": "h-05-2"
+   }
+  ],
+  "title": "Hotel corporate group offsite bookings",
+  "keywords": [
+   "corporate offsite hotel",
+   "hotel group booking corporate",
+   "hotel team outing",
+   "group room booking",
+   "hotel event rooms"
+  ]
+ },
+ {
+  "id": "y0803",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: guests *don't read* your reply",
+  "beats": [
+   {
+    "say": "Owners say guests only want a price. They actually want to feel heard.",
+    "text": "Feel *heard*"
+   },
+   {
+    "say": "A quick helpful reply wins the booking.",
+    "text": "Quick *reply* wins",
+    "screen": "h-16-2"
+   },
+   {
+    "say": "Keep all inquiries in one inbox so none is missed.",
+    "text": "None *missed*",
+    "screen": "h-16-1"
+   },
+   {
+    "say": "AviQR guest messaging gives you that inbox.",
+    "text": "One *inbox*",
+    "screen": "h-02-1"
+   }
+  ],
+  "title": "Importance of replying to hotel messages",
+  "keywords": [
+   "hotel message reply",
+   "hotel guest inquiry",
+   "hotel response time",
+   "guest communication hotel",
+   "hotel inquiries conversion"
+  ]
+ },
+ {
+  "id": "y0804",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Room *floor and side* decide the price",
+  "beats": [
+   {
+    "say": "A top floor, quiet side room is worth more than a ground floor next to the generator.",
+    "text": "Same type, *different value*"
+   },
+   {
+    "say": "Record floor, side and view for every room.",
+    "text": "Floor, side, *view*",
+    "screen": "h-17-1"
+   },
+   {
+    "say": "Manage all rooms in one list.",
+    "text": "One *list*",
+    "screen": "h-17-2"
+   },
+   {
+    "say": "AviQR lets guests pick the side of the building.",
+    "text": "Guests *choose*",
+    "screen": "b-view-1"
+   }
+  ],
+  "title": "Hotel room setup floor side view",
+  "keywords": [
+   "hotel room setup",
+   "room floor view",
+   "quiet room hotel",
+   "room categories hotel",
+   "hotel room attributes"
+  ]
+ },
+ {
+  "id": "y0805",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: guest *loses* their booking confirmation",
+  "beats": [
+   {
+    "say": "POV: a guest at the gate cannot find their confirmation email.",
+    "text": "Email *lost*"
+   },
+   {
+    "say": "With a self-service page they find the booking themselves.",
+    "text": "Find it *themselves*",
+    "screen": "b-trips-1"
+   },
+   {
+    "say": "Your staff can also search any booking in seconds.",
+    "text": "Staff *search* fast",
+    "screen": "h-02-1"
+   },
+   {
+    "say": "AviQR guest self-service works on your hotel's own site.",
+    "text": "On *your* site",
+    "screen": "l-trips-1"
+   }
+  ],
+  "title": "Hotel find booking without login",
+  "keywords": [
+   "hotel booking lookup",
+   "hotel guest lost confirmation",
+   "find my hotel booking",
+   "hotel self service",
+   "hotel booking reference"
+  ]
+ },
+ {
+  "id": "y0806",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Hill station hotels, *weather* swings your month",
+  "beats": [
+   {
+    "say": "Summer crowds, rainy lull, winter snow. Each needs a different price and offer.",
+    "text": "Three seasons, *three* plans"
+   },
+   {
+    "say": "Set rates on a calendar, by date range.",
+    "text": "By *date*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Keep a note of what worked in the log.",
+    "text": "Learn from *log*",
+    "screen": "h-20-1"
+   },
+   {
+    "say": "AviQR rates and inventory calendar supports that.",
+    "text": "Plan *ahead*",
+    "screen": "h-19-2"
+   }
+  ],
+  "title": "Hill station hotel seasonal pricing",
+  "keywords": [
+   "hill station hotel pricing",
+   "seasonal hotel pricing",
+   "hotel summer season",
+   "hotel winter rates",
+   "tourist season hotel"
+  ]
+ },
+ {
+  "id": "y0807",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Commission on *just 5 rooms* a night, hypothetically",
+  "beats": [
+   {
+    "say": "Say five rooms a night come from an OTA at 3000 rupees and 15 percent commission. That is 2,250 rupees a day.",
+    "text": "5 rooms, *₹2,250* a day"
+   },
+   {
+    "say": "Over a year, around 8.2 lakh rupees in commission, hypothetically.",
+    "text": "≈ *₹8.2 lakh* a year"
+   },
+   {
+    "say": "Convert some of them to direct bookings.",
+    "text": "Convert to *direct*",
+    "screen": "l-hero-2"
+   },
+   {
+    "say": "AviQR gives you a booking site, so more guests can book direct.",
+    "text": "Your *own* site",
+    "screen": "l-hero-1"
+   }
+  ],
+  "title": "OTA commission on five rooms per night",
+  "keywords": [
+   "ota commission calculation",
+   "hotel commission loss",
+   "commission per room",
+   "ota fees hotel",
+   "hotel cost of acquisition"
+  ]
+ },
+ {
+  "id": "y0808",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Spa slots *sell out* if they're visible",
+  "beats": [
+   {
+    "say": "Half the spa slots go unused because guests do not know what is free.",
+    "text": "Hidden *slots*"
+   },
+   {
+    "say": "Show slots and therapists clearly.",
+    "text": "Slots *visible*",
+    "screen": "h-14-1"
+   },
+   {
+    "say": "Charge to the room, so booking feels effortless.",
+    "text": "Easy *charge*",
+    "screen": "h-14-2"
+   },
+   {
+    "say": "AviQR hotel spa bookings help you fill them.",
+    "text": "Fill the *day*",
+    "screen": "h-06-1"
+   }
+  ],
+  "title": "Hotel spa slots management",
+  "keywords": [
+   "spa slots hotel",
+   "hotel spa utilisation",
+   "spa therapist schedule",
+   "resort spa booking",
+   "hotel wellness revenue"
+  ]
+ },
+ {
+  "id": "y0809",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Asking guests to *call* for a toothbrush",
+  "beats": [
+   {
+    "say": "Small asks like a toothbrush or an extra blanket should not need a phone call.",
+    "text": "Small ask, *big call*"
+   },
+   {
+    "say": "Guests scan a QR and tap what they need.",
+    "text": "Scan, *tap*",
+    "screen": "w10-1"
+   },
+   {
+    "say": "The request reaches your team directly.",
+    "text": "Straight to *team*",
+    "screen": "h-10-1"
+   },
+   {
+    "say": "AviQR in-room requests need no phone calls.",
+    "text": "No *calls*",
+    "screen": "h-10-2"
+   }
+  ],
+  "title": "Hotel guest request QR benefits",
+  "keywords": [
+   "hotel guest requests",
+   "hotel amenities request",
+   "reduce calls hotel",
+   "room qr hotel",
+   "hotel guest service"
+  ]
+ },
+ {
+  "id": "y0810",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Add a *notes* habit to every guest profile",
+  "beats": [
+   {
+    "say": "Allergies, favourite floors, anniversary dates. A few notes turn a stay into an experience.",
+    "text": "Notes *matter*"
+   },
+   {
+    "say": "Save them in the guest profile.",
+    "text": "Save *once*",
+    "screen": "h-08-1"
+   },
+   {
+    "say": "Anyone on staff can see them next visit.",
+    "text": "Whole *team* sees",
+    "screen": "h-08-2"
+   },
+   {
+    "say": "AviQR guest profiles remember for you.",
+    "text": "Remembered",
+    "screen": "h-02-1"
+   }
+  ],
+  "title": "Hotel guest notes and preferences",
+  "keywords": [
+   "hotel guest notes",
+   "guest preference tracking hotel",
+   "hotel crm",
+   "repeat guest tips",
+   "hotel hospitality tips"
+  ]
+ },
+ {
+  "id": "y0811",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: your *OTA mapping* is wrong",
+  "beats": [
+   {
+    "say": "POV: a guest books a deluxe room on an OTA, but it lands as a standard one on your side.",
+    "text": "Wrong *room*"
+   },
+   {
+    "say": "Mapping room types and rate plans matters.",
+    "text": "Map *right*",
+    "screen": "h-25-1"
+   },
+   {
+    "say": "Do it once and check it carefully.",
+    "text": "Check *carefully*",
+    "screen": "h-25-2"
+   },
+   {
+    "say": "AviQR channel mappings keep OTAs and your rooms matched.",
+    "text": "Matched *rooms*",
+    "screen": "h-24-1"
+   }
+  ],
+  "title": "Hotel OTA mapping errors",
+  "keywords": [
+   "ota mapping error",
+   "hotel room type mismatch",
+   "channel manager mapping",
+   "hotel rate plan wrong",
+   "ota sync problem"
+  ]
+ },
+ {
+  "id": "y0812",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Show your guests *recommended* stays",
+  "beats": [
+   {
+    "say": "If you own more than one stay, recommend your other property when one is full.",
+    "text": "Full? *Recommend*"
+   },
+   {
+    "say": "Guests see stays based on what they explore.",
+    "text": "Based on *interest*",
+    "screen": "b-recommended-1"
+   },
+   {
+    "say": "Booking takes a few taps.",
+    "text": "A few *taps*",
+    "screen": "b-recommended-2"
+   },
+   {
+    "say": "AviQR booking pages keep guests with you.",
+    "text": "Stay with *you*",
+    "screen": "b-hero-2"
+   }
+  ],
+  "title": "Hotel recommended stays direct booking",
+  "keywords": [
+   "recommended hotels",
+   "hotel personalised recommendations",
+   "hotel group of properties",
+   "hotel upsell stays",
+   "book in few taps"
+  ]
+ },
+ {
+  "id": "y0813",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Early check-in *fees* add up quietly",
+  "beats": [
+   {
+    "say": "Say you sell early check-in at 400 rupees and three guests a day take it. That is 1,200 rupees daily.",
+    "text": "3 × ₹400"
+   },
+   {
+    "say": "About 36,000 rupees a month, hypothetically.",
+    "text": "*₹36,000* a month"
+   },
+   {
+    "say": "Make it an add-on that applies automatically.",
+    "text": "An *add-on*",
+    "screen": "h-21-1"
+   },
+   {
+    "say": "AviQR surcharges and add-ons handle it cleanly.",
+    "text": "Applied *automatically*",
+    "screen": "h-21-2"
+   }
+  ],
+  "title": "Early check-in fee hotel revenue",
+  "keywords": [
+   "early checkin fee hotel",
+   "hotel early arrival",
+   "hotel ancillary revenue",
+   "hotel check in policy",
+   "early checkin charges"
+  ]
+ },
+ {
+  "id": "y0814",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Use *one inbox* for OTA and direct bookings",
+  "beats": [
+   {
+    "say": "Direct calls, walk-ins and OTA bookings should not live in separate places.",
+    "text": "Separate *places*"
+   },
+   {
+    "say": "Search, filter and open any booking from one list.",
+    "text": "One *list*",
+    "screen": "h-02-1"
+   },
+   {
+    "say": "OTA bookings land automatically.",
+    "text": "Land *automatically*",
+    "screen": "h-28-1"
+   },
+   {
+    "say": "AviQR shows direct and OTA bookings together.",
+    "text": "Together",
+    "screen": "h-02-2"
+   }
+  ],
+  "title": "Hotel reservations single list",
+  "keywords": [
+   "hotel reservations list",
+   "ota and direct bookings",
+   "hotel booking management",
+   "hotel front office software",
+   "reservations dashboard"
+  ]
+ },
+ {
+  "id": "y0815",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Skipping a *rate* review after a long weekend",
+  "beats": [
+   {
+    "say": "After a busy weekend, many owners go back to normal and never ask what sold out first.",
+    "text": "Never *ask*"
+   },
+   {
+    "say": "If rooms sold out early, you priced too low.",
+    "text": "Sold out *early*?"
+   },
+   {
+    "say": "Look at reports and your rate log.",
+    "text": "Reports *and* log",
+    "screen": "h-35-1"
+   },
+   {
+    "say": "AviQR gives you hotel reports ready to share.",
+    "text": "Ready to *share*",
+    "screen": "h-35-2"
+   }
+  ],
+  "title": "Hotel rate review after peak",
+  "keywords": [
+   "post peak rate review",
+   "hotel rate analysis",
+   "hotel revenue management small hotel",
+   "hotel demand review",
+   "hotel pricing review"
+  ]
+ },
+ {
+  "id": "y0816",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Guesthouse owners: *occupancy* at a glance",
+  "beats": [
+   {
+    "say": "A guesthouse with eight rooms needs to know three things: who is in, who is coming, who is leaving.",
+    "text": "In, coming, *leaving*"
+   },
+   {
+    "say": "The booking calendar shows every room, every night.",
+    "text": "Every *night*",
+    "screen": "h-03-1"
+   },
+   {
+    "say": "Gaps and stays are visible at a glance.",
+    "text": "Gaps *visible*",
+    "screen": "h-03-2"
+   },
+   {
+    "say": "AviQR works for small properties too.",
+    "text": "Small *too*",
+    "screen": "h-01-1"
+   }
+  ],
+  "title": "Guesthouse occupancy tracking",
+  "keywords": [
+   "guesthouse management",
+   "guesthouse software",
+   "guest house bookings",
+   "occupancy tracking",
+   "small hotel calendar"
+  ]
+ },
+ {
+  "id": "y0817",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Housekeeping should *know* about late checkouts",
+  "beats": [
+   {
+    "say": "A late checkout approved at the desk never reaches housekeeping, and rooms get opened early.",
+    "text": "Desk *knows*, floor *doesn't*"
+   },
+   {
+    "say": "Keep the room status live so everyone sees the same thing.",
+    "text": "Same *status*",
+    "screen": "h-12-1"
+   },
+   {
+    "say": "Housekeeping adjusts the order immediately.",
+    "text": "Adjust *order*",
+    "screen": "h-12-2"
+   },
+   {
+    "say": "AviQR front desk and housekeeping share a board.",
+    "text": "Shared *board*",
+    "screen": "h-04-2"
+   }
+  ],
+  "title": "Late checkout and housekeeping coordination",
+  "keywords": [
+   "late checkout housekeeping",
+   "hotel room turnaround",
+   "coordinate checkout cleaning",
+   "hotel housekeeping schedule",
+   "hotel room readiness"
+  ]
+ },
+ {
+  "id": "y0818",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Bulk rate updates *save 2 hours* a week",
+  "beats": [
+   {
+    "say": "Say you update rates on three platforms, 20 minutes each, twice a week. That is two hours.",
+    "text": "3 × 20 × 2 = *2 hours*"
+   },
+   {
+    "say": "Update once and let it flow, hypothetically saving 100 hours a year.",
+    "text": "~*100 hours* a year"
+   },
+   {
+    "say": "Change in a tap and sync.",
+    "text": "Tap, *sync*",
+    "screen": "h-19-2"
+   },
+   {
+    "say": "AviQR channel manager makes it practical.",
+    "text": "In *sync*",
+    "screen": "h-23-1"
+   }
+  ],
+  "title": "Time saved updating hotel rates",
+  "keywords": [
+   "hotel rate update time",
+   "bulk update rates hotel",
+   "hotel revenue manager time",
+   "channel manager time saving",
+   "hotel admin work"
+  ]
+ },
+ {
+  "id": "y0819",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: busiest day, *front desk* screens are fine",
+  "beats": [
+   {
+    "say": "POV: Saturday afternoon. Arrivals, departures and requests are all visible, nobody is shouting.",
+    "text": "Nobody *shouting*"
+   },
+   {
+    "say": "The front desk screen shows arrivals and rooms ready.",
+    "text": "Ready *rooms*",
+    "screen": "h-04-1"
+   },
+   {
+    "say": "Requests come in through the dashboard.",
+    "text": "Requests *queue*",
+    "screen": "w10-2"
+   },
+   {
+    "say": "That is AviQR hotel front desk.",
+    "text": "Calm *desk*",
+    "screen": "h-04-2"
+   }
+  ],
+  "title": "Hotel front desk calm day",
+  "keywords": [
+   "calm front desk hotel",
+   "hotel operations software",
+   "hotel staff efficiency",
+   "front desk workload",
+   "hotel smooth check in"
+  ]
+ },
+ {
+  "id": "y0820",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Take *messages* from guests after checkout too",
+  "beats": [
+   {
+    "say": "After checkout, most hotels go silent. That is when guests decide to return or review.",
+    "text": "Silence *costs*"
+   },
+   {
+    "say": "Reply to messages and invite honest reviews.",
+    "text": "Invite *reviews*",
+    "screen": "h-09-1"
+   },
+   {
+    "say": "Keep conversations in the same inbox.",
+    "text": "Same *inbox*",
+    "screen": "h-16-1"
+   },
+   {
+    "say": "AviQR guest messaging helps you stay in touch.",
+    "text": "Stay *in touch*",
+    "screen": "h-16-2"
+   }
+  ],
+  "title": "Hotel post-stay communication",
+  "keywords": [
+   "post stay hotel",
+   "hotel guest follow up",
+   "hotel review request",
+   "hotel repeat bookings",
+   "hotel guest messaging"
+  ]
+ },
+ {
+  "id": "y0821",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Setting *check-out time* differently per staff",
+  "beats": [
+   {
+    "say": "One receptionist allows 12, another says 11. Guests argue and your team looks inconsistent.",
+    "text": "Rules *differ*"
+   },
+   {
+    "say": "Set times and taxes in one place.",
+    "text": "One *place*",
+    "screen": "h-36-1"
+   },
+   {
+    "say": "Everyone follows the same rule.",
+    "text": "Same *rule*",
+    "screen": "h-36-2"
+   },
+   {
+    "say": "AviQR hotel settings keep policy consistent.",
+    "text": "Consistent",
+    "screen": "h-33-1"
+   }
+  ],
+  "title": "Hotel standard check-out policy",
+  "keywords": [
+   "hotel checkout policy",
+   "hotel check out time",
+   "hotel standard procedures",
+   "hotel policy setup",
+   "hotel front desk rules"
+  ]
+ },
+ {
+  "id": "y0822",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Import *past guests* into your records",
+  "beats": [
+   {
+    "say": "Your old register has years of guests. That is gold for repeat bookings.",
+    "text": "Old register = *gold*"
+   },
+   {
+    "say": "Import your existing reservations in minutes.",
+    "text": "In *minutes*",
+    "screen": "h-22-2"
+   },
+   {
+    "say": "Then search by name or date whenever you need.",
+    "text": "Search *anything*",
+    "screen": "h-22-1"
+   },
+   {
+    "say": "AviQR helps you keep it all.",
+    "text": "Keep *everything*",
+    "screen": "h-08-1"
+   }
+  ],
+  "title": "Import hotel reservations and guests",
+  "keywords": [
+   "import hotel data",
+   "hotel guest database",
+   "hotel migration",
+   "hotel reservations import",
+   "hotel excel to software"
+  ]
+ },
+ {
+  "id": "y0823",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "Fewer *no-shows* means fewer empty rooms",
+  "beats": [
+   {
+    "say": "Say two guests no-show on a weekend at 4500 rupees each. That is 9,000 rupees in empty rooms.",
+    "text": "2 × ₹4500"
+   },
+   {
+    "say": "If your waitlist refills even one room, you save 4,500, hypothetically.",
+    "text": "One refilled = *₹4,500*"
+   },
+   {
+    "say": "Keep the waiting list ready.",
+    "text": "Waitlist *ready*",
+    "screen": "h-07-1"
+   },
+   {
+    "say": "AviQR waitlist never loses a guest.",
+    "text": "Never lose *a guest*",
+    "screen": "h-07-2"
+   }
+  ],
+  "title": "Hotel no-show impact hypothetical",
+  "keywords": [
+   "hotel no show revenue",
+   "no show hotel math",
+   "hotel waitlist benefit",
+   "fill no show rooms",
+   "hotel last minute rooms"
+  ]
+ },
+ {
+  "id": "y0824",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Match your *OTA room names* to yours",
+  "beats": [
+   {
+    "say": "Name rooms simply: Standard, Deluxe, Suite. Keep a note of how each OTA calls them.",
+    "text": "Simple *names*"
+   },
+   {
+    "say": "Map once and test with a booking.",
+    "text": "Map *once*",
+    "screen": "h-25-1"
+   },
+   {
+    "say": "Then check the sync log.",
+    "text": "Check *log*",
+    "screen": "h-27-1"
+   },
+   {
+    "say": "AviQR channel mappings keep you in sync.",
+    "text": "Stay *synced*",
+    "screen": "h-24-2"
+   }
+  ],
+  "title": "Hotel OTA room type matching",
+  "keywords": [
+   "ota room names",
+   "hotel channel manager setup",
+   "room type naming",
+   "hotel mapping tips",
+   "ota content hotel"
+  ]
+ },
+ {
+  "id": "y0825",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: owner reads *overnight reports* with chai",
+  "beats": [
+   {
+    "say": "POV: you wake up, open your phone, and yesterday's numbers are ready.",
+    "text": "Numbers *ready*"
+   },
+   {
+    "say": "Every hotel report, ready to share.",
+    "text": "Ready to *share*",
+    "screen": "h-35-2"
+   },
+   {
+    "say": "The night audit already closed the day.",
+    "text": "Day *closed*",
+    "screen": "h-34-1"
+   },
+   {
+    "say": "AviQR gives owners reports without chasing staff.",
+    "text": "No *chasing*",
+    "screen": "h-35-1"
+   }
+  ],
+  "title": "Hotel owner morning reports",
+  "keywords": [
+   "hotel owner reports",
+   "morning hotel report",
+   "hotel occupancy yesterday",
+   "hotel night audit report",
+   "hotel performance review"
+  ]
+ },
+ {
+  "id": "y0826",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Fill *midweek* with corporate stays",
+  "beats": [
+   {
+    "say": "Weekends fill themselves. Midweek is where business travellers help.",
+    "text": "Midweek *gap*"
+   },
+   {
+    "say": "Offer weekday rates and long stay options.",
+    "text": "Weekday *rates*",
+    "screen": "h-19-2"
+   },
+   {
+    "say": "Show them on your own site with a quick booking flow.",
+    "text": "Quick *flow*",
+    "screen": "l-steps-1"
+   },
+   {
+    "say": "AviQR gives you a direct booking website for that.",
+    "text": "Direct *site*",
+    "screen": "l-hero-1"
+   }
+  ],
+  "title": "Hotel midweek business travellers",
+  "keywords": [
+   "midweek hotel occupancy",
+   "corporate stays hotel",
+   "business travellers hotel",
+   "hotel weekday rates",
+   "hotel long stay"
+  ]
+ },
+ {
+  "id": "y0827",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Guests *wait* because *folios* are unclear",
+  "beats": [
+   {
+    "say": "Checkout takes twenty minutes because nobody knows what the guest owes.",
+    "text": "Twenty minutes *at checkout*"
+   },
+   {
+    "say": "Rooms, food, spa and laundry should be on one folio.",
+    "text": "One *folio*",
+    "screen": "h-06-1"
+   },
+   {
+    "say": "Settle it in one go.",
+    "text": "Settled *once*",
+    "screen": "h-06-2"
+   },
+   {
+    "say": "AviQR hotel guest folio does this.",
+    "text": "Quick *checkout*",
+    "screen": "h-11-2"
+   }
+  ],
+  "title": "Hotel checkout delays folio",
+  "keywords": [
+   "hotel checkout delay",
+   "hotel folio errors",
+   "hotel checkout queue",
+   "hotel billing at checkout",
+   "guest folio hotel"
+  ]
+ },
+ {
+  "id": "y0828",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Keep a *maintenance ticket* for every small fix",
+  "beats": [
+   {
+    "say": "A loose handle today is a complaint tomorrow. Log even small fixes.",
+    "text": "Small fix, *big review*"
+   },
+   {
+    "say": "Every ticket is tracked until it is done.",
+    "text": "Until *done*",
+    "screen": "h-15-2"
+   },
+   {
+    "say": "Review them every week.",
+    "text": "Weekly *review*",
+    "screen": "h-15-1"
+   },
+   {
+    "say": "AviQR hotel maintenance tickets keep rooms ready to sell.",
+    "text": "Ready to *sell*",
+    "screen": "h-04-2"
+   }
+  ],
+  "title": "Hotel preventive maintenance tickets",
+  "keywords": [
+   "preventive maintenance hotel",
+   "hotel maintenance schedule",
+   "room maintenance log",
+   "hotel repairs tracking",
+   "hotel upkeep"
+  ]
+ },
+ {
+  "id": "y0829",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Multi-property owners: *one* login for all?",
+  "beats": [
+   {
+    "say": "Running two or three hotels means jumping between systems and numbers that never match.",
+    "text": "Numbers *never match*"
+   },
+   {
+    "say": "Use one rate template for each property.",
+    "text": "One *template*",
+    "screen": "h-30-1"
+   },
+   {
+    "say": "Apply it everywhere and tweak where needed.",
+    "text": "Tweak *locally*",
+    "screen": "h-30-2"
+   },
+   {
+    "say": "AviQR chain rate templates help you keep rates consistent.",
+    "text": "Consistent",
+    "screen": "h-18-1"
+   }
+  ],
+  "title": "Hotel chain management multiple properties",
+  "keywords": [
+   "multi property hotel",
+   "hotel chain management",
+   "hotel group software",
+   "manage many hotels",
+   "hotel templates"
+  ]
+ },
+ {
+  "id": "y0830",
+  "fmt": "myth",
+  "topic": "hotel",
+  "hook": "Myth: *travel agents* are always costly",
+  "beats": [
+   {
+    "say": "An agent who brings 10 rooms a month at a clear commission can beat constant paid ads.",
+    "text": "Clear *commission*"
+   },
+   {
+    "say": "The danger is unclear payouts.",
+    "text": "Unclear *payouts*"
+   },
+   {
+    "say": "Track commission per booking.",
+    "text": "Per *booking*",
+    "screen": "h-29-1"
+   },
+   {
+    "say": "AviQR hotel agents and commission means no spreadsheets.",
+    "text": "No *spreadsheets*",
+    "screen": "h-29-2"
+   }
+  ],
+  "title": "Hotel travel agent partnerships",
+  "keywords": [
+   "travel agents hotel",
+   "agent commission hotel",
+   "hotel b2b bookings",
+   "agent tracking hotel",
+   "hotel sales channels"
+  ]
+ },
+ {
+  "id": "y0831",
+  "fmt": "checklist",
+  "topic": "hotel",
+  "hook": "Hotel *website* trust checklist",
+  "beats": [
+   {
+    "say": "One, real room photos. Two, clear prices in guests' currency.",
+    "text": "1. Photos. 2. *Currency*",
+    "screen": "b-currency-1"
+   },
+   {
+    "say": "Three, a live map. Four, easy booking lookup.",
+    "text": "3. Map. 4. *Lookup*",
+    "screen": "l-location-1"
+   },
+   {
+    "say": "Five, reviews you reply to.",
+    "text": "5. *Reviews*",
+    "screen": "h-09-1"
+   },
+   {
+    "say": "AviQR helps with all five.",
+    "text": "All *five*",
+    "screen": "l-hero-1"
+   }
+  ],
+  "title": "Hotel website trust signals checklist",
+  "keywords": [
+   "hotel website trust",
+   "hotel booking website tips",
+   "build guest trust online",
+   "hotel online presence",
+   "direct booking confidence"
+  ]
+ },
+ {
+  "id": "y0832",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Review your *OTA sync log* weekly",
+  "beats": [
+   {
+    "say": "A weekly five minute check can stop a month of silent errors.",
+    "text": "Five *minutes*"
+   },
+   {
+    "say": "See what went to each OTA and when.",
+    "text": "What and *when*",
+    "screen": "h-27-1"
+   },
+   {
+    "say": "Fix issues before guests notice.",
+    "text": "Fix *early*",
+    "screen": "h-27-2"
+   },
+   {
+    "say": "AviQR channel sync logs make it simple.",
+    "text": "Simple",
+    "screen": "h-23-2"
+   }
+  ],
+  "title": "Hotel channel sync log review",
+  "keywords": [
+   "ota sync log",
+   "channel manager review",
+   "hotel inventory errors",
+   "hotel channel monitoring",
+   "hotel ota failed update"
+  ]
+ },
+ {
+  "id": "y0833",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: *family* of six, three rooms, one bill",
+  "beats": [
+   {
+    "say": "POV: a family of six books three rooms and wants one bill at checkout.",
+    "text": "Three rooms, *one* bill"
+   },
+   {
+    "say": "Keep rooms in one booking.",
+    "text": "One *booking*",
+    "screen": "h-05-1"
+   },
+   {
+    "say": "Manage them together at the desk.",
+    "text": "Together",
+    "screen": "h-05-2"
+   },
+   {
+    "say": "AviQR group bookings make family stays simple.",
+    "text": "Simple",
+    "screen": "h-06-2"
+   }
+  ],
+  "title": "Hotel family booking multiple rooms",
+  "keywords": [
+   "family booking hotel",
+   "multiple rooms one booking",
+   "hotel group family",
+   "hotel folio multiple rooms",
+   "hotel stay family"
+  ]
+ },
+ {
+  "id": "y0834",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Make *check-in* a two minute job",
+  "beats": [
+   {
+    "say": "Have the booking, room and payment status ready before the guest reaches the counter.",
+    "text": "Ready *before* they arrive"
+   },
+   {
+    "say": "Open the guest's booking from one list.",
+    "text": "Open in *seconds*",
+    "screen": "h-02-1"
+   },
+   {
+    "say": "See which rooms are ready and hand over the key.",
+    "text": "Room *ready*",
+    "screen": "h-04-2"
+   },
+   {
+    "say": "AviQR front desk makes check-in quick.",
+    "text": "Two *minutes*",
+    "screen": "h-04-1"
+   }
+  ],
+  "title": "Faster hotel check-in process tips",
+  "keywords": [
+   "fast hotel check in",
+   "hotel check in tips",
+   "hotel front desk speed",
+   "reduce check in time",
+   "hotel guest arrival"
+  ]
+ },
+ {
+  "id": "y0835",
+  "fmt": "math",
+  "topic": "hotel",
+  "hook": "One *double booking* can cost a full stay and more",
+  "beats": [
+   {
+    "say": "Say you rebook a guest elsewhere for 5000 rupees and refund a 4000 rupee stay. That is 9,000 gone.",
+    "text": "5000 + 4000 = *₹9,000*"
+   },
+   {
+    "say": "Add a one-star review and it costs more later, hypothetically.",
+    "text": "Plus *review* damage"
+   },
+   {
+    "say": "Keep inventory in sync across channels.",
+    "text": "Stay *in sync*",
+    "screen": "h-23-1"
+   },
+   {
+    "say": "AviQR channel manager prevents double bookings.",
+    "text": "No *double bookings*",
+    "screen": "h-23-2"
+   }
+  ],
+  "title": "Cost of a hotel double booking",
+  "keywords": [
+   "double booking cost hotel",
+   "overbooking cost",
+   "hotel compensation guest",
+   "hotel reputation cost",
+   "avoid double booking"
+  ]
+ },
+ {
+  "id": "y0836",
+  "fmt": "mistake",
+  "topic": "hotel",
+  "hook": "Never checking *what sold* on which night",
+  "beats": [
+   {
+    "say": "Your calendar tells you which nights sell first. Many owners never look.",
+    "text": "Calendar *talks*"
+   },
+   {
+    "say": "Fast sellouts mean price too low. Gaps mean price or offer too high.",
+    "text": "Fast, *low price*"
+   },
+   {
+    "say": "Review it monthly and adjust rates.",
+    "text": "Monthly *review*",
+    "screen": "h-03-2"
+   },
+   {
+    "say": "AviQR booking calendar shows every room, every night.",
+    "text": "Every *night*",
+    "screen": "h-03-1"
+   }
+  ],
+  "title": "Hotel booking calendar review",
+  "keywords": [
+   "hotel demand patterns",
+   "hotel calendar review",
+   "hotel booking trends",
+   "hotel pricing review",
+   "hotel occupancy calendar"
+  ]
+ },
+ {
+  "id": "y0837",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Let guests *order dinner* to the room",
+  "beats": [
+   {
+    "say": "Guests tired from travel prefer dinner in the room. Make ordering easy.",
+    "text": "Easy *ordering*"
+   },
+   {
+    "say": "The room QR opens food and services.",
+    "text": "Room *QR*",
+    "screen": "w10-1"
+   },
+   {
+    "say": "The charge goes straight to the room.",
+    "text": "To the *room*",
+    "screen": "h-11-2"
+   },
+   {
+    "say": "AviQR room QR codes help guests order without calling.",
+    "text": "No *calling*",
+    "screen": "h-32-2"
+   }
+  ],
+  "title": "Hotel in-room dining ordering",
+  "keywords": [
+   "in room dining ordering",
+   "hotel room qr order",
+   "hotel food orders",
+   "hotel restaurant guest",
+   "room service tips"
+  ]
+ },
+ {
+  "id": "y0838",
+  "fmt": "pov",
+  "topic": "hotel",
+  "hook": "POV: your *wedding season* starts next week",
+  "beats": [
+   {
+    "say": "POV: wedding season starts and your phone is full of room requests for guests.",
+    "text": "Phone *overload*"
+   },
+   {
+    "say": "Put each party into a group booking.",
+    "text": "Group *bookings*",
+    "screen": "h-05-1"
+   },
+   {
+    "say": "Raise rates on peak dates, and hold rooms in the calendar.",
+    "text": "Raise *peak*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "AviQR helps you stay organised.",
+    "text": "Organised",
+    "screen": "h-03-1"
+   }
+  ],
+  "title": "Hotel wedding season preparation",
+  "keywords": [
+   "wedding season hotel",
+   "hotel wedding bookings",
+   "hotel group rates wedding",
+   "hotel peak season prep",
+   "wedding guests rooms"
+  ]
+ },
+ {
+  "id": "y0839",
+  "fmt": "hotel",
+  "topic": "hotel",
+  "hook": "Homestay hosts, reply *before* you cook",
+  "beats": [
+   {
+    "say": "Guests ask before booking: is there parking, is food available, how far from the station?",
+    "text": "Questions *before* booking"
+   },
+   {
+    "say": "A reply within minutes wins the booking.",
+    "text": "Minutes *win*",
+    "screen": "h-16-2"
+   },
+   {
+    "say": "Keep all messages in one inbox.",
+    "text": "One *inbox*",
+    "screen": "h-16-1"
+   },
+   {
+    "say": "AviQR guest messaging keeps hosts organised.",
+    "text": "Organised",
+    "screen": "h-02-1"
+   }
+  ],
+  "title": "Homestay guest messaging",
+  "keywords": [
+   "homestay hosts messages",
+   "homestay guest inquiries",
+   "small stay communication",
+   "homestay booking reply",
+   "host communication tips"
+  ]
+ },
+ {
+  "id": "y0840",
+  "fmt": "tip",
+  "topic": "hotel",
+  "hook": "Hotel owners: *three screens* to check daily",
+  "beats": [
+   {
+    "say": "First, the dashboard: arrivals, occupancy and requests.",
+    "text": "1. *Dashboard*",
+    "screen": "h-01-1"
+   },
+   {
+    "say": "Second, the rates calendar: any date that needs a price change.",
+    "text": "2. *Rates*",
+    "screen": "h-19-1"
+   },
+   {
+    "say": "Third, reviews: reply and note the repeating problems.",
+    "text": "3. *Reviews*",
+    "screen": "h-09-1"
+   },
+   {
+    "say": "All three are in AviQR hotel.",
+    "text": "All *three*",
+    "screen": "h-01-2"
+   }
+  ],
+  "title": "Daily screens every hotel owner should check",
+  "keywords": [
+   "hotel owner daily checklist",
+   "hotel management routine",
+   "hotel dashboard review",
+   "hotel owner tips",
+   "hotel pms daily use"
+  ]
+ }
+]

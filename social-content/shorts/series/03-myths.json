@@ -1,0 +1,4674 @@
+[
+ {
+  "id": "y0281",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: QR menus are only for *big* restaurants",
+  "beats": [
+   {
+    "say": "Myth: QR menus are only for big restaurants. Fact: a ten table cafe gains the most.",
+    "text": "Myth: QR menu is for *big* chains",
+    "screen": "w01-1"
+   },
+   {
+    "say": "A small place has fewer staff. A QR menu means no waiter running around with printed menus.",
+    "text": "Fewer staff? *QR helps more*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "One QR per table, and the menu opens in the customer's browser. No app to install.",
+    "text": "No app, just *scan*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "AviQR lets any size of restaurant start free. Try it on your own tables.",
+    "text": "Small place? *Start free*",
+    "screen": "w03-2"
+   }
+  ],
+  "title": "QR menu for small restaurants: is it worth it",
+  "keywords": [
+   "qr menu for small restaurant",
+   "qr code menu small cafe",
+   "digital menu for small business",
+   "qr menu myth"
+  ]
+ },
+ {
+  "id": "y0282",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: customers *hate* scanning",
+  "beats": [
+   {
+    "say": "Myth: customers hate scanning. Fact: they hate waiting for the menu and for the waiter.",
+    "text": "Customers hate *waiting*, not scanning",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "A scan takes two seconds. No app, no login, the menu opens in the phone browser.",
+    "text": "2 seconds. *No login*",
+    "screen": "c-scan-2"
+   },
+   {
+    "say": "They can search, filter veg and see photos. That feels easier than a torn paper menu.",
+    "text": "Search, photos, *veg filter*",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "Keep one printed menu for those who want it. Let everyone else scan with AviQR.",
+    "text": "Offer both. *Let them choose*"
+   }
+  ],
+  "title": "Do customers like scanning a QR menu",
+  "keywords": [
+   "do customers like qr menu",
+   "qr menu customer experience",
+   "contactless menu restaurant",
+   "qr ordering acceptance"
+  ]
+ },
+ {
+  "id": "y0283",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: old people *can't* use QR",
+  "beats": [
+   {
+    "say": "Myth: older guests cannot use QR menus. Most of them already scan UPI codes every day.",
+    "text": "They already scan *UPI*"
+   },
+   {
+    "say": "Make it easier for them. Show the menu in their own language, Hindi, Tamil, Telugu and more.",
+    "text": "Menu in *their language*",
+    "screen": "c-language-1"
+   },
+   {
+    "say": "Big photos and clear categories help too. And a waiter can still help anyone who is stuck.",
+    "text": "Photos and *clear categories*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "AviQR menus work in nine Indian languages. Customers pick theirs.",
+    "text": "9 languages, *one tap*",
+    "screen": "w02-2"
+   }
+  ],
+  "title": "Can elderly customers use a QR menu",
+  "keywords": [
+   "qr menu for elderly",
+   "senior customers qr menu",
+   "qr menu local language",
+   "easy digital menu restaurant"
+  ]
+ },
+ {
+  "id": "y0284",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: restaurant software is *too expensive*",
+  "beats": [
+   {
+    "say": "Myth: restaurant software costs a fortune. Count what the notebook and paper already cost you.",
+    "text": "Software costs *a fortune*?"
+   },
+   {
+    "say": "Reprinting menus, lost bills, wrong stock, missed repeat customers. These are costs too.",
+    "text": "The *hidden* costs add up",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "One system gives you menu, KOT, billing and reports together. No separate tools to pay for.",
+    "text": "Menu, KOT, billing, *one place*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "AviQR has a free start. Try it before you spend anything.",
+    "text": "*Start free* on AviQR"
+   }
+  ],
+  "title": "Is restaurant software expensive for small owners",
+  "keywords": [
+   "restaurant software cost",
+   "affordable restaurant pos",
+   "free restaurant software india",
+   "restaurant billing software small business"
+  ]
+ },
+ {
+  "id": "y0285",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *my staff* can't learn software",
+  "beats": [
+   {
+    "say": "Myth: my staff cannot learn new software. Your staff learns a new menu item every week.",
+    "text": "Staff learn *fast*, if it is simple"
+   },
+   {
+    "say": "Give each person only the screen they need. A cashier sees billing, the kitchen sees only orders.",
+    "text": "One role, *one screen*",
+    "screen": "w22-1"
+   },
+   {
+    "say": "The kitchen screen is just new, cooking and ready. Nothing else to learn.",
+    "text": "Kitchen: *three states*",
+    "screen": "r-kitchen-1"
+   },
+   {
+    "say": "Start with one role this week. AviQR has cashier, kitchen and manager logins ready.",
+    "text": "Start with *one role*",
+    "screen": "r-cashier-1"
+   }
+  ],
+  "title": "How to train restaurant staff on new software",
+  "keywords": [
+   "train restaurant staff on pos",
+   "staff training billing software",
+   "restaurant staff software learning",
+   "easy pos for cashier"
+  ]
+ },
+ {
+  "id": "y0286",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: paper KOT is *fine*",
+  "beats": [
+   {
+    "say": "Myth: paper KOT is fine. Until a slip falls, gets wet or the handwriting is unreadable.",
+    "text": "Paper slips *get lost*"
+   },
+   {
+    "say": "A wrong order means a wasted dish, a late table and an angry guest.",
+    "text": "One misread = *wasted dish*"
+   },
+   {
+    "say": "On a kitchen screen the order appears the instant it is placed. Clear text, nothing to decode.",
+    "text": "Order appears *instantly*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "AviQR has the KOT built into the same dashboard as billing.",
+    "text": "KOT + billing, *one dashboard*",
+    "screen": "o-kot-1"
+   }
+  ],
+  "title": "Paper KOT vs digital kitchen display",
+  "keywords": [
+   "paper kot vs kds",
+   "kitchen order ticket digital",
+   "kitchen display system restaurant",
+   "restaurant kot problems"
+  ]
+ },
+ {
+  "id": "y0287",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: I know my numbers *by memory*",
+  "beats": [
+   {
+    "say": "Myth: I know my numbers by memory. You remember a good day, not your slowest hour or your worst dish.",
+    "text": "Memory misses the *details*"
+   },
+   {
+    "say": "Which dish earns most? Which hour is dead? Which customer comes every week? Memory cannot say.",
+    "text": "Top dish? Dead hour? *Who knows*"
+   },
+   {
+    "say": "Reports show revenue, items and customers whenever you want them.",
+    "text": "Revenue, items, *customers*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Peak hours and top items are in the AviQR analytics. Check it once a week.",
+    "text": "See your *peak hours*",
+    "screen": "w19-1"
+   }
+  ],
+  "title": "Why you need restaurant sales reports",
+  "keywords": [
+   "restaurant sales report",
+   "know your restaurant numbers",
+   "restaurant analytics owner",
+   "daily sales tracking restaurant"
+  ]
+ },
+ {
+  "id": "y0288",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: Excel is *enough* for stock",
+  "beats": [
+   {
+    "say": "Myth: Excel is enough for inventory. It is, if someone updates it after every single order.",
+    "text": "Excel needs *manual updates*"
+   },
+   {
+    "say": "Nobody does that in a rush. So the sheet is wrong by Thursday and you run out of paneer on Saturday.",
+    "text": "Out of paneer on *Saturday*"
+   },
+   {
+    "say": "Inventory software tracks raw materials next to your orders and warns you before you run low.",
+    "text": "Low-stock *alerts*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "AviQR also gives the real cost per recipe, which Excel will never tell you.",
+    "text": "Real *cost per recipe*",
+    "screen": "o-raw-2"
+   }
+  ],
+  "title": "Excel vs inventory software for restaurants",
+  "keywords": [
+   "restaurant inventory excel",
+   "restaurant inventory software",
+   "low stock alert restaurant",
+   "raw material tracking"
+  ]
+ },
+ {
+  "id": "y0289",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: loyalty is only for *chains*",
+  "beats": [
+   {
+    "say": "Myth: loyalty programs are for big chains. Fact: a single cafe needs repeat customers even more.",
+    "text": "Loyalty is *not* just for chains"
+   },
+   {
+    "say": "A new customer costs more than getting an old one back. Points give them a reason to return.",
+    "text": "Points bring *them back*",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "No punch cards to lose. Points are added on every order and tiers go from Bronze to Platinum.",
+    "text": "Bronze to *Platinum*",
+    "screen": "w13-2"
+   },
+   {
+    "say": "AviQR has loyalty built in. No extra app, no extra setup.",
+    "text": "Built in, *ready to use*"
+   }
+  ],
+  "title": "Loyalty program for a single restaurant",
+  "keywords": [
+   "restaurant loyalty program small",
+   "loyalty points cafe",
+   "customer retention restaurant",
+   "repeat customers restaurant"
+  ]
+ },
+ {
+  "id": "y0290",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Paper menu vs *QR menu*",
+  "beats": [
+   {
+    "say": "Paper menu: price changes mean reprinting. QR menu: change it once and it updates everywhere.",
+    "text": "Paper: reprint. QR: *update*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Paper menu: no photos, worn edges. QR menu: dish photos, video and even 3D previews.",
+    "text": "Photos, video, *3D*",
+    "screen": "w06-1"
+   },
+   {
+    "say": "Paper menu: one language. QR menu: nine Indian languages.",
+    "text": "One language vs *nine*",
+    "screen": "c-language-1"
+   },
+   {
+    "say": "Print the QR once and never again. That is the AviQR way.",
+    "text": "Print once, *never again*",
+    "screen": "w03-1"
+   }
+  ],
+  "title": "Paper menu vs QR menu for restaurants",
+  "keywords": [
+   "paper menu vs qr menu",
+   "digital menu advantages",
+   "qr menu benefits",
+   "change menu prices instantly"
+  ]
+ },
+ {
+  "id": "y0291",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Calculator billing vs *POS billing*",
+  "beats": [
+   {
+    "say": "Calculator billing: type every item, add GST by hand, hope the total is right.",
+    "text": "Calculator: *type, add, hope*"
+   },
+   {
+    "say": "POS billing: tap the item or type a short code. Totals and GST are done for you.",
+    "text": "POS: *tap, bill, done*",
+    "screen": "w08-1"
+   },
+   {
+    "say": "Shortcodes make the counter faster at rush hour. No queue building up.",
+    "text": "Shortcodes beat *queues*",
+    "screen": "w17-1"
+   },
+   {
+    "say": "Receipts carry your logo and GSTIN. That is AviQR billing.",
+    "text": "Your logo, your *GSTIN*",
+    "screen": "w26-1"
+   }
+  ],
+  "title": "Calculator billing vs restaurant POS",
+  "keywords": [
+   "restaurant pos vs calculator",
+   "gst billing restaurant",
+   "restaurant billing software",
+   "fast billing counter"
+  ]
+ },
+ {
+  "id": "y0292",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Phone orders vs *QR ordering*",
+  "beats": [
+   {
+    "say": "Phone orders: someone must answer, repeat the order and write it down. Mistakes happen.",
+    "text": "Phone: *repeat and pray*"
+   },
+   {
+    "say": "QR ordering: the customer picks the items and sends them. The order reaches the kitchen directly.",
+    "text": "QR: *straight to kitchen*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "No misheard names, no wrong add-ons. The customer chose exactly what they chose.",
+    "text": "Zero *misheard* orders",
+    "screen": "w15-1"
+   },
+   {
+    "say": "Your staff handles guests instead of the phone. AviQR does the rest.",
+    "text": "Staff serves, *AviQR takes orders*"
+   }
+  ],
+  "title": "Phone orders vs QR ordering in a restaurant",
+  "keywords": [
+   "qr ordering vs phone orders",
+   "restaurant order mistakes",
+   "online order restaurant own",
+   "table ordering qr"
+  ]
+ },
+ {
+  "id": "y0293",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Register notebook vs *dashboard*",
+  "beats": [
+   {
+    "say": "Notebook: add up the day at night when you are tired. Dashboard: revenue is already there.",
+    "text": "Notebook at night vs *live numbers*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "A notebook cannot show active orders. A dashboard shows them right now.",
+    "text": "Active orders, *right now*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Notebooks get lost or damaged. Order history stays searchable by date, table or customer.",
+    "text": "Search *any* old order",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Move your numbers to AviQR and keep the notebook for your recipes.",
+    "text": "Retire the *notebook*"
+   }
+  ],
+  "title": "Register notebook vs restaurant dashboard",
+  "keywords": [
+   "restaurant dashboard",
+   "daily sales register",
+   "restaurant management software",
+   "track restaurant revenue"
+  ]
+ },
+ {
+  "id": "y0294",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "WhatsApp orders vs *order tracking*",
+  "beats": [
+   {
+    "say": "WhatsApp orders: lost in chat, no status. Customers keep asking where their food is.",
+    "text": "WhatsApp: *Where is my food?*"
+   },
+   {
+    "say": "With order tracking the customer sees Confirmed, Preparing, Ready in real time.",
+    "text": "Confirmed, Preparing, *Ready*",
+    "screen": "w07-1"
+   },
+   {
+    "say": "They get a pickup code too. Fewer calls to your phone.",
+    "text": "Fewer *calls*",
+    "screen": "w07-2"
+   },
+   {
+    "say": "Keep WhatsApp for chat. Let AviQR track the orders.",
+    "text": "Chat there, *track here*"
+   }
+  ],
+  "title": "WhatsApp orders vs live order tracking",
+  "keywords": [
+   "whatsapp orders restaurant",
+   "order tracking restaurant",
+   "customer order status",
+   "restaurant order management"
+  ]
+ },
+ {
+  "id": "y0295",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: how often should a *menu* update?",
+  "beats": [
+   {
+    "say": "Quick quiz. How often should you update your menu? Answer: whenever a price or an item changes.",
+    "text": "Answer: *every change*"
+   },
+   {
+    "say": "With paper, that means reprinting so most owners wait months. Prices stay wrong.",
+    "text": "Paper makes you *wait*"
+   },
+   {
+    "say": "With a digital menu, a price change goes live on every QR code instantly.",
+    "text": "Live on *every QR*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Did you get it right? Try it on AviQR.",
+    "text": "Update it *today*"
+   }
+  ],
+  "title": "How often to update a restaurant menu",
+  "keywords": [
+   "how often update restaurant menu",
+   "menu price update",
+   "restaurant menu management",
+   "change menu online"
+  ]
+ },
+ {
+  "id": "y0296",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: QR menus *kill* the personal touch",
+  "beats": [
+   {
+    "say": "Myth: QR menus remove the personal touch. Fact: they remove the boring part of service.",
+    "text": "Boring work out, *warmth in*"
+   },
+   {
+    "say": "Staff stop fetching menus and writing orders. They can greet, recommend and check on guests.",
+    "text": "Time to *recommend*"
+   },
+   {
+    "say": "Guests still call a waiter whenever they want. The scan just saves everyone's time.",
+    "text": "Waiter is *still there*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Use AviQR for the routine work and keep the smile for the guests.",
+    "text": "Tech for tasks, *smiles for guests*"
+   }
+  ],
+  "title": "Does a QR menu hurt hospitality",
+  "keywords": [
+   "qr menu hospitality",
+   "restaurant service qr menu",
+   "waiter and qr menu",
+   "restaurant guest experience"
+  ]
+ },
+ {
+  "id": "y0297",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *QR menus* need fast internet",
+  "beats": [
+   {
+    "say": "Myth: a QR menu needs great internet. Fact: the menu opens in the phone browser like a simple web page.",
+    "text": "Opens like a *web page*",
+    "screen": "w01-2"
+   },
+   {
+    "say": "Customers use their own mobile data. You do not have to give wifi to everyone.",
+    "text": "Their data, *not your wifi*"
+   },
+   {
+    "say": "Keep dish photos light and the menu stays quick. Test it at your busiest table.",
+    "text": "Test at your *busiest* table",
+    "screen": "c-scan-2"
+   },
+   {
+    "say": "AviQR needs no app download, so the first scan is fast.",
+    "text": "No download, *fast first scan*"
+   }
+  ],
+  "title": "Does a QR menu need good internet",
+  "keywords": [
+   "qr menu internet needed",
+   "qr menu slow network",
+   "restaurant digital menu wifi",
+   "qr menu mobile data"
+  ]
+ },
+ {
+  "id": "y0298",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: I'll *lose* regulars if I go digital",
+  "beats": [
+   {
+    "say": "Myth: regulars will leave if I go digital. Regulars come for the food and the welcome, not the paper.",
+    "text": "Regulars come for *the food*"
+   },
+   {
+    "say": "Go gradually. Keep printed menus for a few weeks and put the QR beside them.",
+    "text": "Run *both* for a while"
+   },
+   {
+    "say": "Then watch what happens. Most guests happily scan and order faster.",
+    "text": "Watch *what guests do*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "Start with AviQR and use loyalty points to reward those regulars.",
+    "text": "Reward regulars with *points*",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "Will digital menu lose regular customers",
+  "keywords": [
+   "digital menu regular customers",
+   "restaurant going digital",
+   "qr menu transition",
+   "restaurant technology fear"
+  ]
+ },
+ {
+  "id": "y0299",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: a *printed* QR is permanent",
+  "beats": [
+   {
+    "say": "People say a QR menu means reprinting when things change. It does not.",
+    "text": "Reprint? *Not needed*"
+   },
+   {
+    "say": "The code points to your live menu, so prices and items change behind it.",
+    "text": "The QR stays, the *menu changes*",
+    "screen": "w03-2"
+   },
+   {
+    "say": "Only reprint if the sticker itself wears out. Keep a few spare ones.",
+    "text": "Spare stickers, *that's all*"
+   },
+   {
+    "say": "AviQR gives you one QR to print once.",
+    "text": "Print once, *forever*",
+    "screen": "w03-1"
+   }
+  ],
+  "title": "What if the QR code on my table gets damaged",
+  "keywords": [
+   "qr code permanent menu",
+   "restaurant table qr reprint",
+   "qr code stickers restaurant",
+   "update menu without reprint"
+  ]
+ },
+ {
+  "id": "y0300",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Waiter takes order vs *customer orders*",
+  "beats": [
+   {
+    "say": "Waiter takes the order: the table waits, then the waiter walks to the kitchen.",
+    "text": "Wait, write, *walk*"
+   },
+   {
+    "say": "Customer orders by QR: the kitchen gets it immediately and the waiter keeps serving.",
+    "text": "Order lands in *seconds*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "Fewer trips, fewer mistakes, faster turns on busy nights.",
+    "text": "Faster *table turns*"
+   },
+   {
+    "say": "Waiters still help and upsell. AviQR just takes the paperwork away.",
+    "text": "Waiters sell, *AviQR types*",
+    "screen": "o-orders-2"
+   }
+  ],
+  "title": "Waiter order taking vs customer self order",
+  "keywords": [
+   "self ordering restaurant",
+   "qr self order cafe",
+   "table ordering system",
+   "reduce order taking time"
+  ]
+ },
+ {
+  "id": "y0301",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: GST billing is *too hard* to automate",
+  "beats": [
+   {
+    "say": "Myth: GST billing is too complex for software. It is the work you do by hand that goes wrong.",
+    "text": "GST by hand = *errors*"
+   },
+   {
+    "say": "Set your taxes once in settings. Each bill itemises them correctly.",
+    "text": "Set taxes *once*",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "Discounts and service charges show clearly on the bill, so customers do not argue.",
+    "text": "Itemised, *no arguments*",
+    "screen": "w08-2"
+   },
+   {
+    "say": "Your receipts carry your logo and GSTIN with AviQR.",
+    "text": "Logo and *GSTIN* on every bill",
+    "screen": "w26-1"
+   }
+  ],
+  "title": "Automatic GST billing for restaurants",
+  "keywords": [
+   "gst billing restaurant",
+   "automatic gst restaurant bill",
+   "restaurant tax invoice",
+   "restaurant receipt gstin"
+  ]
+ },
+ {
+  "id": "y0302",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *discounts* always bring profit",
+  "beats": [
+   {
+    "say": "Myth: more discounts mean more profit. A flat discount all day also hits your busiest hour.",
+    "text": "Discount *all day* is a leak"
+   },
+   {
+    "say": "Better idea: a price that fits the time. Happy hour in the slow hours only.",
+    "text": "Slow hours *only*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Festival and weekend prices can switch on by themselves by time and date.",
+    "text": "Prices switch *on their own*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "That is dynamic pricing on AviQR. Set once, and let it run.",
+    "text": "Set once, *runs itself*"
+   }
+  ],
+  "title": "Do restaurant discounts increase profit",
+  "keywords": [
+   "restaurant discount strategy",
+   "happy hour pricing",
+   "dynamic pricing restaurant",
+   "restaurant profit tips"
+  ]
+ },
+ {
+  "id": "y0303",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: a cafe doesn't need *KOT*",
+  "beats": [
+   {
+    "say": "Myth: a small cafe does not need KOT. Fact: two people shouting orders is a KOT that breaks at 5 pm.",
+    "text": "Shouting is a *broken KOT*"
+   },
+   {
+    "say": "When it gets busy the cashier, the cook and the counter all hear different things.",
+    "text": "Everyone *hears different*"
+   },
+   {
+    "say": "A kitchen screen shows new, cooking and ready orders to the whole team.",
+    "text": "New, cooking, *ready*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Tap to accept and start cooking. AviQR has it built into billing.",
+    "text": "One tap to *start cooking*",
+    "screen": "o-kot-2"
+   }
+  ],
+  "title": "Does a small cafe need a KOT system",
+  "keywords": [
+   "cafe kot system",
+   "kitchen order ticket cafe",
+   "small cafe kitchen display",
+   "cafe order management"
+  ]
+ },
+ {
+  "id": "y0304",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *more* menu items sell more",
+  "beats": [
+   {
+    "say": "Myth: a bigger menu sells more. Fact: it slows the kitchen and confuses guests.",
+    "text": "Big menu, *slow kitchen*"
+   },
+   {
+    "say": "Look at which dishes actually sell. Often a few dishes bring most of the money.",
+    "text": "A few dishes *carry* you",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Remove the dishes that never sell, and use the space to feature the winners.",
+    "text": "Cut the *dead dishes*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Top dishes and customer spend are in AviQR analytics.",
+    "text": "See your *top dishes*",
+    "screen": "w19-1"
+   }
+  ],
+  "title": "Does a bigger menu sell more",
+  "keywords": [
+   "restaurant menu size",
+   "reduce menu items",
+   "menu engineering restaurant",
+   "top selling dishes"
+  ]
+ },
+ {
+  "id": "y0305",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: my *menu photos* don't matter",
+  "beats": [
+   {
+    "say": "Myth: dish photos do not matter. A guest cannot taste the dish, so the photo does the selling.",
+    "text": "Photos *do the selling*",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "A short video or a 3D model of a dish makes it even more tempting.",
+    "text": "Add a *video* or 3D",
+    "screen": "w06-1"
+   },
+   {
+    "say": "Guests who see what is coming ask fewer questions and order with confidence.",
+    "text": "See it, *then order it*",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "Add photos in the AviQR menu editor and they show on every QR.",
+    "text": "Add once, *shows everywhere*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Do dish photos increase restaurant orders",
+  "keywords": [
+   "restaurant menu photos",
+   "dish photo menu",
+   "video dish preview",
+   "menu with pictures"
+  ]
+ },
+ {
+  "id": "y0306",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Handwritten bills vs *branded receipts*",
+  "beats": [
+   {
+    "say": "A handwritten bill looks rushed and causes arguments about the total.",
+    "text": "Handwritten = *arguments*"
+   },
+   {
+    "say": "A branded receipt has your logo, address and GSTIN, with taxes and discounts itemised.",
+    "text": "Logo, address, *GSTIN*",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Customers trust a clear bill more, and it makes your place look professional.",
+    "text": "Looks *professional*",
+    "screen": "o-billing-2"
+   },
+   {
+    "say": "You can have that with AviQR billing today.",
+    "text": "Bill like a *pro*"
+   }
+  ],
+  "title": "Handwritten bill vs branded restaurant receipt",
+  "keywords": [
+   "restaurant receipt branding",
+   "handwritten bill restaurant",
+   "restaurant gst receipt",
+   "custom receipt logo"
+  ]
+ },
+ {
+  "id": "y0307",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *staff theft* is just luck",
+  "beats": [
+   {
+    "say": "Myth: some leakage is normal. It is normal only when nobody is watching the system.",
+    "text": "Leakage is *not normal*"
+   },
+   {
+    "say": "Give every staff member a login, so every bill has a name behind it.",
+    "text": "Every bill has *a name*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Cashiers cannot change the menu, and waiters cannot touch billing.",
+    "text": "Each role sees *only its part*",
+    "screen": "r-order-viewer-1"
+   },
+   {
+    "say": "Every order stays in searchable history. That is accountability with AviQR.",
+    "text": "Nothing *goes missing*",
+    "screen": "o-history-1"
+   }
+  ],
+  "title": "Reduce billing leaks in restaurants",
+  "keywords": [
+   "restaurant billing fraud",
+   "staff theft restaurant",
+   "restaurant cash control",
+   "staff roles pos"
+  ]
+ },
+ {
+  "id": "y0308",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: what is the *cheapest* new customer?",
+  "beats": [
+   {
+    "say": "Quick quiz. What is the cheapest customer you can get? The answer is one who already visited.",
+    "text": "Cheapest: *the old one*"
+   },
+   {
+    "say": "They know your food. A reminder or reward often brings them back.",
+    "text": "A reminder *brings them back*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Birthday and anniversary wishes can go out on their own, with no manual follow up.",
+    "text": "Wishes *on autopilot*",
+    "screen": "w20-1"
+   },
+   {
+    "say": "Points and SMS campaigns both live in AviQR.",
+    "text": "Points + SMS, *one place*",
+    "screen": "o-loyalty-1"
+   }
+  ],
+  "title": "Cheapest way to get restaurant customers",
+  "keywords": [
+   "get repeat customers restaurant",
+   "restaurant customer retention",
+   "cheap restaurant marketing",
+   "loyalty and sms campaign"
+  ]
+ },
+ {
+  "id": "y0309",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: peak hour *is* all my profit",
+  "beats": [
+   {
+    "say": "Myth: only the rush hour matters. But your fixed costs run through the empty afternoon too.",
+    "text": "The empty hours *cost money*"
+   },
+   {
+    "say": "Check which hours are slow and which are peak. The chart shows it in a minute.",
+    "text": "Find *peak and dead* hours",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Offer a happy hour price in the quiet slot and send an SMS to regulars.",
+    "text": "Quiet hour, *special price*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "Both are inside AviQR, so you can test it this week.",
+    "text": "Test it *this week*"
+   }
+  ],
+  "title": "Off-peak hours restaurant strategy",
+  "keywords": [
+   "restaurant off peak hours",
+   "slow hour offers",
+   "restaurant peak hours analytics",
+   "fill empty tables"
+  ]
+ },
+ {
+  "id": "y0310",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: a QR menu *can't* take payment",
+  "beats": [
+   {
+    "say": "Myth: QR menus only show the menu. Fact: customers can order and pay from the same page.",
+    "text": "Order and *pay* in one go"
+   },
+   {
+    "say": "UPI, card, cash or wallet. Pick what suits them.",
+    "text": "UPI, card, cash, *wallet*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Prefer to pay at the counter? They show a six digit code and a QR on the confirmation screen.",
+    "text": "Pay at the *counter* code",
+    "screen": "w24-1"
+   },
+   {
+    "say": "All of this works on AviQR checkout in about thirty seconds.",
+    "text": "Checkout in *30 seconds*",
+    "screen": "w12-2"
+   }
+  ],
+  "title": "Can QR menu take payment from customers",
+  "keywords": [
+   "qr menu payment",
+   "upi payment restaurant qr",
+   "pay at counter qr order",
+   "restaurant online payment"
+  ]
+ },
+ {
+  "id": "y0311",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Phone call to *kitchen* vs KOT screen",
+  "beats": [
+   {
+    "say": "Calling or shouting to the kitchen means one order at a time and a lot of repeating.",
+    "text": "Calling = *repeating*"
+   },
+   {
+    "say": "A KOT screen lines up every order, new, cooking and ready, with no shouting.",
+    "text": "Orders in *a line*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "The kitchen login shows only the KOT. Nobody gets distracted by billing or menu.",
+    "text": "Kitchen sees *only KOT*",
+    "screen": "r-kitchen-1"
+   },
+   {
+    "say": "Swap shouting for AviQR.",
+    "text": "Quieter *kitchen*, faster food"
+   }
+  ],
+  "title": "Calling the kitchen vs a kitchen display",
+  "keywords": [
+   "kitchen display system",
+   "restaurant kot screen",
+   "restaurant kitchen communication",
+   "reduce order delay"
+  ]
+ },
+ {
+  "id": "y0312",
+  "fmt": "myth",
+  "topic": "chain",
+  "hook": "Myth: *multi-outlet* means multiple headaches",
+  "beats": [
+   {
+    "say": "Myth: more outlets means more chaos. It does, if every outlet runs on its own register and notebook.",
+    "text": "Chaos comes from *separate systems*"
+   },
+   {
+    "say": "One brand dashboard shows sales and orders across every outlet with a single login.",
+    "text": "One login, *every outlet*",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "Change a menu item once and it syncs to all outlets.",
+    "text": "Change once, *sync all*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Compare outlets side by side and see who is winning. That is AviQR for chains.",
+    "text": "Outlets *side by side*",
+    "screen": "s-6-1"
+   }
+  ],
+  "title": "Managing multiple restaurant outlets from one login",
+  "keywords": [
+   "multi outlet restaurant management",
+   "restaurant chain software",
+   "manage multiple outlets",
+   "central menu control"
+  ]
+ },
+ {
+  "id": "y0313",
+  "fmt": "myth",
+  "topic": "foodcourt",
+  "hook": "Myth: food courts *can't* share one QR",
+  "beats": [
+   {
+    "say": "Myth: every stall needs its own QR. In a food court, that means guests scanning five codes.",
+    "text": "Five stalls, *five scans*?"
+   },
+   {
+    "say": "One QR lets customers browse every vendor from a single scan.",
+    "text": "One scan, *every stall*",
+    "screen": "w11-1"
+   },
+   {
+    "say": "Onboard vendors and see the revenue share per stall without a calculator.",
+    "text": "Revenue share *per stall*",
+    "screen": "m-4-1"
+   },
+   {
+    "say": "AviQR runs the whole food court from one dashboard.",
+    "text": "One dashboard for *all vendors*",
+    "screen": "m-1-1"
+   }
+  ],
+  "title": "One QR code for a food court",
+  "keywords": [
+   "food court qr code",
+   "mall food court ordering",
+   "food court vendor management",
+   "food court revenue share"
+  ]
+ },
+ {
+  "id": "y0314",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: delivery app menus *can't* stay in sync",
+  "beats": [
+   {
+    "say": "Myth: you must update every delivery app separately. That is the old way of wasting your evening.",
+    "text": "Updating apps *one by one*"
+   },
+   {
+    "say": "Sync your menu to Zomato, Swiggy and other apps from one POS.",
+    "text": "Sync from *one POS*",
+    "screen": "w16-1"
+   },
+   {
+    "say": "An item runs out? Flip it off from the POS and stop taking orders you cannot serve.",
+    "text": "Flip items *ON or OFF*",
+    "screen": "w16-2"
+   },
+   {
+    "say": "Fewer cancellations, happier customers. AviQR does this.",
+    "text": "Fewer *cancelled orders*"
+   }
+  ],
+  "title": "Sync restaurant menu with delivery apps",
+  "keywords": [
+   "sync menu delivery apps",
+   "swiggy zomato menu update",
+   "restaurant online menu sync",
+   "item on off delivery app"
+  ]
+ },
+ {
+  "id": "y0315",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *recipe cost* is just guesswork",
+  "beats": [
+   {
+    "say": "Myth: you can eyeball the cost of a dish. Then a price hike in paneer quietly eats your margin.",
+    "text": "Eyeballing *eats margin*"
+   },
+   {
+    "say": "Track every raw material and its price, and the cost of each recipe is calculated for you.",
+    "text": "Raw materials to *real cost*",
+    "screen": "o-raw-1"
+   },
+   {
+    "say": "Now you know which dish makes money and which only looks popular.",
+    "text": "Popular is not *profitable*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Check it for your top five dishes in AviQR.",
+    "text": "Check your *top five*"
+   }
+  ],
+  "title": "How to calculate recipe cost for a dish",
+  "keywords": [
+   "recipe costing restaurant",
+   "food cost per dish",
+   "restaurant food cost calculation",
+   "raw material cost tracking"
+  ]
+ },
+ {
+  "id": "y0316",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *AI* is not for restaurants",
+  "beats": [
+   {
+    "say": "Myth: AI is only for tech companies. It also helps a restaurant owner in simple ways.",
+    "text": "AI is for *owners* too"
+   },
+   {
+    "say": "Demand forecasting tells you what to prep so you waste less.",
+    "text": "Forecast, *prep less waste*",
+    "screen": "o-ai-1"
+   },
+   {
+    "say": "An admin assistant answers questions about your own restaurant data.",
+    "text": "Ask your *own data*",
+    "screen": "w14-1"
+   },
+   {
+    "say": "AviQR includes eleven AI features inside the dashboard.",
+    "text": "11 AI features, *built in*",
+    "screen": "w14-2"
+   }
+  ],
+  "title": "AI features for restaurant owners",
+  "keywords": [
+   "ai for restaurants",
+   "restaurant demand forecasting",
+   "ai restaurant software",
+   "restaurant ai assistant"
+  ]
+ },
+ {
+  "id": "y0317",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *SMS campaigns* are spam",
+  "beats": [
+   {
+    "say": "Myth: SMS is spam. A birthday wish with an offer, sent at the right time, is a gift.",
+    "text": "The right SMS is *a gift*"
+   },
+   {
+    "say": "Group customers, such as regulars or lapsed guests, and send each a fitting message.",
+    "text": "Message the *right group*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Birthday and anniversary SMS can go out automatically.",
+    "text": "Wishes *go out alone*",
+    "screen": "w20-1"
+   },
+   {
+    "say": "No manual follow up. AviQR campaigns do it for you.",
+    "text": "No *manual* follow up",
+    "screen": "w20-2"
+   }
+  ],
+  "title": "SMS campaigns for restaurants that work",
+  "keywords": [
+   "restaurant sms marketing",
+   "birthday sms restaurant",
+   "customer sms campaign",
+   "restaurant marketing small"
+  ]
+ },
+ {
+  "id": "y0318",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Stock register vs *low-stock alerts*",
+  "beats": [
+   {
+    "say": "Stock register: you find out an ingredient is gone when the dish is already ordered.",
+    "text": "Register: *too late*"
+   },
+   {
+    "say": "Low-stock alerts warn you before you run out.",
+    "text": "Alert: *before* it runs out",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "The stock levels sit right next to your orders, so you see cause and effect.",
+    "text": "Stock next to *orders*",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "Skip the register and try inventory on AviQR.",
+    "text": "Try *live stock*"
+   }
+  ],
+  "title": "Stock register vs restaurant inventory alerts",
+  "keywords": [
+   "restaurant stock register",
+   "low stock alert",
+   "inventory management restaurant",
+   "stop running out of ingredients"
+  ]
+ },
+ {
+  "id": "y0319",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Dine-in rate vs *rooftop rate*",
+  "beats": [
+   {
+    "say": "Old way: one menu and one price for every seat, even the rooftop and the AC hall.",
+    "text": "One price for *every seat*"
+   },
+   {
+    "say": "New way: each dine-in area gets its own menu and its own pricing.",
+    "text": "Each area, *own prices*",
+    "screen": "w18-1"
+   },
+   {
+    "say": "The QR at each table opens the right menu automatically.",
+    "text": "Right menu, *right table*",
+    "screen": "o-areas-1"
+   },
+   {
+    "say": "Set it up once in AviQR.",
+    "text": "Set up *once*",
+    "screen": "o-areas-2"
+   }
+  ],
+  "title": "Different menu prices for restaurant areas",
+  "keywords": [
+   "restaurant area wise pricing",
+   "rooftop menu price",
+   "dine in area menu",
+   "different prices for ac and non ac"
+  ]
+ },
+ {
+  "id": "y0320",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Retyping your menu vs *one photo*",
+  "beats": [
+   {
+    "say": "Old way: type every dish into a system, one by one, over many evenings.",
+    "text": "Typing every dish *by hand*"
+   },
+   {
+    "say": "New way: photograph your printed menu and AI reads it for you.",
+    "text": "Photo in, *menu out*",
+    "screen": "w04-1"
+   },
+   {
+    "say": "A digital menu can be ready in under five minutes.",
+    "text": "Ready in *5 minutes*",
+    "screen": "w04-2"
+   },
+   {
+    "say": "Then check prices and photos, and print your QR.",
+    "text": "Check, then *go live*",
+    "screen": "o-ocr-2"
+   }
+  ],
+  "title": "Convert printed menu to digital menu fast",
+  "keywords": [
+   "printed menu to digital",
+   "menu digitization restaurant",
+   "ai menu scan",
+   "create qr menu fast"
+  ]
+ },
+ {
+  "id": "y0321",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Customer asks status vs *tracks it*",
+  "beats": [
+   {
+    "say": "Old way: the customer asks the waiter where their food is. Again. And again.",
+    "text": "Old: *Where is my food?*"
+   },
+   {
+    "say": "New way: the customer sees Confirmed, Preparing and Ready in real time.",
+    "text": "New: *see it live*",
+    "screen": "w07-1"
+   },
+   {
+    "say": "It refreshes in order history too, so they never need to ask.",
+    "text": "Status in *history too*",
+    "screen": "w25-1"
+   },
+   {
+    "say": "Less asking, less stress. AviQR order tracking.",
+    "text": "Less *asking*"
+   }
+  ],
+  "title": "Live order tracking for restaurant customers",
+  "keywords": [
+   "order status customer restaurant",
+   "live order tracking",
+   "customers asking order status",
+   "takeaway order tracking"
+  ]
+ },
+ {
+  "id": "y0322",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Owner approves everything vs *roles*",
+  "beats": [
+   {
+    "say": "Old way: everything needs the owner's approval, so you cannot leave the counter.",
+    "text": "Old: *owner does it all*"
+   },
+   {
+    "say": "New way: owner, manager, kitchen and cashier each have their own login.",
+    "text": "Four logins, *four jobs*",
+    "screen": "w22-1"
+   },
+   {
+    "say": "Each role sees only its own screens.",
+    "text": "Sees *only its screens*",
+    "screen": "w22-2"
+   },
+   {
+    "say": "Delegate with confidence using AviQR.",
+    "text": "Delegate, *relax*",
+    "screen": "r-manager-1"
+   }
+  ],
+  "title": "Restaurant staff roles and permissions",
+  "keywords": [
+   "restaurant staff permissions",
+   "pos user roles",
+   "cashier kitchen manager login",
+   "delegate restaurant work"
+  ]
+ },
+ {
+  "id": "y0323",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: what is your *best-selling* dish?",
+  "beats": [
+   {
+    "say": "Quick quiz. Name your best-selling dish this month. Now check if you were right.",
+    "text": "Name it. Then *check*"
+   },
+   {
+    "say": "Many owners guess wrong, because the loudest orders feel the biggest.",
+    "text": "Loud orders *mislead*"
+   },
+   {
+    "say": "Top items and revenue trends are in the analytics screen.",
+    "text": "Top items, *proof*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Look at it in AviQR and plan your specials on facts.",
+    "text": "Plan on *facts*",
+    "screen": "w19-1"
+   }
+  ],
+  "title": "How to find your best selling dish",
+  "keywords": [
+   "best selling dish restaurant",
+   "top items restaurant report",
+   "menu analytics",
+   "restaurant sales analysis"
+  ]
+ },
+ {
+  "id": "y0324",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: when is your *slowest* hour?",
+  "beats": [
+   {
+    "say": "Quick quiz. Which hour of the day is your slowest? Guess before you read on.",
+    "text": "Guess your *slowest* hour"
+   },
+   {
+    "say": "Your guess may be off. Peak hours show in charts that refresh on their own.",
+    "text": "Charts *refresh live*",
+    "screen": "o-dashboard-2"
+   },
+   {
+    "say": "Once you know, you can offer a happy hour price for that slot.",
+    "text": "Quiet hour *offer*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "AviQR shows the data and the pricing together.",
+    "text": "Data plus *action*",
+    "screen": "w19-2"
+   }
+  ],
+  "title": "How to find slowest hour of restaurant",
+  "keywords": [
+   "restaurant peak hours",
+   "slowest hour restaurant",
+   "restaurant traffic analysis",
+   "time wise sales report"
+  ]
+ },
+ {
+  "id": "y0325",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: how many *regulars* do you have?",
+  "beats": [
+   {
+    "say": "Quick quiz. How many regular customers do you actually have? Most owners guess a number.",
+    "text": "Guess? *Or know?*"
+   },
+   {
+    "say": "Customers and their spend show in your reports with every order.",
+    "text": "Revenue, items, *customers*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "Then reward them. Points on every order, with tiers up to Platinum.",
+    "text": "Reward the *loyal*",
+    "screen": "o-loyalty-2"
+   },
+   {
+    "say": "That is how AviQR turns guesses into a customer list.",
+    "text": "Guess *less*"
+   }
+  ],
+  "title": "How to count repeat customers in a restaurant",
+  "keywords": [
+   "repeat customers restaurant",
+   "customer database restaurant",
+   "restaurant customer insights",
+   "regular customers tracking"
+  ]
+ },
+ {
+  "id": "y0326",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: what does one *wrong KOT* cost?",
+  "beats": [
+   {
+    "say": "Quick quiz. What does one wrong order cost you? Say a dish costs one hundred and fifty rupees to remake.",
+    "text": "One wrong dish: *Rs 150?*"
+   },
+   {
+    "say": "Add the wait, the free dessert you offer, and a guest who never returns. It is more.",
+    "text": "Add the *lost guest*"
+   },
+   {
+    "say": "A clean digital KOT reduces misreads from handwriting and shouting.",
+    "text": "Clear *digital KOT*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "AviQR sends orders to the kitchen screen the instant they are placed.",
+    "text": "Instantly in *the kitchen*",
+    "screen": "w05-1"
+   }
+  ],
+  "title": "Cost of a wrong KOT in a restaurant",
+  "keywords": [
+   "wrong order cost restaurant",
+   "kot mistakes",
+   "restaurant order accuracy",
+   "reduce food wastage"
+  ]
+ },
+ {
+  "id": "y0327",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: good food needs *no marketing*",
+  "beats": [
+   {
+    "say": "Myth: good food markets itself. It earns the first visit and a few mentions, but people forget.",
+    "text": "People *forget*"
+   },
+   {
+    "say": "A simple SMS to a lapsed regular can bring them back this week.",
+    "text": "Remind *lapsed regulars*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Points keep them returning without you asking.",
+    "text": "Points *keep them coming*",
+    "screen": "w13-1"
+   },
+   {
+    "say": "Both are inside AviQR. No agency needed.",
+    "text": "No agency, *just AviQR*"
+   }
+  ],
+  "title": "Restaurant marketing for small owners",
+  "keywords": [
+   "restaurant marketing ideas",
+   "get more restaurant customers",
+   "small restaurant promotion",
+   "customer reminders"
+  ]
+ },
+ {
+  "id": "y0328",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *cash only* is simpler",
+  "beats": [
+   {
+    "say": "Myth: cash only keeps things simple. Fact: it keeps guests waiting for change.",
+    "text": "Cash means *change hunting*"
+   },
+   {
+    "say": "Many customers now pay by UPI, so a no UPI place loses the impulse order.",
+    "text": "No UPI, *no impulse*"
+   },
+   {
+    "say": "Offer UPI, card, cash and wallet, and let guests choose.",
+    "text": "UPI, card, cash, *wallet*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Take online payments and cash together in AviQR.",
+    "text": "Online and cash *together*",
+    "screen": "w12-2"
+   }
+  ],
+  "title": "Should a restaurant accept UPI and cards",
+  "keywords": [
+   "accept upi restaurant",
+   "cash only restaurant",
+   "restaurant payment options",
+   "card payment cafe"
+  ]
+ },
+ {
+  "id": "y0329",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *table QR codes* are a hassle",
+  "beats": [
+   {
+    "say": "Myth: table QR codes are a hassle. A worn sticker is easy to replace. Menu changes were the real hassle, and they disappear.",
+    "text": "Sticker easy, *menu changes gone*"
+   },
+   {
+    "say": "Each table QR opens your live menu, and the code does not change when prices do.",
+    "text": "Code stays, *menu changes*",
+    "screen": "o-qr-2"
+   },
+   {
+    "say": "Keep a few spare QR stickers, and you are covered.",
+    "text": "Keep *spares*"
+   },
+   {
+    "say": "AviQR gives you table QRs to print once.",
+    "text": "Print once, *never reprint*",
+    "screen": "o-qr-1"
+   }
+  ],
+  "title": "Table QR code maintenance for restaurants",
+  "keywords": [
+   "table qr code stickers",
+   "qr code restaurant management",
+   "restaurant table qr",
+   "qr code for each table"
+  ]
+ },
+ {
+  "id": "y0330",
+  "fmt": "vs",
+  "topic": "chain",
+  "hook": "Calling each outlet vs *one dashboard*",
+  "beats": [
+   {
+    "say": "Old way: call each outlet at night to ask how sales went. And hope the answer is honest.",
+    "text": "Old: *call, ask, hope*"
+   },
+   {
+    "say": "New way: open one dashboard and see sales across the whole brand.",
+    "text": "New: *one screen*",
+    "screen": "s-1-1"
+   },
+   {
+    "say": "Orders from every outlet land in one live list.",
+    "text": "All outlet orders *together*",
+    "screen": "s-4-1"
+   },
+   {
+    "say": "Compare outlets side by side in AviQR.",
+    "text": "Outlets *side by side*",
+    "screen": "s-6-2"
+   }
+  ],
+  "title": "Monitor restaurant outlets without calling",
+  "keywords": [
+   "restaurant chain reports",
+   "multi outlet dashboard",
+   "outlet comparison restaurant",
+   "restaurant franchise software"
+  ]
+ },
+ {
+  "id": "y0331",
+  "fmt": "vs",
+  "topic": "chain",
+  "hook": "Price list per outlet vs *sync once*",
+  "beats": [
+   {
+    "say": "Old way: send a new price list to every outlet and hope they all update it.",
+    "text": "Old: *send and hope*"
+   },
+   {
+    "say": "New way: change the menu once and it syncs to every outlet.",
+    "text": "New: *change once*",
+    "screen": "s-3-1"
+   },
+   {
+    "say": "Pause an outlet or activate it in a tap.",
+    "text": "Pause an outlet *in a tap*",
+    "screen": "s-2-1"
+   },
+   {
+    "say": "Brand settings apply everywhere. That is AviQR for chains.",
+    "text": "One brand, *one setting*",
+    "screen": "s-7-1"
+   }
+  ],
+  "title": "Update menu across all restaurant outlets",
+  "keywords": [
+   "sync menu all outlets",
+   "restaurant chain menu update",
+   "central menu management",
+   "multi outlet menu control"
+  ]
+ },
+ {
+  "id": "y0332",
+  "fmt": "vs",
+  "topic": "foodcourt",
+  "hook": "Stall registers vs *one food court report*",
+  "beats": [
+   {
+    "say": "Old way: collect each stall's sales slip at the end of the day and add them up.",
+    "text": "Old: *slips at midnight*"
+   },
+   {
+    "say": "New way: sales by vendor and day, ready to share.",
+    "text": "New: *report ready*",
+    "screen": "m-6-1"
+   },
+   {
+    "say": "Revenue share per vendor is calculated automatically.",
+    "text": "Share *calculated for you*",
+    "screen": "m-4-2"
+   },
+   {
+    "say": "Run it all from one AviQR dashboard.",
+    "text": "One food court, *one dashboard*",
+    "screen": "m-1-2"
+   }
+  ],
+  "title": "Food court sales reports by vendor",
+  "keywords": [
+   "food court report",
+   "food court vendor sales",
+   "mall food court management",
+   "food court billing"
+  ]
+ },
+ {
+  "id": "y0333",
+  "fmt": "vs",
+  "topic": "foodcourt",
+  "hook": "Separate QR per stall vs *one QR*",
+  "beats": [
+   {
+    "say": "Old way: one QR per stall, and guests scan each one separately.",
+    "text": "Old: *scan, scan, scan*"
+   },
+   {
+    "say": "New way: one QR for the whole food court and customers browse every stall.",
+    "text": "New: *one QR*",
+    "screen": "w11-2"
+   },
+   {
+    "say": "Vendors can be onboarded and managed from one place.",
+    "text": "Manage *each vendor*",
+    "screen": "m-2-1"
+   },
+   {
+    "say": "AviQR food court tools do all this.",
+    "text": "Built for *food courts*",
+    "screen": "m-2-2"
+   }
+  ],
+  "title": "One QR vs separate QR for each food stall",
+  "keywords": [
+   "food court qr",
+   "single qr food court",
+   "vendor onboarding food court",
+   "mall qr ordering"
+  ]
+ },
+ {
+  "id": "y0334",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *itemised bills* confuse customers",
+  "beats": [
+   {
+    "say": "Myth: customers dislike service charge. They dislike surprises, not clarity.",
+    "text": "They dislike *surprise*"
+   },
+   {
+    "say": "An itemised bill shows food, discount, service charge and tax line by line.",
+    "text": "Line by line, *no surprise*",
+    "screen": "w08-2"
+   },
+   {
+    "say": "Your logo and GSTIN on top show you are a proper business.",
+    "text": "Logo and *GSTIN*",
+    "screen": "w26-2"
+   },
+   {
+    "say": "Print it from AviQR billing.",
+    "text": "Bill *clearly*",
+    "screen": "o-billing-2"
+   }
+  ],
+  "title": "Itemised restaurant bill for service charge and discount",
+  "keywords": [
+   "restaurant service charge bill",
+   "itemised restaurant bill",
+   "restaurant discount billing",
+   "transparent restaurant bill"
+  ]
+ },
+ {
+  "id": "y0335",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *veg guests* find things easily",
+  "beats": [
+   {
+    "say": "Myth: guests can find veg items easily on a long menu. A long paper menu means hunting.",
+    "text": "Hunting for *veg*"
+   },
+   {
+    "say": "With a one tap veg filter the whole menu narrows to veg items.",
+    "text": "One tap, *only veg*",
+    "screen": "c-veg-1"
+   },
+   {
+    "say": "Then browse starters, mains and breads by category.",
+    "text": "Starters, mains, *breads*",
+    "screen": "c-categories-2"
+   },
+   {
+    "say": "Your AviQR menu has it ready.",
+    "text": "Veg filter, *ready*",
+    "screen": "w27-1"
+   }
+  ],
+  "title": "Veg filter on QR menu",
+  "keywords": [
+   "veg filter menu",
+   "veg friendly restaurant menu",
+   "qr menu filter",
+   "easy menu browsing"
+  ]
+ },
+ {
+  "id": "y0336",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Old habit to drop: *shouting* orders",
+  "beats": [
+   {
+    "say": "One old habit to drop is shouting orders across the kitchen. It works in a small place and fails in rush.",
+    "text": "Shouting fails in *rush hour*"
+   },
+   {
+    "say": "A kitchen display shows every order in the order they came.",
+    "text": "One *clear* list",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "The cook taps accept and the order moves to cooking.",
+    "text": "Tap, *then cook*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "AviQR has it with the billing. Quieter and faster.",
+    "text": "Quieter, *faster*"
+   }
+  ],
+  "title": "Stop shouting orders in the restaurant kitchen",
+  "keywords": [
+   "restaurant kitchen communication",
+   "kitchen orders system",
+   "reduce kitchen chaos",
+   "restaurant workflow"
+  ]
+ },
+ {
+  "id": "y0337",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Old habit to drop: *reprinting* menus",
+  "beats": [
+   {
+    "say": "Every price change and every new dish used to mean a new print run.",
+    "text": "Each change = *a print bill*"
+   },
+   {
+    "say": "Update the menu once and every QR code shows it instantly.",
+    "text": "Update, *live everywhere*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Also mark an item unavailable the moment it sells out.",
+    "text": "Sold out? *Switch it off*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Use AviQR and spend that printing money on ingredients.",
+    "text": "Spend on *ingredients*"
+   }
+  ],
+  "title": "Stop reprinting restaurant menus",
+  "keywords": [
+   "stop reprinting menu",
+   "menu printing cost",
+   "update menu without printing",
+   "digital menu update"
+  ]
+ },
+ {
+  "id": "y0338",
+  "fmt": "tip",
+  "topic": "restaurant",
+  "hook": "Old habit to drop: *guessing* stock",
+  "beats": [
+   {
+    "say": "Guessing stock leads to two problems: running out, or over ordering and wasting.",
+    "text": "Out of stock or *wastage*"
+   },
+   {
+    "say": "Track raw materials and see stock levels next to orders.",
+    "text": "Stock beside *orders*",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "Low-stock alerts tell you to reorder before it is too late.",
+    "text": "Alert *before* empty",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Do it in AviQR.",
+    "text": "Stop *guessing*"
+   }
+  ],
+  "title": "Stop guessing restaurant inventory",
+  "keywords": [
+   "restaurant inventory tips",
+   "stock management restaurant",
+   "reduce food wastage",
+   "raw material stock"
+  ]
+ },
+ {
+  "id": "y0339",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *small orders* aren't worth tracking",
+  "beats": [
+   {
+    "say": "Myth: small orders are not worth tracking. A hundred small orders a day is your whole business.",
+    "text": "100 small orders = *your business*"
+   },
+   {
+    "say": "Every order stays in searchable history by date, table or customer.",
+    "text": "Search by date, *table*, customer",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "When a customer says they were overcharged, you find the order in seconds.",
+    "text": "Find it in *seconds*",
+    "screen": "o-history-2"
+   },
+   {
+    "say": "AviQR keeps nothing lost.",
+    "text": "Nothing *gets lost*"
+   }
+  ],
+  "title": "Why track every order in a small cafe",
+  "keywords": [
+   "track every order restaurant",
+   "cafe order history",
+   "small cafe billing",
+   "searchable order history"
+  ]
+ },
+ {
+  "id": "y0340",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *takeaway* doesn't need a system",
+  "beats": [
+   {
+    "say": "Myth: takeaway is simple and needs no system. Until three people ask for the same parcel.",
+    "text": "Which *parcel* is whose?"
+   },
+   {
+    "say": "Give each order a code and let the customer track it.",
+    "text": "Code + *tracking*",
+    "screen": "w07-2"
+   },
+   {
+    "say": "Takeaway bills sit with dine-in and delivery in one list.",
+    "text": "Dine-in, takeaway, *delivery*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "AviQR keeps all of them together.",
+    "text": "One *list*"
+   }
+  ],
+  "title": "Takeaway order management for restaurants",
+  "keywords": [
+   "takeaway order management",
+   "restaurant takeaway billing",
+   "pickup code restaurant",
+   "takeaway tracking"
+  ]
+ },
+ {
+  "id": "y0341",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *regulars* already know the new dishes",
+  "beats": [
+   {
+    "say": "Myth: regulars know the menu already. They also order the same dish for years, because nobody told them about the new ones.",
+    "text": "Regulars *miss* new dishes"
+   },
+   {
+    "say": "Add the new dish with a photo and it appears for everyone at once.",
+    "text": "New dish, *photo, live*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Send an SMS to a customer group about it.",
+    "text": "SMS the *right group*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "AviQR does both.",
+    "text": "Both in *one place*"
+   }
+  ],
+  "title": "Promote new dishes to regular customers",
+  "keywords": [
+   "new dish launch restaurant",
+   "restaurant menu update customers",
+   "promote new items",
+   "restaurant repeat customers"
+  ]
+ },
+ {
+  "id": "y0342",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: everyone reads *English* menus",
+  "beats": [
+   {
+    "say": "Myth: everyone reads English menus. In many places, half your guests prefer Hindi, Tamil or Telugu.",
+    "text": "Guests prefer *their language*"
+   },
+   {
+    "say": "The QR menu shows in nine Indian languages and the guest picks.",
+    "text": "9 languages, *guest picks*",
+    "screen": "w02-1"
+   },
+   {
+    "say": "Your menu translates automatically.",
+    "text": "Auto *translated*",
+    "screen": "w02-2"
+   },
+   {
+    "say": "Turn it on in AviQR.",
+    "text": "Turn it *on*",
+    "screen": "c-language-2"
+   }
+  ],
+  "title": "Multilingual QR menu for restaurants",
+  "keywords": [
+   "multilingual menu restaurant",
+   "qr menu hindi tamil",
+   "menu in local language",
+   "tourist friendly restaurant"
+  ]
+ },
+ {
+  "id": "y0343",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *3D dish previews* are a gimmick",
+  "beats": [
+   {
+    "say": "Myth: 3D and video dishes are a gimmick. For a guest who has never tried a dish, they remove doubt.",
+    "text": "Doubt *kills* orders",
+    "screen": "w06-1"
+   },
+   {
+    "say": "A short video shows the portion and the sizzle better than any description.",
+    "text": "Show the *portion*",
+    "screen": "c-media-1"
+   },
+   {
+    "say": "A 3D model can be rotated to see every side.",
+    "text": "Rotate it, *then order*",
+    "screen": "c-media-2"
+   },
+   {
+    "say": "Add them to your AviQR menu for your signature dishes only.",
+    "text": "Start with *signature* dishes",
+    "screen": "w06-2"
+   }
+  ],
+  "title": "Are 3D and video dish previews worth it",
+  "keywords": [
+   "3d dish preview menu",
+   "video menu restaurant",
+   "qr menu 3d",
+   "restaurant menu video"
+  ]
+ },
+ {
+  "id": "y0344",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *add-ons* complicate billing",
+  "beats": [
+   {
+    "say": "Myth: add-ons make billing messy. Without a system, yes. Extra cheese gets forgotten and you lose money.",
+    "text": "Forgotten add-ons *cost you*"
+   },
+   {
+    "say": "Set variations and add-ons once, each with its own price.",
+    "text": "Own price, *set once*",
+    "screen": "o-variations-1"
+   },
+   {
+    "say": "Customers pick size and extras themselves, and the total updates.",
+    "text": "Total *updates itself*",
+    "screen": "w15-1"
+   },
+   {
+    "say": "Do it once in AviQR and use it at every table.",
+    "text": "Used at *every table*",
+    "screen": "o-variations-2"
+   }
+  ],
+  "title": "Menu variations and add-ons billing",
+  "keywords": [
+   "menu add ons restaurant",
+   "variations pricing restaurant",
+   "extra cheese add on billing",
+   "restaurant menu options"
+  ]
+ },
+ {
+  "id": "y0345",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *a counter* needs a long queue to work",
+  "beats": [
+   {
+    "say": "Myth: queues at the counter are normal. They are normal only when each bill takes a minute.",
+    "text": "A minute per bill = *a queue*"
+   },
+   {
+    "say": "Give every item a short code so the cashier types two letters.",
+    "text": "Two letters, *one item*",
+    "screen": "o-shortcodes-1"
+   },
+   {
+    "say": "Faster checkout for staff and customers alike.",
+    "text": "Faster *checkout*",
+    "screen": "w17-2"
+   },
+   {
+    "say": "AviQR has quick bill shortcodes ready for you.",
+    "text": "Cut the *queue*",
+    "screen": "r-cashier-1"
+   }
+  ],
+  "title": "Speed up restaurant counter billing",
+  "keywords": [
+   "restaurant counter billing speed",
+   "quick bill shortcodes",
+   "reduce billing queue",
+   "cafe billing counter"
+  ]
+ },
+ {
+  "id": "y0346",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *reports* are for accountants",
+  "beats": [
+   {
+    "say": "Myth: reports are for the accountant. A report is how you spot the problem before it grows.",
+    "text": "Reports spot *problems*"
+   },
+   {
+    "say": "Revenue, items and customers appear in one place, ready whenever you are.",
+    "text": "Ready *whenever you are*",
+    "screen": "o-reports-2"
+   },
+   {
+    "say": "Check it for ten minutes every Monday and note one change.",
+    "text": "10 minutes, *one change*"
+   },
+   {
+    "say": "Open your reports in AviQR this week.",
+    "text": "Open it *this week*",
+    "screen": "o-reports-1"
+   }
+  ],
+  "title": "Restaurant reports every owner should read",
+  "keywords": [
+   "restaurant reports owner",
+   "sales report restaurant",
+   "restaurant revenue report",
+   "restaurant daily report"
+  ]
+ },
+ {
+  "id": "y0347",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: my *kitchen* can't use a screen",
+  "beats": [
+   {
+    "say": "Myth: the cooks will not use a screen. Hands are busy and wet. So keep the screen simple.",
+    "text": "Keep it *simple*"
+   },
+   {
+    "say": "The kitchen login shows only the KOT. New, cooking and ready.",
+    "text": "Only the *KOT*",
+    "screen": "r-kitchen-2"
+   },
+   {
+    "say": "One tap to accept and start cooking.",
+    "text": "One *tap*",
+    "screen": "o-kot-2"
+   },
+   {
+    "say": "Test it for one shift with AviQR.",
+    "text": "Test one *shift*"
+   }
+  ],
+  "title": "Kitchen staff using a kitchen display screen",
+  "keywords": [
+   "kitchen display restaurant staff",
+   "kot screen cooks",
+   "kitchen login",
+   "restaurant kitchen technology"
+  ]
+ },
+ {
+  "id": "y0348",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *waiters* will be replaced by QR",
+  "beats": [
+   {
+    "say": "Myth: QR ordering replaces waiters. Fact: it replaces the order pad, not the person.",
+    "text": "Replaces the *pad*, not you"
+   },
+   {
+    "say": "Waiters get an order viewer to see orders as they come.",
+    "text": "See orders *as they come*",
+    "screen": "r-order-viewer-1"
+   },
+   {
+    "say": "They cannot change billing or the menu, so nothing breaks.",
+    "text": "Can't change *billing*",
+    "screen": "r-order-viewer-2"
+   },
+   {
+    "say": "Staff serve, check and upsell. AviQR handles the typing.",
+    "text": "Serve, *don't type*"
+   }
+  ],
+  "title": "Will QR ordering replace waiters",
+  "keywords": [
+   "qr ordering waiters",
+   "restaurant staff and qr menu",
+   "waiter role restaurant",
+   "table service qr"
+  ]
+ },
+ {
+  "id": "y0349",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *free* tools are enough",
+  "beats": [
+   {
+    "say": "Myth: free means you cannot get real software. Start free, then pay only when it works for you.",
+    "text": "Start free, *then decide*"
+   },
+   {
+    "say": "You can turn any menu link into a printable QR code without a signup.",
+    "text": "Free QR, *no signup*",
+    "screen": "w28-1"
+   },
+   {
+    "say": "Try the full system on your own tables.",
+    "text": "Try it on *your tables*",
+    "screen": "w28-2"
+   },
+   {
+    "say": "AviQR starts free.",
+    "text": "Start *free*",
+    "screen": "w30-1"
+   }
+  ],
+  "title": "Free restaurant software what to expect",
+  "keywords": [
+   "free restaurant software",
+   "free qr menu maker",
+   "free qr code generator menu",
+   "start free restaurant pos"
+  ]
+ },
+ {
+  "id": "y0350",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *we're too busy* to set up software",
+  "beats": [
+   {
+    "say": "Myth: setup takes weeks. The slowest step is typing the menu, so skip it.",
+    "text": "Skip the *typing*"
+   },
+   {
+    "say": "Photograph your printed menu and AI builds the digital one.",
+    "text": "Photo to *menu*",
+    "screen": "w04-1"
+   },
+   {
+    "say": "Set your tax, hours and receipt in one settings page.",
+    "text": "One *settings* page",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "Go live between lunch and dinner with AviQR.",
+    "text": "Between *lunch and dinner*",
+    "screen": "o-ocr-2"
+   }
+  ],
+  "title": "How long does restaurant software setup take",
+  "keywords": [
+   "restaurant software setup time",
+   "quick pos setup",
+   "digitize menu in minutes",
+   "restaurant onboarding"
+  ]
+ },
+ {
+  "id": "y0351",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *discount SMS* only works for chains",
+  "beats": [
+   {
+    "say": "Myth: only big brands can run SMS offers. A single cafe with a list of two hundred customers can too.",
+    "text": "200 customers *is enough*"
+   },
+   {
+    "say": "Send to customer groups, like regulars who have not been back.",
+    "text": "Group *then send*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Keep the message short and add a reason to come.",
+    "text": "A *reason* to come"
+   },
+   {
+    "say": "AviQR sends campaigns without manual follow up.",
+    "text": "No *manual* work",
+    "screen": "o-campaigns-2"
+   }
+  ],
+  "title": "Customer SMS for single restaurant",
+  "keywords": [
+   "single restaurant sms marketing",
+   "customer groups sms",
+   "send offers restaurant customers",
+   "restaurant customer list"
+  ]
+ },
+ {
+  "id": "y0352",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: my *menu* is too complex for QR",
+  "beats": [
+   {
+    "say": "Myth: my menu has two hundred items and will not fit on a phone. It does, with search and categories.",
+    "text": "200 items *fit fine*"
+   },
+   {
+    "say": "Guests search the whole menu with photos and prices.",
+    "text": "Search the *whole menu*",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "They can also jump by category.",
+    "text": "Jump by *category*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "AviQR makes a long menu easy to browse.",
+    "text": "Long menu, *easy browse*"
+   }
+  ],
+  "title": "Complex menus on a QR menu",
+  "keywords": [
+   "qr menu for large menu",
+   "menu categories qr",
+   "search menu qr",
+   "restaurant menu organise"
+  ]
+ },
+ {
+  "id": "y0353",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *festival prices* mean manual work",
+  "beats": [
+   {
+    "say": "Myth: festival pricing means reprinting at midnight. It does not need to.",
+    "text": "No midnight *reprint*"
+   },
+   {
+    "say": "Set weekend, festival or happy hour prices ahead of time.",
+    "text": "Set *ahead of time*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "They switch automatically by time and date.",
+    "text": "Switch on *their own*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "That is dynamic pricing in AviQR.",
+    "text": "Autopilot *pricing*"
+   }
+  ],
+  "title": "Festival and weekend pricing on autopilot",
+  "keywords": [
+   "festival pricing restaurant",
+   "weekend menu price",
+   "dynamic pricing restaurant",
+   "happy hour pricing"
+  ]
+ },
+ {
+  "id": "y0354",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *small cafes* can't afford staff logins",
+  "beats": [
+   {
+    "say": "Myth: logins are for big teams. Even three people share one password, and then no one is accountable.",
+    "text": "Shared password = *no owner*"
+   },
+   {
+    "say": "Give each person their own login and role.",
+    "text": "Each person, *own login*",
+    "screen": "o-staff-1"
+   },
+   {
+    "say": "Each one sees only what they need.",
+    "text": "Sees *only* what they need",
+    "screen": "o-staff-2"
+   },
+   {
+    "say": "Set it up in AviQR in a few minutes.",
+    "text": "A few *minutes*"
+   }
+  ],
+  "title": "Staff logins for small cafe",
+  "keywords": [
+   "staff login cafe",
+   "pos login cashier",
+   "restaurant staff access",
+   "staff roles small restaurant"
+  ]
+ },
+ {
+  "id": "y0355",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Counting cash at night vs *live revenue*",
+  "beats": [
+   {
+    "say": "Old way: count cash at night and find out how the day went. New way: watch it happen.",
+    "text": "Old: *night*. New: *now*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Revenue, active orders and new customers on one screen.",
+    "text": "Revenue, orders, *customers*",
+    "screen": "o-dashboard-2"
+   },
+   {
+    "say": "Charts refresh on their own, so you do not have to ask anyone.",
+    "text": "Charts *refresh*"
+   },
+   {
+    "say": "That is the AviQR dashboard.",
+    "text": "Know it *live*"
+   }
+  ],
+  "title": "Daily revenue tracking for restaurants",
+  "keywords": [
+   "daily revenue restaurant",
+   "restaurant cash count",
+   "live sales dashboard",
+   "restaurant revenue tracking"
+  ]
+ },
+ {
+  "id": "y0356",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Guessing prep vs *demand forecast*",
+  "beats": [
+   {
+    "say": "Old way: prep by feel and throw away what is left. New way: prep from a forecast.",
+    "text": "Old: *feel*. New: *forecast*",
+    "screen": "o-ai-1"
+   },
+   {
+    "say": "Forecasting uses your own order patterns to suggest what to expect.",
+    "text": "Your *own patterns*"
+   },
+   {
+    "say": "Less waste, fewer sold-out dishes.",
+    "text": "Less *waste*",
+    "screen": "w14-1"
+   },
+   {
+    "say": "That is one of AviQR's AI features.",
+    "text": "AI inside *AviQR*",
+    "screen": "w14-2"
+   }
+  ],
+  "title": "Demand forecasting for restaurant prep",
+  "keywords": [
+   "restaurant demand forecast",
+   "reduce food wastage",
+   "restaurant prep planning",
+   "ai forecasting restaurant"
+  ]
+ },
+ {
+  "id": "y0357",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Wrong stock count vs *recipe-linked stock*",
+  "beats": [
+   {
+    "say": "Old way: count the stock monthly and wonder why it does not match. New way: stock and recipes live together.",
+    "text": "Old: *count*. New: *connected*"
+   },
+   {
+    "say": "Track every raw material and its real cost per dish.",
+    "text": "Cost per *dish*",
+    "screen": "w21-1"
+   },
+   {
+    "say": "Low-stock alerts come automatically.",
+    "text": "Alerts *come to you*",
+    "screen": "w21-2"
+   },
+   {
+    "say": "Check it in AviQR.",
+    "text": "One *system*",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "Recipe costing and stock together",
+  "keywords": [
+   "recipe linked inventory",
+   "raw material tracking",
+   "recipe cost software",
+   "restaurant stock and cost"
+  ]
+ },
+ {
+  "id": "y0358",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Waiting for the bill vs *pay from phone*",
+  "beats": [
+   {
+    "say": "Old way: wave at the waiter, wait for the bill, then wait for the machine.",
+    "text": "Old: *wave and wait*"
+   },
+   {
+    "say": "New way: the guest pays from the same QR page, by UPI, card or wallet.",
+    "text": "New: *pay on the phone*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Checkout takes around thirty seconds.",
+    "text": "About *30 seconds*",
+    "screen": "w12-2"
+   },
+   {
+    "say": "Tables turn faster with AviQR.",
+    "text": "Faster *table turns*"
+   }
+  ],
+  "title": "Pay from phone at restaurant table",
+  "keywords": [
+   "pay from phone restaurant",
+   "qr table payment",
+   "upi payment table",
+   "fast checkout restaurant"
+  ]
+ },
+ {
+  "id": "y0359",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Memorised prices vs *shared price list*",
+  "beats": [
+   {
+    "say": "Old way: staff remember prices, and each remembers a different one.",
+    "text": "Old: *everyone remembers different*"
+   },
+   {
+    "say": "New way: one menu with prices, photos and availability that everyone uses.",
+    "text": "New: *one menu*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Change a price once and billing and QR both follow.",
+    "text": "Change *once*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "No argument at the counter with AviQR.",
+    "text": "No *arguments*"
+   }
+  ],
+  "title": "Single price list for restaurant staff",
+  "keywords": [
+   "restaurant price list",
+   "menu price consistency",
+   "wrong price billing",
+   "restaurant staff price mistakes"
+  ]
+ },
+ {
+  "id": "y0360",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Toss the stub vs *searchable history*",
+  "beats": [
+   {
+    "say": "Old way: search a pile of bill books when a guest disputes the total.",
+    "text": "Old: *dig through paper*"
+   },
+   {
+    "say": "New way: search by date, table or customer.",
+    "text": "New: *search in seconds*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Nothing gets lost, even months later.",
+    "text": "Nothing *lost*",
+    "screen": "o-history-2"
+   },
+   {
+    "say": "Order history is built into AviQR.",
+    "text": "Built in *to AviQR*"
+   }
+  ],
+  "title": "Find old orders and bills quickly",
+  "keywords": [
+   "restaurant order history",
+   "find old bill restaurant",
+   "order search by table",
+   "restaurant billing records"
+  ]
+ },
+ {
+  "id": "y0361",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Dishes in your head vs *a live menu*",
+  "beats": [
+   {
+    "say": "Old way: the waiter says sorry, we are out of that, after the guest has chosen it.",
+    "text": "Old: *sorry, it's out*"
+   },
+   {
+    "say": "New way: switch the item off and no QR shows it.",
+    "text": "New: *off in a tap*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "The change reaches every QR code at once.",
+    "text": "Reaches *every QR*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Happier guests, fewer awkward moments with AviQR.",
+    "text": "Fewer *awkward moments*"
+   }
+  ],
+  "title": "Mark dish unavailable instantly on menu",
+  "keywords": [
+   "mark item unavailable",
+   "menu availability restaurant",
+   "sold out dish menu",
+   "live menu management"
+  ]
+ },
+ {
+  "id": "y0362",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Manager on the floor vs *manager login*",
+  "beats": [
+   {
+    "say": "Old way: the manager asks the owner for every small approval. New way: they run the floor themselves.",
+    "text": "Old: *ask the owner*"
+   },
+   {
+    "say": "A manager login runs day to day operations.",
+    "text": "Runs *the floor*",
+    "screen": "r-manager-1"
+   },
+   {
+    "say": "It leaves out the owner's settings.",
+    "text": "Without *owner's settings*",
+    "screen": "r-manager-2"
+   },
+   {
+    "say": "Give them the role in AviQR.",
+    "text": "Role, *not keys*"
+   }
+  ],
+  "title": "Restaurant manager login for operations",
+  "keywords": [
+   "restaurant manager login",
+   "manager role pos",
+   "daily operations restaurant",
+   "delegate restaurant management"
+  ]
+ },
+ {
+  "id": "y0363",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Menu editor shares password vs *own role*",
+  "beats": [
+   {
+    "say": "Old way: the owner's login is shared with whoever updates the menu. Risky.",
+    "text": "Old: *shared owner login*"
+   },
+   {
+    "say": "New way: a menu editor login edits the menu and nothing else.",
+    "text": "New: *edit menu only*",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "They cannot see billing or reports.",
+    "text": "No *billing access*",
+    "screen": "r-menu-editor-2"
+   },
+   {
+    "say": "AviQR keeps you safe and flexible.",
+    "text": "Safe, *flexible*"
+   }
+  ],
+  "title": "Menu editor role for restaurant staff",
+  "keywords": [
+   "menu editor login",
+   "restaurant menu access",
+   "staff role menu",
+   "safe menu editing"
+  ]
+ },
+ {
+  "id": "y0364",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Wait for the waiter vs *scan and order*",
+  "beats": [
+   {
+    "say": "Old way: the guest waits to be noticed, waves, then waits again.",
+    "text": "Old: *wave, wait*"
+   },
+   {
+    "say": "New way: scan, browse, add to cart, and send the order.",
+    "text": "New: *scan, add, send*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "Customers can search, filter, and see photos.",
+    "text": "Search, *filter, photos*",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "AviQR gives you that without an app.",
+    "text": "No *app*",
+    "screen": "w01-1"
+   }
+  ],
+  "title": "Customer self ordering with QR menu",
+  "keywords": [
+   "scan and order restaurant",
+   "qr table ordering",
+   "self service restaurant",
+   "customer order from phone"
+  ]
+ },
+ {
+  "id": "y0365",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: which dish *loses* money?",
+  "beats": [
+   {
+    "say": "Quick quiz. Which dish on your menu loses you money? Many owners cannot answer.",
+    "text": "Many owners *can't say*"
+   },
+   {
+    "say": "The reason is cost. Raw material prices change but menu prices stay.",
+    "text": "Cost *moves*, price doesn't"
+   },
+   {
+    "say": "Recipe costing shows the real cost per dish.",
+    "text": "Real cost *per dish*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Check it in AviQR and fix the price or the recipe.",
+    "text": "Fix *price or recipe*",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "Find restaurant dishes that lose money",
+  "keywords": [
+   "menu profitability",
+   "dish cost vs price",
+   "recipe costing",
+   "loss making dishes restaurant"
+  ]
+ },
+ {
+  "id": "y0366",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: do you know *who* ordered most?",
+  "beats": [
+   {
+    "say": "Quick quiz. Who is your highest spending customer this month?",
+    "text": "Who's your *top* customer?"
+   },
+   {
+    "say": "Customer spend analysis shows who orders and how much.",
+    "text": "Spend by *customer*",
+    "screen": "w19-2"
+   },
+   {
+    "say": "Once you know, reward them with loyalty tiers.",
+    "text": "Reward *loyal guests*",
+    "screen": "w13-2"
+   },
+   {
+    "say": "AviQR connects the data and the reward.",
+    "text": "Know, then *reward*"
+   }
+  ],
+  "title": "Know your top customers restaurant",
+  "keywords": [
+   "top customers restaurant",
+   "customer spend analysis",
+   "restaurant customer data",
+   "vip customers cafe"
+  ]
+ },
+ {
+  "id": "y0367",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: how many orders are *still pending*?",
+  "beats": [
+   {
+    "say": "Quick quiz. Right now, how many orders are pending? If you cannot tell without asking, that is a gap.",
+    "text": "Can you *tell instantly*?"
+   },
+   {
+    "say": "One live list shows dine-in, takeaway and delivery together.",
+    "text": "All orders *together*",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Filter by new, preparing or ready in a tap.",
+    "text": "Filter in *a tap*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "Open it on AviQR.",
+    "text": "See it *now*"
+   }
+  ],
+  "title": "See pending restaurant orders at a glance",
+  "keywords": [
+   "pending orders restaurant",
+   "order status filter",
+   "live order list",
+   "restaurant order management"
+  ]
+ },
+ {
+  "id": "y0368",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: can a guest *find* your dish fast?",
+  "beats": [
+   {
+    "say": "Quick quiz. How long does a guest take to find paneer tikka on your menu?",
+    "text": "How long to *find a dish*?"
+   },
+   {
+    "say": "On paper they flip through pages. On a QR menu they search.",
+    "text": "Flip vs *search*",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "Photos and prices appear for every dish.",
+    "text": "Photos and *prices*",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "That is how AviQR menus work.",
+    "text": "Find it *fast*"
+   }
+  ],
+  "title": "Make restaurant menu easy to search",
+  "keywords": [
+   "menu search restaurant",
+   "qr menu search",
+   "find dish quickly",
+   "menu user experience"
+  ]
+ },
+ {
+  "id": "y0369",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: what does *one reprint* cost?",
+  "beats": [
+   {
+    "say": "Quick quiz. What did your last menu reprint cost? Add the design, print, and the time.",
+    "text": "Add up *your last reprint*"
+   },
+   {
+    "say": "Now multiply by every price change this year.",
+    "text": "Times *every change*"
+   },
+   {
+    "say": "A QR menu changes without any reprint.",
+    "text": "No *reprint*",
+    "screen": "w03-2"
+   },
+   {
+    "say": "AviQR gives one QR to print once.",
+    "text": "One QR, *once*",
+    "screen": "w03-1"
+   }
+  ],
+  "title": "Menu printing cost for restaurants",
+  "keywords": [
+   "menu printing cost",
+   "reprint menu cost",
+   "restaurant menu update",
+   "why digital menu"
+  ]
+ },
+ {
+  "id": "y0370",
+  "fmt": "myth",
+  "topic": "chain",
+  "hook": "Myth: *every outlet* needs its own QR plan",
+  "beats": [
+   {
+    "say": "Myth: every outlet needs a separate QR plan. Outlet QR codes can be managed centrally.",
+    "text": "Managed *centrally*",
+    "screen": "s-5-1"
+   },
+   {
+    "say": "Print once for each outlet and they keep working.",
+    "text": "Printed *once*",
+    "screen": "s-5-2"
+   },
+   {
+    "say": "Menu changes reach all outlets together.",
+    "text": "Synced *everywhere*",
+    "screen": "s-3-2"
+   },
+   {
+    "say": "AviQR handles it for brands.",
+    "text": "One brand, *one plan*"
+   }
+  ],
+  "title": "QR codes for restaurant chains",
+  "keywords": [
+   "outlet qr codes",
+   "restaurant chain qr",
+   "multi outlet qr menu",
+   "central qr management"
+  ]
+ },
+ {
+  "id": "y0371",
+  "fmt": "myth",
+  "topic": "chain",
+  "hook": "Myth: *brand control* means micromanaging",
+  "beats": [
+   {
+    "say": "Myth: to control a brand you must be at every outlet. Not if settings flow down.",
+    "text": "Settings *flow down*",
+    "screen": "s-7-1"
+   },
+   {
+    "say": "Apply brand settings to every outlet in one place.",
+    "text": "One place, *every outlet*",
+    "screen": "s-7-2"
+   },
+   {
+    "say": "Pause or activate an outlet in a tap.",
+    "text": "Pause *in a tap*",
+    "screen": "s-2-1"
+   },
+   {
+    "say": "AviQR gives control without chasing.",
+    "text": "Control, *no chasing*"
+   }
+  ],
+  "title": "Brand control without micromanaging outlets",
+  "keywords": [
+   "restaurant brand consistency",
+   "outlet management",
+   "restaurant franchise control",
+   "multi outlet settings"
+  ]
+ },
+ {
+  "id": "y0372",
+  "fmt": "myth",
+  "topic": "chain",
+  "hook": "Myth: *outlet comparison* needs a data team",
+  "beats": [
+   {
+    "say": "Myth: comparing outlets needs analysts. It needs one report.",
+    "text": "One *report*",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "See outlets side by side and spot the weak one.",
+    "text": "Spot the *weak one*",
+    "screen": "s-6-2"
+   },
+   {
+    "say": "Then check its orders in the brand list.",
+    "text": "Check its *orders*",
+    "screen": "s-4-1"
+   },
+   {
+    "say": "AviQR multi-outlet reports do this.",
+    "text": "Reports *built in*"
+   }
+  ],
+  "title": "Compare restaurant outlet performance",
+  "keywords": [
+   "compare outlets restaurant",
+   "outlet performance report",
+   "multi outlet reports",
+   "restaurant chain analytics"
+  ]
+ },
+ {
+  "id": "y0373",
+  "fmt": "myth",
+  "topic": "foodcourt",
+  "hook": "Myth: *vendor commissions* need a calculator",
+  "beats": [
+   {
+    "say": "Myth: commission math must be done by hand. It is the usual source of arguments with vendors.",
+    "text": "Hand math = *arguments*"
+   },
+   {
+    "say": "Revenue share is tracked per vendor automatically.",
+    "text": "Per vendor, *automatic*",
+    "screen": "m-4-1"
+   },
+   {
+    "say": "Set commission and hours in settings.",
+    "text": "Commission in *settings*",
+    "screen": "m-7-1"
+   },
+   {
+    "say": "AviQR food court tools do it.",
+    "text": "Fair *and clear*"
+   }
+  ],
+  "title": "Food court commission and revenue share",
+  "keywords": [
+   "food court commission",
+   "revenue share vendors",
+   "mall food court software",
+   "vendor commission tracking"
+  ]
+ },
+ {
+  "id": "y0374",
+  "fmt": "myth",
+  "topic": "foodcourt",
+  "hook": "Myth: *food court orders* get mixed up",
+  "beats": [
+   {
+    "say": "Myth: with many stalls, orders will get mixed up. They will, if each stall has its own pad.",
+    "text": "Many pads = *mix-ups*"
+   },
+   {
+    "say": "All orders sit together in one live list for the whole food court.",
+    "text": "One live list",
+    "screen": "m-3-1"
+   },
+   {
+    "say": "Every vendor and every order on a single dashboard.",
+    "text": "Every vendor, *every order*",
+    "screen": "m-1-1"
+   },
+   {
+    "say": "AviQR keeps them straight.",
+    "text": "No *mix-ups*"
+   }
+  ],
+  "title": "Food court order management",
+  "keywords": [
+   "food court orders",
+   "mall food court software",
+   "food court live orders",
+   "multi vendor orders"
+  ]
+ },
+ {
+  "id": "y0375",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *hotel restaurants* aren't restaurants",
+  "beats": [
+   {
+    "say": "Myth: a hotel restaurant is a different world. Guests still want to scan, order and be served fast.",
+    "text": "Same *guest*, same need"
+   },
+   {
+    "say": "Room QR lets guests order and request without calling.",
+    "text": "No *calling*",
+    "screen": "h-32-1"
+   },
+   {
+    "say": "Charges go to the room folio automatically.",
+    "text": "Billed to *room*",
+    "screen": "h-11-2"
+   },
+   {
+    "say": "AviQR covers both restaurant and hotel.",
+    "text": "One *platform*"
+   }
+  ],
+  "title": "In-house restaurant for hotels with QR",
+  "keywords": [
+   "hotel restaurant qr menu",
+   "room service qr",
+   "hotel outlet billing",
+   "in room dining qr"
+  ]
+ },
+ {
+  "id": "y0376",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *cloud kitchens* don't need QR",
+  "beats": [
+   {
+    "say": "Myth: cloud kitchens have no tables, so QR is useless. But they have orders and a menu to keep right.",
+    "text": "No table, *still orders*"
+   },
+   {
+    "say": "Keep the menu live, and flip items off when stock ends.",
+    "text": "Flip items *off*",
+    "screen": "w16-2"
+   },
+   {
+    "say": "Billing and KOT sit in one dashboard.",
+    "text": "Billing and KOT *together*",
+    "screen": "w05-2"
+   },
+   {
+    "say": "AviQR works for kitchens too.",
+    "text": "Built for *kitchens*"
+   }
+  ],
+  "title": "QR and POS for cloud kitchens",
+  "keywords": [
+   "cloud kitchen software",
+   "cloud kitchen pos",
+   "cloud kitchen qr",
+   "delivery kitchen billing"
+  ]
+ },
+ {
+  "id": "y0377",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *my cafe* is too small for analytics",
+  "beats": [
+   {
+    "say": "Myth: analytics are for big players. But a small cafe has the least margin for mistakes.",
+    "text": "Small cafe, *small margin*"
+   },
+   {
+    "say": "See top dishes and customer spend in a minute.",
+    "text": "Top dishes, *customer spend*",
+    "screen": "o-analytics-1"
+   },
+   {
+    "say": "Trends tell you what to change next.",
+    "text": "Trends you *can act on*",
+    "screen": "o-analytics-2"
+   },
+   {
+    "say": "AviQR has analytics for every size.",
+    "text": "Every *size*"
+   }
+  ],
+  "title": "Analytics for small cafes",
+  "keywords": [
+   "cafe analytics",
+   "small cafe reports",
+   "top items cafe",
+   "restaurant trends"
+  ]
+ },
+ {
+  "id": "y0378",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *QR codes* look cheap",
+  "beats": [
+   {
+    "say": "Myth: QR menus make a place look cheap. A torn, sticky paper menu looks cheaper.",
+    "text": "A sticky menu looks *cheaper*"
+   },
+   {
+    "say": "A clean menu with photos and categories feels modern.",
+    "text": "Clean, modern, *branded*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Add video or 3D for your signature dish.",
+    "text": "Signature dish in *3D*",
+    "screen": "c-media-2"
+   },
+   {
+    "say": "Make it yours with AviQR.",
+    "text": "Your *menu*, your look"
+   }
+  ],
+  "title": "Do QR menus make a restaurant look cheap",
+  "keywords": [
+   "qr menu premium restaurant",
+   "fine dining qr menu",
+   "restaurant branding qr",
+   "qr menu design"
+  ]
+ },
+ {
+  "id": "y0379",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: customers *won't* wait for the order to track",
+  "beats": [
+   {
+    "say": "Myth: nobody uses order tracking. Waiting is hard when you cannot see progress.",
+    "text": "Waiting is hard *blind*"
+   },
+   {
+    "say": "Confirmed, Preparing, Ready in real time.",
+    "text": "Confirmed, Preparing, *Ready*",
+    "screen": "w07-1"
+   },
+   {
+    "say": "They also get a pickup code.",
+    "text": "A *pickup code*",
+    "screen": "w07-2"
+   },
+   {
+    "say": "Fewer questions for your staff on AviQR.",
+    "text": "Fewer *questions*"
+   }
+  ],
+  "title": "Do customers use order tracking",
+  "keywords": [
+   "order tracking restaurant",
+   "customer order status",
+   "pickup code restaurant",
+   "wait time restaurant"
+  ]
+ },
+ {
+  "id": "y0380",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: we *don't need* order history",
+  "beats": [
+   {
+    "say": "Myth: once the day ends, the order is done. Until a guest comes back saying they were overcharged.",
+    "text": "Disputes *come later*"
+   },
+   {
+    "say": "Search by date, table or customer.",
+    "text": "Date, table, *customer*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Nothing gets lost, so you can answer with facts.",
+    "text": "Answer with *facts*",
+    "screen": "o-history-2"
+   },
+   {
+    "say": "AviQR keeps it all.",
+    "text": "Always *there*"
+   }
+  ],
+  "title": "Why keep restaurant order history",
+  "keywords": [
+   "restaurant order records",
+   "order history search",
+   "billing dispute restaurant",
+   "restaurant records"
+  ]
+ },
+ {
+  "id": "y0381",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *tax settings* are scary",
+  "beats": [
+   {
+    "say": "Myth: tax setup is scary. You set it once and the bills follow.",
+    "text": "Set *once*",
+    "screen": "o-settings-1"
+   },
+   {
+    "say": "Hours, taxes and receipts live in one settings page.",
+    "text": "All in *one page*",
+    "screen": "o-settings-2"
+   },
+   {
+    "say": "Then every bill is GST-ready from the same dashboard.",
+    "text": "GST-ready *bills*",
+    "screen": "o-billing-2"
+   },
+   {
+    "say": "Do it on AviQR in one sitting.",
+    "text": "One *sitting*"
+   }
+  ],
+  "title": "Set up restaurant GST and taxes",
+  "keywords": [
+   "restaurant gst setup",
+   "tax settings pos",
+   "restaurant receipt settings",
+   "restaurant billing setup"
+  ]
+ },
+ {
+  "id": "y0382",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *table turnover* is only about speed",
+  "beats": [
+   {
+    "say": "Myth: table turnover is about rushing guests. It is about removing waiting that nobody enjoys.",
+    "text": "Remove *waiting*, not guests"
+   },
+   {
+    "say": "Order by QR, bill by phone, and the table frees up sooner.",
+    "text": "Order and *pay* quickly",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Kitchen sees the order the instant it is placed.",
+    "text": "Instant to *kitchen*",
+    "screen": "w05-1"
+   },
+   {
+    "say": "AviQR saves minutes at each step.",
+    "text": "Minutes *add up*"
+   }
+  ],
+  "title": "Increase restaurant table turnover",
+  "keywords": [
+   "table turnover restaurant",
+   "faster table service",
+   "restaurant rush hour",
+   "reduce waiting time"
+  ]
+ },
+ {
+  "id": "y0383",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *lunch rush* can't be fixed",
+  "beats": [
+   {
+    "say": "Myth: rush hour is just chaos. Most of it is slow billing and lost orders.",
+    "text": "Rush is *slow steps*"
+   },
+   {
+    "say": "Shortcodes speed up billing.",
+    "text": "Shortcodes *speed up*",
+    "screen": "w17-1"
+   },
+   {
+    "say": "The kitchen screen shows what to cook next.",
+    "text": "Next order *on screen*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "Prepare with AviQR before the next rush.",
+    "text": "Rush-proof *it*"
+   }
+  ],
+  "title": "Handle lunch rush in a restaurant",
+  "keywords": [
+   "lunch rush restaurant",
+   "rush hour restaurant",
+   "restaurant peak hour management",
+   "busy hour billing"
+  ]
+ },
+ {
+  "id": "y0384",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *cashiers* need training for weeks",
+  "beats": [
+   {
+    "say": "Myth: a cashier needs weeks of training. Not when the screen shows only billing.",
+    "text": "Only *billing* on screen",
+    "screen": "r-cashier-1"
+   },
+   {
+    "say": "They also see order history and nothing more.",
+    "text": "History, *nothing else*",
+    "screen": "r-cashier-2"
+   },
+   {
+    "say": "A short code per item makes it quicker.",
+    "text": "One code *per item*",
+    "screen": "o-shortcodes-2"
+   },
+   {
+    "say": "Train one shift with AviQR.",
+    "text": "One *shift*"
+   }
+  ],
+  "title": "Quick cashier training for restaurant POS",
+  "keywords": [
+   "train cashier pos",
+   "cashier login restaurant",
+   "pos for beginners",
+   "easy restaurant billing"
+  ]
+ },
+ {
+  "id": "y0385",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Counter queue vs *QR at the table*",
+  "beats": [
+   {
+    "say": "Old way: guests stand in a line to order, then again to pay.",
+    "text": "Old: *two queues*"
+   },
+   {
+    "say": "New way: they scan from the table and order from their seat.",
+    "text": "New: *order from seat*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "Pay at the counter with a six digit code if they prefer.",
+    "text": "Show a *6-digit code*",
+    "screen": "w24-1"
+   },
+   {
+    "say": "Shorter lines with AviQR.",
+    "text": "Shorter *lines*"
+   }
+  ],
+  "title": "Reduce queue at restaurant counter",
+  "keywords": [
+   "restaurant queue",
+   "counter queue cafe",
+   "order at table qr",
+   "reduce waiting line"
+  ]
+ },
+ {
+  "id": "y0386",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "One shared menu vs *menu per area*",
+  "beats": [
+   {
+    "say": "Old way: the same menu for the garden and the AC hall.",
+    "text": "Old: *one menu*"
+   },
+   {
+    "say": "New way: each area has its own menu and pricing.",
+    "text": "New: *menu per area*",
+    "screen": "o-areas-1"
+   },
+   {
+    "say": "Guests scan the QR at their table and see the right one.",
+    "text": "Right menu *at the table*",
+    "screen": "o-areas-2"
+   },
+   {
+    "say": "Set it up in AviQR.",
+    "text": "Set *up*"
+   }
+  ],
+  "title": "Menu for each restaurant zone",
+  "keywords": [
+   "restaurant zone menu",
+   "separate menu rooftop",
+   "area wise menu pricing",
+   "restaurant sections menu"
+  ]
+ },
+ {
+  "id": "y0387",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Rate card on the wall vs *dynamic prices*",
+  "beats": [
+   {
+    "say": "Old way: a rate card on the wall, changed by hand for every special day.",
+    "text": "Old: *hand-changed*"
+   },
+   {
+    "say": "New way: happy hour, weekend and festival prices switch by time and date.",
+    "text": "New: *auto-switch*",
+    "screen": "w09-2"
+   },
+   {
+    "say": "Guests see the right price on the QR menu.",
+    "text": "Right price, *always*",
+    "screen": "w09-1"
+   },
+   {
+    "say": "AviQR dynamic pricing.",
+    "text": "Prices *on autopilot*"
+   }
+  ],
+  "title": "Happy hour pricing without reprinting",
+  "keywords": [
+   "happy hour pricing",
+   "time based pricing restaurant",
+   "festival menu prices",
+   "restaurant price automation"
+  ]
+ },
+ {
+  "id": "y0388",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Sticky notes vs *real alerts*",
+  "beats": [
+   {
+    "say": "Old way: sticky notes on the fridge saying buy tomatoes. They fall off.",
+    "text": "Old: *notes fall off*"
+   },
+   {
+    "say": "New way: low-stock alerts tell you before you run out.",
+    "text": "New: *alerts first*",
+    "screen": "o-inventory-1"
+   },
+   {
+    "say": "Stock sits right next to your orders.",
+    "text": "Next to *orders*",
+    "screen": "o-inventory-2"
+   },
+   {
+    "say": "Try it on AviQR.",
+    "text": "Skip the *sticky notes*"
+   }
+  ],
+  "title": "Low stock alerts for restaurants",
+  "keywords": [
+   "low stock alert",
+   "stock reorder reminder",
+   "restaurant stock tracking",
+   "raw material alerts"
+  ]
+ },
+ {
+  "id": "y0389",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Offer on a board vs *offer by SMS*",
+  "beats": [
+   {
+    "say": "Old way: write the offer on a board outside and hope people pass by.",
+    "text": "Old: *hope people pass*"
+   },
+   {
+    "say": "New way: send it to the customers who already know you.",
+    "text": "New: *message the known*",
+    "screen": "o-campaigns-1"
+   },
+   {
+    "say": "Birthday and anniversary wishes can go automatically.",
+    "text": "Wishes *on autopilot*",
+    "screen": "w20-1"
+   },
+   {
+    "say": "AviQR handles it.",
+    "text": "Send *smart*"
+   }
+  ],
+  "title": "Promote restaurant offers by SMS",
+  "keywords": [
+   "restaurant offer sms",
+   "promote offers restaurant",
+   "customer sms campaigns",
+   "restaurant promotions"
+  ]
+ },
+ {
+  "id": "y0390",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Punch card vs *loyalty points*",
+  "beats": [
+   {
+    "say": "Old way: a paper punch card that is forgotten at home.",
+    "text": "Old: *forgotten at home*"
+   },
+   {
+    "say": "New way: points on every order, tracked for the customer.",
+    "text": "New: *points on every order*",
+    "screen": "w13-1"
+   },
+   {
+    "say": "Tiers from Bronze to Platinum, redeemed automatically.",
+    "text": "Bronze to *Platinum*",
+    "screen": "w13-2"
+   },
+   {
+    "say": "AviQR has it built in.",
+    "text": "Built *in*"
+   }
+  ],
+  "title": "Digital loyalty vs punch card for cafes",
+  "keywords": [
+   "digital loyalty program",
+   "punch card vs points",
+   "cafe loyalty",
+   "restaurant rewards program"
+  ]
+ },
+ {
+  "id": "y0391",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Excel bill totals vs *auto totals*",
+  "beats": [
+   {
+    "say": "Old way: type items into Excel and trust your formulas. One wrong cell and the total is wrong.",
+    "text": "Old: *one wrong cell*"
+   },
+   {
+    "say": "New way: tap items, taxes and discounts calculate on their own.",
+    "text": "New: *auto totals*",
+    "screen": "w08-1"
+   },
+   {
+    "say": "Service charges and discounts are itemised.",
+    "text": "Itemised, *clear*",
+    "screen": "w08-2"
+   },
+   {
+    "say": "Use the AviQR POS.",
+    "text": "Bill *right*"
+   }
+  ],
+  "title": "Excel billing vs restaurant POS",
+  "keywords": [
+   "restaurant billing excel",
+   "pos vs excel",
+   "billing mistakes restaurant",
+   "automatic bill total"
+  ]
+ },
+ {
+  "id": "y0392",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Visit the outlet vs *check from phone*",
+  "beats": [
+   {
+    "say": "Old way: go to the restaurant to see how the day is going.",
+    "text": "Old: *be there*"
+   },
+   {
+    "say": "New way: open the dashboard and see revenue, active orders, and customers.",
+    "text": "New: *open the app*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "Charts refresh on their own.",
+    "text": "Live *charts*",
+    "screen": "o-dashboard-2"
+   },
+   {
+    "say": "AviQR keeps you in touch.",
+    "text": "Stay *in touch*"
+   }
+  ],
+  "title": "Check restaurant sales from anywhere",
+  "keywords": [
+   "check restaurant sales remotely",
+   "owner dashboard mobile",
+   "restaurant remote monitoring",
+   "live restaurant dashboard"
+  ]
+ },
+ {
+  "id": "y0393",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Menu in two languages vs *nine*",
+  "beats": [
+   {
+    "say": "Old way: print menus in two languages and hope for the best.",
+    "text": "Old: *two languages*"
+   },
+   {
+    "say": "New way: nine Indian languages on the QR menu.",
+    "text": "New: *nine*",
+    "screen": "w02-1"
+   },
+   {
+    "say": "Guests pick their own language.",
+    "text": "Guest *picks*",
+    "screen": "c-language-2"
+   },
+   {
+    "say": "AviQR translates for you.",
+    "text": "Auto *translate*",
+    "screen": "w02-2"
+   }
+  ],
+  "title": "Add more languages to restaurant menu",
+  "keywords": [
+   "restaurant menu in hindi",
+   "regional language menu",
+   "multilingual qr",
+   "menu translation"
+  ]
+ },
+ {
+  "id": "y0394",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Manual refund notes vs *clear receipts*",
+  "beats": [
+   {
+    "say": "Old way: a handwritten note when a discount is given. Later nobody knows why.",
+    "text": "Old: *no trace*"
+   },
+   {
+    "say": "New way: the receipt shows the discount and charges clearly.",
+    "text": "New: *itemised*",
+    "screen": "w26-2"
+   },
+   {
+    "say": "Your logo and GSTIN sit on top.",
+    "text": "Logo and *GSTIN*",
+    "screen": "w26-1"
+   },
+   {
+    "say": "Do it with AviQR.",
+    "text": "Clear *bills*"
+   }
+  ],
+  "title": "Clear receipts for restaurant refunds and disputes",
+  "keywords": [
+   "restaurant receipt",
+   "discount receipt",
+   "billing dispute",
+   "gst receipt restaurant"
+  ]
+ },
+ {
+  "id": "y0395",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: what is your *food cost* today?",
+  "beats": [
+   {
+    "say": "Quick quiz. What is the cost of your best-selling dish today? Not last year, today.",
+    "text": "Cost *today*?"
+   },
+   {
+    "say": "Raw material prices change often.",
+    "text": "Prices *move*"
+   },
+   {
+    "say": "Recipe costing tracks real cost per recipe.",
+    "text": "Real *cost per recipe*",
+    "screen": "o-raw-2"
+   },
+   {
+    "say": "Check it in AviQR.",
+    "text": "Check *today*",
+    "screen": "o-raw-1"
+   }
+  ],
+  "title": "How to know restaurant food cost percentage",
+  "keywords": [
+   "food cost percentage restaurant",
+   "food cost control",
+   "recipe cost restaurant",
+   "restaurant profit margin"
+  ]
+ },
+ {
+  "id": "y0396",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: is your menu *live* everywhere?",
+  "beats": [
+   {
+    "say": "Quick quiz. If you change a price right now, how many places must you change it?",
+    "text": "How many *places*?"
+   },
+   {
+    "say": "With a QR menu it is one place.",
+    "text": "One place",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "Changes reach every QR code instantly.",
+    "text": "Every QR, *instantly*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "That is AviQR.",
+    "text": "One *update*"
+   }
+  ],
+  "title": "Keep restaurant menu updated everywhere",
+  "keywords": [
+   "menu consistency restaurant",
+   "update menu everywhere",
+   "qr menu update",
+   "live menu"
+  ]
+ },
+ {
+  "id": "y0397",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: who sees your *billing*?",
+  "beats": [
+   {
+    "say": "Quick quiz. Who in your team can open your billing screen right now?",
+    "text": "Who sees *billing*?"
+   },
+   {
+    "say": "A waiter's order viewer cannot change billing.",
+    "text": "Waiter: *view only*",
+    "screen": "r-order-viewer-2"
+   },
+   {
+    "say": "Cashier sees billing and history only.",
+    "text": "Cashier: *billing only*",
+    "screen": "r-cashier-2"
+   },
+   {
+    "say": "Set roles in AviQR.",
+    "text": "Set *roles*",
+    "screen": "o-staff-2"
+   }
+  ],
+  "title": "Restrict billing access in restaurants",
+  "keywords": [
+   "restaurant billing access",
+   "staff permission billing",
+   "pos role restrictions",
+   "restaurant control"
+  ]
+ },
+ {
+  "id": "y0398",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: what happens when *an item runs out*?",
+  "beats": [
+   {
+    "say": "Quick quiz. An item runs out at 8 pm. How fast does your menu say so?",
+    "text": "How fast *is your menu*?"
+   },
+   {
+    "say": "On a live menu, switch it off and QR codes update.",
+    "text": "Switch *off* once",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "On delivery apps, flip it off from the POS too.",
+    "text": "Flip *ON/OFF*",
+    "screen": "w16-2"
+   },
+   {
+    "say": "AviQR does both.",
+    "text": "Both *places*"
+   }
+  ],
+  "title": "What to do when menu item runs out",
+  "keywords": [
+   "item out of stock menu",
+   "dish unavailable",
+   "restaurant sold out items",
+   "delivery app item off"
+  ]
+ },
+ {
+  "id": "y0399",
+  "fmt": "quiz",
+  "topic": "chain",
+  "hook": "Quiz: which outlet *sells most*?",
+  "beats": [
+   {
+    "say": "Quick quiz. Which of your outlets sold the most this week?",
+    "text": "Which outlet *wins*?"
+   },
+   {
+    "say": "Without a report, it is a guess.",
+    "text": "Guess *or know*?"
+   },
+   {
+    "say": "Multi-outlet reports compare outlets side by side.",
+    "text": "Side by side",
+    "screen": "s-6-1"
+   },
+   {
+    "say": "Check it in AviQR.",
+    "text": "Know *it*",
+    "screen": "s-1-1"
+   }
+  ],
+  "title": "Find best performing restaurant outlet",
+  "keywords": [
+   "best outlet restaurant chain",
+   "outlet sales comparison",
+   "multi outlet report",
+   "restaurant chain performance"
+  ]
+ },
+ {
+  "id": "y0400",
+  "fmt": "quiz",
+  "topic": "foodcourt",
+  "hook": "Quiz: which *vendor* earns most?",
+  "beats": [
+   {
+    "say": "Quick quiz. Which stall in your food court earned most yesterday?",
+    "text": "Which stall *earned most*?"
+   },
+   {
+    "say": "Sales by vendor and day are in one report.",
+    "text": "By vendor, *by day*",
+    "screen": "m-6-1"
+   },
+   {
+    "say": "Revenue share is tracked per stall.",
+    "text": "Per *stall*",
+    "screen": "m-4-1"
+   },
+   {
+    "say": "AviQR food court dashboard.",
+    "text": "Know *every stall*"
+   }
+  ],
+  "title": "Food court vendor revenue report",
+  "keywords": [
+   "food court vendor revenue",
+   "vendor performance food court",
+   "mall food court report",
+   "food court sales by vendor"
+  ]
+ },
+ {
+  "id": "y0401",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *every guest* wants the same menu",
+  "beats": [
+   {
+    "say": "Myth: one menu suits everyone. A Jain or veg family wants only veg options.",
+    "text": "Veg families *want less hunting*"
+   },
+   {
+    "say": "One tap filters to veg across the menu.",
+    "text": "One tap *veg*",
+    "screen": "c-veg-2"
+   },
+   {
+    "say": "Then browse by category.",
+    "text": "By *category*",
+    "screen": "c-categories-2"
+   },
+   {
+    "say": "Your AviQR menu has it.",
+    "text": "Built *in*",
+    "screen": "w27-2"
+   }
+  ],
+  "title": "Veg and non veg menu filters",
+  "keywords": [
+   "veg non veg menu",
+   "menu filter",
+   "veg friendly cafe",
+   "dietary preference menu"
+  ]
+ },
+ {
+  "id": "y0402",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *a new POS* means a new kitchen",
+  "beats": [
+   {
+    "say": "Myth: changing software shuts your kitchen. Run both for a few days and move over table by table.",
+    "text": "Move *gradually*"
+   },
+   {
+    "say": "Start with the menu from a photo of your printed one.",
+    "text": "Menu from *a photo*",
+    "screen": "w04-1"
+   },
+   {
+    "say": "Add billing and KOT when your team is ready.",
+    "text": "Billing, *then KOT*",
+    "screen": "o-billing-1"
+   },
+   {
+    "say": "AviQR lets you start free and go slowly.",
+    "text": "Start free, *go slow*"
+   }
+  ],
+  "title": "Switching restaurant POS without disruption",
+  "keywords": [
+   "switch restaurant pos",
+   "change billing software restaurant",
+   "pos migration",
+   "restaurant software switch"
+  ]
+ },
+ {
+  "id": "y0403",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *owner* must do the menu edits",
+  "beats": [
+   {
+    "say": "Myth: only the owner can update the menu. A trusted team member can, with a limited role.",
+    "text": "Delegate the *edits*",
+    "screen": "r-menu-editor-1"
+   },
+   {
+    "say": "They edit the menu and nothing else.",
+    "text": "Menu *only*",
+    "screen": "r-menu-editor-2"
+   },
+   {
+    "say": "Prices, photos and availability all in one editor.",
+    "text": "Prices, photos, *availability*",
+    "screen": "o-menu-1"
+   },
+   {
+    "say": "AviQR roles make it safe.",
+    "text": "Safe *delegation*"
+   }
+  ],
+  "title": "Let your team edit the restaurant menu",
+  "keywords": [
+   "menu editor restaurant",
+   "update menu staff",
+   "restaurant menu management",
+   "menu editing access"
+  ]
+ },
+ {
+  "id": "y0404",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *QR menus* hurt older neighbourhood cafes",
+  "beats": [
+   {
+    "say": "Myth: neighbourhood places do not need technology. Their regulars would love faster service too.",
+    "text": "Regulars *like quick*"
+   },
+   {
+    "say": "Keep the old charm and add a QR on each table.",
+    "text": "Add a *QR*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "Menu in their language, photos and no app.",
+    "text": "Their language, *no app*",
+    "screen": "c-language-1"
+   },
+   {
+    "say": "Try AviQR free.",
+    "text": "Try it *free*"
+   }
+  ],
+  "title": "QR menu for traditional cafes and tea shops",
+  "keywords": [
+   "qr menu tea shop",
+   "traditional cafe qr",
+   "small restaurant qr",
+   "neighbourhood cafe digital"
+  ]
+ },
+ {
+  "id": "y0405",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *no app* means no orders",
+  "beats": [
+   {
+    "say": "Myth: you need your own app to take orders. Customers do not want to install one for a cafe.",
+    "text": "Nobody installs *a cafe app*"
+   },
+   {
+    "say": "AviQR opens straight in the phone browser. No login either.",
+    "text": "No app, *no login*",
+    "screen": "c-scan-2"
+   },
+   {
+    "say": "The menu, cart and order tracking all work there.",
+    "text": "Menu, cart, *tracking*",
+    "screen": "w29-1"
+   },
+   {
+    "say": "Skip the app, use a scan.",
+    "text": "Just *scan*",
+    "screen": "w29-2"
+   }
+  ],
+  "title": "Do you need an app for restaurant ordering",
+  "keywords": [
+   "restaurant ordering no app",
+   "qr ordering browser",
+   "no app download menu",
+   "web based ordering restaurant"
+  ]
+ },
+ {
+  "id": "y0406",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *data* only matters for chains",
+  "beats": [
+   {
+    "say": "Myth: data is for chains. A single restaurant makes hundreds of decisions a week on gut.",
+    "text": "Gut feel *runs out*"
+   },
+   {
+    "say": "Check peak hours, top items and revenue trends.",
+    "text": "Peak hours, top items",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Customer spend shows who the best guests are.",
+    "text": "Spend by *customer*",
+    "screen": "w19-2"
+   },
+   {
+    "say": "AviQR puts it in real time.",
+    "text": "Real-time *numbers*"
+   }
+  ],
+  "title": "Why a small restaurant needs data",
+  "keywords": [
+   "restaurant data small business",
+   "restaurant sales data",
+   "know your restaurant numbers",
+   "restaurant analytics"
+  ]
+ },
+ {
+  "id": "y0407",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *staff mistakes* are just part of business",
+  "beats": [
+   {
+    "say": "Myth: wrong orders are part of the job. Many come from typing, hearing and writing the same order three times.",
+    "text": "Three times *typed*"
+   },
+   {
+    "say": "With QR ordering, the guest enters the order once.",
+    "text": "Guest enters it *once*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "The kitchen screen shows it clearly.",
+    "text": "Clear *on screen*",
+    "screen": "o-kot-1"
+   },
+   {
+    "say": "AviQR cuts the repetition.",
+    "text": "Once, *clearly*"
+   }
+  ],
+  "title": "Reduce staff order mistakes",
+  "keywords": [
+   "reduce order mistakes restaurant",
+   "staff errors billing",
+   "kot errors",
+   "order accuracy"
+  ]
+ },
+ {
+  "id": "y0408",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *my customers* only want discounts",
+  "beats": [
+   {
+    "say": "Myth: customers only care about discounts. Many return for ease and recognition.",
+    "text": "Ease *beats* discounts"
+   },
+   {
+    "say": "A smooth order and a quick bill feel good.",
+    "text": "Smooth *order*",
+    "screen": "w12-1"
+   },
+   {
+    "say": "Points give them recognition without a blanket discount.",
+    "text": "Points, *not blanket cuts*",
+    "screen": "o-loyalty-1"
+   },
+   {
+    "say": "AviQR makes both easy.",
+    "text": "Both *easy*"
+   }
+  ],
+  "title": "Do customers want discounts or experience",
+  "keywords": [
+   "restaurant discounts",
+   "customer experience restaurant",
+   "loyalty vs discount",
+   "repeat customers"
+  ]
+ },
+ {
+  "id": "y0409",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *dashboards* are too techy",
+  "beats": [
+   {
+    "say": "Myth: dashboards are techy. Yours shows revenue, active orders and new customers. That is it.",
+    "text": "Three numbers, *that's it*",
+    "screen": "o-dashboard-1"
+   },
+   {
+    "say": "The charts refresh on their own.",
+    "text": "Charts *refresh*",
+    "screen": "o-dashboard-2"
+   },
+   {
+    "say": "No training needed to read it.",
+    "text": "Easy to *read*"
+   },
+   {
+    "say": "Open the AviQR dashboard.",
+    "text": "Open *it*"
+   }
+  ],
+  "title": "Simple restaurant dashboard for owners",
+  "keywords": [
+   "simple restaurant dashboard",
+   "owner dashboard",
+   "restaurant revenue live",
+   "restaurant management app"
+  ]
+ },
+ {
+  "id": "y0410",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *one wrong price* isn't a big deal",
+  "beats": [
+   {
+    "say": "Myth: a wrong price here and there is minor. Say one dish is undercharged by twenty rupees and sells fifty times a day.",
+    "text": "Rs 20 x 50 = *every day*"
+   },
+   {
+    "say": "That is a thousand rupees gone every day.",
+    "text": "Rs 1000 *daily leak*"
+   },
+   {
+    "say": "Keep one menu with live prices that billing and QR both use.",
+    "text": "One price *everywhere*",
+    "screen": "o-menu-2"
+   },
+   {
+    "say": "Fix it in AviQR.",
+    "text": "Fix *once*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Wrong menu price mistakes restaurant",
+  "keywords": [
+   "wrong price menu restaurant",
+   "price mistakes billing",
+   "menu price update",
+   "restaurant margin leak"
+  ]
+ },
+ {
+  "id": "y0411",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *our guests* won't use pickup codes",
+  "beats": [
+   {
+    "say": "Myth: a code at the counter confuses people. A six digit number is simpler than shouting a name.",
+    "text": "Code beats *shouting names*"
+   },
+   {
+    "say": "The customer shows the code and a QR on the confirmation screen.",
+    "text": "Code and *QR*",
+    "screen": "w24-1"
+   },
+   {
+    "say": "Staff scan or type it and hand over the order.",
+    "text": "Staff *verify*",
+    "screen": "w24-2"
+   },
+   {
+    "say": "AviQR uses it for pay at counter orders.",
+    "text": "Pay at *counter*"
+   }
+  ],
+  "title": "Pay at counter order code",
+  "keywords": [
+   "pickup code restaurant",
+   "pay at counter code",
+   "order code qr",
+   "counter pickup restaurant"
+  ]
+ },
+ {
+  "id": "y0412",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *a messy menu* is charming",
+  "beats": [
+   {
+    "say": "Myth: a long unsorted menu has charm. For guests it is work.",
+    "text": "Unsorted = *work*"
+   },
+   {
+    "say": "Group items into categories like starters, mains and breads.",
+    "text": "Starters, mains, *breads*",
+    "screen": "c-categories-2"
+   },
+   {
+    "say": "Guests jump to what they want.",
+    "text": "Jump to *it*",
+    "screen": "c-categories-1"
+   },
+   {
+    "say": "Set categories once in AviQR.",
+    "text": "Set *once*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Clean menu categories for restaurants",
+  "keywords": [
+   "menu categories restaurant",
+   "menu layout qr",
+   "organise restaurant menu",
+   "menu design tips"
+  ]
+ },
+ {
+  "id": "y0413",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *tech* is for new restaurants only",
+  "beats": [
+   {
+    "say": "Myth: only new places should go digital. Old restaurants have the most to gain: years of habit, and years of leaks.",
+    "text": "Old places *gain most*"
+   },
+   {
+    "say": "Start by turning your printed menu into a digital one.",
+    "text": "Menu from *a photo*",
+    "screen": "o-ocr-1"
+   },
+   {
+    "say": "Then add QR, KOT and billing at your pace.",
+    "text": "At *your pace*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "AviQR lets you start free.",
+    "text": "Start *free*"
+   }
+  ],
+  "title": "Old restaurant adopting technology",
+  "keywords": [
+   "old restaurant technology",
+   "digitise existing restaurant",
+   "restaurant modernise",
+   "legacy restaurant billing"
+  ]
+ },
+ {
+  "id": "y0414",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *holiday rush* can't be planned",
+  "beats": [
+   {
+    "say": "Myth: festival rush cannot be planned. Last year's orders hint at this year's.",
+    "text": "Last year *tells you*"
+   },
+   {
+    "say": "Check peak hours and top items from the past.",
+    "text": "Peak hours, *top items*",
+    "screen": "w19-1"
+   },
+   {
+    "say": "Use forecasting to prep.",
+    "text": "Forecast *prep*",
+    "screen": "o-ai-1"
+   },
+   {
+    "say": "Plan with AviQR before the season.",
+    "text": "Plan *early*"
+   }
+  ],
+  "title": "Plan restaurant festival season demand",
+  "keywords": [
+   "festival rush restaurant",
+   "holiday restaurant planning",
+   "demand planning restaurant",
+   "prep for festival"
+  ]
+ },
+ {
+  "id": "y0415",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *customers* never read the whole menu",
+  "beats": [
+   {
+    "say": "Myth: guests read every page. They scan the first few items and decide.",
+    "text": "Guests *skim*"
+   },
+   {
+    "say": "On a QR menu they search or jump by category.",
+    "text": "Search or *jump*",
+    "screen": "c-search-1"
+   },
+   {
+    "say": "Photos and prices sit with each dish.",
+    "text": "Photo and *price*",
+    "screen": "c-search-2"
+   },
+   {
+    "say": "Make the first screen count in AviQR.",
+    "text": "First screen *counts*",
+    "screen": "o-menu-1"
+   }
+  ],
+  "title": "Menu photos and search vs long paper menu",
+  "keywords": [
+   "how guests read menu",
+   "menu design restaurant",
+   "qr menu usability",
+   "menu browsing"
+  ]
+ },
+ {
+  "id": "y0416",
+  "fmt": "myth",
+  "topic": "restaurant",
+  "hook": "Myth: *WhatsApp* is a fine order system",
+  "beats": [
+   {
+    "say": "Myth: WhatsApp is enough for orders. Until two messages arrive at once and one is missed.",
+    "text": "Messages *get missed*"
+   },
+   {
+    "say": "A live order list puts every order in one place.",
+    "text": "One live list",
+    "screen": "o-orders-1"
+   },
+   {
+    "say": "Filter new, preparing and ready in a tap.",
+    "text": "Filter *in a tap*",
+    "screen": "o-orders-2"
+   },
+   {
+    "say": "AviQR keeps order flow clean.",
+    "text": "Clean *flow*"
+   }
+  ],
+  "title": "WhatsApp ordering problems for restaurants",
+  "keywords": [
+   "whatsapp ordering restaurant",
+   "order management restaurant",
+   "restaurant online orders",
+   "order mistakes whatsapp"
+  ]
+ },
+ {
+  "id": "y0417",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Owner memory vs *recorded history*",
+  "beats": [
+   {
+    "say": "Old way: the owner remembers which table ordered what. New way: the system remembers.",
+    "text": "Old: *memory*. New: *record*"
+   },
+   {
+    "say": "Orders are searchable by date, table or customer.",
+    "text": "Date, table, *customer*",
+    "screen": "o-history-1"
+   },
+   {
+    "say": "Reports turn it into revenue and item numbers.",
+    "text": "Revenue and *items*",
+    "screen": "o-reports-1"
+   },
+   {
+    "say": "AviQR remembers so you do not have to.",
+    "text": "You *don't* have to"
+   }
+  ],
+  "title": "Why restaurants need recorded data",
+  "keywords": [
+   "restaurant records",
+   "order history restaurant",
+   "business data restaurant",
+   "restaurant analytics"
+  ]
+ },
+ {
+  "id": "y0418",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Printed table tent vs *table QR*",
+  "beats": [
+   {
+    "say": "Old way: a printed table tent with offers that go stale in a week.",
+    "text": "Old: *stale in a week*"
+   },
+   {
+    "say": "New way: one QR that always opens today's live menu.",
+    "text": "New: *today's menu*",
+    "screen": "o-qr-2"
+   },
+   {
+    "say": "Print once and never reprint.",
+    "text": "Print *once*",
+    "screen": "o-qr-1"
+   },
+   {
+    "say": "AviQR gives you the code.",
+    "text": "Get *the code*"
+   }
+  ],
+  "title": "Table tent cards vs table QR codes",
+  "keywords": [
+   "table qr code",
+   "table tent menu",
+   "restaurant table decoration",
+   "qr table stickers"
+  ]
+ },
+ {
+  "id": "y0419",
+  "fmt": "vs",
+  "topic": "restaurant",
+  "hook": "Guess the label vs *ask your data*",
+  "beats": [
+   {
+    "say": "Old way: dig through registers to answer a simple question. New way: ask an assistant.",
+    "text": "Old: *dig*. New: *ask*"
+   },
+   {
+    "say": "An admin assistant lives inside the dashboard.",
+    "text": "Inside *the dashboard*",
+    "screen": "w14-1"
+   },
+   {
+    "say": "It is one of eleven AI features, powered by Claude.",
+    "text": "11 AI *features*",
+    "screen": "w14-2"
+   },
+   {
+    "say": "Try it in AviQR.",
+    "text": "Ask *away*",
+    "screen": "o-ai-2"
+   }
+  ],
+  "title": "Ask your restaurant data with an assistant",
+  "keywords": [
+   "restaurant ai assistant",
+   "ask data restaurant",
+   "admin assistant ai",
+   "restaurant owner assistant"
+  ]
+ },
+ {
+  "id": "y0420",
+  "fmt": "quiz",
+  "topic": "restaurant",
+  "hook": "Quiz: what do guests see *after scanning*?",
+  "beats": [
+   {
+    "say": "Quick quiz. When a guest scans your QR, what do they see first?",
+    "text": "What's on *their* phone?"
+   },
+   {
+    "say": "The menu opens in the browser with no app and no login.",
+    "text": "No app, *no login*",
+    "screen": "c-scan-1"
+   },
+   {
+    "say": "Then dish photos, cart and order tracking.",
+    "text": "Menu, photos, *cart, tracking*",
+    "screen": "w29-1"
+   },
+   {
+    "say": "Scan your own QR on AviQR and look.",
+    "text": "Scan *yours*",
+    "screen": "w29-2"
+   }
+  ],
+  "title": "What a guest sees after scanning a QR menu",
+  "keywords": [
+   "qr menu customer view",
+   "what happens after scanning qr",
+   "qr menu experience",
+   "restaurant qr how it works"
+  ]
+ }
+]
