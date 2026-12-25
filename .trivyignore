@@ -21,3 +21,11 @@ CVE-2025-71330 exp:2027-01-11
 # Only parses deep-link URLs on the user's own device, so the worst case is that one app instance stalls; no
 # server path uses it. The fix (0.5.1) is ESM-only and query-string@7 require()s it; re-check on expo-router updates.
 CVE-2026-118664 exp:2027-01-31
+
+# domutils (aviqr-mobile-expo, via react-native-svg > css-select@5): memory exhaustion and an inefficient algorithm when
+# handling crafted DOM trees. css-select/domutils only run when react-native-svg parses SVG/CSS text (SvgXml, SvgCss,
+# SvgUri); the app uses only declarative <Svg>/<Path> components with shapes written in its own code, so no outside
+# markup reaches them. The fix (4.1.0) is ESM-only and css-select@5 require()s domutils@3; even react-native-svg 15.16.2
+# still depends on css-select ^5. Re-check on react-native-svg updates.
+CVE-2026-145164 exp:2027-01-31
+CVE-2026-145165 exp:2027-01-31
