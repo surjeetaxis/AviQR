@@ -49,11 +49,38 @@ public class Msg91Service {
     @Value("${app.msg91.email.enabled:true}")
     private boolean emailEnabled;
 
+    @Value("${msg91.email.welcome-restaurant-template-id:aviqr_welcome_restaurant}")
+    private String welcomeRestaurantTemplateId;
+    @Value("${msg91.email.welcome-hotel-template-id:aviqr_welcome_hotel}")
+    private String welcomeHotelTemplateId;
+
     /** Send an OTP via email using MSG91's pre-approved "global_otp" template. Works today. */
     public boolean sendOtpEmail(String toEmail, String toName, String otp) {
         if (!emailEnabled) {
             log.info("[MSG91 EMAIL MOCK] → {} | otp={}", toEmail, otp);
             return true;
+        }
+        return sendTemplateEmail(toEmail, toName, emailOtpTemplateId, java.util.Map.of("company_name", "AviQR", "otp", otp));
+    }
+
+    /**
+     * Welcome email for a new business account: the hotel template for HOTEL accounts, the restaurant template otherwise.
+     * Both templates live in MSG91 (Email → Templates) and take one variable, "name".
+     */
+    public boolean sendWelcomeEmail(String toEmail, String toName, boolean hotel) {
+        String name = toName != null && !toName.isBlank() ? toName.trim() : "there";
+        if (!emailEnabled) {
+            log.info("[MSG91 EMAIL MOCK] → {} | welcome ({})", toEmail, hotel ? "hotel" : "restaurant");
+            return true;
+        }
+        return sendTemplateEmail(toEmail, toName, hotel ? welcomeHotelTemplateId : welcomeRestaurantTemplateId, java.util.Map.of("name", name));
+    }
+
+    /** Send one email from a saved, MSG91-approved template. Returns false (and logs) on any failure. */
+    public boolean sendTemplateEmail(String toEmail, String toName, String templateId, java.util.Map<String, String> vars) {
+        if (authKey == null || authKey.isBlank()) {
+            log.warn("MSG91 auth key not set; email {} to {} not sent", templateId, toEmail);
+            return false;
         }
         try {
             ObjectNode toEntry = MAPPER.createObjectNode();
@@ -61,34 +88,29 @@ public class Msg91Service {
             toEntry.put("email", toEmail);
             ArrayNode toArr = MAPPER.createArrayNode();
             toArr.add(toEntry);
-
             ObjectNode variables = MAPPER.createObjectNode();
-            variables.put("company_name", "AviQR");
-            variables.put("otp", otp);
-
+            vars.forEach(variables::put);
             ObjectNode recipient = MAPPER.createObjectNode();
             recipient.set("to", toArr);
             recipient.set("variables", variables);
             ArrayNode recipients = MAPPER.createArrayNode();
             recipients.add(recipient);
-
             ObjectNode from = MAPPER.createObjectNode();
             from.put("name", emailFromName);
             from.put("email", emailFromAddress);
-
             ObjectNode payload = MAPPER.createObjectNode();
             payload.set("recipients", recipients);
             payload.set("from", from);
             payload.put("domain", emailDomain);
-            payload.put("template_id", emailOtpTemplateId);
-
+            payload.put("template_id", templateId);
             JsonNode resp = post("https://control.msg91.com/api/v5/email/send", payload);
-            boolean ok = resp.path("status").asText("").equalsIgnoreCase("success") || resp.has("data");
-            if (!ok) log.warn("MSG91 Email send to {} failed: {}", toEmail, resp);
-            else log.info("MSG91 Email sent to {}", toEmail);
+            boolean ok = !resp.path("hasError").asBoolean(false)
+                && (resp.path("status").asText("").equalsIgnoreCase("success") || resp.has("data"));
+            if (!ok) log.warn("MSG91 Email {} to {} failed: {}", templateId, toEmail, resp);
+            else log.info("MSG91 Email {} sent to {}", templateId, toEmail);
             return ok;
         } catch (Exception e) {
-            log.error("MSG91 Email send failed to {}: {}", toEmail, e.getMessage());
+            log.error("MSG91 Email {} send failed to {}: {}", templateId, toEmail, e.getMessage());
             return false;
         }
     }
