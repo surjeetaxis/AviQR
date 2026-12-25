@@ -213,11 +213,19 @@ public class NotificationConsumer {
     }
 
     // ── Welcome email (triggered by auth-service via RabbitMQ on register) ───
+    // Sent through MSG91 templates (aviqr_welcome_hotel / aviqr_welcome_restaurant), the same provider as login OTPs:
+    // Elastic Email has no production key, so the old HTML send only logged "[Email MOCK]". Customer accounts are
+    // shoppers, not businesses, so they get no onboarding email. If MSG91 fails, fall back to the old route.
     @RabbitListener(queues = "user.registered.queue")
     public void onUserRegistered(Map<String, Object> event) {
         String to   = str(event, "email");
         String name = str(event, "name");
+        String role = str(event, "role");
         if (to == null || to.isBlank()) return;
+        if ("CUSTOMER".equalsIgnoreCase(role)) return;
+        boolean hotel = "HOTEL".equalsIgnoreCase(role);
+        if (msg91.sendWelcomeEmail(to, name, hotel)) return;
+        String safeName = org.springframework.web.util.HtmlUtils.htmlEscape(name == null ? "" : name);
         String html = String.format(
             "<p>Hi %s,</p>" +
             "<p>Welcome to AviQR — India's QR-powered restaurant management platform!</p>" +
@@ -229,7 +237,7 @@ public class NotificationConsumer {
             "<li>Share with customers!</li>" +
             "</ol>" +
             "<p><a href=\"https://aviqr.com/dashboard\">Dashboard</a> · Support: support@aviqr.com</p>" +
-            "<p>Happy serving! 🚀<br>— The AviQR Team</p>", name);
+            "<p>Happy serving! 🚀<br>— The AviQR Team</p>", safeName);
         email.send(to, "Welcome to AviQR! 🍽️", html);
     }
 
